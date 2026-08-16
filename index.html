@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smooth Scroll Animation</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Smooth scroll momentum engine (Lenis) for ultra-smooth scroll feel -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-spinner"></div>
+      <div class="loader-text" id="loader-text">0%</div>
+    </div>
+  </div>
+
+  <!-- Canvas Viewport -->
+  <div class="canvas-container">
+    <canvas id="animation-canvas"></canvas>
+  </div>
+
+  <!-- Scroll Track (gives height for smooth scrolling) -->
+  <div class="scroll-track"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
