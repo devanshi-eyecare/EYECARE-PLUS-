@@ -195,8 +195,8 @@
         mainHeader.classList.add('bg-white/95', 'backdrop-blur-md', 'border-b', 'border-slate-200', 'text-slate-950', 'shadow-sm');
       }
       if (navLogoText) {
-        navLogoText.classList.remove('text-white');
-        navLogoText.classList.add('text-slate-950');
+        navLogoText.style.opacity = '0';
+        navLogoText.style.visibility = 'hidden';
       }
       if (mainNav) {
         mainNav.classList.remove('text-white');
@@ -220,6 +220,8 @@
         mainHeader.classList.add('bg-transparent', 'text-white');
       }
       if (navLogoText) {
+        navLogoText.style.opacity = '1';
+        navLogoText.style.visibility = 'visible';
         navLogoText.classList.remove('text-slate-950');
         navLogoText.classList.add('text-white');
       }
@@ -935,7 +937,6 @@
     initHeaderButtons();
     initSwiperVCoverflow();
     initMetaHorizontalShowcase();
-    initParallaxShowcase();
     initSkylerParallax();
 
     if (typeof ScrollTrigger !== 'undefined') {
