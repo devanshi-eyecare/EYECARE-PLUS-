@@ -13,6 +13,7 @@
   const loadedFlags = new Array(TOTAL_FRAMES).fill(false);
   let loadedCount = 0;
   let lastDrawnIdx = -1;
+  let lastRenderedImg = null;
 
   let currentFrame = 0;
   let targetFrame = 0;
@@ -46,6 +47,7 @@
     const dw = iw * scale;
     const dh = ih * scale;
     ctx.drawImage(img, (cw - dw) / 2, (ch - dh) / 2, dw, dh);
+    lastRenderedImg = img;
   }
 
   function render(fi) {
@@ -60,15 +62,25 @@
     }
 
     // Fallback: draw nearest available loaded frame
+    let drawn = false;
     for (let off = 1; off < TOTAL_FRAMES; off++) {
       if (fi - off >= 0 && loadedFlags[fi - off] && images[fi - off]) {
         drawCover(images[fi - off]);
+        lastDrawnIdx = fi - off;
+        drawn = true;
         break;
       }
       if (fi + off < TOTAL_FRAMES && loadedFlags[fi + off] && images[fi + off]) {
         drawCover(images[fi + off]);
+        lastDrawnIdx = fi + off;
+        drawn = true;
         break;
       }
+    }
+
+    // Ultimate fallback: if no nearby frame loaded, keep drawing lastRenderedImg so canvas NEVER turns black!
+    if (!drawn && lastRenderedImg) {
+      drawCover(lastRenderedImg);
     }
   }
 
@@ -100,38 +112,28 @@
 
   async function loadAllFrames() {
     // 1. Immediately load frame 0 and render on canvas
-    await preloadFrame(0);
+    const firstImg = await preloadFrame(0);
     resizeCanvas();
-    render(0);
-
-    // 2. Load initial priority block (first 15 frames)
-    const priority = [];
-    for (let i = 1; i < Math.min(15, TOTAL_FRAMES); i++) {
-      priority.push(preloadFrame(i));
+    if (firstImg) {
+      drawCover(firstImg);
+      lastDrawnIdx = 0;
     }
-    await Promise.all(priority);
 
-    // 3. Preload keyframes across track (every 3rd frame) so scrubbing is responsive immediately
+    // 2. Preload keyframes across track (every 2nd frame)
     const keyframes = [];
-    for (let i = 15; i < TOTAL_FRAMES; i += 3) {
+    for (let i = 1; i < TOTAL_FRAMES; i += 2) {
       keyframes.push(preloadFrame(i));
     }
     await Promise.all(keyframes);
 
-    // 4. Fill in remaining frames in background
-    const BATCH_SIZE = 6;
-    for (let i = 0; i < TOTAL_FRAMES; i += BATCH_SIZE) {
-      const batch = [];
-      for (let j = i; j < Math.min(i + BATCH_SIZE, TOTAL_FRAMES); j++) {
-        if (!loadedFlags[j]) {
-          batch.push(preloadFrame(j));
-        }
-      }
-      if (batch.length > 0) {
-        await Promise.all(batch);
-        await new Promise(resolve => setTimeout(resolve, 20));
+    // 3. Preload all remaining intermediate frames in background
+    const batch = [];
+    for (let i = 0; i < TOTAL_FRAMES; i++) {
+      if (!loadedFlags[i]) {
+        batch.push(preloadFrame(i));
       }
     }
+    await Promise.all(batch);
   }
 
   /* Interactive Mouse & Touch Tracking Mask & Glowing Star Cursor */
@@ -241,13 +243,8 @@
 
     const viewportStage = document.getElementById('viewportStage');
     if (viewportStage) {
-      if (scrollY >= maxScroll) {
-        viewportStage.style.position = 'absolute';
-        viewportStage.style.top = `${maxScroll}px`;
-      } else {
-        viewportStage.style.position = 'fixed';
-        viewportStage.style.top = '0';
-      }
+      viewportStage.style.position = 'fixed';
+      viewportStage.style.top = '0';
     }
 
     if (scrollY <= 15) {
