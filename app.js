@@ -811,7 +811,7 @@
         if (isHovered || Math.abs(curTiltX) > 0.05 || Math.abs(curTiltY) > 0.05) {
           curTiltX += (mouseY - curTiltX) * 0.08;
           curTiltY += (mouseX - curTiltY) * 0.08;
-          productWrapper.style.transform = `translateX(-52%) perspective(1200px) rotateX(${curTiltX.toFixed(2)}deg) rotateY(${curTiltY.toFixed(2)}deg)`;
+          productWrapper.style.transform = `translateX(-50%) perspective(1200px) rotateX(${curTiltX.toFixed(2)}deg) rotateY(${curTiltY.toFixed(2)}deg)`;
         }
         requestAnimationFrame(animateVanguardTilt);
       }

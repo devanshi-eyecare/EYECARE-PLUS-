@@ -858,26 +858,26 @@ img {
   pointer-events: none;
 }
 
-/* Layer 2: Oakley | Meta Header Logo Badge */
+/* Layer 2: Oakley | Meta Header Logo Badge (Centered at top matching reference) */
 .vanguard-logo-layer {
-  z-index: 25;
+  z-index: 40;
   display: flex;
   align-items: flex-start;
-  justify-content: flex-start;
-  padding: 4.5rem 0 0 5rem;
+  justify-content: center;
+  padding-top: 3.5rem;
 }
 
 .vanguard-logo-box {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  padding: 12px 28px;
+  padding: 12px 32px;
   border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
 }
 
 /* Layer 3: Typography (z-index: 20) - Bold VANGUARD text set behind the glasses for 3D depth */
@@ -904,12 +904,12 @@ img {
   line-height: 0.9;
   user-select: none;
   will-change: transform, opacity;
-  transform: translateX(100vw); /* Initial position off-screen right */
-  text-shadow: 0 15px 45px rgba(0, 0, 0, 0.6);
+  transform: translateX(120vw); /* Initial position off-screen right */
+  text-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
   -webkit-font-smoothing: antialiased;
 }
 
-/* Layer 4: Foreground Product Set on the VERY BASE (z-index: 30) */
+/* Layer 4: Foreground Sunglasses Set FORWARD to the word VANGUARD (z-index: 30) */
 .vanguard-product-layer {
   z-index: 30;
   display: flex;
@@ -927,12 +927,12 @@ img {
   position: absolute;
   bottom: 0;
   left: 50%;
-  width: clamp(520px, 75vw, 1260px);
+  width: clamp(480px, 70vw, 1150px);
   display: flex;
   align-items: flex-end;
   justify-content: center;
   transform-style: preserve-3d;
-  transform: translateX(-52%);
+  transform: translateX(-50%);
   transform-origin: bottom center;
 }
 
