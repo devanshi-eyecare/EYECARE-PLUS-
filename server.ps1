@@ -1,8 +1,11 @@
+
 $port = 8080
 $root = (Get-Location).Path
 
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add("http://localhost:$port/")
+$listener.Prefixes.Add("http://127.0.0.1:$port/")
+try { $listener.Prefixes.Add("http://192.168.0.110:$port/") } catch {}
 
 try {
     $listener.Start()
@@ -25,20 +28,31 @@ $mimeTypes = @{
     ".gif"  = "image/gif"
     ".svg"  = "image/svg+xml"
     ".ico"  = "image/x-icon"
+    ".mp4"  = "video/mp4"
 }
 
-try {
-    while ($listener.IsListening) {
-        $context = $listener.GetContext()
-        $req = $context.Request
-        $res = $context.Response
+function Process-Request ($context) {
+    $req = $context.Request
+    $res = $context.Response
 
-        $relPath = $req.Url.LocalPath.TrimStart('/')
+    try {
+        $rawPath = $req.Url.LocalPath.TrimStart('/')
+        $relPath = [System.Uri]::UnescapeDataString($rawPath)
+
         if ([string]::IsNullOrEmpty($relPath)) {
             $relPath = "index.html"
         }
-        $relPath = [System.Uri]::UnescapeDataString($relPath).Replace('/', [System.IO.Path]::DirectorySeparatorChar)
-        $fullPath = [System.IO.Path]::Combine($root, $relPath)
+
+        $fullPath = [System.IO.Path]::Combine($root, $relPath.Replace('/', [System.IO.Path]::DirectorySeparatorChar))
+
+        if ([System.IO.Directory]::Exists($fullPath)) {
+            $indexPath = [System.IO.Path]::Combine($fullPath, "index.html")
+            if ([System.IO.File]::Exists($indexPath)) {
+                $fullPath = $indexPath
+            }
+        } elseif (-not [System.IO.File]::Exists($fullPath) -and [System.IO.File]::Exists("$fullPath.html")) {
+            $fullPath = "$fullPath.html"
+        }
 
         if ([System.IO.File]::Exists($fullPath)) {
             $ext = [System.IO.Path]::GetExtension($fullPath).ToLower()
@@ -47,15 +61,20 @@ try {
             } else {
                 $res.ContentType = "application/octet-stream"
             }
-            $res.Headers.Add("Access-Control-Allow-Origin", "*")
-            $res.Headers.Add("Cache-Control", "public, max-age=31536000")
 
-            try {
-                $bytes = [System.IO.File]::ReadAllBytes($fullPath)
-                $res.ContentLength64 = $bytes.Length
+            $res.Headers.Add("Access-Control-Allow-Origin", "*")
+
+            if ($ext -in @(".png", ".jpg", ".jpeg", ".webp", ".gif", ".mp4", ".css", ".js")) {
+                $res.Headers.Add("Cache-Control", "public, max-age=86400")
+            } else {
+                $res.Headers.Add("Cache-Control", "no-cache")
+            }
+
+            $res.KeepAlive = $false
+            $bytes = [System.IO.File]::ReadAllBytes($fullPath)
+            $res.ContentLength64 = $bytes.Length
+            if ($req.HttpMethod -ne "HEAD") {
                 $res.OutputStream.Write($bytes, 0, $bytes.Length)
-            } catch {
-                $res.StatusCode = 500
             }
         } else {
             $res.StatusCode = 404
@@ -63,12 +82,22 @@ try {
             $res.ContentLength64 = $msg.Length
             $res.OutputStream.Write($msg, 0, $msg.Length)
         }
+    } catch {
+        try { $res.StatusCode = 500 } catch {}
+    } finally {
+        try { $res.Close() } catch {}
+    }
+}
 
-        try {
-            $res.OutputStream.Close()
-        } catch {}
+try {
+    while ($listener.IsListening) {
+        $context = $listener.GetContext()
+        Process-Request $context
     }
 } finally {
     $listener.Stop()
     $listener.Close()
 }
+
+
+

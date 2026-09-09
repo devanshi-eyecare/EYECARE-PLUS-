@@ -1,137 +1,1141 @@
-* {
+/* Reset & Base Styling */
+*, *::before, *::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html,
-body {
+html, body {
   width: 100%;
   min-height: 100%;
   background-color: #020409;
-  overflow-x: hidden;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   color: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
 }
 
-/* Lenis smooth scrolling recommendations */
-html.lenis,
-html.lenis body {
-  height: auto;
+/* Custom Star Cursor & Mouse Tracking Reveal */
+.custom-star-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
+body.cursor-active .custom-star-cursor {
+  opacity: 1;
 }
 
-.lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
-}
-
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-
-.lenis.lenis-scrolling iframe {
+.cursor-glow-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 20px 8px rgba(255, 255, 255, 0.8), 0 0 40px 15px rgba(96, 165, 250, 0.6);
   pointer-events: none;
 }
 
-/* Canvas viewport */
-.canvas-container {
+/* Fixed Viewport Stage & Canvas */
+.viewport-stage {
   position: fixed;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
+  z-index: 10;
+  overflow: hidden;
+  background: #020409;
+}
+
+.canvas-wrapper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: #020409;
-  pointer-events: none;
 }
 
 #animation-canvas {
   width: 100%;
   height: 100%;
+  display: block;
   object-fit: cover;
+}
+
+/* Interactive Reveal Layer with Circular Mask */
+.reveal-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  -webkit-mask-image: radial-gradient(circle 110px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
+  mask-image: radial-gradient(circle 110px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
+}
+
+@media (max-width: 768px) {
+  .reveal-layer {
+    -webkit-mask-image: radial-gradient(circle 80px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
+    mask-image: radial-gradient(circle 80px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
+  }
+}
+
+body.cursor-active .reveal-layer {
+  opacity: 1;
+}
+
+@keyframes revealFloatMotion {
+  0% {
+    transform: scale(1.05) translate(0px, 0px);
+  }
+  50% {
+    transform: scale(1.08) translate(-8px, -12px);
+  }
+  100% {
+    transform: scale(1.05) translate(8px, -5px);
+  }
+}
+
+.reveal-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  animation: revealFloatMotion 7s ease-in-out infinite alternate;
+  will-change: transform;
+  transition: transform 0.15s ease-out;
+}
+
+/* Scroll Runway Track (Extended runway for slow, focused scroll animation) */
+.scroll-track {
+  width: 100%;
+  height: 550vh;
+  position: relative;
+  z-index: 0;
+}
+
+/* Curved Corners & Perfect Fit for Every Picture Across the Website */
+img {
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 28px !important;
+  overflow: hidden;
+}
+
+/* Swiper 3D V-Shape Coverflow Custom Styling */
+.v-coverflow-swiper {
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding-top: 30px !important;
+  padding-bottom: 70px !important;
+  overflow: visible !important;
+  perspective: 1200px;
+  position: relative !important;
+}
+
+.v-coverflow-swiper .swiper-wrapper {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  margin: 0 !important;
+  transform-style: preserve-3d !important;
+  box-sizing: content-box !important;
+}
+
+.v-coverflow-swiper .swiper-slide {
+  width: 340px !important; /* Perfect desktop width fitting the screen */
+  height: 470px !important; /* Perfect desktop height fitting the screen */
+  perspective: 1200px;
+  transform-origin: center center !important;
+  transform-style: preserve-3d;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+  border-radius: 28px !important;
+}
+
+/* 3D Block Flip Styling (Physical 3D Block Thickness, Photo on both sides) */
+.slide-3d-block {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+  width: 100%;
+  height: 100%;
+  border-radius: 28px !important;
+}
+
+.block-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.85s cubic-bezier(0.34, 1.45, 0.64, 1), box-shadow 0.35s ease;
+  border-radius: 28px !important;
+  /* Thick 3D extruded block side shadow & ambient occlusion from all edges */
+  box-shadow: 
+    0 45px 90px -15px rgba(0, 0, 0, 0.65),
+    0 22px 45px -8px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.25),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* 180 Degree 3D Flip Styling (Smooth JS Lerped Rotation) */
+.slide-3d-block {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+  width: 100%;
+  height: 100%;
+  border-radius: 28px !important;
+}
+
+.block-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  border-radius: 28px !important;
+  box-shadow: 
+    0 30px 60px -12px rgba(0, 0, 0, 0.55),
+    0 18px 36px -8px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.25) !important;
+}
+
+.block-face {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  -webkit-backface-visibility: hidden !important;
+  backface-visibility: hidden !important;
+  border-radius: 28px !important;
+  border: none !important;
+  outline: none !important;
+  overflow: hidden !important;
+  background: #0f172a !important;
+}
+
+.block-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 28px !important;
   display: block;
 }
 
-/* Scroll track for smooth scrub height */
-.scroll-track {
-  height: 600vh;
+.block-face-front {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  transform: rotateY(0deg) translateZ(12px) !important;
+  z-index: 2 !important;
+  border-radius: 28px !important;
+  -webkit-backface-visibility: hidden !important;
+  backface-visibility: hidden !important;
+}
+
+.block-face-back {
+  position: absolute !important;
+  inset: 0 !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  transform: rotateY(180deg) translateZ(12px) !important;
+  z-index: 2 !important;
+  border-radius: 28px !important;
+  -webkit-backface-visibility: hidden !important;
+  backface-visibility: hidden !important;
+}
+
+.block-face-back img {
+  transform: scaleX(-1); /* Renders the image in opposite mirrored orientation when rotated 180deg */
+}
+
+/* Side Extrusion Walls - Contained cleanly without bleeding below frame */
+.block-side {
+  position: absolute;
+  background: transparent !important;
+  border: none !important;
+  overflow: hidden !important;
+  pointer-events: none;
+  z-index: 0;
+  -webkit-backface-visibility: hidden !important;
+  backface-visibility: hidden !important;
+}
+
+.block-side img {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.92) contrast(1.05);
+}
+
+.block-side-left {
+  width: 24px;
+  height: calc(100% - 32px);
+  left: -12px;
+  top: 16px;
+  transform: rotateY(-90deg);
+  border-radius: 12px;
+}
+
+.block-side-right {
+  width: 24px;
+  height: calc(100% - 32px);
+  right: -12px;
+  top: 16px;
+  transform: rotateY(90deg);
+  border-radius: 12px;
+}
+
+.block-side-top,
+.block-side-bottom {
+  display: none !important; /* Hide top/bottom side extensions to ensure ZERO image bleeding above or below the frame */
+}
+
+.v-coverflow-swiper .swiper-slide-active {
+  z-index: 10;
+}
+
+/* Swiper Pagination and Buttons */
+.v-coverflow-swiper .swiper-pagination {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  bottom: 20px !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 8px !important;
+  z-index: 40 !important;
+  pointer-events: auto !important;
+}
+
+.v-coverflow-swiper .swiper-pagination-bullet {
+  background: #020617 !important;
+  opacity: 0.35;
+  width: 10px;
+  height: 10px;
+  margin: 0 !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.v-coverflow-swiper .swiper-pagination-bullet-active {
+  opacity: 1;
+  width: 28px;
+  border-radius: 6px;
+  background: #020617 !important;
+}
+
+/* Swiper Navigation Arrow Buttons */
+.v-coverflow-swiper .swiper-button-prev,
+.v-coverflow-swiper .swiper-button-next,
+.swiper-button-prev,
+.swiper-button-next {
+  color: #000000 !important;
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  background: #ffffff !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+  border: 2px solid #000000 !important;
+  top: calc(50% - 20px) !important;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.v-coverflow-swiper .swiper-button-prev::after,
+.v-coverflow-swiper .swiper-button-next::after,
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 20px !important;
+  font-weight: 900 !important;
+  color: #000000 !important;
+}
+
+.v-coverflow-swiper .swiper-button-prev:hover,
+.v-coverflow-swiper .swiper-button-next:hover,
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  background: #000000 !important;
+  border-color: #000000 !important;
+  transform: scale(1.08);
+}
+
+.v-coverflow-swiper .swiper-button-prev:hover::after,
+.v-coverflow-swiper .swiper-button-next:hover::after,
+.swiper-button-prev:hover::after,
+.swiper-button-next:hover::after {
+  color: #ffffff !important;
+}
+
+/* Hide loader overlay */
+.loader {
+  display: none !important;
+}
+
+/* ========================================================
+   Comprehensive Mobile, Smartphone & Tablet Media Queries
+   ======================================================== */
+
+/* Tablet Optimization (max-width: 1024px) */
+@media (max-width: 1024px) {
+  .v-coverflow-swiper .swiper-slide {
+    width: 300px !important;
+    height: 420px !important;
+  }
+}
+
+/* Small Tablet & Large Smartphone (max-width: 768px) */
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden !important;
+  }
+
+  .viewport-stage {
+    height: 100dvh !important;
+  }
+
+  .scroll-track {
+    height: 420vh !important;
+  }
+
+  img {
+    object-fit: cover !important;
+    object-position: center !important;
+    border-radius: 22px !important;
+  }
+
+  .v-coverflow-swiper {
+    padding-top: 15px !important;
+    padding-bottom: 55px !important;
+  }
+
+  .v-coverflow-swiper .swiper-slide {
+    width: 265px !important;
+    height: 375px !important;
+    border-radius: 22px !important;
+  }
+
+  .slide-3d-block,
+  .block-inner,
+  .block-face {
+    border-radius: 22px !important;
+  }
+
+  .v-coverflow-swiper .swiper-button-prev,
+  .v-coverflow-swiper .swiper-button-next,
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 42px !important;
+    height: 42px !important;
+    top: calc(50% - 15px) !important;
+  }
+
+  .v-coverflow-swiper .swiper-button-prev {
+    left: 4px !important;
+  }
+
+  .v-coverflow-swiper .swiper-button-next {
+    right: 4px !important;
+  }
+
+  .v-coverflow-swiper .swiper-button-prev::after,
+  .v-coverflow-swiper .swiper-button-next::after,
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 16px !important;
+  }
+
+  .v-coverflow-swiper .swiper-pagination {
+    bottom: 14px !important;
+  }
+}
+
+/* Mobile Phones (max-width: 640px) */
+@media (max-width: 640px) {
+  #grid-showcase {
+    padding-top: 2rem !important;
+    padding-bottom: 2.5rem !important;
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+
+  .v-coverflow-swiper .swiper-slide {
+    width: 240px !important;
+    height: 340px !important;
+    border-radius: 20px !important;
+  }
+
+  img,
+  .slide-3d-block,
+  .block-inner,
+  .block-face {
+    border-radius: 20px !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  .block-side-left {
+    width: 18px !important;
+    left: -9px !important;
+  }
+
+  .block-side-right {
+    width: 18px !important;
+    right: -9px !important;
+  }
+
+  .v-coverflow-swiper .swiper-pagination {
+    bottom: 10px !important;
+  }
+}
+
+/* Small Mobile Screens (max-width: 480px) */
+@media (max-width: 480px) {
+  #navLogoText {
+    font-size: 0.95rem !important;
+    letter-spacing: 0.08em !important;
+  }
+
+  .v-coverflow-swiper .swiper-slide {
+    width: 215px !important;
+    height: 310px !important;
+    border-radius: 18px !important;
+  }
+
+  img,
+  .slide-3d-block,
+  .block-inner,
+  .block-face {
+    border-radius: 18px !important;
+  }
+
+  .v-coverflow-swiper .swiper-button-prev,
+  .v-coverflow-swiper .swiper-button-next,
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+  .v-coverflow-swiper .swiper-button-prev::after,
+  .v-coverflow-swiper .swiper-button-next::after,
+  .swiper-button-prev::after,
+  .swiper-button-next::after {
+    font-size: 14px !important;
+  }
+}
+
+/* ==========================================================================
+   Full-Screen Horizontal Slider Section (#meta-showcase)
+   ========================================================================== */
+#meta-showcase {
   position: relative;
-  z-index: 2;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #0b0c10;
+  transition: background-color 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: 'Space Grotesk', sans-serif;
+  user-select: none;
+}
+
+#metaBgText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(3.5rem, 14vw, 18rem);
+  font-weight: 900;
+  font-family: 'Syne', 'Outfit', sans-serif;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.07);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 1;
+  letter-spacing: -0.03em;
+  text-align: center;
+  line-height: 0.85;
+  width: 100%;
+}
+
+.meta-swiper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 5;
+}
+
+.meta-slide {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 80px 24px 60px 24px;
+}
+
+/* Dedicated Flexbox Bounding Box Media Container */
+.meta-media-container {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1000px;
+  height: 75vh;
+  margin: 0 auto;
   pointer-events: auto;
 }
 
-/* Minimalist loading screen */
-.loader {
-  position: fixed;
+.meta-media-element {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 20px;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.65));
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
+  will-change: transform;
+}
+
+.meta-media-element:hover {
+  transform: scale(1.03);
+  filter: drop-shadow(0 35px 70px rgba(0, 0, 0, 0.8));
+}
+
+/* Slide Caption Overlay */
+.meta-slide-info {
+  position: absolute;
+  bottom: 85px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 15;
+  text-align: center;
+  pointer-events: none;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 10px 24px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.meta-slide-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.meta-slide-sub {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* Custom Navigation Controls */
+.meta-nav-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 30;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.meta-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.95);
+  color: #090a0f;
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.meta-swiper-pagination {
+  bottom: 24px !important;
+  z-index: 30 !important;
+}
+
+.meta-swiper-pagination .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.35);
+  opacity: 1;
+  margin: 0 6px !important;
+  transition: all 0.4s ease;
+}
+
+.meta-swiper-pagination .swiper-pagination-bullet-active {
+  width: 32px;
+  border-radius: 12px;
+  background: #ffffff !important;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+}
+
+/* Mobile & Touch Responsiveness for #meta-showcase */
+@media (max-width: 768px) {
+  #metaBgText {
+    font-size: clamp(2.5rem, 16vw, 8rem);
+    letter-spacing: -0.02em;
+  }
+
+  .meta-media-container {
+    height: 60vh;
+    width: 92%;
+  }
+
+  .meta-media-element {
+    max-height: 60vh;
+    border-radius: 14px;
+  }
+
+  .meta-nav-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .meta-slide-info {
+    bottom: 75px;
+    padding: 8px 18px;
+  }
+
+  .meta-slide-title {
+    font-size: 0.95rem;
+  }
+
+  .meta-slide-sub {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .meta-slide {
+    padding: 60px 16px 50px 16px;
+  }
+
+  .meta-media-container {
+    height: 55vh;
+  }
+
+  .meta-media-element {
+    max-height: 55vh;
+  }
+
+  #metaBgText {
+    font-size: clamp(2rem, 18vw, 6rem);
+  }
+}
+
+
+/* ==========================================================================
+   3D GRID CARD INTERACTION STYLES
+   ========================================================================== */
+.grid-3d-card {
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  will-change: transform;
+}
+
+.grid-3d-card:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 25px 2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* ==========================================================================
+   3D PARALLAX SHOWCASE (FULL SCREEN 100VW EDGE-TO-EDGE SECTION)
+   ========================================================================== */
+
+/* ==========================================================================
+   3D PARALLAX SHOWCASE (FULL SCREEN 100VW EDGE-TO-EDGE SECTION)
+   ========================================================================== */
+
+.vanguard-parallax-section {
+  position: relative;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background-color: #0b0103;
+  z-index: 20;
+  overflow: hidden;
+}
+
+.vanguard-track-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #0b0103;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.vanguard-sticky-wrapper {
+  position: relative;
   top: 0;
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-color: #020409;
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.6s ease;
+  overflow: hidden;
+  display: block;
 }
 
-.loader.fade-out {
-  opacity: 0;
-  visibility: hidden;
+.vanguard-layer {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
   pointer-events: none;
 }
 
-.loader-content {
+/* Layer 1: Pristine Full-Bleed Composition Image */
+.vanguard-bg-layer {
+  z-index: 10;
+  overflow: hidden;
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+.vanguard-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100vw !important;
+  height: 100vh !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 0 !important;
+  will-change: transform;
+  image-rendering: -webkit-optimize-contrast;
+  filter: brightness(1.02) contrast(1.04);
+}
+
+.vanguard-vignette {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(circle at center, transparent 45%, rgba(0, 0, 0, 0.35) 100%),
+              linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, transparent 20%, transparent 80%, rgba(0, 0, 0, 0.6) 100%);
+  pointer-events: none;
+}
+
+/* Layer 2: Oakley | Meta Header Logo Badge */
+.vanguard-logo-layer {
+  z-index: 25;
   display: flex;
-  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 4.5rem 0 0 5rem;
+}
+
+.vanguard-logo-box {
+  display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 0.5rem;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 12px 28px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
 }
 
-.loader-spinner {
-  width: 44px;
-  height: 44px;
-  border: 3px solid rgba(255, 255, 255, 0.1);
-  border-top-color: #60a5fa;
-  border-radius: 50%;
-  animation: spin 0.8s cubic-bezier(0.5, 0.1, 0.5, 0.9) infinite;
+/* Layer 3: Typography (z-index: 20) - Bold VANGUARD text set behind the glasses for 3D depth */
+.vanguard-text-layer {
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
 }
 
-.loader-text {
-  font-size: 14px;
-  letter-spacing: 0.1em;
-  font-variant-numeric: tabular-nums;
-  color: rgba(255, 255, 255, 0.7);
-  font-weight: 500;
+.vanguard-title-text {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 900;
+  font-size: clamp(5.5rem, 19vw, 25rem);
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  text-transform: uppercase;
+  white-space: nowrap;
+  line-height: 0.9;
+  user-select: none;
+  will-change: transform, opacity;
+  transform: translateX(100vw); /* Initial position off-screen right */
+  text-shadow: 0 15px 45px rgba(0, 0, 0, 0.6);
+  -webkit-font-smoothing: antialiased;
 }
 
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
+/* Layer 4: Foreground Product Set on the VERY BASE (z-index: 30) */
+.vanguard-product-layer {
+  z-index: 30;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  perspective: 1200px;
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+.vanguard-product-wrapper {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: clamp(520px, 75vw, 1260px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transform-style: preserve-3d;
+  transform: translateX(-52%);
+  transform-origin: bottom center;
+}
+
+.vanguard-product-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain !important;
+  border-radius: 0 !important;
+  filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.9));
+  user-select: none;
+  pointer-events: none;
+  will-change: transform;
+  transform-style: preserve-3d;
+  transform-origin: bottom center;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+/* ==========================================================================
+   SECTION 4: SKYLER 3D PARALLAX SHOWCASE (SPRING BLOSSOM & MOSS THEME)
+   ========================================================================== */
+
+.skyler-parallax-section {
+  position: relative;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background-color: #f7b2a9;
+  z-index: 20;
+  overflow: hidden;
+}
+
+.skyler-track-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #f7b2a9;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skyler-sticky-wrapper {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: block;
+}
+
+.skyler-layer {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+/* Layer 1: Moss & Driftwood Field Background */
+.skyler-bg-layer {
+  z-index: 10;
+  overflow: hidden;
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+.skyler-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100vw !important;
+  height: 100vh !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 0 !important;
+  will-change: transform;
+  image-rendering: -webkit-optimize-contrast;
+  filter: brightness(1.02) contrast(1.03);
+}
+
+.skyler-vignette {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(circle at center, transparent 45%, rgba(247, 178, 169, 0.3) 100%),
+              linear-gradient(to bottom, rgba(255, 255, 255, 0.2) 0%, transparent 20%, transparent 80%, rgba(0, 0, 0, 0.2) 100%);
+  pointer-events: none;
+}
+
+/* Layer 2: Ray-Ban | Meta Header Logo Badge */
+.skyler-logo-layer {
+  z-index: 25;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 4.5rem 0 0 5rem;
+}
+
+.skyler-logo-box {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 12px 28px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Layer 3: Giant Bold SKYLER Text in Pure White */
+.skyler-text-layer {
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+.skyler-title-text {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 900;
+  font-size: clamp(6.5rem, 21vw, 27rem);
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  text-transform: uppercase;
+  white-space: nowrap;
+  line-height: 0.9;
+  user-select: none;
+  will-change: transform, opacity;
+  transform: translateX(100vw); /* Initial position off-screen right */
+  text-shadow: 0 20px 50px rgba(225, 120, 105, 0.4);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Layer 4: Pink Matte Ray-Ban Meta Skyler Smart Glasses (Foreground 3D Layer) */
+.skyler-product-layer {
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+.skyler-product-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(420px, 52vw, 840px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-style: preserve-3d;
+  transform: translate(-50%, -46%);
+  transform-origin: center center;
+}
+
+.skyler-product-img {
+  width: 100%;
+  height: auto;
+  object-fit: contain !important;
+  border-radius: 0 !important;
+  filter: drop-shadow(0 35px 60px rgba(160, 60, 50, 0.45));
+  user-select: none;
+  pointer-events: none;
+  will-change: transform;
+  transform-style: preserve-3d;
+  transform-origin: center center;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+@media (max-width: 768px) {
+  .skyler-logo-layer {
+    padding: 5rem 0 0 1.5rem;
+  }
+  .skyler-logo-box {
+    padding: 8px 18px;
+  }
+  .skyler-title-text {
+    font-size: clamp(4rem, 23vw, 11rem);
+  }
+  .skyler-product-wrapper {
+    width: clamp(310px, 88vw, 580px);
+    transform: translate(-50%, -44%);
   }
 }
 
-/* Subtle scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-}
 
-::-webkit-scrollbar-track {
-  background: rgba(0, 0, 0, 0.4);
-}
 
-::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 3px;
-}
 
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.4);
-}
+
