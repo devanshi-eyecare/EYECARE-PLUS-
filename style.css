@@ -909,11 +909,11 @@ img {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Layer 4: Foreground Sunglasses Set FORWARD to the word VANGUARD (z-index: 30) */
+/* Layer 4: Foreground Red Oakley Meta Vanguard Sports Visor Glasses (TOO LARGE) */
 .vanguard-product-layer {
   z-index: 30;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   perspective: 1200px;
   position: absolute;
@@ -925,28 +925,29 @@ img {
 
 .vanguard-product-wrapper {
   position: absolute;
-  bottom: 0;
+  top: 50%;
   left: 50%;
-  width: clamp(480px, 70vw, 1150px);
+  width: clamp(750px, 85vw, 1550px);
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   transform-style: preserve-3d;
-  transform: translateX(-50%);
-  transform-origin: bottom center;
+  transform: translate(-50%, -48%);
+  transform-origin: center center;
 }
 
 .vanguard-product-img {
   width: 100%;
   height: auto;
+  max-height: 85vh;
   object-fit: contain !important;
   border-radius: 0 !important;
-  filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.9));
+  filter: drop-shadow(0 40px 80px rgba(180, 20, 10, 0.6));
   user-select: none;
   pointer-events: none;
   will-change: transform;
   transform-style: preserve-3d;
-  transform-origin: bottom center;
+  transform-origin: center center;
   image-rendering: -webkit-optimize-contrast;
 }
 
@@ -954,9 +955,190 @@ img {
    SECTION 4: SKYLER 3D PARALLAX SHOWCASE (SPRING BLOSSOM & MOSS THEME)
    ========================================================================== */
 
+/* ==========================================================================
+   SECTION 4: SKYLER CONTINUOUS INFINITE LEVITATION & ZERO-GRAVITY 3D DEPTH
+   ========================================================================== */
+
+/* Screen Blend Mode for Isolated Floating Nature Image Assets */
+.float-img-screen {
+  mix-blend-mode: screen;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+  filter: contrast(1.1) brightness(1.05);
+}
+
+.skyler-float-item {
+  position: absolute;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* Layer 2: Deep Background Floating Items (behind SKYLER text, z-index 15) */
+.float-deep-1 {
+  top: 18%;
+  left: 10%;
+  animation: floatLevitateDeep1 6.2s ease-in-out infinite;
+  animation-delay: -1.2s;
+}
+
+.float-deep-2 {
+  top: 22%;
+  right: 12%;
+  animation: floatLevitateDeep2 5.6s ease-in-out infinite;
+  animation-delay: -3.1s;
+}
+
+.float-deep-3 {
+  bottom: 22%;
+  left: 8%;
+  animation: floatLevitateDeep3 6.8s ease-in-out infinite;
+  animation-delay: -2.4s;
+}
+
+/* Layer 4: Midground Floating Items (between text & glasses, z-index 25) */
+.float-mid-1 {
+  top: 32%;
+  left: 14%;
+  animation: floatLevitateMid1 5.4s ease-in-out infinite;
+  animation-delay: -0.8s;
+}
+
+.float-mid-2 {
+  top: 36%;
+  right: 15%;
+  animation: floatLevitateMid2 6.0s ease-in-out infinite;
+  animation-delay: -4.2s;
+}
+
+.float-mid-3 {
+  top: 14%;
+  left: 46%;
+  animation: floatLevitateMid3 4.9s ease-in-out infinite;
+  animation-delay: -2.7s;
+}
+
+/* Layer 6: Foreground Floating Items (ABOVE glasses, z-index 35) */
+.float-fore-1 {
+  bottom: 14%;
+  left: 12%;
+  animation: floatLevitateFore1 5.0s ease-in-out infinite;
+  animation-delay: -1.9s;
+}
+
+.float-fore-2 {
+  top: 22%;
+  right: 14%;
+  animation: floatLevitateFore2 5.7s ease-in-out infinite;
+  animation-delay: -3.5s;
+}
+
+.float-fore-3 {
+  bottom: 18%;
+  right: 22%;
+  animation: floatLevitateFore3 6.3s ease-in-out infinite;
+  animation-delay: -0.5s;
+}
+
+/* Keyframe definitions with randomized float distances (20px-32px) & organic rotations */
+@keyframes floatLevitateDeep1 {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(0.95); }
+  50% { transform: translateY(-22px) rotate(6deg) scale(1.05); }
+}
+
+@keyframes floatLevitateDeep2 {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1.0); }
+  50% { transform: translateY(26px) rotate(-8deg) scale(0.92); }
+}
+
+@keyframes floatLevitateDeep3 {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1.0); }
+  50% { transform: translateY(-20px) rotate(-5deg) scale(1.06); }
+}
+
+@keyframes floatLevitateMid1 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-28px) rotate(-7deg); }
+}
+
+@keyframes floatLevitateMid2 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(30px) rotate(9deg); }
+}
+
+@keyframes floatLevitateMid3 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-24px) rotate(5deg); }
+}
+
+@keyframes floatLevitateFore1 {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1.0); }
+  50% { transform: translateY(-32px) rotate(8deg) scale(1.08); }
+}
+
+@keyframes floatLevitateFore2 {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1.0); }
+  50% { transform: translateY(28px) rotate(-6deg) scale(1.05); }
+}
+
+@keyframes floatLevitateFore3 {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1.0); }
+  50% { transform: translateY(-25px) rotate(-9deg) scale(1.06); }
+}
+
+/* Keyframe Animations for Main Composition Elements */
+@keyframes skylerGlassesLevitate {
+  0% {
+    transform: translateY(0px) rotateZ(-6deg) rotateY(10deg);
+  }
+  50% {
+    transform: translateY(-28px) rotateZ(-2deg) rotateY(4deg);
+  }
+  100% {
+    transform: translateY(0px) rotateZ(-6deg) rotateY(10deg);
+  }
+}
+
+@keyframes skylerTextLevitate {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(22px) rotate(2.5deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes skylerLogoLevitate {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(-3.5deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes skylerBgLevitate {
+  0% {
+    transform: translateY(0px) scale(1.04);
+  }
+  50% {
+    transform: translateY(18px) scale(1.07);
+  }
+  100% {
+    transform: translateY(0px) scale(1.04);
+  }
+}
+
 .skyler-parallax-section {
   position: relative;
   width: 100vw;
+  height: 100vh;
   margin: 0;
   padding: 0;
   background-color: #f7b2a9;
@@ -994,7 +1176,7 @@ img {
   pointer-events: none;
 }
 
-/* Layer 1: Moss & Driftwood Field Background */
+/* Layer 1: Moss & Driftwood Field Background (Continuous Breathing Levitation) */
 .skyler-bg-layer {
   z-index: 10;
   overflow: hidden;
@@ -1012,9 +1194,11 @@ img {
   object-fit: cover !important;
   object-position: center !important;
   border-radius: 0 !important;
-  will-change: transform;
   image-rendering: -webkit-optimize-contrast;
   filter: brightness(1.02) contrast(1.03);
+  animation: skylerBgLevitate 6.8s ease-in-out infinite;
+  animation-delay: -3.4s;
+  will-change: transform;
 }
 
 .skyler-vignette {
@@ -1027,7 +1211,7 @@ img {
   pointer-events: none;
 }
 
-/* Layer 2: Ray-Ban | Meta Header Logo Badge */
+/* Layer 2: Ray-Ban | Meta Header Logo Badge (Continuous Independent Float) */
 .skyler-logo-layer {
   z-index: 25;
   display: flex;
@@ -1047,9 +1231,12 @@ img {
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.5);
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  animation: skylerLogoLevitate 4.6s ease-in-out infinite;
+  animation-delay: -2.3s;
+  will-change: transform;
 }
 
-/* Layer 3: Giant Bold SKYLER Text in Pure White */
+/* Layer 3: Giant Bold SKYLER Text in Pure White (Centered & Levitating) */
 .skyler-text-layer {
   z-index: 20;
   display: flex;
@@ -1072,13 +1259,15 @@ img {
   white-space: nowrap;
   line-height: 0.9;
   user-select: none;
-  will-change: transform, opacity;
-  transform: translateX(100vw); /* Initial position off-screen right */
+  transform: translateX(0); /* Fully centered, no scroll trigger dependency */
   text-shadow: 0 20px 50px rgba(225, 120, 105, 0.4);
   -webkit-font-smoothing: antialiased;
+  animation: skylerTextLevitate 5.8s ease-in-out infinite;
+  animation-delay: -1.6s;
+  will-change: transform;
 }
 
-/* Layer 4: Pink Matte Ray-Ban Meta Skyler Smart Glasses (Foreground 3D Layer) */
+/* Layer 4: Pink Matte Ray-Ban Meta Skyler Smart Glasses (Foreground Levitating Layer) */
 .skyler-product-layer {
   z-index: 30;
   display: flex;
@@ -1096,27 +1285,30 @@ img {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: clamp(420px, 52vw, 840px);
+  width: clamp(750px, 85vw, 1550px);
   display: flex;
   align-items: center;
   justify-content: center;
   transform-style: preserve-3d;
-  transform: translate(-50%, -46%);
+  transform: translate(-50%, -48%);
   transform-origin: center center;
 }
 
 .skyler-product-img {
   width: 100%;
   height: auto;
+  max-height: 85vh;
   object-fit: contain !important;
   border-radius: 0 !important;
-  filter: drop-shadow(0 35px 60px rgba(160, 60, 50, 0.45));
+  filter: drop-shadow(0 40px 70px rgba(140, 40, 30, 0.5));
   user-select: none;
   pointer-events: none;
-  will-change: transform;
   transform-style: preserve-3d;
   transform-origin: center center;
   image-rendering: -webkit-optimize-contrast;
+  animation: skylerGlassesLevitate 5.2s ease-in-out infinite;
+  animation-delay: 0s;
+  will-change: transform;
 }
 
 @media (max-width: 768px) {
@@ -1133,6 +1325,30 @@ img {
     width: clamp(310px, 88vw, 580px);
     transform: translate(-50%, -44%);
   }
+
+  .vanguard-logo-layer {
+    padding: 5rem 0 0 1.5rem;
+  }
+  .vanguard-logo-box {
+    padding: 8px 18px;
+  }
+  .vanguard-title-text {
+    font-size: clamp(3.5rem, 21vw, 10rem);
+  }
+  .vanguard-product-wrapper {
+    width: clamp(310px, 88vw, 580px);
+    transform: translate(-50%, -44%);
+  }
+}
+
+/* Product Detail Modal Active State */
+#productModal.modal-active {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+#productModal.modal-active #modalContent {
+  transform: scale(1) !important;
 }
 
 

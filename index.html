@@ -31,7 +31,7 @@
       <nav class="hidden md:flex items-center gap-8 text-xs font-bold tracking-widest uppercase text-white transition-colors" id="mainNav">
         <a href="#hero" class="hover:opacity-70 transition-opacity py-1">BRANDS</a>
         <a href="#grid-showcase" class="hover:opacity-70 transition-opacity py-1">CATEGORIES</a>
-        <a href="#showcase-3d" class="hover:opacity-70 transition-opacity py-1">META GLASSES</a>
+        <a href="#showcase-skyler" class="hover:opacity-70 transition-opacity py-1">META GLASSES</a>
       </nav>
 
       <!-- Right Header Actions: Search, Profile, Shopping Bag -->
@@ -434,19 +434,79 @@
     </div>
   </section>
 
-  <!-- Section 3: SKYLER 3D PARALLAX SHOWCASE (SPRING BLOSSOM & MOSS THEME) -->
-  <section class="skyler-parallax-section relative z-20 w-full p-0 m-0 overflow-hidden" id="showcase-skyler">
+  <!-- Section 3: SKYLER CONTINUOUS 3D FLOATING ZERO-GRAVITY SHOWCASE -->
+  <section class="skyler-parallax-section relative z-20 w-full p-0 m-0 overflow-hidden cursor-pointer" id="showcase-skyler" data-product-id="skyler" title="Click to view Ray-Ban Meta Skyler Details">
     <div id="skyler-parallax" class="skyler-track-container w-full">
       <div class="skyler-sticky-wrapper">
         
-        <!-- Layer 1: Spring Blossom Moss & Driftwood Field Background -->
-        <div class="skyler-layer skyler-bg-layer">
+        <!-- Layer 1: Spring Blossom Moss Field Background (Z-Index 10) -->
+        <div class="skyler-layer skyler-bg-layer z-10">
           <img src="photos/skyler/skyler-moss-bg.jpg" alt="Ray-Ban Meta Skyler Moss Field" class="skyler-bg-img select-none" />
           <div class="skyler-vignette"></div>
         </div>
 
-        <!-- Layer 2: Ray-Ban | Meta Header Logo -->
-        <div class="skyler-layer skyler-logo-layer">
+        <!-- Layer 2: Deep Background Floating Elements (Z-Index 15 - BEHIND SKYLER Text) -->
+        <div class="skyler-layer skyler-deep-bg-layer z-15 pointer-events-none">
+          <!-- Deep Floating Blossom (Top Left) -->
+          <div class="skyler-float-item float-deep-1">
+            <img src="photos/skyler/blossom.jpg" alt="" class="float-img-screen rounded-full w-16 h-16 md:w-24 md:h-24 opacity-60 blur-[1px]" />
+          </div>
+          <!-- Deep Floating Leaf (Top Right) -->
+          <div class="skyler-float-item float-deep-2">
+            <img src="photos/skyler/leaf.jpg" alt="" class="float-img-screen rounded-full w-20 h-20 md:w-28 md:h-28 opacity-55 blur-[2px]" />
+          </div>
+          <!-- Deep Floating Daisy (Bottom Left) -->
+          <div class="skyler-float-item float-deep-3">
+            <img src="photos/skyler/daisy.jpg" alt="" class="float-img-screen rounded-full w-24 h-24 md:w-32 md:h-32 opacity-60 blur-[1.5px]" />
+          </div>
+        </div>
+
+        <!-- Layer 3: Giant SKYLER Typography in White (Z-Index 20) -->
+        <div class="skyler-layer skyler-text-layer z-20">
+          <h2 class="skyler-title-text select-none">SKYLER</h2>
+        </div>
+
+        <!-- Layer 4: Midground Floating Nature Elements (Z-Index 25 - BETWEEN Text & Glasses) -->
+        <div class="skyler-layer skyler-midground-layer z-25 pointer-events-none">
+          <!-- Midground White Daisy Flower (Mid Left) -->
+          <div class="skyler-float-item float-mid-1">
+            <img src="photos/skyler/daisy.jpg" alt="Daisy Flower" class="float-img-screen rounded-full w-28 h-28 md:w-36 md:h-36 shadow-2xl" />
+          </div>
+          <!-- Midground Pink Blossom (Mid Right) -->
+          <div class="skyler-float-item float-mid-2">
+            <img src="photos/skyler/blossom.jpg" alt="Spring Blossom" class="float-img-screen rounded-full w-32 h-32 md:w-40 md:h-40 shadow-2xl" />
+          </div>
+          <!-- Midground Green Leaf (Top Center) -->
+          <div class="skyler-float-item float-mid-3">
+            <img src="photos/skyler/leaf.jpg" alt="Green Leaf" class="float-img-screen rounded-full w-24 h-24 md:w-32 md:h-32 shadow-xl" />
+          </div>
+        </div>
+
+        <!-- Layer 5: Foreground Pink Matte Ray-Ban Meta Skyler Smart Glasses (Z-Index 30) -->
+        <div class="skyler-layer skyler-product-layer z-30">
+          <div class="skyler-product-wrapper">
+            <img src="photos/skyler/skyler-glasses-clean.png" alt="Ray-Ban Meta Skyler Smart Glasses" class="skyler-product-img select-none" />
+          </div>
+        </div>
+
+        <!-- Layer 6: Immediate Foreground Floating Nature Elements (Z-Index 35 - ABOVE Ray-Ban Glasses!) -->
+        <div class="skyler-layer skyler-foreground-layer z-35 pointer-events-none">
+          <!-- Foreground Daisy Flower (Overlapping Glasses Lower Left) -->
+          <div class="skyler-float-item float-fore-1">
+            <img src="photos/skyler/daisy.jpg" alt="Foreground Daisy" class="float-img-screen rounded-full w-36 h-36 md:w-52 md:h-52 drop-shadow-2xl" />
+          </div>
+          <!-- Foreground Pink Blossom (Overlapping Glasses Top Right Temple) -->
+          <div class="skyler-float-item float-fore-2">
+            <img src="photos/skyler/blossom.jpg" alt="Foreground Blossom" class="float-img-screen rounded-full w-40 h-40 md:w-56 md:h-56 drop-shadow-2xl" />
+          </div>
+          <!-- Foreground Leaf (Floating Bottom Right) -->
+          <div class="skyler-float-item float-fore-3">
+            <img src="photos/skyler/leaf.jpg" alt="Foreground Leaf" class="float-img-screen rounded-full w-28 h-28 md:w-44 md:h-44 drop-shadow-xl" />
+          </div>
+        </div>
+
+        <!-- Layer 7: Ray-Ban | Meta Header Logo (Z-Index 40) -->
+        <div class="skyler-layer skyler-logo-layer z-40">
           <div class="skyler-logo-box">
             <span class="font-serif italic text-3xl md:text-5xl font-black text-slate-950 tracking-tighter">Ray-Ban</span>
             <span class="text-xl md:text-3xl text-slate-400 font-light mx-2">|</span>
@@ -459,21 +519,118 @@
           </div>
         </div>
 
-        <!-- Layer 3: Giant SKYLER Typography in White -->
-        <div class="skyler-layer skyler-text-layer">
-          <h2 class="skyler-title-text select-none">SKYLER</h2>
-        </div>
-
-        <!-- Layer 4: Foreground Pink Matte Ray-Ban Meta Skyler Smart Glasses -->
-        <div class="skyler-layer skyler-product-layer">
-          <div class="skyler-product-wrapper">
-            <img src="photos/skyler/skyler-glasses-clean.png" alt="Ray-Ban Meta Skyler Smart Glasses" class="skyler-product-img select-none" />
-          </div>
+        <!-- Interactive Floating Action Hint (Z-Index 40) -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-40 bg-white/30 backdrop-blur-md border border-white/50 px-6 py-2.5 rounded-full text-slate-950 text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-slate-950 hover:text-white transition-all shadow-xl pointer-events-auto">
+          <span>EXPLORE SKYLER</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </div>
 
       </div>
     </div>
   </section>
+
+  <!-- Section 4: OAKLEY META VANGUARD 3D PARALLAX SHOWCASE (FIERY RED STADIUM THEME) -->
+  <section class="vanguard-parallax-section relative z-20 w-full p-0 m-0 overflow-hidden cursor-pointer" id="showcase-vanguard" data-product-id="vanguard" title="Click to view Oakley Meta Vanguard Details">
+    <div id="vanguard-parallax" class="vanguard-track-container w-full">
+      <div class="vanguard-sticky-wrapper">
+        
+        <!-- Layer 1: Fiery Red Stadium Background with Crater Impact -->
+        <div class="vanguard-layer vanguard-bg-layer">
+          <img src="photos/vanguard/red-stadium-bg.jpg" alt="Oakley Meta Vanguard Stadium" class="vanguard-bg-img select-none" />
+          <div class="vanguard-vignette"></div>
+        </div>
+
+        <!-- Layer 2: Oakley | Meta Header Logo -->
+        <div class="vanguard-layer vanguard-logo-layer">
+          <div class="vanguard-logo-box">
+            <span class="font-extrabold text-2xl md:text-4xl text-white tracking-tighter uppercase">OAKLEY</span>
+            <span class="text-xl md:text-3xl text-slate-400 font-light mx-2">|</span>
+            <div class="flex items-center gap-1.5 text-white font-bold text-xl md:text-3xl tracking-tight">
+              <svg class="w-6 h-6 md:w-8 md:h-8 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+              </svg>
+              <span>Meta</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Layer 3: Giant VANGUARD Typography in Pure White -->
+        <div class="vanguard-layer vanguard-text-layer">
+          <h2 class="vanguard-title-text select-none">VANGUARD</h2>
+        </div>
+
+        <!-- Layer 4: Foreground Red Oakley Meta Vanguard Sports Visor Glasses -->
+        <div class="vanguard-layer vanguard-product-layer">
+          <div class="vanguard-product-wrapper">
+            <img src="photos/vanguard/oakley-glasses-trimmed.png" alt="Oakley Meta Vanguard Sports Glasses" class="vanguard-product-img select-none" />
+          </div>
+        </div>
+
+        <!-- Interactive Floating Action Hint -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/30 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-2xl pointer-events-auto">
+          <span>EXPLORE VANGUARD</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Product Detail Modal Viewport Overlay -->
+  <div id="productModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-8 opacity-0 pointer-events-none transition-all duration-300">
+    <!-- Backdrop overlay -->
+    <div id="modalBackdrop" class="absolute inset-0 bg-slate-950/80 backdrop-blur-xl"></div>
+
+    <!-- Modal Card Container -->
+    <div id="modalContent" class="relative z-10 w-full max-w-4xl bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl transform scale-95 transition-all duration-300 flex flex-col md:flex-row max-h-[90vh]">
+      <!-- Close Button -->
+      <button id="modalCloseBtn" aria-label="Close Product View" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/10 hover:bg-white hover:text-slate-950 text-white flex items-center justify-center transition-all">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+
+      <!-- Modal Product Image Preview Column -->
+      <div class="w-full md:w-1/2 bg-slate-950/50 p-8 flex items-center justify-center relative overflow-hidden min-h-[300px]">
+        <img id="modalProductImg" src="" alt="Product" class="max-h-[70vh] w-auto object-contain transition-transform duration-500 hover:scale-105" />
+      </div>
+
+      <!-- Modal Product Information & Details Column -->
+      <div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col justify-between overflow-y-auto">
+        <div>
+          <!-- Brand Badge & Category -->
+          <div class="flex items-center gap-2 mb-3">
+            <span id="modalBrandBadge" class="px-3 py-1 bg-amber-400/20 text-amber-300 text-[10px] font-black uppercase tracking-widest rounded-full">HAUTE OPTICS</span>
+            <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">LIMITED EDITION</span>
+          </div>
+
+          <!-- Product Title & Price -->
+          <h2 id="modalProductTitle" class="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-2"></h2>
+          <div class="text-xl md:text-2xl font-black text-amber-400 mb-4" id="modalProductPrice"></div>
+
+          <!-- Description -->
+          <p id="modalProductDesc" class="text-sm text-slate-300 leading-relaxed mb-6"></p>
+
+          <!-- Specifications List -->
+          <div class="border-t border-b border-slate-800 py-4 mb-6 space-y-2 text-xs">
+            <div class="flex justify-between"><span class="text-slate-400 font-semibold">Optical Lens:</span><span class="text-white font-medium" id="modalSpecLens">Ultra Anti-Reflective Optics</span></div>
+            <div class="flex justify-between"><span class="text-slate-400 font-semibold">Frame Material:</span><span class="text-white font-medium" id="modalSpecFrame">Cellulose Acetate & Titanium</span></div>
+            <div class="flex justify-between"><span class="text-slate-400 font-semibold">Smart Meta Integration:</span><span class="text-white font-medium" id="modalSpecSmart">Dual Ultra-HD Camera & Speakers</span></div>
+          </div>
+        </div>
+
+        <!-- Modal Actions -->
+        <div class="space-y-3">
+          <button id="modalAddToCartBtn" class="w-full py-3.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm tracking-wider uppercase rounded-xl transition-all shadow-lg hover:shadow-amber-400/20 flex items-center justify-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+            <span>ADD TO CART</span>
+          </button>
+          <button id="modalBuyNowBtn" class="w-full py-3.5 bg-white/10 hover:bg-white text-white hover:text-slate-950 border border-white/20 font-bold text-sm tracking-wider uppercase rounded-xl transition-all flex items-center justify-center gap-2">
+            <span>BUY NOW WITH ONE-CLICK</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
 
   <!-- Footer (Crystal White Base) -->
   <footer id="about" class="bg-white border-t border-slate-100 text-slate-400 text-xs py-12 px-6 text-center relative z-20">
@@ -482,11 +639,12 @@
       <div class="flex gap-6 text-slate-400 font-bold uppercase tracking-wider">
         <a href="#hero" class="hover:text-slate-950 transition-colors">BRANDS</a>
         <a href="#grid-showcase" class="hover:text-slate-950 transition-colors">CATEGORIES</a>
-        <a href="#showcase-skyler" class="hover:text-slate-950 transition-colors">META GLASSES</a>
+        <a href="#showcase-skyler" class="hover:text-slate-950 transition-colors">SKYLER</a>
+        <a href="#showcase-vanguard" class="hover:text-slate-950 transition-colors">VANGUARD</a>
       </div>
     </div>
   </footer>
 
-  <script src="app.js?v=701"></script>
+  <script src="app.js?v=702"></script>
 </body>
 </html>
