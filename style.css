@@ -780,176 +780,113 @@ img {
 }
 
 /* ==========================================================================
-   3D PARALLAX SHOWCASE (FULL SCREEN 100VW EDGE-TO-EDGE SECTION)
+   MASTER GSAP 3D SCROLL SEQUENCE - META SHOWCASE (WAYFARER & SKYLER)
    ========================================================================== */
 
-/* ==========================================================================
-   3D PARALLAX SHOWCASE (FULL SCREEN 100VW EDGE-TO-EDGE SECTION)
-   ========================================================================== */
-
-.vanguard-parallax-section {
+.meta-pinned-section {
   position: relative;
   width: 100vw;
+  height: 100vh;
   margin: 0;
   padding: 0;
-  background-color: #0b0103;
+  background-color: #050508;
   z-index: 20;
   overflow: hidden;
 }
 
-.vanguard-track-container {
+.meta-track-container {
   position: relative;
   width: 100vw;
   height: 100vh;
-  background-color: #0b0103;
   overflow: hidden;
-  margin: 0;
-  padding: 0;
 }
 
-.vanguard-sticky-wrapper {
-  position: relative;
+.meta-logo-oakley {
+  transform: scale(1.25);
+  transform-origin: center center;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+.meta-scene-container {
+  position: absolute;
   top: 0;
   left: 0;
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform, opacity;
+  transform-style: preserve-3d;
 }
 
-.vanguard-layer {
-  position: absolute;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
+.meta-layer {
+  will-change: transform, opacity;
+  transform-style: preserve-3d;
 }
 
-/* Layer 1: Pristine Full-Bleed Composition Image */
-.vanguard-bg-layer {
-  z-index: 10;
-  overflow: hidden;
-  position: absolute;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-}
-
-.vanguard-bg-img {
-  position: absolute;
-  inset: 0;
-  width: 100vw !important;
-  height: 100vh !important;
-  object-fit: cover !important;
-  object-position: center !important;
-  border-radius: 0 !important;
+.meta-product-wrapper {
+  transform-style: preserve-3d;
+  perspective: 1200px;
   will-change: transform;
-  image-rendering: -webkit-optimize-contrast;
-  filter: brightness(1.02) contrast(1.04);
 }
 
-.vanguard-vignette {
-  position: absolute;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  background: radial-gradient(circle at center, transparent 45%, rgba(0, 0, 0, 0.35) 100%),
-              linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, transparent 20%, transparent 80%, rgba(0, 0, 0, 0.6) 100%);
-  pointer-events: none;
+.scene1-glasses-img,
+.scene2-glasses-img,
+.scene3-glasses-img,
+.scene4-glasses-img {
+  will-change: transform, opacity;
+  transform-style: preserve-3d;
+  user-select: none;
+  transform-origin: center center;
 }
 
-/* Layer 2: Oakley | Meta Header Logo Badge (Centered at top matching reference) */
-.vanguard-logo-layer {
-  z-index: 40;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding-top: 3.5rem;
+.scene1-glasses-img {
+  transform: scale(1.48);
+  transform-origin: center center;
 }
 
-.vanguard-logo-box {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: rgba(0, 0, 0, 0.45);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  padding: 12px 32px;
-  border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
-}
-
-/* Layer 3: Typography (z-index: 20) - Bold VANGUARD text set behind the glasses for 3D depth */
-.vanguard-text-layer {
-  z-index: 20;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  position: absolute;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-}
-
-.vanguard-title-text {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+.scene1-text-img,
+.scene2-text-img,
+.scene3-text-img,
+.scene4-text-img {
+  will-change: transform, opacity;
+  user-select: none;
+  transform-origin: center center;
+  font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-weight: 900;
-  font-size: clamp(5.5rem, 19vw, 25rem);
-  letter-spacing: -0.02em;
-  color: #ffffff;
+  line-height: 0.85;
+  letter-spacing: -0.05em;
+  color: rgba(255, 255, 255, 0.95);
   text-transform: uppercase;
   white-space: nowrap;
-  line-height: 0.9;
-  user-select: none;
-  will-change: transform, opacity;
-  transform: translateX(120vw); /* Initial position off-screen right */
-  text-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
-  -webkit-font-smoothing: antialiased;
-}
-
-/* Layer 4: Foreground Red Oakley Meta Vanguard Sports Visor Glasses (TOO LARGE) */
-.vanguard-product-layer {
-  z-index: 30;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  perspective: 1200px;
-  position: absolute;
-  inset: 0;
+  text-align: center;
+  display: block;
   width: 100vw;
-  height: 100vh;
-  pointer-events: none;
+  max-width: 100vw;
+  margin: 0;
+  padding: 0;
 }
 
-.vanguard-product-wrapper {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: clamp(750px, 85vw, 1550px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transform-style: preserve-3d;
-  transform: translate(-50%, -48%);
-  transform-origin: center center;
+.scene1-text-img {
+  font-size: clamp(5.5rem, 19.6vw, 32rem);
+  letter-spacing: -0.03em;
 }
 
-.vanguard-product-img {
-  width: 100%;
-  height: auto;
-  max-height: 85vh;
-  object-fit: contain !important;
-  border-radius: 0 !important;
-  filter: drop-shadow(0 40px 80px rgba(180, 20, 10, 0.6));
-  user-select: none;
-  pointer-events: none;
-  will-change: transform;
-  transform-style: preserve-3d;
-  transform-origin: center center;
-  image-rendering: -webkit-optimize-contrast;
+.scene2-text-img {
+  font-size: clamp(6.5rem, 23vw, 34rem);
 }
+
+.scene3-text-img {
+  font-size: clamp(6.5rem, 23vw, 34rem);
+}
+
+.scene4-text-img {
+  font-size: clamp(5rem, 17.2vw, 26rem);
+  letter-spacing: -0.045em;
+}
+
 
 /* ==========================================================================
    SECTION 4: SKYLER 3D PARALLAX SHOWCASE (SPRING BLOSSOM & MOSS THEME)
@@ -1326,19 +1263,7 @@ img {
     transform: translate(-50%, -44%);
   }
 
-  .vanguard-logo-layer {
-    padding: 5rem 0 0 1.5rem;
-  }
-  .vanguard-logo-box {
-    padding: 8px 18px;
-  }
-  .vanguard-title-text {
-    font-size: clamp(3.5rem, 21vw, 10rem);
-  }
-  .vanguard-product-wrapper {
-    width: clamp(310px, 88vw, 580px);
-    transform: translate(-50%, -44%);
-  }
+
 }
 
 /* Product Detail Modal Active State */

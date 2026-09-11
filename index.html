@@ -434,147 +434,132 @@
     </div>
   </section>
 
-  <!-- Section 3: SKYLER CONTINUOUS 3D FLOATING ZERO-GRAVITY SHOWCASE -->
-  <section class="skyler-parallax-section relative z-20 w-full p-0 m-0 overflow-hidden cursor-pointer" id="showcase-skyler" data-product-id="skyler" title="Click to view Ray-Ban Meta Skyler Details">
-    <div id="skyler-parallax" class="skyler-track-container w-full">
-      <div class="skyler-sticky-wrapper">
+  <!-- Section 3: MASTER GSAP 3D SCROLL SEQUENCE - RAY-BAN META SHOWCASE (WAYFARER & SKYLER) -->
+  <section class="meta-pinned-section relative z-20 w-full h-screen p-0 m-0 overflow-hidden cursor-pointer" id="showcase-skyler" data-product-id="meta" title="Click to view Ray-Ban Meta Details">
+    <div id="meta-parallax-track" class="meta-track-container w-full h-screen relative overflow-hidden flex items-center justify-center">
         
-        <!-- Layer 1: Spring Blossom Moss Field Background (Z-Index 10) -->
-        <div class="skyler-layer skyler-bg-layer z-10">
-          <img src="photos/skyler/skyler-moss-bg.jpg" alt="Ray-Ban Meta Skyler Moss Field" class="skyler-bg-img select-none" />
-          <div class="skyler-vignette"></div>
-        </div>
-
-        <!-- Layer 2: Deep Background Floating Elements (Z-Index 15 - BEHIND SKYLER Text) -->
-        <div class="skyler-layer skyler-deep-bg-layer z-15 pointer-events-none">
-          <!-- Deep Floating Blossom (Top Left) -->
-          <div class="skyler-float-item float-deep-1">
-            <img src="photos/skyler/blossom.jpg" alt="" class="float-img-screen rounded-full w-16 h-16 md:w-24 md:h-24 opacity-60 blur-[1px]" />
-          </div>
-          <!-- Deep Floating Leaf (Top Right) -->
-          <div class="skyler-float-item float-deep-2">
-            <img src="photos/skyler/leaf.jpg" alt="" class="float-img-screen rounded-full w-20 h-20 md:w-28 md:h-28 opacity-55 blur-[2px]" />
-          </div>
-          <!-- Deep Floating Daisy (Bottom Left) -->
-          <div class="skyler-float-item float-deep-3">
-            <img src="photos/skyler/daisy.jpg" alt="" class="float-img-screen rounded-full w-24 h-24 md:w-32 md:h-32 opacity-60 blur-[1.5px]" />
+        <!-- Persistent Brand Header Logo Badge (Z-Index 40) -->
+        <div class="meta-logo-layer absolute top-6 md:top-8 left-1/2 -translate-x-1/2 z-40 pointer-events-none">
+          <div class="meta-logo-box relative flex items-center justify-center min-w-[280px] min-h-[64px] md:min-h-[96px] lg:min-h-[120px]">
+            <img src="meta/rayban-meta-logo.png" alt="Ray-Ban | Meta" class="meta-logo-rayban h-12 md:h-16 lg:h-20 w-auto object-contain select-none filter brightness-0 invert drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)]" />
+            <img src="meta/oakley-meta-logo.png" alt="Oakley | Meta" class="meta-logo-oakley absolute inset-0 m-auto h-20 md:h-28 lg:h-36 max-w-none w-auto object-contain select-none filter brightness-0 invert drop-shadow-[0_12px_30px_rgba(0,0,0,0.9)] opacity-0" />
           </div>
         </div>
 
-        <!-- Layer 3: Giant SKYLER Typography in White (Z-Index 20) -->
-        <div class="skyler-layer skyler-text-layer z-20">
-          <h2 class="skyler-title-text select-none">SKYLER</h2>
-        </div>
+        <!-- ================= SCENE 1: WAYFARER (SNOWY MOUNTAINS) ================= -->
+        <div id="meta-scene-1" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene1_top_bg.png" alt="Wayfarer Mountain Sky Top" class="scene1-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
+            <img src="meta/new meta section/scene1_bottom_bg.png" alt="Wayfarer Ice Ground Bottom" class="scene1-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
+            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60 pointer-events-none"></div>
+          </div>
 
-        <!-- Layer 4: Midground Floating Nature Elements (Z-Index 25 - BETWEEN Text & Glasses) -->
-        <div class="skyler-layer skyler-midground-layer z-25 pointer-events-none">
-          <!-- Midground White Daisy Flower (Mid Left) -->
-          <div class="skyler-float-item float-mid-1">
-            <img src="photos/skyler/daisy.jpg" alt="Daisy Flower" class="float-img-screen rounded-full w-28 h-28 md:w-36 md:h-36 shadow-2xl" />
+          <!-- Layer 2: Text "WAYFARER" (Z-Index 2) -->
+          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1 class="scene1-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">WAYFARER</h1>
           </div>
-          <!-- Midground Pink Blossom (Mid Right) -->
-          <div class="skyler-float-item float-mid-2">
-            <img src="photos/skyler/blossom.jpg" alt="Spring Blossom" class="float-img-screen rounded-full w-32 h-32 md:w-40 md:h-40 shadow-2xl" />
-          </div>
-          <!-- Midground Green Leaf (Top Center) -->
-          <div class="skyler-float-item float-mid-3">
-            <img src="photos/skyler/leaf.jpg" alt="Green Leaf" class="float-img-screen rounded-full w-24 h-24 md:w-32 md:h-32 shadow-xl" />
-          </div>
-        </div>
 
-        <!-- Layer 5: Foreground Pink Matte Ray-Ban Meta Skyler Smart Glasses (Z-Index 30) -->
-        <div class="skyler-layer skyler-product-layer z-30">
-          <div class="skyler-product-wrapper">
-            <img src="photos/skyler/skyler-glasses-clean.png" alt="Ray-Ban Meta Skyler Smart Glasses" class="skyler-product-img select-none" />
-          </div>
-        </div>
-
-        <!-- Layer 6: Immediate Foreground Floating Nature Elements (Z-Index 35 - ABOVE Ray-Ban Glasses!) -->
-        <div class="skyler-layer skyler-foreground-layer z-35 pointer-events-none">
-          <!-- Foreground Daisy Flower (Overlapping Glasses Lower Left) -->
-          <div class="skyler-float-item float-fore-1">
-            <img src="photos/skyler/daisy.jpg" alt="Foreground Daisy" class="float-img-screen rounded-full w-36 h-36 md:w-52 md:h-52 drop-shadow-2xl" />
-          </div>
-          <!-- Foreground Pink Blossom (Overlapping Glasses Top Right Temple) -->
-          <div class="skyler-float-item float-fore-2">
-            <img src="photos/skyler/blossom.jpg" alt="Foreground Blossom" class="float-img-screen rounded-full w-40 h-40 md:w-56 md:h-56 drop-shadow-2xl" />
-          </div>
-          <!-- Foreground Leaf (Floating Bottom Right) -->
-          <div class="skyler-float-item float-fore-3">
-            <img src="photos/skyler/leaf.jpg" alt="Foreground Leaf" class="float-img-screen rounded-full w-28 h-28 md:w-44 md:h-44 drop-shadow-xl" />
-          </div>
-        </div>
-
-        <!-- Layer 7: Ray-Ban | Meta Header Logo (Z-Index 40) -->
-        <div class="skyler-layer skyler-logo-layer z-40">
-          <div class="skyler-logo-box">
-            <span class="font-serif italic text-3xl md:text-5xl font-black text-slate-950 tracking-tighter">Ray-Ban</span>
-            <span class="text-xl md:text-3xl text-slate-400 font-light mx-2">|</span>
-            <div class="flex items-center gap-1.5 text-slate-950 font-bold text-xl md:text-3xl tracking-tight">
-              <svg class="w-6 h-6 md:w-8 md:h-8 fill-current" viewBox="0 0 24 24">
-                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
-              </svg>
-              <span>Meta</span>
+          <!-- Layer 3: Sunglasses Wayfarer (Z-Index 3) -->
+          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div class="meta-product-wrapper scene1-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <img src="meta/new meta section/329269-removebg-preview (1).png" alt="Ray-Ban Meta Wayfarer" class="scene1-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(0,0,0,0.7)] select-none pointer-events-auto cursor-pointer" />
             </div>
           </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <div class="scene1-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-2xl pointer-events-auto">
+            <span>EXPLORE WAYFARER</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
         </div>
 
-        <!-- Interactive Floating Action Hint (Z-Index 40) -->
-        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-40 bg-white/30 backdrop-blur-md border border-white/50 px-6 py-2.5 rounded-full text-slate-950 text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-slate-950 hover:text-white transition-all shadow-xl pointer-events-auto">
-          <span>EXPLORE SKYLER</span>
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        <!-- ================= SCENE 2: SKYLER (SPRING MOSS & BLOSSOM) ================= -->
+        <div id="meta-scene-2" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene2_top_bg.png" alt="Skyler Blossom Sky Top" class="scene2-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
+            <img src="meta/new meta section/scene2_bottom_bg.png" alt="Skyler Moss Ground Bottom" class="scene2-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
+            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/50 pointer-events-none"></div>
+          </div>
+
+          <!-- Layer 2: Text "SKYLER" (Z-Index 2) -->
+          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1 class="scene2-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">SKYLER</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses Skyler (Z-Index 3) -->
+          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div class="meta-product-wrapper scene2-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <img src="meta/new meta section/329281-removebg-preview (1).png" alt="Ray-Ban Meta Skyler" class="scene2-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(230,120,150,0.5)] select-none pointer-events-auto cursor-pointer" />
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <div class="scene2-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/30 backdrop-blur-md border border-white/50 px-6 py-2.5 rounded-full text-slate-950 text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-slate-950 hover:text-white transition-all shadow-xl pointer-events-auto">
+            <span>EXPLORE SKYLER</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
         </div>
 
-      </div>
+        <!-- ================= SCENE 3: HSTN (DESERT DUNES) ================= -->
+        <div id="meta-scene-3" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene3_top_bg.png" alt="HSTN Desert Sky Top" class="scene3-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
+            <img src="meta/new meta section/scene3_bottom_bg.png" alt="HSTN Sand Dunes Bottom" class="scene3-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
+            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/50 pointer-events-none"></div>
+          </div>
+
+          <!-- Layer 2: Text "HSTN" (Z-Index 2) -->
+          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1 class="scene3-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">HSTN</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses HSTN (Z-Index 3) -->
+          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div class="meta-product-wrapper scene3-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <img src="meta/new meta section/scene3_glasses.png" alt="Oakley Meta HSTN" class="scene3-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(215,160,50,0.5)] select-none pointer-events-auto cursor-pointer" />
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <div class="scene3-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-xl pointer-events-auto">
+            <span>EXPLORE HSTN</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </div>
+
+        <!-- ================= SCENE 4: VANGUARD (STADIUM & VOLCANIC SKY) ================= -->
+        <div id="meta-scene-4" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Layer (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene4_bg.jpg" alt="Vanguard Red Stadium Sky" class="scene4-bg absolute inset-0 w-full h-full object-cover select-none" />
+            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60 pointer-events-none"></div>
+          </div>
+
+          <!-- Layer 2: Text "VANGUARD" (Z-Index 2) -->
+          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1 class="scene4-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">VANGUARD</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses Vanguard (Z-Index 3) -->
+          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div class="meta-product-wrapper scene4-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <img src="meta/new meta section/scene4_glasses.png" alt="Oakley Meta Vanguard" class="scene4-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(220,40,30,0.6)] select-none pointer-events-auto cursor-pointer" />
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <div class="scene4-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-xl pointer-events-auto">
+            <span>EXPLORE VANGUARD</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+        </div>
+
     </div>
   </section>
 
-  <!-- Section 4: OAKLEY META VANGUARD 3D PARALLAX SHOWCASE (FIERY RED STADIUM THEME) -->
-  <section class="vanguard-parallax-section relative z-20 w-full p-0 m-0 overflow-hidden cursor-pointer" id="showcase-vanguard" data-product-id="vanguard" title="Click to view Oakley Meta Vanguard Details">
-    <div id="vanguard-parallax" class="vanguard-track-container w-full">
-      <div class="vanguard-sticky-wrapper">
-        
-        <!-- Layer 1: Fiery Red Stadium Background with Crater Impact -->
-        <div class="vanguard-layer vanguard-bg-layer">
-          <img src="photos/vanguard/red-stadium-bg.jpg" alt="Oakley Meta Vanguard Stadium" class="vanguard-bg-img select-none" />
-          <div class="vanguard-vignette"></div>
-        </div>
-
-        <!-- Layer 2: Oakley | Meta Header Logo -->
-        <div class="vanguard-layer vanguard-logo-layer">
-          <div class="vanguard-logo-box">
-            <span class="font-extrabold text-2xl md:text-4xl text-white tracking-tighter uppercase">OAKLEY</span>
-            <span class="text-xl md:text-3xl text-slate-400 font-light mx-2">|</span>
-            <div class="flex items-center gap-1.5 text-white font-bold text-xl md:text-3xl tracking-tight">
-              <svg class="w-6 h-6 md:w-8 md:h-8 fill-current" viewBox="0 0 24 24">
-                <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
-              </svg>
-              <span>Meta</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Layer 3: Giant VANGUARD Typography in Pure White -->
-        <div class="vanguard-layer vanguard-text-layer">
-          <h2 class="vanguard-title-text select-none">VANGUARD</h2>
-        </div>
-
-        <!-- Layer 4: Foreground Red Oakley Meta Vanguard Sports Visor Glasses -->
-        <div class="vanguard-layer vanguard-product-layer">
-          <div class="vanguard-product-wrapper">
-            <img src="photos/vanguard/oakley-glasses-trimmed.png" alt="Oakley Meta Vanguard Sports Glasses" class="vanguard-product-img select-none" />
-          </div>
-        </div>
-
-        <!-- Interactive Floating Action Hint -->
-        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/30 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-2xl pointer-events-auto">
-          <span>EXPLORE VANGUARD</span>
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-        </div>
-
-      </div>
-    </div>
-  </section>
 
   <!-- Interactive Product Detail Modal Viewport Overlay -->
   <div id="productModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-8 opacity-0 pointer-events-none transition-all duration-300">
@@ -640,7 +625,6 @@
         <a href="#hero" class="hover:text-slate-950 transition-colors">BRANDS</a>
         <a href="#grid-showcase" class="hover:text-slate-950 transition-colors">CATEGORIES</a>
         <a href="#showcase-skyler" class="hover:text-slate-950 transition-colors">SKYLER</a>
-        <a href="#showcase-vanguard" class="hover:text-slate-950 transition-colors">VANGUARD</a>
       </div>
     </div>
   </footer>

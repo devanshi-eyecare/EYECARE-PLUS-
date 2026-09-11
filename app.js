@@ -189,7 +189,6 @@
     const profileBtn = document.getElementById('profileBtn');
     const cartBtn = document.getElementById('cartBtn');
     const skylerSec = document.getElementById('showcase-skyler');
-    const vanguardSec = document.getElementById('showcase-vanguard');
 
     // Completely hide "EYECARE LUXURY" text when scrolling down past top
     if (navLogoText) {
@@ -208,14 +207,10 @@
       }
     }
 
-    // Hide fixed mainHeader completely when approaching or inside Skyler or Vanguard section
+    // Hide fixed mainHeader completely when approaching or inside Skyler section
     let isFullBleedActive = false;
     if (skylerSec) {
       const rect = skylerSec.getBoundingClientRect();
-      if (rect.top <= window.innerHeight * 0.85 && rect.bottom >= 0) isFullBleedActive = true;
-    }
-    if (vanguardSec) {
-      const rect = vanguardSec.getBoundingClientRect();
       if (rect.top <= window.innerHeight * 0.85 && rect.bottom >= 0) isFullBleedActive = true;
     }
 
@@ -635,151 +630,203 @@
     return true;
   }
 
-  /* Continuous Infinite Levitation Showcase for Ray-Ban Meta Skyler */
-  function initSkylerParallax() {
+  /* Master GSAP 3D Scroll Sequence for Meta Showcase (3 Scenes: Wayfarer -> Skyler -> HSTN) */
+  function initMetaMasterSequence() {
     const sec = document.getElementById('showcase-skyler');
-    const textLayer = document.querySelector('.skyler-title-text');
-    const bgLayer = document.querySelector('.skyler-bg-img');
-    const productImg = document.querySelector('.skyler-product-img');
-    const productWrapper = document.querySelector('.skyler-product-wrapper');
-
     if (!sec) return;
 
-    // Kill any ScrollTriggers on Skyler so section scrolls naturally without pin/scrub
-    if (typeof ScrollTrigger !== 'undefined') {
-      ScrollTrigger.getAll().forEach(st => {
-        if (st.trigger === sec) st.kill();
-      });
-    }
+    const scene1 = document.getElementById('meta-scene-1');
+    const scene2 = document.getElementById('meta-scene-2');
+    const scene3 = document.getElementById('meta-scene-3');
+    const scene4 = document.getElementById('meta-scene-4');
 
-    // Reset inline transforms so pure CSS @keyframes handle levitation floating
-    if (textLayer) textLayer.style.transform = '';
-    if (bgLayer) bgLayer.style.transform = '';
-    if (productImg) productImg.style.transform = '';
+    if (!scene1 || !scene2 || !scene3 || !scene4) return;
 
-    // Gentle mouse tilt interaction on productWrapper
-    if (sec && productWrapper) {
-      sec.addEventListener('mousemove', (e) => {
-        const rect = sec.getBoundingClientRect();
-        const x = (e.clientX - rect.left) / rect.width - 0.5;
-        const y = (e.clientY - rect.top) / rect.height - 0.5;
-        if (typeof gsap !== 'undefined') {
-          gsap.to(productWrapper, {
-            rotateX: -y * 10,
-            rotateY: x * 10,
-            duration: 0.4,
-            ease: 'power2.out',
-            overwrite: 'auto'
+    const s1BgTop = sec.querySelector('.scene1-bg-top');
+    const s1BgBottom = sec.querySelector('.scene1-bg-bottom');
+    const s1Text = sec.querySelector('.scene1-text-img');
+    const s1Glasses = sec.querySelector('.scene1-glasses-img');
+    const s1Hint = sec.querySelector('.scene1-action-hint');
+
+    const s2BgTop = sec.querySelector('.scene2-bg-top');
+    const s2BgBottom = sec.querySelector('.scene2-bg-bottom');
+    const s2Text = sec.querySelector('.scene2-text-img');
+    const s2Glasses = sec.querySelector('.scene2-glasses-img');
+    const s2Hint = sec.querySelector('.scene2-action-hint');
+
+    const s3BgTop = sec.querySelector('.scene3-bg-top');
+    const s3BgBottom = sec.querySelector('.scene3-bg-bottom');
+    const s3Text = sec.querySelector('.scene3-text-img');
+    const s3Glasses = sec.querySelector('.scene3-glasses-img');
+    const s3Hint = sec.querySelector('.scene3-action-hint');
+
+    const s4Bg = sec.querySelector('.scene4-bg');
+    const s4Text = sec.querySelector('.scene4-text-img');
+    const s4Glasses = sec.querySelector('.scene4-glasses-img');
+    const s4Hint = sec.querySelector('.scene4-action-hint');
+
+    const logoRayban = sec.querySelector('.meta-logo-rayban');
+    const logoOakley = sec.querySelector('.meta-logo-oakley');
+
+    const wrapper1 = sec.querySelector('.scene1-product-wrapper');
+    const wrapper2 = sec.querySelector('.scene2-product-wrapper');
+    const wrapper3 = sec.querySelector('.scene3-product-wrapper');
+    const wrapper4 = sec.querySelector('.scene4-product-wrapper');
+
+    if (typeof gsap !== 'undefined') {
+      // Continuous weightless floating animation (y: -15, yoyo: true, repeat: -1, duration: 3)
+      [wrapper1, wrapper2, wrapper3, wrapper4].forEach(wrapper => {
+        if (wrapper) {
+          gsap.to(wrapper, {
+            y: -15,
+            duration: 3,
+            repeat: -1,
+            yoyo: true,
+            ease: 'sine.inOut'
           });
         }
       });
-
-      sec.addEventListener('mouseleave', () => {
-        if (typeof gsap !== 'undefined') {
-          gsap.to(productWrapper, {
-            rotateX: 0,
-            rotateY: 0,
-            duration: 0.6,
-            ease: 'power2.out'
-          });
-        }
-      });
     }
-  }
-
-  /* Scroll-Driven 3D Parallax Showcase for Oakley Meta Vanguard */
-  function initVanguardParallax() {
-    const sec = document.getElementById('showcase-vanguard');
-    const textLayer = sec ? sec.querySelector('.vanguard-title-text') : null;
-    const bgLayer = sec ? sec.querySelector('.vanguard-bg-img') : null;
-    const productImg = sec ? sec.querySelector('.vanguard-product-img') : null;
-    const productWrapper = sec ? sec.querySelector('.vanguard-product-wrapper') : null;
-
-    if (!sec) return;
 
     if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
       gsap.registerPlugin(ScrollTrigger);
 
+      // Kill any previous ScrollTriggers on this trigger
       ScrollTrigger.getAll().forEach(st => {
         if (st.trigger === sec) st.kill();
       });
 
-      gsap.set(sec, { opacity: 1, visibility: 'visible' });
-      if (textLayer) gsap.set(textLayer, { x: '110vw', opacity: 1 });
-      if (productImg) gsap.set(productImg, { rotateZ: -20, rotateY: 20, rotateX: 10, scale: 1.25, y: 0 });
-      if (bgLayer) gsap.set(bgLayer, { y: '0%', scale: 1.08 });
+      // All four scene containers stay anchored and centered
+      gsap.set(scene1, { opacity: 1, visibility: 'visible', y: 0, x: 0 });
+      gsap.set(scene2, { opacity: 1, visibility: 'visible', y: 0, x: 0 });
+      gsap.set(scene3, { opacity: 1, visibility: 'visible', y: 0, x: 0 });
+      gsap.set(scene4, { opacity: 1, visibility: 'visible', y: 0, x: 0 });
 
+      // Header logo setup (Ray-Ban Meta visible initially, Oakley Meta hidden initially)
+      if (logoRayban) gsap.set(logoRayban, { opacity: 1 });
+      if (logoOakley) gsap.set(logoOakley, { opacity: 0 });
+
+      // Initial Scene 1 Setup (Wayfarer centered in front, scale 1.48)
+      if (s1Glasses) gsap.set(s1Glasses, { scale: 1.48, opacity: 1, x: 0, y: 0 });
+      if (s1Text) gsap.set(s1Text, { x: '0vw', opacity: 1 });
+      if (s1BgTop) gsap.set(s1BgTop, { y: '0vh', opacity: 1 });
+      if (s1BgBottom) gsap.set(s1BgBottom, { y: '0vh', opacity: 1 });
+      if (s1Hint) gsap.set(s1Hint, { opacity: 1 });
+
+      // Initial Scene 2 Setup (Skyler centered in front, starting offscreen right at x: 60vw with opacity 0)
+      if (s2Glasses) gsap.set(s2Glasses, { scale: 1.0, opacity: 0, x: 0, y: 0 });
+      if (s2Text) gsap.set(s2Text, { x: '60vw', opacity: 0 });
+      if (s2BgTop) gsap.set(s2BgTop, { y: '-100vh', opacity: 0 });
+      if (s2BgBottom) gsap.set(s2BgBottom, { y: '100vh', opacity: 0 });
+      if (s2Hint) gsap.set(s2Hint, { opacity: 0 });
+
+      // Initial Scene 3 Setup (HSTN centered in front, starting offscreen right at x: 60vw with opacity 0)
+      if (s3Glasses) gsap.set(s3Glasses, { scale: 1.0, opacity: 0, x: 0, y: 0 });
+      if (s3Text) gsap.set(s3Text, { x: '60vw', opacity: 0 });
+      if (s3BgTop) gsap.set(s3BgTop, { y: '-100vh', opacity: 0 });
+      if (s3BgBottom) gsap.set(s3BgBottom, { y: '100vh', opacity: 0 });
+      if (s3Hint) gsap.set(s3Hint, { opacity: 0 });
+
+      // Initial Scene 4 Setup (Vanguard centered in front, starting offscreen right at x: 60vw with opacity 0)
+      if (s4Glasses) gsap.set(s4Glasses, { scale: 1.0, opacity: 0, x: 0, y: 0 });
+      if (s4Text) gsap.set(s4Text, { x: '60vw', opacity: 0 });
+      if (s4Bg) gsap.set(s4Bg, { opacity: 0 });
+      if (s4Hint) gsap.set(s4Hint, { opacity: 0 });
+
+      // Master ScrollTrigger Timeline for 4 Scenes (end: '+=550%', scrub: 1)
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: sec,
-          start: 'top top',
-          end: '+=220%',
-          scrub: 0.5,
           pin: true,
           pinSpacing: true,
+          start: 'top top',
+          end: '+=550%',
+          scrub: 1,
           anticipatePin: 1,
-          invalidateOnRefresh: true,
-          onRefresh: () => {
-            if (textLayer) gsap.set(textLayer, { opacity: 1 });
-          }
+          invalidateOnRefresh: true
         }
       });
 
-      // 1. "VANGUARD" text slides from right to left
-      if (textLayer) {
-        tl.fromTo(
-          textLayer,
-          { x: '110vw', opacity: 1 },
-          { x: '-110vw', opacity: 1, ease: 'none' },
-          0
-        );
-      }
+      // =========================================================================
+      // TRANSITION 1: SCENE 1 (WAYFARER) -> SCENE 2 (SKYLER) (Time: 0 -> 1.0)
+      // =========================================================================
+      // Staggered Typography: Scene 1 text fades out to left before Scene 2 text enters from right
+      if (s1Text) tl.to(s1Text, { x: '-60vw', opacity: 0, ease: 'power2.in', duration: 0.45 }, 0);
+      if (s2Text) tl.fromTo(s2Text, { x: '60vw', opacity: 0 }, { x: '0vw', opacity: 1, ease: 'power2.out', duration: 0.45 }, 0.45);
 
-      // 2. Stadium background subtle parallax shift
-      if (bgLayer) {
-        tl.fromTo(
-          bgLayer,
-          { y: '0%', scale: 1.08 },
-          { y: '5%', scale: 1.0, ease: 'none' },
-          0
-        );
-      }
+      if (s1BgTop) tl.to(s1BgTop, { y: '-100vh', opacity: 0, ease: 'power3.inOut', duration: 0.5 }, 0.25);
+      if (s1BgBottom) tl.to(s1BgBottom, { y: '100vh', opacity: 0, ease: 'power3.inOut', duration: 0.5 }, 0.25);
+      if (s2BgTop) tl.fromTo(s2BgTop, { y: '-100vh', opacity: 0 }, { y: '0vh', opacity: 1, ease: 'power3.inOut', duration: 0.5 }, 0.25);
+      if (s2BgBottom) tl.fromTo(s2BgBottom, { y: '100vh', opacity: 0 }, { y: '0vh', opacity: 1, ease: 'power3.inOut', duration: 0.5 }, 0.25);
 
-      // 3. 3D rotation & scale of Oakley Meta Vanguard red glasses
-      if (productImg) {
-        tl.fromTo(
-          productImg,
-          { rotateZ: -20, rotateY: 20, rotateX: 10, scale: 1.25, y: 0 },
-          { rotateZ: 14, rotateY: -18, rotateX: -8, scale: 1.55, y: -40, ease: 'power1.out' },
-          0
-        );
-      }
-    } else {
-      const updateScrollFallback = () => {
-        const rect = sec.getBoundingClientRect();
-        const winH = window.innerHeight;
-        if (rect.bottom < 0 || rect.top > winH) return;
-        const progress = Math.max(0, Math.min(1, (winH - rect.top) / (winH + rect.height)));
-        const translateX = 110 - progress * 220;
-        const translateY = progress * 5;
-        if (textLayer) textLayer.style.transform = `translateX(${translateX}vw)`;
-        if (bgLayer) bgLayer.style.transform = `translateY(${translateY}%) scale(${1.08 - progress * 0.08})`;
-        if (productImg) productImg.style.transform = `perspective(1200px) rotateZ(${-20 + progress * 34}deg) rotateY(${20 - progress * 38}deg) rotateX(${10 - progress * 18}deg) scale(${1.25 + progress * 0.30}) translateY(${-progress * 40}px)`;
-      };
-      window.addEventListener('scroll', updateScrollFallback, { passive: true });
-      updateScrollFallback();
+      if (s1Glasses) tl.to(s1Glasses, { opacity: 0, ease: 'power2.inOut', duration: 0.5 }, 0.25);
+      if (s2Glasses) tl.to(s2Glasses, { opacity: 1, ease: 'power2.inOut', duration: 0.5 }, 0.25);
+
+      if (s1Hint) tl.to(s1Hint, { opacity: 0, ease: 'power2.inOut', duration: 0.3 }, 0.1);
+      if (s2Hint) tl.to(s2Hint, { opacity: 1, ease: 'power2.inOut', duration: 0.3 }, 0.6);
+
+      // =========================================================================
+      // TRANSITION 2: SCENE 2 (SKYLER) -> SCENE 3 (HSTN) (Time: 1.2 -> 2.2)
+      // =========================================================================
+      // Staggered Typography: Scene 2 text fades out to left before Scene 3 text enters from right
+      if (s2Text) tl.to(s2Text, { x: '-60vw', opacity: 0, ease: 'power2.in', duration: 0.45 }, 1.2);
+      if (s3Text) tl.fromTo(s3Text, { x: '60vw', opacity: 0 }, { x: '0vw', opacity: 1, ease: 'power2.out', duration: 0.45 }, 1.65);
+
+      // Top Header Brand Logo: Crossfade Ray-Ban | Meta logo out to reveal Oakley | Meta logo in Scene 3
+      if (logoRayban) tl.to(logoRayban, { opacity: 0, ease: 'power2.inOut', duration: 0.5 }, 1.45);
+      if (logoOakley) tl.to(logoOakley, { opacity: 1, ease: 'power2.inOut', duration: 0.5 }, 1.45);
+
+      // Background: Crossfade Scene 2 background out to reveal Scene 3 background
+      if (s2BgTop) tl.to(s2BgTop, { y: '-100vh', opacity: 0, ease: 'power3.inOut', duration: 0.5 }, 1.45);
+      if (s2BgBottom) tl.to(s2BgBottom, { y: '100vh', opacity: 0, ease: 'power3.inOut', duration: 0.5 }, 1.45);
+      if (s3BgTop) tl.fromTo(s3BgTop, { y: '-100vh', opacity: 0 }, { y: '0vh', opacity: 1, ease: 'power3.inOut', duration: 0.5 }, 1.45);
+      if (s3BgBottom) tl.fromTo(s3BgBottom, { y: '100vh', opacity: 0 }, { y: '0vh', opacity: 1, ease: 'power3.inOut', duration: 0.5 }, 1.45);
+
+      // Subject: Keep glasses anchored in center. Fade out Scene 2 glasses & fade in Scene 3 glasses
+      if (s2Glasses) tl.to(s2Glasses, { opacity: 0, ease: 'power2.inOut', duration: 0.5 }, 1.45);
+      if (s3Glasses) tl.to(s3Glasses, { opacity: 1, ease: 'power2.inOut', duration: 0.5 }, 1.45);
+
+      // Action Hints transition
+      if (s2Hint) tl.to(s2Hint, { opacity: 0, ease: 'power2.inOut', duration: 0.3 }, 1.3);
+      if (s3Hint) tl.to(s3Hint, { opacity: 1, ease: 'power2.inOut', duration: 0.3 }, 1.8);
+
+      // =========================================================================
+      // TRANSITION 3: SCENE 3 (HSTN) -> SCENE 4 (VANGUARD) (Time: 2.4 -> 3.4)
+      // =========================================================================
+      // Staggered Typography: Scene 3 text fades out to left before Scene 4 text enters from right
+      if (s3Text) tl.to(s3Text, { x: '-60vw', opacity: 0, ease: 'power2.in', duration: 0.45 }, 2.4);
+      if (s4Text) tl.fromTo(s4Text, { x: '60vw', opacity: 0 }, { x: '0vw', opacity: 1, ease: 'power2.out', duration: 0.45 }, 2.85);
+
+      // Background: Crossfade Scene 3 background out to reveal Scene 4 stadium background
+      if (s3BgTop) tl.to(s3BgTop, { opacity: 0, ease: 'power3.inOut', duration: 0.5 }, 2.65);
+      if (s3BgBottom) tl.to(s3BgBottom, { opacity: 0, ease: 'power3.inOut', duration: 0.5 }, 2.65);
+      if (s4Bg) tl.fromTo(s4Bg, { opacity: 0 }, { opacity: 1, ease: 'power3.inOut', duration: 0.5 }, 2.65);
+
+      // Subject: Keep glasses anchored in center. Fade out Scene 3 glasses & fade in Scene 4 glasses
+      if (s3Glasses) tl.to(s3Glasses, { opacity: 0, ease: 'power2.inOut', duration: 0.5 }, 2.65);
+      if (s4Glasses) tl.to(s4Glasses, { opacity: 1, ease: 'power2.inOut', duration: 0.5 }, 2.65);
+
+      // Action Hints transition
+      if (s3Hint) tl.to(s3Hint, { opacity: 0, ease: 'power2.inOut', duration: 0.3 }, 2.5);
+      if (s4Hint) tl.to(s4Hint, { opacity: 1, ease: 'power2.inOut', duration: 0.3 }, 3.0);
     }
 
-    // Fluid mouse hover tilt on productWrapper using GSAP
-    if (sec && productWrapper) {
-      sec.addEventListener('mousemove', (e) => {
-        const rect = sec.getBoundingClientRect();
+    // 3D Mouse Movement Tilt Effect for active sunglasses across all 4 scenes
+    [
+      { secEl: scene1, wrapEl: wrapper1 },
+      { secEl: scene2, wrapEl: wrapper2 },
+      { secEl: scene3, wrapEl: wrapper3 },
+      { secEl: scene4, wrapEl: wrapper4 }
+    ].forEach(({ secEl, wrapEl }) => {
+      if (!secEl || !wrapEl) return;
+      secEl.addEventListener('mousemove', (e) => {
+        const rect = secEl.getBoundingClientRect();
         const x = (e.clientX - rect.left) / rect.width - 0.5;
         const y = (e.clientY - rect.top) / rect.height - 0.5;
         if (typeof gsap !== 'undefined') {
-          gsap.to(productWrapper, {
-            rotateX: -y * 12,
-            rotateY: x * 12,
+          gsap.to(wrapEl, {
+            rotateX: -y * 14,
+            rotateY: x * 14,
             duration: 0.4,
             ease: 'power2.out',
             overwrite: 'auto'
@@ -787,40 +834,61 @@
         }
       });
 
-      sec.addEventListener('mouseleave', () => {
+      secEl.addEventListener('mouseleave', () => {
         if (typeof gsap !== 'undefined') {
-          gsap.to(productWrapper, {
+          gsap.to(wrapEl, {
             rotateX: 0,
             rotateY: 0,
-            duration: 0.6,
-            ease: 'power2.out'
+            duration: 0.8,
+            ease: 'power2.out',
+            overwrite: 'auto'
           });
         }
       });
-    }
+    });
   }
 
   /* Interactive Product Detail Viewport Modals */
   const PRODUCTS_CATALOG = {
+    wayfarer: {
+      brand: 'RAY-BAN | META',
+      title: 'RAY-BAN META WAYFARER',
+      price: '$990.00',
+      desc: 'The timeless Wayfarer silhouette infused with Meta spatial AI tech. Transparent crystal acetate frame with dual 12MP ultra-wide cameras, open-ear spatial speakers, and capacitive touch controls.',
+      img: 'meta/new meta section/329269-removebg-preview (1).png',
+      lens: 'Polarized Anti-Reflective Dark Lenses',
+      frame: 'Transparent Crystal Cellulose Acetate',
+      smart: 'Capacitive Touch, 12MP Cameras & Spatial Audio'
+    },
     skyler: {
       brand: 'RAY-BAN | META',
       title: 'RAY-BAN META SKYLER',
       price: '$980.00',
       desc: 'The iconic Ray-Ban Skyler silhouette reimagined with Meta next-gen smart technology. Hand-polished organic acetate frame in soft pink blossom, fitted with anti-reflective solar lenses, dual ultra-wide 12MP cameras, and immersive open-ear audio speakers.',
-      img: 'photos/skyler/skyler-glasses-clean.png',
+      img: 'meta/new meta section/329281-removebg-preview (1).png',
       lens: 'Gradient Anti-Reflective Solar Lenses',
       frame: 'Japanese Organic Cellulose Acetate',
       smart: 'Meta AI Voice Command, 12MP Cameras & Spatial Audio'
     },
+    hstn: {
+      brand: 'OAKLEY | META',
+      title: 'OAKLEY META HSTN',
+      price: '$1,050.00',
+      desc: 'The iconic Oakley HSTN geometry combined with Meta spatial intelligence. Gold crystal transparent frame featuring dual 12MP cameras, polarized high-definition solar lenses, and immersive spatial audio.',
+      img: 'meta/new meta section/scene3_glasses.png',
+      lens: 'HD Polarized Bronze Solar Shield',
+      frame: 'Gold Transparent BiO-Matter & Titanium',
+      smart: '12MP Dual Cameras, Meta Spatial AI & Audio'
+    },
     vanguard: {
       brand: 'OAKLEY | META',
       title: 'OAKLEY META VANGUARD',
-      price: '$1,250.00',
-      desc: 'High-performance athletic shield optics engineered for peak speed and precision. Features a red-tinted panoramic visor lens, titanium-reinforced sports browline, high-velocity impact protection, and real-time biometric display sync.',
-      img: 'photos/vanguard/oakley-glasses-trimmed.png',
-      lens: 'Prizm™ High-Velocity Impact Visor',
-      frame: 'O Matter™ & Beta-Titanium Shield',
-      smart: 'Biometric Telemetry Sync & Hands-Free Recording'
+      price: '$1,180.00',
+      desc: 'The ultimate athletic smart shield engineered for extreme performance. Volcanic red PRIZM solar shield, dual ultra-HD 12MP spatial cameras, open-ear spatial audio, and high-velocity impact defense.',
+      img: 'meta/new meta section/scene4_glasses.png',
+      lens: 'PRIZM Red Mirror High-Velocity Shield',
+      frame: 'Matte Charcoal BiO-Matter & Titanium',
+      smart: '12MP Dual Cameras, Meta Spatial AI & Audio'
     }
   };
 
@@ -862,17 +930,31 @@
       document.body.style.overflow = '';
     }
 
-    // Attach click triggers to Skyler & Vanguard sections
-    const skylerSec = document.getElementById('showcase-skyler');
-    if (skylerSec) {
-      skylerSec.addEventListener('click', () => {
+    // Attach click triggers to Scene 1 (Wayfarer), Scene 2 (Skyler), Scene 3 (HSTN) & Scene 4 (Vanguard)
+    const scene1 = document.getElementById('meta-scene-1');
+    if (scene1) {
+      scene1.addEventListener('click', () => {
+        openModal(PRODUCTS_CATALOG.wayfarer);
+      });
+    }
+
+    const scene2 = document.getElementById('meta-scene-2');
+    if (scene2) {
+      scene2.addEventListener('click', () => {
         openModal(PRODUCTS_CATALOG.skyler);
       });
     }
 
-    const vanguardSec = document.getElementById('showcase-vanguard');
-    if (vanguardSec) {
-      vanguardSec.addEventListener('click', () => {
+    const scene3 = document.getElementById('meta-scene-3');
+    if (scene3) {
+      scene3.addEventListener('click', () => {
+        openModal(PRODUCTS_CATALOG.hstn);
+      });
+    }
+
+    const scene4 = document.getElementById('meta-scene-4');
+    if (scene4) {
+      scene4.addEventListener('click', () => {
         openModal(PRODUCTS_CATALOG.vanguard);
       });
     }
@@ -930,8 +1012,14 @@
     }
   });
 
-  // Initialization sequence
-  function initAll() {
+  // Initialization sequence (Run ONCE when libraries are ready)
+  let isInitialized = false;
+  let retries = 0;
+
+  function runInitialization() {
+    if (isInitialized) return;
+    isInitialized = true;
+
     updateCursorAndMask(window.innerWidth / 2, window.innerHeight * 0.45);
     document.body.classList.add('cursor-active');
     resizeCanvas();
@@ -940,8 +1028,7 @@
     init3DGridCards();
     initHeaderButtons();
     initSwiperVCoverflow();
-    initSkylerParallax();
-    initVanguardParallax();
+    initMetaMasterSequence();
     initProductDetailModals();
 
     if (typeof ScrollTrigger !== 'undefined') {
@@ -949,13 +1036,15 @@
     }
   }
 
-  // Handle CDN scripts loading asynchronously
-  let retries = 0;
   function checkLibrariesAndInit() {
-    initAll();
-    if ((typeof Swiper === 'undefined' || typeof gsap === 'undefined') && retries < 20) {
+    if (isInitialized) return;
+    if (typeof Swiper !== 'undefined' && typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+      runInitialization();
+    } else if (retries < 25) {
       retries++;
-      setTimeout(checkLibrariesAndInit, 200);
+      setTimeout(checkLibrariesAndInit, 150);
+    } else {
+      runInitialization();
     }
   }
 
@@ -966,7 +1055,7 @@
   }
 
   window.addEventListener('load', () => {
-    initAll();
+    runInitialization();
   });
 
   requestAnimationFrame(tick);
