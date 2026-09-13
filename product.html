@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ray-Ban Exclusive Frame | EYECARE LUXURY Haute Optics</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --font-serif: 'Cinzel', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
+    }
+    body {
+      font-family: var(--font-sans);
+      background-color: #ffffff;
+      color: #090a0c;
+      letter-spacing: -0.01em;
+    }
+    .font-serif-luxury {
+      font-family: var(--font-serif);
+      letter-spacing: 0.08em;
+    }
+    .track-wide {
+      letter-spacing: 0.18em;
+    }
+    /* Ultra High-Res Retina Optical Rendering */
+    img, .img-primary, .img-secondary, #mainProductView {
+      image-rendering: -webkit-optimize-contrast;
+      image-rendering: crisp-edges;
+      image-rendering: high-quality;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      transform: translateZ(0);
+    }
+    /* Gallery Stage */
+    .gallery-stage {
+      background: radial-gradient(circle at center, #ffffff 40%, #f1f4f8 100%);
+      border: 1px solid #edf0f3;
+      position: relative;
+    }
+    .img-zoom-box {
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    .img-zoom-box img {
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, transform-origin;
+    }
+    /* Sizing diagram */
+    .spec-item {
+      border-bottom: 1px solid #f1f5f9;
+      padding: 12px 0;
+    }
+    /* Drawer overlay */
+    .cart-drawer {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .cart-drawer.closed {
+      transform: translateX(100%);
+    }
+  </style>
+</head>
+<body class="selection:bg-slate-900 selection:text-white min-h-screen flex flex-col justify-between">
+
+  <!-- Micro Brand Header Strip -->
+  <div class="bg-slate-950 text-slate-300 text-[11px] font-medium tracking-widest py-2 px-6 flex justify-between items-center uppercase">
+    <div class="flex items-center gap-2">
+      <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span>Official Luxottica Authorized Partner</span>
+    </div>
+    <div class="hidden sm:flex items-center gap-6">
+      <span>Complimentary Insured Delivery</span>
+      <span>Bespoke Optical Fitting</span>
+      <span>Authenticity Certificate</span>
+    </div>
+    <div class="flex items-center gap-1 font-semibold text-white">
+      <span>INR (₹)</span>
+    </div>
+  </div>
+
+  <!-- Luxury Nav -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <!-- Back Navigation -->
+      <a href="rayban.html" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-slate-600 hover:text-slate-950 transition-colors group">
+        <svg class="w-4 h-4 transition-transform group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+        </svg>
+        <span>Back to Collection</span>
+      </a>
+
+      <!-- Brand Logo -->
+      <div class="flex items-center gap-2">
+        <a href="index.html" class="font-serif-luxury text-base md:text-lg font-bold tracking-widest text-slate-950 uppercase">
+          EYECARE LUXURY
+        </a>
+        <span class="text-slate-300">|</span>
+        <span class="bg-red-600 text-white font-black text-[11px] px-2 py-0.5 rounded tracking-tighter italic">Ray•Ban</span>
+      </div>
+
+      <!-- Right Header Actions: Bag Trigger -->
+      <div class="flex items-center gap-4">
+        <button id="headerBagBtn" onclick="toggleCart()" class="relative p-2 text-slate-900 hover:text-red-600 transition-colors" title="View Shopping Bag">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span id="bagCounterBadge" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Product Detail Section -->
+  <main class="max-w-7xl mx-auto px-6 py-10 md:py-16 w-full flex-grow">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 xl:gap-16 items-start">
+      
+      <!-- Left Column: Interactive Image Showcase Gallery (7 cols) -->
+      <div class="lg:col-span-7 space-y-4">
+        
+        <!-- Primary Showcase Stage -->
+        <div class="gallery-stage rounded-3xl p-8 md:p-12 relative flex items-center justify-center min-h-[420px] md:min-h-[540px] img-zoom-box">
+          <img id="mainProductView" src="" alt="Ray-Ban Frame View" class="max-h-[380px] w-full object-contain drop-shadow-xl" />
+          
+          <span id="productCategoryBadge" class="absolute top-6 left-6 text-[10px] font-extrabold tracking-widest uppercase bg-white/90 backdrop-blur-md px-3.5 py-1 rounded-full border border-slate-200 text-slate-900 shadow-sm">
+            Ray-Ban
+          </span>
+
+          <div class="absolute bottom-6 right-6 text-[10px] font-bold uppercase tracking-wider text-slate-400 bg-white/80 backdrop-blur-sm px-3 py-1 rounded-full border border-slate-100 flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" /></svg>
+            <span>Hover to Magnify</span>
+          </div>
+        </div>
+
+        <!-- Angle Switcher Thumbnails -->
+        <div class="grid grid-cols-2 gap-4">
+          <button id="thumbQuarter" onclick="switchView('quarter')" class="gallery-stage rounded-2xl p-4 flex flex-col items-center justify-center border-2 border-slate-950 transition-all">
+            <img id="thumbImgQuarter" src="" alt="Quarter Perspective" class="h-20 object-contain mb-1" />
+            <span class="text-[10px] font-bold uppercase tracking-widest text-slate-700">3/4 Angle View</span>
+          </button>
+          
+          <button id="thumbFront" onclick="switchView('front')" class="gallery-stage rounded-2xl p-4 flex flex-col items-center justify-center border-2 border-transparent hover:border-slate-300 transition-all">
+            <img id="thumbImgFront" src="" alt="Direct Front Perspective" class="h-20 object-contain mb-1" />
+            <span class="text-[10px] font-bold uppercase tracking-widest text-slate-700">Frontal Elevation</span>
+          </button>
+        </div>
+
+        <!-- Guarantee Accreditations -->
+        <div class="bg-slate-50 rounded-2xl p-6 grid grid-cols-3 gap-4 text-center border border-slate-100">
+          <div>
+            <span class="font-serif-luxury text-sm font-bold text-slate-900 block mb-0.5">100% UV400</span>
+            <span class="text-[11px] text-slate-500">Mineral Glass Shield</span>
+          </div>
+          <div class="border-x border-slate-200">
+            <span class="font-serif-luxury text-sm font-bold text-slate-900 block mb-0.5">BELLUNO, ITALY</span>
+            <span class="text-[11px] text-slate-500">Handcrafted Atelier</span>
+          </div>
+          <div>
+            <span class="font-serif-luxury text-sm font-bold text-slate-900 block mb-0.5">2-YEAR</span>
+            <span class="text-[11px] text-slate-500">Global Guarantee</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Product Narrative, Sizing & Actions (5 cols) -->
+      <div class="lg:col-span-5 space-y-8">
+        
+        <div>
+          <div class="flex items-center gap-2 mb-2">
+            <span class="text-xs font-black italic text-red-600 tracking-wider">GENUINE RAY-BAN</span>
+            <span class="text-slate-300">•</span>
+            <span id="modelCodeLabel" class="text-xs font-mono font-bold text-slate-500 uppercase tracking-widest">RB3025</span>
+          </div>
+          
+          <h1 id="productTitle" class="font-serif-luxury text-2xl md:text-3xl lg:text-4xl font-bold text-slate-950 leading-tight mb-3">
+            Loading Frame...
+          </h1>
+
+          <div class="flex items-baseline gap-4 mb-6">
+            <span id="productPrice" class="text-3xl md:text-4xl font-black text-slate-950">₹0</span>
+            <span class="text-xs text-slate-400 font-medium">Inclusive of all luxury taxes & customs</span>
+          </div>
+
+          <p id="productDescription" class="text-xs md:text-sm text-slate-600 leading-relaxed font-normal">
+            Description loading...
+          </p>
+        </div>
+
+        <!-- Frame Sizing & Ergonomic Fit -->
+        <div class="border-t border-slate-100 pt-6">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-xs font-bold uppercase tracking-widest text-slate-900">Dimensions & Frame Architecture</h3>
+            <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Universal Fit</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 p-4 bg-slate-50/80 rounded-2xl border border-slate-100 text-center">
+            <div>
+              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Lens Width</span>
+              <span id="specLens" class="text-sm font-bold text-slate-900">58 mm</span>
+            </div>
+            <div class="border-x border-slate-200">
+              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Bridge Width</span>
+              <span id="specBridge" class="text-sm font-bold text-slate-900">14 mm</span>
+            </div>
+            <div>
+              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Temple Length</span>
+              <span id="specTemple" class="text-sm font-bold text-slate-900">140 mm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Luxury Purchase Actions -->
+        <div class="space-y-3 pt-2">
+          
+          <button id="addToBagBtn" onclick="addToBagCurrent()" class="w-full bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-slate-950/15 flex items-center justify-center gap-2 group">
+            <svg class="w-4 h-4 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span id="addBtnLabel">Add to Shopping Bag</span>
+          </button>
+
+          <button onclick="requestConcierge()" class="w-full bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 font-bold text-xs uppercase tracking-widest py-3.5 rounded-full transition-colors flex items-center justify-center gap-2">
+            <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg>
+            <span>Request VIP Boutique Preview</span>
+          </button>
+
+          <p class="text-[11px] text-center text-slate-400 pt-1">
+            📦 Dispatched from central vault within 24 hours in signature Ray-Ban leatherette case.
+          </p>
+        </div>
+
+        <!-- Detailed Technical Specifications -->
+        <div class="border-t border-slate-100 pt-6">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-slate-950 mb-4">Technical Specifications</h3>
+          
+          <div class="text-xs space-y-2 text-slate-600">
+            <div class="spec-item flex justify-between">
+              <span class="text-slate-400">Frame Material</span>
+              <span id="specMaterial" class="font-semibold text-slate-900 text-right">Hypoallergenic Monel Alloy</span>
+            </div>
+            <div class="spec-item flex justify-between">
+              <span class="text-slate-400">Lens Technology</span>
+              <span id="specLensTech" class="font-semibold text-slate-900 text-right">Polarized Mineral Glass</span>
+            </div>
+            <div class="spec-item flex justify-between">
+              <span class="text-slate-400">Frame Silhouette</span>
+              <span id="specShape" class="font-semibold text-slate-900 text-right">Pilot Aviator</span>
+            </div>
+            <div class="spec-item flex justify-between">
+              <span class="text-slate-400">Weight</span>
+              <span id="specWeight" class="font-semibold text-slate-900 text-right">28 grams</span>
+            </div>
+            <div class="spec-item flex justify-between">
+              <span class="text-slate-400">Atelier Origin</span>
+              <span id="specOrigin" class="font-semibold text-slate-900 text-right">Handcrafted in Belluno, Italy</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Related Curated Frames Carousel/Grid -->
+    <section class="mt-20 pt-12 border-t border-slate-100">
+      <div class="flex items-center justify-between mb-8">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Curated Pairing</span>
+          <h2 class="font-serif-luxury text-xl md:text-2xl font-bold text-slate-950">You May Also Admire</h2>
+        </div>
+        <a href="rayban.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-950 transition-colors">
+          View All 810 Frames →
+        </a>
+      </div>
+
+      <div id="relatedGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Sliding Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer closed fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl border-l border-slate-100 flex flex-col justify-between">
+    
+    <!-- Drawer Header -->
+    <div class="p-6 border-b border-slate-100 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <h3 class="font-serif-luxury text-base font-bold text-slate-950 uppercase tracking-widest">Your Shopping Bag</h3>
+        <span id="drawerCount" class="text-xs font-bold text-slate-400">(0)</span>
+      </div>
+      <button onclick="toggleCart()" class="p-2 text-slate-400 hover:text-slate-950 transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+      </button>
+    </div>
+
+    <!-- Drawer Items List -->
+    <div id="drawerItemsList" class="flex-grow overflow-y-auto p-6 space-y-4">
+      <p class="text-xs text-slate-400 text-center py-12">Your shopping bag is currently empty.</p>
+    </div>
+
+    <!-- Drawer Footer -->
+    <div class="p-6 border-t border-slate-100 bg-slate-50/70 space-y-4">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-slate-500 font-medium">Subtotal</span>
+        <span id="drawerSubtotal" class="font-black text-slate-950 text-lg">₹0</span>
+      </div>
+      <p class="text-[10px] text-slate-400">Complimentary priority insured shipping and duties calculated at order placement.</p>
+      
+      <button onclick="checkoutCart()" class="w-full bg-slate-950 hover:bg-red-600 text-white font-bold text-xs uppercase tracking-widest py-3.5 rounded-full transition-all duration-300 shadow-lg">
+        Proceed to Secure Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- Cart Backdrop -->
+  <div id="cartBackdrop" onclick="toggleCart()" class="fixed inset-0 bg-slate-950/40 backdrop-blur-xs z-40 hidden transition-opacity"></div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 bg-white py-10 px-6 text-center text-xs text-slate-400">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-black italic text-red-600">Ray•Ban</span>
+        <span class="text-slate-500">• Authorized Luxury Optical Partner</span>
+      </div>
+      <p>© 2026 EYECARE LUXURY. Official Ray-Ban catalog sourced from Luxottica Group.</p>
+      <a href="rayban.html" class="font-bold text-slate-800 hover:text-red-600 transition-colors">Catalog Overview →</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="rayban-data.js"></script>
+  <script>
+    let currentProduct = null;
+    let activeView = 'quarter';
+
+    function getQueryParam(param) {
+      const urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+    function initProductPage() {
+      if (!window.RAYBAN_PRODUCTS || !window.RAYBAN_PRODUCTS.length) return;
+
+      const idParam = parseInt(getQueryParam('id')) || 1;
+      currentProduct = window.RAYBAN_PRODUCTS.find(p => p.id === idParam) || window.RAYBAN_PRODUCTS[0];
+
+      // Update Meta & Title
+      document.title = `${currentProduct.title} | Ray-Ban — EYECARE LUXURY`;
+
+      // Set Text Elements
+      document.getElementById('productTitle').textContent = currentProduct.title;
+      document.getElementById('productCategoryBadge').textContent = currentProduct.category;
+      document.getElementById('productPrice').textContent = currentProduct.formattedPrice;
+      document.getElementById('productDescription').textContent = currentProduct.description;
+      document.getElementById('modelCodeLabel').textContent = currentProduct.modelCode || 'RB-LUXURY';
+
+      // Set Images (using high-res uncompressed master graphic with smart fallback)
+      const mainImg = document.getElementById('mainProductView');
+      mainImg.src = currentProduct.hoverImage || currentProduct.mainImage;
+      mainImg.onerror = () => {
+        if (currentProduct.cachedHoverImage && mainImg.src !== currentProduct.cachedHoverImage) {
+          mainImg.src = currentProduct.cachedHoverImage;
+        } else if (currentProduct.cachedMainImage && mainImg.src !== currentProduct.cachedMainImage) {
+          mainImg.src = currentProduct.cachedMainImage;
+        } else {
+          mainImg.src = 'eyewear-product.jpg';
+        }
+      };
+
+      const thumbQuarter = document.getElementById('thumbImgQuarter');
+      thumbQuarter.src = currentProduct.hoverImage || currentProduct.mainImage;
+      thumbQuarter.onerror = () => { thumbQuarter.src = currentProduct.cachedHoverImage || currentProduct.cachedMainImage; };
+
+      const thumbFront = document.getElementById('thumbImgFront');
+      thumbFront.src = currentProduct.mainImage;
+      thumbFront.onerror = () => { thumbFront.src = currentProduct.cachedMainImage || 'eyewear-product.jpg'; };
+
+      // Specifications
+      if (currentProduct.specs) {
+        document.getElementById('specMaterial').textContent = currentProduct.specs.material;
+        document.getElementById('specLensTech').textContent = currentProduct.specs.lensTech;
+        document.getElementById('specShape').textContent = currentProduct.specs.shape;
+        document.getElementById('specWeight').textContent = currentProduct.specs.weight;
+        document.getElementById('specOrigin').textContent = currentProduct.specs.origin;
+        
+        // Sizing split if available
+        const sizingParts = currentProduct.specs.sizing.split('-');
+        if (sizingParts.length >= 3) {
+          document.getElementById('specLens').textContent = sizingParts[0] + ' mm';
+          document.getElementById('specBridge').textContent = sizingParts[1] + ' mm';
+          document.getElementById('specTemple').textContent = sizingParts[2].split(' ')[0] + ' mm';
+        }
+      }
+
+      setupRetinaZoom();
+      renderRelated();
+      updateCartUI();
+    }
+
+    function setupRetinaZoom() {
+      const stage = document.querySelector('.img-zoom-box');
+      const img = document.getElementById('mainProductView');
+      if (!stage || !img) return;
+
+      stage.addEventListener('mousemove', (e) => {
+        const rect = stage.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        img.style.transformOrigin = `${x}% ${y}%`;
+        img.style.transform = 'scale(2.2)';
+      });
+
+      stage.addEventListener('mouseleave', () => {
+        img.style.transformOrigin = 'center center';
+        img.style.transform = 'scale(1)';
+      });
+    }
+
+    function switchView(view) {
+      activeView = view;
+      const mainImg = document.getElementById('mainProductView');
+      const btnQuarter = document.getElementById('thumbQuarter');
+      const btnFront = document.getElementById('thumbFront');
+
+      if (view === 'quarter') {
+        mainImg.src = currentProduct.hoverImage || currentProduct.mainImage;
+        btnQuarter.classList.add('border-slate-950');
+        btnQuarter.classList.remove('border-transparent');
+        btnFront.classList.remove('border-slate-950');
+        btnFront.classList.add('border-transparent');
+      } else {
+        mainImg.src = currentProduct.mainImage;
+        btnFront.classList.add('border-slate-950');
+        btnFront.classList.remove('border-transparent');
+        btnQuarter.classList.remove('border-slate-950');
+        btnQuarter.classList.add('border-transparent');
+      }
+    }
+
+    function renderRelated() {
+      const relatedContainer = document.getElementById('relatedGrid');
+      if (!relatedContainer || !currentProduct) return;
+
+      const related = window.RAYBAN_PRODUCTS
+        .filter(p => p.id !== currentProduct.id && (p.category === currentProduct.category || Math.abs(p.price - currentProduct.price) < 5000))
+        .slice(0, 4);
+
+      relatedContainer.innerHTML = related.map(p => `
+        <a href="product.html?id=${p.id}" class="bg-white rounded-2xl border border-slate-100 p-4 group hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+          <div class="gallery-stage rounded-xl p-4 mb-3 flex items-center justify-center min-h-[160px]">
+            <img src="${p.mainImage}" alt="${p.title}" class="h-28 object-contain transition-transform duration-300 group-hover:scale-105" onerror="this.src='eyewear-product.jpg';" />
+          </div>
+          <div>
+            <span class="text-[9px] font-bold uppercase text-slate-400 tracking-wider block mb-1">${p.category}</span>
+            <h4 class="font-serif-luxury text-xs font-bold text-slate-900 line-clamp-1 group-hover:text-red-600 transition-colors mb-2">${p.title}</h4>
+            <span class="text-xs font-black text-slate-950">${p.formattedPrice}</span>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    /* Cart Management System */
+    function getCart() {
+      try {
+        return JSON.parse(localStorage.getItem('luxury_cart') || '[]');
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveCart(cart) {
+      localStorage.setItem('luxury_cart', JSON.stringify(cart));
+      updateCartUI();
+    }
+
+    function addToBagCurrent() {
+      if (!currentProduct) return;
+      const cart = getCart();
+      const existing = cart.find(i => i.id === currentProduct.id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id: currentProduct.id,
+          title: currentProduct.title,
+          price: currentProduct.price,
+          formattedPrice: currentProduct.formattedPrice,
+          image: currentProduct.mainImage,
+          category: currentProduct.category,
+          qty: 1
+        });
+      }
+      saveCart(cart);
+
+      // Button feedback
+      const label = document.getElementById('addBtnLabel');
+      label.textContent = '✓ Added to Shopping Bag';
+      setTimeout(() => {
+        label.textContent = 'Add to Shopping Bag';
+      }, 1600);
+
+      toggleCart(true);
+    }
+
+    function updateCartUI() {
+      const cart = getCart();
+      const count = cart.reduce((sum, item) => sum + item.qty, 0);
+      
+      const badge = document.getElementById('bagCounterBadge');
+      if (badge) badge.textContent = count;
+
+      const drawerCount = document.getElementById('drawerCount');
+      if (drawerCount) drawerCount.textContent = `(${count})`;
+
+      const list = document.getElementById('drawerItemsList');
+      const subtotalEl = document.getElementById('drawerSubtotal');
+
+      if (!list || !subtotalEl) return;
+
+      if (cart.length === 0) {
+        list.innerHTML = '<p class="text-xs text-slate-400 text-center py-16">Your shopping bag is currently empty.</p>';
+        subtotalEl.textContent = '₹0';
+        return;
+      }
+
+      let subtotal = 0;
+      list.innerHTML = cart.map(item => {
+        subtotal += item.price * item.qty;
+        return `
+          <div class="flex items-center justify-between gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100">
+            <img src="${item.image}" alt="${item.title}" class="w-14 h-12 object-contain bg-white rounded-lg p-1" onerror="this.src='eyewear-product.jpg';" />
+            <div class="flex-grow min-w-0">
+              <h5 class="text-xs font-bold text-slate-900 truncate">${item.title}</h5>
+              <span class="text-[11px] font-black text-slate-900">${item.formattedPrice} × ${item.qty}</span>
+            </div>
+            <button onclick="removeFromCart(${item.id})" class="text-slate-400 hover:text-red-600 p-1">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      subtotalEl.textContent = '₹' + subtotal.toLocaleString('en-IN');
+    }
+
+    function removeFromCart(id) {
+      let cart = getCart();
+      cart = cart.filter(i => i.id !== id);
+      saveCart(cart);
+    }
+
+    function toggleCart(forceOpen = false) {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('cartBackdrop');
+      
+      const isOpen = !drawer.classList.contains('closed');
+
+      if (forceOpen || !isOpen) {
+        drawer.classList.remove('closed');
+        backdrop.classList.remove('hidden');
+      } else {
+        drawer.classList.add('closed');
+        backdrop.classList.add('hidden');
+      }
+    }
+
+    function requestConcierge() {
+      alert(`VIP Concierge Request Recorded for: ${currentProduct.title}. A private optician will contact you for bespoke fitting.`);
+    }
+
+    function checkoutCart() {
+      const cart = getCart();
+      if (cart.length === 0) {
+        alert('Your shopping bag is empty.');
+        return;
+      }
+      alert(`Proceeding to luxury checkout with ${cart.length} item(s). Our white-glove team will finalize your order.`);
+    }
+
+    document.addEventListener('DOMContentLoaded', initProductPage);
+  </script>
+</body>
+</html>
