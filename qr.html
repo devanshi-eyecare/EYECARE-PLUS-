@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile View QR Scanner | EYE CARE Haute Eyewear</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #090b10;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      background: #141722;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 36px 32px;
+      max-width: 540px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.15);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.85); }
+    }
+    h1 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+    }
+    p.subtitle {
+      font-size: 13.5px;
+      color: #94a3b8;
+      margin-bottom: 22px;
+      line-height: 1.5;
+    }
+    .tabs {
+      display: flex;
+      background: #0c0e15;
+      padding: 4px;
+      border-radius: 14px;
+      margin-bottom: 24px;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      flex: 1 1 calc(50% - 4px);
+      padding: 10px 12px;
+      border: none;
+      background: transparent;
+      color: #94a3b8;
+      font-size: 12.5px;
+      font-weight: 600;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .tab-btn.active {
+      background: #10b981;
+      color: #090d16;
+      font-weight: 700;
+    }
+    .qr-container {
+      background: #ffffff;
+      padding: 18px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+    }
+    .qr-container img {
+      width: 250px;
+      height: 250px;
+      display: block;
+      image-rendering: pixelated;
+    }
+    .url-box {
+      background: #0c0e15;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .url-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11.5px;
+      color: #cbd5e1;
+      word-break: break-all;
+      text-align: left;
+    }
+    .btn-copy {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .btn-copy:hover {
+      background: #334155;
+    }
+    .btn-copy.copied {
+      background: #10b981;
+      color: #090d16;
+      border-color: #10b981;
+    }
+    .helper-text {
+      font-size: 12.5px;
+      color: #64748b;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="badge">
+      <div class="dot"></div>
+      Live Cloudflare HTTPS Tunnel Active
+    </div>
+
+    <h1>Scan on Mobile Phone</h1>
+    <p class="subtitle">Scan the QR code with your iPhone or Android camera to experience the 3D character touch &amp; gyro reactive tracking section.</p>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('tomford')">Tom Ford Catalog (232)</button>
+      <button class="tab-btn" onclick="switchTab('product')">Tom Ford Product View</button>
+      <button class="tab-btn" onclick="switchTab('character')">3D Character (Mobile)</button>
+      <button class="tab-btn" onclick="switchTab('main')">Full Store</button>
+      <button class="tab-btn" onclick="switchTab('wifi')">Wi-Fi LAN IP</button>
+    </div>
+
+    <div class="qr-container">
+      <img id="qrImg" src="qr-tomford.png" alt="Mobile QR Code" />
+    </div>
+
+    <div class="url-box">
+      <span class="url-text" id="urlText">https://pencil-address-mainly-organised.trycloudflare.com/tomford.html</span>
+      <button class="btn-copy" id="btnCopy" onclick="copyLink()">Copy Link</button>
+    </div>
+
+    <p class="helper-text">
+      <strong>Can't scan?</strong> Tap <em>Copy Link</em> above to send via AirDrop, WhatsApp, or iMessage, or type the address into Safari/Chrome on your mobile phone.
+    </p>
+  </div>
+
+  <script>
+    const links = {
+      tomford: {
+        img: 'qr-tomford.png',
+        url: 'https://pencil-address-mainly-organised.trycloudflare.com/tomford.html'
+      },
+      product: {
+        img: 'qr-tomford.png',
+        url: 'https://pencil-address-mainly-organised.trycloudflare.com/product.html?id=1001'
+      },
+      character: {
+        img: 'qr-mobile-hero.png',
+        url: 'https://kiss-commonly-movement-overseas.trycloudflare.com/?mode=mobile#mobile-hero-interactive'
+      },
+      main: {
+        img: 'qr-mobile-hero.png',
+        url: 'https://kiss-commonly-movement-overseas.trycloudflare.com/?mode=mobile'
+      },
+      wifi: {
+        img: 'qr-mobile-hero.png',
+        url: 'http://192.168.29.114:8080/?mode=mobile#mobile-hero-interactive'
+      }
+    };
+
+    let currentTab = 'tomford';
+
+    function switchTab(tab) {
+      currentTab = tab;
+      const tabKeys = ['tomford', 'product', 'character', 'main', 'wifi'];
+      document.querySelectorAll('.tab-btn').forEach((btn, i) => {
+        btn.classList.toggle('active', tabKeys[i] === tab);
+      });
+      document.getElementById('qrImg').src = links[tab].img;
+      document.getElementById('urlText').innerText = links[tab].url;
+      const btn = document.getElementById('btnCopy');
+      btn.innerText = 'Copy Link';
+      btn.classList.remove('copied');
+    }
+
+    function copyLink() {
+      const text = links[currentTab].url;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.getElementById('btnCopy');
+        btn.innerText = 'Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.innerText = 'Copy Link';
+          btn.classList.remove('copied');
+        }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>

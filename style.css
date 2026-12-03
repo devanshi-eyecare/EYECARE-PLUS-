@@ -1,3 +1,13 @@
+/* Gucci Sans & Modernist Luxury Typeface Imports */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap');
+
+:root {
+  --font-gucci: 'Gucci Sans', 'GucciSans', 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: var(--font-gucci);
+  --font-serif: 'Bodoni Moda', 'Didot', 'Bodoni MT', serif;
+}
+
 /* Reset & Base Styling */
 *, *::before, *::after {
   margin: 0;
@@ -8,12 +18,25 @@
 html, body {
   width: 100%;
   min-height: 100%;
-  background-color: #020409;
-  color: #ffffff;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #ffffff;
+  color: #090a0c;
+  font-family: var(--font-gucci);
   overflow-x: hidden;
-  scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Eliminate 300ms tap delay on iOS & Android touch devices */
+a, button, input, select, textarea, [role="button"] {
+  touch-action: manipulation;
+}
+
+/* Prevent iOS Safari auto-zoom on input focus */
+@media screen and (max-width: 768px) {
+  input, select, textarea {
+    font-size: 16px !important;
+  }
 }
 
 /* Custom Star Cursor & Mouse Tracking Reveal */
@@ -26,6 +49,16 @@ html, body {
   transform: translate(-50%, -50%);
   opacity: 0;
   transition: opacity 0.3s ease;
+}
+
+/* Disable desktop cursor on mobile & touch devices to prevent lingering dots */
+@media (hover: none) and (pointer: coarse) {
+  .custom-star-cursor {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
 }
 
 body.cursor-active .custom-star-cursor {
@@ -46,86 +79,371 @@ body.cursor-active .custom-star-cursor {
 }
 
 /* Fixed Viewport Stage & Canvas */
-.viewport-stage {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: 10;
-  overflow: hidden;
-  background: #020409;
+#hero.hidden,
+#hero[style*="display: none"] {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
+}
+
+#hero {
+  position: relative;
+  width: 100%;
+  background: #ffffff;
+}
+
+.viewport-stage,
+#viewportStage {
+  display: none !important;
+  position: static !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  width: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  visibility: hidden !important;
 }
 
 .canvas-wrapper {
   position: absolute;
   inset: 0;
   width: 100%;
+  max-width: 100%;
   height: 100%;
   z-index: 1;
+  background: #ffffff;
+  overflow: hidden;
+  pointer-events: none;
 }
 
 #animation-canvas {
   width: 100%;
   height: 100%;
   display: block;
-  object-fit: cover;
+  background: #ffffff;
+  image-rendering: auto;
+  image-rendering: high-quality;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: contents;
 }
 
-/* Interactive Reveal Layer with Circular Mask */
+/* Interactive Reveal Layer with Circular Mask (Desktop Hover) */
 .reveal-layer {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 2;
+  z-index: 22;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 0.3s ease;
-  -webkit-mask-image: radial-gradient(circle 110px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
-  mask-image: radial-gradient(circle 110px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
-}
-
-@media (max-width: 768px) {
-  .reveal-layer {
-    -webkit-mask-image: radial-gradient(circle 80px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
-    mask-image: radial-gradient(circle 80px at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 80%, transparent 100%);
-  }
+  visibility: hidden;
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s ease;
+  -webkit-mask-image: radial-gradient(circle var(--mask-radius, 140px) at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 68%, rgba(0, 0, 0, 0.4) 86%, transparent 100%);
+  mask-image: radial-gradient(circle var(--mask-radius, 140px) at var(--mouse-x, 50%) var(--mouse-y, 45%), #000 0%, #000 68%, rgba(0, 0, 0, 0.4) 86%, transparent 100%);
+  will-change: -webkit-mask-image, mask-image;
 }
 
 body.cursor-active .reveal-layer {
   opacity: 1;
+  visibility: visible;
 }
 
-@keyframes revealFloatMotion {
+.reveal-specular-light {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle calc(var(--mask-radius, 140px) * 1.5) at var(--mouse-x, 50%) var(--mouse-y, 45%), rgba(255, 255, 255, 0.45) 0%, rgba(220, 240, 255, 0.18) 35%, transparent 75%);
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  animation: revealSpecularSheen 3.6s ease-in-out infinite alternate;
+}
+
+@keyframes revealSpecularSheen {
+  0% { opacity: 0.65; transform: scale(0.97); }
+  100% { opacity: 1; transform: scale(1.05); }
+}
+
+.reveal-chrome-gleam {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    125deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0) 36%,
+    rgba(255, 255, 255, 0.38) 47%,
+    rgba(235, 248, 255, 0.68) 50%,
+    rgba(255, 255, 255, 0.38) 53%,
+    rgba(255, 255, 255, 0) 64%,
+    transparent 80%
+  );
+  background-size: 250% 250%;
+  mix-blend-mode: color-dodge;
+  pointer-events: none;
+  animation: chromeGleamPass 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes chromeGleamPass {
   0% {
-    transform: scale(1.05) translate(0px, 0px);
+    background-position: 190% 190%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
   }
   50% {
-    transform: scale(1.08) translate(-8px, -12px);
+    background-position: 50% 50%;
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.85;
   }
   100% {
-    transform: scale(1.05) translate(8px, -5px);
+    background-position: -90% -90%;
+    opacity: 0;
   }
 }
 
+
+/* ========================================================
+   Mobile Touch-To-Reveal Interactive Engine
+   ======================================================== */
+.mobile-touch-reveal {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s ease;
+  overflow: hidden;
+}
+
+/* Mobile-only layout update: scroll-driven reveal elements disabled on mobile */
+@media (max-width: 768px) {
+  .mobile-touch-reveal,
+  #mobileTouchReveal,
+  .reveal-layer,
+  #revealLayer,
+  .touch-reveal-mask,
+  .touch-reveal-img,
+  .touch-reveal-halo,
+  .touch-reveal-hint {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    height: 0 !important;
+    max-height: 0 !important;
+    overflow: hidden !important;
+  }
+}
+
+html.mode-mobile .mobile-touch-reveal,
+body.mode-mobile .mobile-touch-reveal,
+html.mode-mobile #mobileTouchReveal,
+body.mode-mobile #mobileTouchReveal,
+html.mode-mobile .reveal-layer,
+body.mode-mobile .reveal-layer,
+html.mode-mobile #revealLayer,
+body.mode-mobile #revealLayer,
+html.mode-mobile .touch-reveal-mask,
+body.mode-mobile .touch-reveal-mask,
+html.mode-mobile .touch-reveal-img,
+body.mode-mobile .touch-reveal-img,
+html.mode-mobile .touch-reveal-halo,
+body.mode-mobile .touch-reveal-halo,
+html.mode-mobile .touch-reveal-hint,
+body.mode-mobile .touch-reveal-hint {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  overflow: hidden !important;
+}
+
+/* Radial Gradient Mask that blooms and tracks user touch/slide coordinates */
+.touch-reveal-mask {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: var(--touch-reveal-opacity, 0);
+  transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  -webkit-mask-image: radial-gradient(
+    circle var(--touch-reveal-radius, 0px) at var(--touch-reveal-x, 50%) var(--touch-reveal-y, 45%),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.96) 65%,
+    rgba(0, 0, 0, 0.35) 85%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    circle var(--touch-reveal-radius, 0px) at var(--touch-reveal-x, 50%) var(--touch-reveal-y, 45%),
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.96) 65%,
+    rgba(0, 0, 0, 0.35) 85%,
+    transparent 100%
+  );
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  will-change: opacity, -webkit-mask-image;
+}
+
+/* Minor motion keyframe for the revealed image: organic subtle floating, drift & tilt */
+@keyframes touchRevealDrift {
+  0% {
+    transform: scale(1.04) translate3d(0px, 0px, 0px) rotate(0deg);
+  }
+  33% {
+    transform: scale(1.07) translate3d(-6px, -10px, 0px) rotate(0.4deg);
+  }
+  66% {
+    transform: scale(1.05) translate3d(8px, -5px, 0px) rotate(-0.3deg);
+  }
+  100% {
+    transform: scale(1.04) translate3d(0px, 0px, 0px) rotate(0deg);
+  }
+}
+
+.touch-reveal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  animation: touchRevealDrift 8s ease-in-out infinite alternate;
+  will-change: transform;
+  filter: contrast(1.06) brightness(1.02);
+  transition: transform 0.12s ease-out;
+}
+
+/* Luminous specular sheen on top of the chrome botanical sculpture */
+.touch-reveal-specular-sheen {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle 200px at var(--touch-reveal-x, 50%) var(--touch-reveal-y, 45%), rgba(255, 255, 255, 0.28) 0%, rgba(200, 225, 255, 0.12) 40%, transparent 75%);
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+/* Futuristic luminous ring / halo trailing under finger */
+.touch-reveal-halo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 130px;
+  height: 130px;
+  margin-top: -65px;
+  margin-left: -65px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.75);
+  box-shadow: 0 0 25px 6px rgba(255, 255, 255, 0.45), inset 0 0 15px 3px rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-999px, -999px) scale(0.6);
+  transition: opacity 0.25s ease, transform 0.08s ease-out;
+  z-index: 6;
+}
+
+/* Subtle luxury touch hint pill at bottom of landing screen */
+.touch-reveal-hint {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 7;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.touch-hint-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: rgba(2, 4, 9, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 9999px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.touch-hint-sparkle {
+  color: #38bdf8;
+  font-size: 11px;
+  animation: hintSparklePulse 2s ease-in-out infinite;
+}
+
+@keyframes hintSparklePulse {
+  0%, 100% { opacity: 0.5; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.touch-hint-text {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.85);
+  white-space: nowrap;
+}
+
+/* 1-to-1 Aligned Desktop Reveal Layer with Dynamic Living Animation */
 .reveal-portrait-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
   display: block;
-  image-rendering: -webkit-optimize-contrast;
-  image-rendering: crisp-edges;
-  animation: revealFloatMotion 7s ease-in-out infinite alternate;
-  will-change: transform;
-  transition: transform 0.15s ease-out;
+  border-radius: 0 !important;
+  image-rendering: auto;
+  image-rendering: high-quality;
+  filter: contrast(1.05) brightness(1.02);
+  pointer-events: none;
+  transform: none !important;
+  transform-origin: center center;
+  animation: revealLivingPulse 5s ease-in-out infinite alternate;
+  will-change: filter;
+}
+
+@keyframes revealLivingPulse {
+  0% {
+    transform: none;
+    filter: contrast(1.04) brightness(1.01) drop-shadow(0 0 0px rgba(255, 255, 255, 0));
+  }
+  50% {
+    transform: none;
+    filter: contrast(1.08) brightness(1.04) drop-shadow(0 0 16px rgba(255, 255, 255, 0.35));
+  }
+  100% {
+    transform: none;
+    filter: contrast(1.05) brightness(1.02) drop-shadow(0 0 6px rgba(255, 255, 255, 0.15));
+  }
 }
 
 /* Scroll Runway Track (Extended runway for slow, focused scroll animation) */
 .scroll-track {
   width: 100%;
-  height: 550vh;
+  height: 450vh;
   position: relative;
   z-index: 0;
 }
@@ -138,12 +456,27 @@ img {
   overflow: hidden;
 }
 
+/* Explicit Logo Immunity: Never clip, crop, round, or cover brand logos */
+img[src*="eyecare-nav-logo"],
+img[src*="logo"],
+#navLogoImg,
+.nav-brand-logo,
+header img,
+.brand-logo,
+[alt*="EYE CARE"],
+[alt*="EYECARE"] {
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 0 !important;
+  overflow: visible !important;
+}
+
 /* Swiper 3D V-Shape Coverflow Custom Styling */
 .v-coverflow-swiper {
   width: 100% !important;
   margin: 0 auto !important;
-  padding-top: 30px !important;
-  padding-bottom: 70px !important;
+  padding-top: 16px !important;
+  padding-bottom: 40px !important;
   overflow: visible !important;
   perspective: 1200px;
   position: relative !important;
@@ -159,8 +492,9 @@ img {
 }
 
 .v-coverflow-swiper .swiper-slide {
-  width: 340px !important; /* Perfect desktop width fitting the screen */
-  height: 470px !important; /* Perfect desktop height fitting the screen */
+  width: clamp(280px, 24vw, 340px) !important; /* Fully fluid responsive desktop width */
+  max-width: 90vw !important;
+  height: clamp(390px, 52vh, 470px) !important; /* Fully fluid responsive desktop height */
   perspective: 1200px;
   transform-origin: center center !important;
   transform-style: preserve-3d;
@@ -409,30 +743,312 @@ img {
 @media (max-width: 768px) {
   html, body {
     overflow-x: hidden !important;
+    overflow-x: clip !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
   }
 
-  .viewport-stage {
-    height: 100dvh !important;
+  ::-webkit-scrollbar {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
   }
 
-  .scroll-track {
-    height: 420vh !important;
+  /* Mobile-Only: Scroll-driven scrub section completely removed/collapsed */
+  #hero,
+  #scrollTrack,
+  .scroll-track,
+  .viewport-stage,
+  .canvas-wrapper,
+  #animation-canvas,
+  .organic-nature-overlay,
+  #organicNatureOverlay,
+  #heroContentOverlay {
+    display: none !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    max-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    overflow: hidden !important;
+    pointer-events: none !important;
+    visibility: hidden !important;
+    position: absolute !important;
+    top: -9999px !important;
+    left: -9999px !important;
   }
 
-  img {
+  /* Mobile Navigation Bar - Always Visible & Seamlessly Adaptive with iOS Safe Area */
+  #mainHeader {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    z-index: 50 !important;
+    padding-top: max(0.75rem, env(safe-area-inset-top)) !important;
+    padding-bottom: 0.75rem !important;
+    padding-left: max(0.5rem, env(safe-area-inset-left)) !important;
+    padding-right: max(0.5rem, env(safe-area-inset-right)) !important;
+    transition: all 0.3s ease !important;
+  }
+
+  #mobileDrawerPanel,
+  #luxuryProfileModal,
+  #luxuryCartModal {
+    padding-top: max(1.5rem, env(safe-area-inset-top)) !important;
+    padding-bottom: max(1.5rem, env(safe-area-inset-bottom)) !important;
+    padding-right: max(1.5rem, env(safe-area-inset-right)) !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+  }
+
+  #mobileMenuDrawer nav,
+  #luxuryCartItems {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #mainHeader.mobile-header-light {
+    background: rgba(255, 255, 255, 0.94) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8) !important;
+    box-shadow: 0 4px 15px -2px rgba(0, 0, 0, 0.04) !important;
+  }
+
+  #mainHeader.mobile-header-light #navLogoText {
+    color: #020409 !important;
+  }
+
+  #mainHeader.mobile-header-light #searchBtn,
+  #mainHeader.mobile-header-light #profileBtn,
+  #mainHeader.mobile-header-light #cartBtn {
+    background: rgba(241, 245, 249, 0.95) !important;
+    border-color: rgba(203, 213, 225, 0.8) !important;
+    color: #020409 !important;
+  }
+
+  #mainHeader.mobile-header-dark {
+    background: rgba(2, 4, 9, 0.75) !important;
+    backdrop-filter: blur(10px) saturate(140%) !important;
+    -webkit-backdrop-filter: blur(10px) saturate(140%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2) !important;
+  }
+
+  #mainHeader.mobile-header-dark #navLogoText {
+    color: #ffffff !important;
+  }
+
+  #mainHeader.mobile-header-dark #searchBtn,
+  #mainHeader.mobile-header-dark #profileBtn,
+  #mainHeader.mobile-header-dark #cartBtn {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+    color: #ffffff !important;
+  }
+
+/* Global Translucent Frosted Glass Navigation Bar */
+#mainHeader.nav-translucent-header {
+  background: rgba(2, 4, 9, 0.72) !important;
+  backdrop-filter: blur(10px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(140%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+  #navLogoText {
+    display: inline-block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    font-size: 0.95rem !important;
+    letter-spacing: 0.08em !important;
+  }
+
+  #navLogoImg {
+    height: 28px;
+    max-height: 32px;
+    width: auto;
+    object-fit: contain;
+    display: inline-block !important;
+    vertical-align: middle;
+    border-radius: 0 !important;
+    -webkit-border-radius: 0 !important;
+    clip-path: none !important;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.1));
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s ease;
+  }
+
+  .group:hover #navLogoImg,
+  #navLogoImg:hover {
+    transform: scale(1.04);
+  }
+
+  .mobile-header-dark #navLogoImg,
+  .nav-translucent-header #navLogoImg {
+    filter: brightness(0) invert(1) drop-shadow(0 2px 8px rgba(0, 0, 0, 0.4));
+  }
+
+  .mobile-header-light #navLogoImg {
+    filter: none;
+  }
+
+  @media (max-width: 640px) {
+    #navLogoImg {
+      height: 22px;
+      max-height: 26px;
+    }
+  }
+
+  /* Meta Showcase Logo Badge Below Fixed Nav on Mobile */
+  .meta-logo-layer {
+    top: 5.25rem !important;
+  }
+
+  .meta-logo-box {
+    min-height: 52px !important;
+    min-width: 240px !important;
+  }
+
+  .meta-logo-rayban {
+    height: 3.0rem !important;
+    width: auto !important;
+    filter: brightness(0) invert(1) drop-shadow(0 4px 15px rgba(0,0,0,0.8)) !important;
+  }
+
+  .meta-logo-oakley {
+    height: 3.8rem !important;
+    width: auto !important;
+    filter: brightness(0) invert(1) drop-shadow(0 4px 15px rgba(0,0,0,0.8)) !important;
+  }
+
+  /* Meta Showcase Typography Scaling for Mobile (Fits bold and edge-to-edge like on PC) */
+  .meta-text-layer {
+    width: 100% !important;
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+
+  .scene0-text-img,
+  .scene1-text-img,
+  .scene2-text-img,
+  .scene3-text-img,
+  .scene4-text-img {
+    width: 100% !important;
+    max-width: 100vw !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+    overflow: visible !important;
+    color: rgba(255, 255, 255, 0.96) !important;
+    text-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+  }
+
+  /* AVIATOR (7 letters) - Bold Edge-to-Edge Luxury Fit (Matches PC Image 2: Olive Forest Green #273618) */
+  .scene0-text-img {
+    font-size: clamp(3.6rem, 18.2vw, 4.8rem) !important;
+    letter-spacing: -0.02em !important;
+    color: #273618 !important;
+    filter: drop-shadow(0 16px 35px rgba(0, 0, 0, 0.42)) !important;
+  }
+
+  /* WAYFARER (8 letters) - Bold Edge-to-Edge Horizontal Fit */
+  .scene1-text-img {
+    font-size: clamp(2.9rem, 16.5vw, 5.0rem) !important;
+    letter-spacing: -0.04em !important;
+    color: #ffffff !important;
+    filter: drop-shadow(0 14px 35px rgba(0, 0, 0, 0.6)) !important;
+  }
+
+  /* SKYLER (6 letters) - Bold Edge-to-Edge Horizontal Fit */
+  .scene2-text-img {
+    font-size: clamp(3.4rem, 20vw, 5.8rem) !important;
+    letter-spacing: -0.035em !important;
+    color: #ffffff !important;
+    filter: drop-shadow(0 14px 35px rgba(0, 0, 0, 0.6)) !important;
+  }
+
+  /* HSTN (4 letters) - Bold Edge-to-Edge Horizontal Fit */
+  .scene3-text-img {
+    font-size: clamp(4.0rem, 25vw, 7.2rem) !important;
+    letter-spacing: -0.035em !important;
+    color: #ffffff !important;
+    filter: drop-shadow(0 14px 35px rgba(0, 0, 0, 0.6)) !important;
+  }
+
+  /* VANGUARD (8 letters) - Bold Edge-to-Edge Horizontal Fit */
+  .scene4-text-img {
+    font-size: clamp(2.9rem, 16.5vw, 5.0rem) !important;
+    letter-spacing: -0.045em !important;
+    color: #ffffff !important;
+    filter: drop-shadow(0 14px 35px rgba(0, 0, 0, 0.6)) !important;
+  }
+
+  .meta-product-wrapper {
+    max-width: 92vw !important;
+    width: 92vw !important;
+    margin: 0 auto !important;
+  }
+
+  .scene0-product-wrapper {
+    max-width: 75vw !important;
+    width: 75vw !important;
+  }
+
+  .scene0-glasses-img,
+  .scene1-glasses-img,
+  .scene2-glasses-img,
+  .scene3-glasses-img,
+  .scene4-glasses-img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+
+  /* Action Hint Button: Single-line pill resting comfortably inside bottom wood log hollow */
+  .scene0-action-hint,
+  .scene1-action-hint,
+  .scene2-action-hint,
+  .scene3-action-hint,
+  .scene4-action-hint {
+    bottom: 3.5rem !important;
+    padding: 0.6rem 1.45rem !important;
+    font-size: 0.72rem !important;
+    letter-spacing: 0.14em !important;
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.5rem !important;
+  }
+
+  .reveal-layer,
+  .custom-star-cursor {
+    display: none !important;
+    pointer-events: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+  }
+
+  .v-coverflow-swiper img,
+  .slide-3d-block img {
     object-fit: cover !important;
     object-position: center !important;
     border-radius: 22px !important;
   }
 
   .v-coverflow-swiper {
-    padding-top: 15px !important;
-    padding-bottom: 55px !important;
+    padding-top: 10px !important;
+    padding-bottom: 32px !important;
   }
 
   .v-coverflow-swiper .swiper-slide {
-    width: 265px !important;
-    height: 375px !important;
+    width: clamp(240px, 68vw, 280px) !important;
+    max-width: 85vw !important;
+    height: clamp(340px, 50vh, 395px) !important;
     border-radius: 22px !important;
   }
 
@@ -467,22 +1083,28 @@ img {
   }
 
   .v-coverflow-swiper .swiper-pagination {
-    bottom: 14px !important;
+    bottom: 8px !important;
   }
 }
 
 /* Mobile Phones (max-width: 640px) */
 @media (max-width: 640px) {
   #grid-showcase {
-    padding-top: 2rem !important;
-    padding-bottom: 2.5rem !important;
-    padding-left: 0.5rem !important;
-    padding-right: 0.5rem !important;
+    padding-top: 0.5rem !important;
+    padding-bottom: 1.25rem !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .v-coverflow-swiper {
+    padding-top: 4px !important;
+    padding-bottom: 24px !important;
   }
 
   .v-coverflow-swiper .swiper-slide {
-    width: 240px !important;
-    height: 340px !important;
+    width: clamp(225px, 76vw, 260px) !important;
+    max-width: 86vw !important;
+    height: clamp(320px, 48vh, 360px) !important;
     border-radius: 20px !important;
   }
 
@@ -506,7 +1128,7 @@ img {
   }
 
   .v-coverflow-swiper .swiper-pagination {
-    bottom: 10px !important;
+    bottom: 2px !important;
   }
 }
 
@@ -544,6 +1166,7 @@ img {
   .swiper-button-next::after {
     font-size: 14px !important;
   }
+
 }
 
 /* ==========================================================================
@@ -556,7 +1179,7 @@ img {
   overflow: hidden;
   background-color: #0b0c10;
   transition: background-color 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-gucci);
   user-select: none;
 }
 
@@ -567,7 +1190,7 @@ img {
   transform: translate(-50%, -50%);
   font-size: clamp(3.5rem, 14vw, 18rem);
   font-weight: 900;
-  font-family: 'Syne', 'Outfit', sans-serif;
+  font-family: var(--font-gucci);
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.07);
   white-space: nowrap;
@@ -646,7 +1269,7 @@ img {
 }
 
 .meta-slide-title {
-  font-family: 'Syne', sans-serif;
+  font-family: var(--font-gucci);
   font-size: 1.1rem;
   font-weight: 700;
   color: #ffffff;
@@ -766,17 +1389,60 @@ img {
 
 
 /* ==========================================================================
-   3D GRID CARD INTERACTION STYLES
+   CLEAN STANDARD PRODUCT GRID CARDS (FLAT STATIC PRESENTATION)
    ========================================================================== */
-.grid-3d-card {
-  perspective: 1000px;
-  transform-style: preserve-3d;
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
-  will-change: transform;
+.grid-3d-card,
+.balmain-card,
+.product-card,
+.ck-card,
+.ax-card {
+  perspective: none !important;
+  transform: none !important;
+  transform-style: flat !important;
+  will-change: auto !important;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease !important;
 }
 
-.grid-3d-card:hover {
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 25px 2px rgba(0, 0, 0, 0.05) !important;
+.grid-3d-card:hover,
+.balmain-card:hover,
+.ck-card:hover,
+.ax-card:hover {
+  transform: none !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Crisp 4K Optical Definition Rendering */
+.grid-3d-card img,
+.balmain-card img,
+.ck-card img,
+.product-card img,
+.ax-card img {
+  image-rendering: auto;
+  image-rendering: high-quality;
+  transform: none !important;
+}
+
+/* ==========================================================================
+   PRODUCT MEDIA STAGE EXPANDED FULL-BLEED 2D LAYOUT
+   Parent wrapper uses flex with 100% width and height without
+   empty margins, ensuring crisp high-resolution 2D master presentation.
+   ========================================================================== */
+.main-slider-stage,
+.viewer-container,
+.product-card-viewer-container {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 100% !important;
+  min-height: 520px;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  align-items: stretch !important;
+  justify-content: stretch !important;
+  background: #ffffff !important;
 }
 
 /* ==========================================================================
@@ -785,26 +1451,31 @@ img {
 
 .meta-pinned-section {
   position: relative;
-  width: 100vw;
+  width: 100% !important;
+  max-width: 100% !important;
   height: 100vh;
+  height: 100dvh;
   margin: 0;
   padding: 0;
-  background-color: #050508;
-  z-index: 20;
+  background-color: #0b1528 !important;
+  z-index: 30;
   overflow: hidden;
 }
 
 .meta-track-container {
   position: relative;
-  width: 100vw;
+  width: 100% !important;
+  max-width: 100% !important;
   height: 100vh;
+  height: 100dvh;
+  background-color: #0b1528 !important;
   overflow: hidden;
 }
 
 .meta-logo-oakley {
   transform: scale(1.25);
   transform-origin: center center;
-  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
 }
 
 .meta-scene-container {
@@ -813,52 +1484,188 @@ img {
   left: 0;
   width: 100%;
   height: 100%;
+  height: 100dvh;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
   will-change: transform, opacity;
-  transform-style: preserve-3d;
+  transform-style: flat !important;
+  isolation: isolate;
 }
 
 .meta-layer {
   will-change: transform, opacity;
-  transform-style: preserve-3d;
+  transform-style: flat !important;
+}
+
+.meta-layer.meta-bg-layer {
+  background-color: transparent !important;
+  z-index: 1 !important;
+}
+
+.meta-layer.meta-text-layer {
+  z-index: 2 !important;
+}
+
+.meta-layer.meta-product-layer {
+  z-index: 10 !important;
+}
+
+.scene0-bg,
+.scene1-bg-top,
+.scene1-bg-bottom,
+.scene2-bg-top,
+.scene2-bg-bottom,
+.scene3-bg-top,
+.scene3-bg-bottom,
+.scene4-bg {
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.scene1-bg-top,
+.scene2-bg-top,
+.scene3-bg-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+}
+
+.scene1-bg-bottom,
+.scene2-bg-bottom,
+.scene3-bg-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center bottom !important;
 }
 
 .meta-product-wrapper {
-  transform-style: preserve-3d;
-  perspective: 1200px;
+  transform-style: flat !important;
+  perspective: none !important;
   will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+.scene0-product-wrapper,
+.scene1-product-wrapper,
+.scene2-product-wrapper,
+.scene3-product-wrapper,
+.scene4-product-wrapper {
+  transform-style: flat !important;
+  perspective: none !important;
+}
+
+/* Direct Clickable & Tappable Product Link for Sunglasses */
+.scene-product-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-decoration: none;
+  cursor: pointer;
+  pointer-events: auto;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s ease;
+}
+
+.scene-product-link:hover {
+  transform: scale(1.025);
+}
+
+.scene-product-link:active {
+  transform: scale(0.985);
+}
+
+.scene0-glasses-img,
+.scene1-glasses-img,
+.scene2-glasses-img,
+.scene3-glasses-img,
+.scene4-glasses-img {
+  will-change: transform, opacity;
+  transform-style: flat !important;
+  user-select: none;
+  transform-origin: center center;
+  -webkit-backface-visibility: visible !important;
+  backface-visibility: visible !important;
+  pointer-events: auto;
+}
+
+.scene0-glasses-img {
+  transform: scale(1.45);
+  transform-origin: center center;
+  opacity: 1;
 }
 
 .scene1-glasses-img,
 .scene2-glasses-img,
 .scene3-glasses-img,
 .scene4-glasses-img {
-  will-change: transform, opacity;
-  transform-style: preserve-3d;
-  user-select: none;
-  transform-origin: center center;
+  opacity: 0;
 }
 
-.scene1-glasses-img {
-  transform: scale(1.48);
-  transform-origin: center center;
+.scene0-text-img {
+  opacity: 1;
 }
 
 .scene1-text-img,
 .scene2-text-img,
 .scene3-text-img,
 .scene4-text-img {
+  opacity: 0;
+}
+
+.scene0-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  opacity: 1;
+}
+
+.scene4-bg {
+  opacity: 0;
+}
+
+.scene0-action-hint {
+  opacity: 1;
+}
+
+.scene1-action-hint,
+.scene2-action-hint,
+.scene3-action-hint,
+.scene4-action-hint {
+  opacity: 0;
+}
+
+.scene0-text-img,
+.scene1-text-img,
+.scene2-text-img,
+.scene3-text-img,
+.scene4-text-img {
   will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
   user-select: none;
   transform-origin: center center;
-  font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-gucci);
   font-weight: 900;
   line-height: 0.85;
   letter-spacing: -0.05em;
-  color: rgba(255, 255, 255, 0.95);
   text-transform: uppercase;
   white-space: nowrap;
   text-align: center;
@@ -869,22 +1676,33 @@ img {
   padding: 0;
 }
 
+.scene0-text-img {
+  font-size: clamp(5.8rem, 20.8vw, 32rem);
+  letter-spacing: -0.035em;
+  color: #273618;
+  filter: drop-shadow(0 20px 45px rgba(0, 0, 0, 0.45));
+}
+
 .scene1-text-img {
   font-size: clamp(5.5rem, 19.6vw, 32rem);
   letter-spacing: -0.03em;
+  color: rgba(255, 255, 255, 0.95);
 }
 
 .scene2-text-img {
   font-size: clamp(6.5rem, 23vw, 34rem);
+  color: rgba(255, 255, 255, 0.95);
 }
 
 .scene3-text-img {
   font-size: clamp(6.5rem, 23vw, 34rem);
+  color: rgba(255, 255, 255, 0.95);
 }
 
 .scene4-text-img {
   font-size: clamp(5rem, 17.2vw, 26rem);
   letter-spacing: -0.045em;
+  color: rgba(255, 255, 255, 0.95);
 }
 
 
@@ -1131,7 +1949,7 @@ img {
   object-fit: cover !important;
   object-position: center !important;
   border-radius: 0 !important;
-  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
   filter: brightness(1.02) contrast(1.03);
   animation: skylerBgLevitate 6.8s ease-in-out infinite;
   animation-delay: -3.4s;
@@ -1187,7 +2005,7 @@ img {
 }
 
 .skyler-title-text {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: var(--font-gucci);
   font-weight: 900;
   font-size: clamp(6.5rem, 21vw, 27rem);
   letter-spacing: -0.01em;
@@ -1242,7 +2060,7 @@ img {
   pointer-events: none;
   transform-style: preserve-3d;
   transform-origin: center center;
-  image-rendering: -webkit-optimize-contrast;
+  image-rendering: auto;
   animation: skylerGlassesLevitate 5.2s ease-in-out infinite;
   animation-delay: 0s;
   will-change: transform;
@@ -1276,7 +2094,641 @@ img {
   transform: scale(1) !important;
 }
 
+/* Navigation Background Pure White Overlay when nav title/overlay clicked */
+body.nav-blur-active #viewportStage,
+body.nav-blur-active #hero,
+body.nav-blur-active #grid-showcase,
+body.nav-blur-active #showcase-skyler,
+body.nav-blur-active footer {
+  filter: blur(14px);
+  opacity: 0.12;
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), filter 0.35s ease;
+  pointer-events: none;
+}
 
+#viewportStage, #hero, #grid-showcase, #showcase-skyler, footer {
+  transition: filter 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
+}
 
+/* When nav active, header turns pure white with crisp dark text */
+body.nav-blur-active #mainHeader {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
+  color: #020409 !important;
+}
+body.nav-blur-active #navLogoText {
+  color: #020409 !important;
+}
+body.nav-blur-active #mainNav {
+  color: #020409 !important;
+}
+body.nav-blur-active #mainNav button,
+body.nav-blur-active #mainNav a {
+  color: #020409 !important;
+}
+body.nav-blur-active #searchBtn,
+body.nav-blur-active #profileBtn,
+body.nav-blur-active #mobileMenuBtn {
+  background: #f1f5f9 !important;
+  border-color: #cbd5e1 !important;
+  color: #020409 !important;
+}
 
+#animation-canvas {
+  opacity: 1 !important;
+}
 
+/* Global Navigation Frosted Glass Backdrop Overlay */
+#navGlobalBackdrop {
+  background: rgba(0, 0, 0, 0.45) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+#navGlobalBackdrop.active {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* Dropdown Clicked Open State */
+#brandsDropdownMenu.is-clicked-open {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+  pointer-events: auto !important;
+}
+
+/* ========================================================
+   Nearly Visible "EYE CARE" Loading Photo Watermark
+   ======================================================== */
+.balmain-photo-stage,
+.balmain-detail-stage,
+.img-zoom-box {
+  position: relative !important;
+  background-color: #f8fafc;
+}
+
+#mainStageContainer,
+.gallery-stage {
+  position: relative !important;
+  background-color: #f8f8f8;
+}
+
+#mainStageContainer::before,
+.gallery-stage::before {
+  display: none !important;
+  content: none !important;
+}
+
+.balmain-photo-stage::before,
+.balmain-detail-stage::before,
+.img-zoom-box::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('eyecare-nav-logo.png?v=10');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: clamp(100px, 45%, 260px) auto;
+  opacity: 0.06;
+  filter: grayscale(100%);
+  pointer-events: none;
+  z-index: 0;
+  user-select: none;
+}
+
+.gallery-stage::before {
+  background-size: clamp(55px, 60%, 100px) auto;
+}
+
+.balmain-photo-stage img,
+.balmain-detail-stage img,
+.gallery-stage img,
+.img-zoom-box img,
+#mainProductView {
+  position: relative;
+  z-index: 1;
+}
+
+/* ========================================================
+   Multi-Grid Layout Switcher (1 Photo, 4 Photo, 6 Photo)
+   ======================================================== */
+.grid-layout-btn {
+  color: #64748b;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.grid-layout-btn:hover {
+  color: #0f172a;
+}
+.grid-layout-btn.active {
+  background: #0f172a !important;
+  color: #ffffff !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.balmain-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  border-top: 1px solid #e5e7eb;
+  border-left: 1px solid #e5e7eb;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+
+/* Default responsive breakpoints */
+@media (min-width: 640px) {
+  .balmain-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .balmain-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.balmain-grid,
+.plein-grid,
+.ax-grid,
+.arnette-grid,
+.police-grid {
+  grid-auto-rows: 1fr;
+}
+
+/* 1-Photo Grid (Single Full-Width Lookbook Mode) */
+.balmain-grid.grid-view-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+}
+
+/* 4-Photo Grid (2 Columns on mobile, 4 Columns on desktop) */
+.balmain-grid.grid-view-4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+@media (min-width: 1024px) {
+  .balmain-grid.grid-view-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+.balmain-grid.grid-view-4 .balmain-photo-stage img {
+  padding: 14px !important;
+}
+.balmain-grid.grid-view-4 .balmain-card > div.p-4 {
+  padding: 0.75rem !important;
+}
+.balmain-grid.grid-view-4 .balmain-title {
+  font-size: 0.70rem !important;
+}
+
+/* 6-Photo Grid (3 Columns on mobile, 6 Columns on desktop) */
+.balmain-grid.grid-view-6 {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+@media (min-width: 1024px) {
+  .balmain-grid.grid-view-6 {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+}
+.balmain-grid.grid-view-6 .balmain-photo-stage img {
+  padding: 8px !important;
+}
+.balmain-grid.grid-view-6 .balmain-card > div.p-4 {
+  padding: 0.45rem !important;
+}
+.balmain-grid.grid-view-6 .balmain-title {
+  font-size: 0.62rem !important;
+  line-height: 1.25 !important;
+}
+.balmain-grid.grid-view-6 .balmain-price {
+  font-size: 0.68rem !important;
+}
+.balmain-grid.grid-view-6 .photo-flow-dots,
+.balmain-grid.grid-view-6 .balmain-hover-action {
+  display: none !important;
+}
+
+.balmain-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+  transition: background-color 0.25s ease;
+  height: 100%;
+  box-sizing: border-box;
+}
+.balmain-card:hover {
+  background: #fafafa;
+}
+
+/* Universal Luxury Photo Stage (matching Tom Ford standard) */
+.balmain-photo-stage,
+.plein-photo-stage,
+.ax-photo-stage,
+.arnette-photo-stage,
+.police-photo-stage,
+.product-card .photo-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #ffffff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.balmain-photo-stage img,
+.plein-photo-stage img,
+.ax-photo-stage img,
+.arnette-photo-stage img,
+.police-photo-stage img,
+.product-card .photo-stage img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  padding: 1rem;
+  transition: opacity 0.35s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  image-rendering: auto;
+  image-rendering: high-quality;
+}
+
+/* Dual-Perspective Image States */
+.balmain-img-primary,
+.arnette-img-primary,
+.police-img-primary,
+.img-primary,
+.img-main {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 1;
+}
+
+.balmain-img-secondary,
+.arnette-img-secondary,
+.police-img-secondary,
+.img-secondary,
+.img-alt {
+  opacity: 0;
+  transform: scale(1);
+  z-index: 2;
+}
+
+/* Card Hover Animations (Synchronized Uniform Optical Zoom) */
+.balmain-card:hover .balmain-img-primary.has-alt,
+.balmain-card:hover .arnette-img-primary.has-alt,
+.balmain-card:hover .img-primary.has-alt,
+.balmain-card:hover .img-main.has-alt,
+.plein-card:hover .img-main.has-alt,
+.ax-card:hover .img-main.has-alt,
+.police-card:hover .img-main.has-alt,
+.product-card:hover .img-main.has-alt,
+.product-card:hover .img-primary.has-alt {
+  opacity: 0;
+  transform: scale(1.02);
+}
+
+.balmain-card:hover .balmain-img-secondary,
+.balmain-card:hover .arnette-img-secondary,
+.balmain-card:hover .police-img-secondary,
+.balmain-card:hover .img-secondary,
+.balmain-card:hover .img-alt,
+.plein-card:hover .img-alt,
+.ax-card:hover .img-alt,
+.police-card:hover .img-alt,
+.product-card:hover .img-alt,
+.product-card:hover .img-secondary {
+  opacity: 1;
+  transform: scale(1.02);
+}
+
+/* Clean Single-Image Hover Zoom (No Blank Fade or Distortion) */
+.balmain-card:hover .img-main:not(.has-alt),
+.balmain-card:hover .img-main.no-alt,
+.balmain-card:hover .balmain-img-primary:not(.has-alt),
+.balmain-card:hover .balmain-img-primary.no-alt,
+.plein-card:hover .img-main:not(.has-alt),
+.plein-card:hover .img-main.no-alt,
+.ax-card:hover .img-main:not(.has-alt),
+.ax-card:hover .img-main.no-alt,
+.police-card:hover .img-main:not(.has-alt),
+.police-card:hover .img-main.no-alt,
+.arnette-card:hover .img-main:not(.has-alt),
+.arnette-card:hover .img-main.no-alt,
+.arnette-card:hover .arnette-img-primary:not(.has-alt),
+.arnette-card:hover .arnette-img-primary.no-alt,
+.product-card:hover .img-main:not(.has-alt),
+.product-card:hover .img-main.no-alt,
+.balmain-card:hover .balmain-img-primary:only-child,
+.arnette-card:hover .arnette-img-primary:only-child {
+  opacity: 1;
+  transform: scale(1.03);
+}
+
+/* Baseline alignment helpers */
+.card-color-name {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.card-price,
+.card-stock-badge {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Universal Sliding Quick Action Bar Disabled Globally */
+.balmain-hover-action,
+.plein-hover-action,
+.ax-hover-action,
+.arnette-hover-action,
+.police-hover-action {
+  display: none !important;
+}
+
+/* Subtle Global Luxury Card Elevation */
+.balmain-card,
+.plein-card,
+.ax-card,
+.arnette-card,
+.police-card {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+}
+.balmain-card:hover,
+.plein-card:hover,
+.ax-card:hover,
+.arnette-card:hover,
+.police-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.08);
+  border-color: #cbd5e1;
+}
+
+/* Balmain Clean Typography with Gucci Sans */
+.balmain-title {
+  font-family: var(--font-gucci);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #000000;
+  line-height: 1.35;
+}
+.balmain-price {
+  font-family: var(--font-gucci);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #111111;
+  letter-spacing: 0.04em;
+}
+
+/* ========================================================
+   Pure White Menu & Drawer Base System
+   ======================================================== */
+#mobileDrawerPanel,
+#mobileMenuDrawer .bg-slate-950,
+#luxuryProfileModal,
+#luxuryCartModal,
+#cartDrawer,
+#mobileNavDrawer > div,
+#brandsDropdownMenu,
+#categoriesDropdownMenu,
+#luxurySearchModal > div {
+  background-color: #ffffff !important;
+  color: #0b0c0e !important;
+  border-color: #e2e8f0 !important;
+}
+
+#mobileDrawerPanel a,
+#luxuryProfileModal a,
+#luxuryCartModal a,
+#brandsDropdownMenu a,
+#categoriesDropdownMenu a {
+  color: #0f172a !important;
+}
+
+#mobileDrawerPanel a:hover,
+#brandsDropdownMenu a:hover,
+#categoriesDropdownMenu a:hover {
+  background-color: #f1f5f9 !important;
+  color: #020409 !important;
+}
+
+/* ========================================================
+   Dual Responsive Scroll-Scrub Videos (Raw MP4 Extracted Assets)
+   ======================================================== */
+.scroll-video-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: #ffffff;
+  overflow: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+.pc-scroll-video,
+.mobile-scroll-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+  will-change: transform;
+}
+
+/* PC Landscape (> 768px): Show PC video & desktop SVG */
+@media (min-width: 769px) {
+  .pc-scroll-video {
+    display: block !important;
+    object-fit: cover;
+    object-position: center center;
+  }
+  .mobile-scroll-video {
+    display: none !important;
+  }
+}
+
+/* Mobile Portrait (<= 768px): Show Mobile video & mobile SVG */
+@media (max-width: 768px) {
+  .pc-scroll-video {
+    display: none !important;
+  }
+  .mobile-scroll-video {
+    display: block !important;
+    object-fit: contain;
+    object-position: center center;
+  }
+}
+
+/* ========================================================
+   Live Glowing Organic SVG Line-Drawing & Frosted-Glass Cards
+   ======================================================== */
+.organic-nature-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 18;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  will-change: opacity, transform;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.3s;
+}
+
+.nature-overlay-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.organic-svg-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+
+/* Minimal Frosted Glassmorphism Feature Slogan Cards */
+.glass-nature-card {
+  position: absolute;
+  padding: 13px 22px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 
+    0 12px 32px rgba(0, 0, 0, 0.08),
+    0 2px 8px rgba(0, 0, 0, 0.04),
+    inset 0 1px 1px rgba(255, 255, 255, 0.75),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(14px) scale(0.95);
+  will-change: transform, opacity;
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 25;
+}
+
+.glass-card-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glass-card-text {
+  font-family: var(--font-gucci), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.36), 0 2px 10px rgba(0, 0, 0, 0.22);
+  white-space: nowrap;
+}
+
+/* Card 1: Top-Left "Handcrafted Acetate" */
+.nature-card-tl {
+  top: 30%;
+  left: 19%;
+}
+
+/* Card 2: Center-Lower "Premium Titanium" */
+.nature-card-mid {
+  bottom: 27%;
+  left: 34%;
+}
+
+/* Card 3: Lower-Right "Precision Optics" */
+.nature-card-br {
+  bottom: 28%;
+  right: 17%;
+}
+
+/* Mobile & Touch Viewport Optimization (max-width: 768px) */
+@media (max-width: 768px) {
+  .glass-nature-card {
+    padding: 8px 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.26);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+  }
+
+  .glass-card-text {
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  }
+
+  /* Responsive positioning locking cleanly on mobile sides (Zero Cutoff) */
+  .nature-card-tl {
+    top: 15% !important;
+    left: 5% !important;
+  }
+
+  .nature-card-mid {
+    display: flex !important;
+    bottom: 28% !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    white-space: nowrap !important;
+  }
+
+  .nature-card-br {
+    bottom: 15% !important;
+    right: 5% !important;
+  }
+}
+
+/* Navigation Bar 'EYE CARE' Logo Optical Centering & Alignment */
+#navLogoImg {
+  height: 24px !important;
+  max-height: 24px !important;
+  width: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: 0 !important;
+  vertical-align: middle !important;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+@media (min-width: 640px) {
+  #navLogoImg {
+    height: 26px !important;
+    max-height: 26px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  #navLogoImg {
+    height: 28px !important;
+    max-height: 28px !important;
+  }
+}

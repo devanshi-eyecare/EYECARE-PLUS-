@@ -131,7 +131,13 @@ function getCategory(title) {
 
 const lines = rawCsv.trim().split(/\r?\n/);
 const products = [];
+const aiProducts = [];
+const seenKeys = new Set();
 let id = 1;
+
+function isMetaRow(mainImg, title) {
+  return /\bmeta\b|\bheadliner\b|\bskyler\b|\bgen\s*2\b/i.test(title || '') || /0rw\d/i.test(mainImg || '');
+}
 
 for (let i = 1; i < lines.length; i++) {
   const line = lines[i].trim();
@@ -150,11 +156,16 @@ for (let i = 1; i < lines.length; i++) {
   const numPrice = parseFloat(priceRaw.replace(/[^0-9.]/g, ''));
   if (!title || !numPrice || !mainImg) continue;
 
+  const dedupeKey = `${mainImg}|${Math.floor(numPrice)}`;
+  if (seenKeys.has(dedupeKey)) continue;
+  seenKeys.add(dedupeKey);
+
   const formattedPrice = '₹' + Math.floor(numPrice).toLocaleString('en-IN');
   const description = generateLuxuryDescription(title, numPrice);
-  const category = getCategory(title);
+  const isMeta = isMetaRow(mainImg, title);
+  const category = isMeta ? 'AI Glasses' : getCategory(title);
 
-  products.push({
+  const entry = {
     id: id++,
     title: title,
     price: Math.floor(numPrice),
@@ -162,9 +173,18 @@ for (let i = 1; i < lines.length; i++) {
     mainImage: mainImg,
     hoverImage: hoverImg || mainImg,
     description: description,
-    category: category
-  });
+    category: category,
+    brand: isMeta ? 'Ray-Ban | Meta' : 'Ray-Ban',
+    brandSlug: isMeta ? 'ai-glasses' : 'rayban'
+  };
+
+  if (isMeta) {
+    aiProducts.push(entry);
+  } else {
+    products.push(entry);
+  }
 }
 
 fs.writeFileSync('rayban-data.js', 'window.RAYBAN_PRODUCTS = ' + JSON.stringify(products, null, 2) + ';', 'utf8');
-console.log('Successfully generated ' + products.length + ' Ray-Ban products.');
+fs.writeFileSync('ai-glasses-data.js', 'window.AI_GLASSES_PRODUCTS = ' + JSON.stringify(aiProducts, null, 2) + ';', 'utf8');
+console.log('Successfully generated ' + products.length + ' regular Ray-Ban products and ' + aiProducts.length + ' AI Glasses products.');

@@ -196,7 +196,9 @@ function getFrameSpecs(title, category, price, modelCode) {
 }
 
 const parsed = parseCSV(content);
-const products = [];
+const regularProducts = [];
+const aiGlassesProducts = [];
+const seenRayBanKeys = new Set();
 let validCount = 0;
 
 function toHighResUrl(url) {
@@ -233,8 +235,23 @@ for (let i = 1; i < parsed.length; i++) {
   const hiResMain = toHighResUrl(mainImg);
   const hiResHover = toHighResUrl(hoverImg || mainImg);
 
+  const dedupeKey = `${specs.modelCode}|${hiResMain}|${Math.floor(numPrice)}`;
+  if (seenRayBanKeys.has(dedupeKey)) {
+    validCount++;
+    continue;
+  }
+  seenRayBanKeys.add(dedupeKey);
+
+  const images = getRayBanAngles(hiResMain, hiResHover);
+  const rawCols = {};
+  images.forEach((img, idx) => {
+    rawCols[`image ${idx + 1}`] = img;
+  });
+
+  const isMeta = category === 'Ray-Ban | Meta' || /\bmeta\b/i.test(cleanTitle) || /^rw\d/i.test(modelCode);
+
   validCount++;
-  products.push({
+  const entry = {
     id: validCount,
     title: cleanTitle,
     price: Math.floor(numPrice),
@@ -243,21 +260,80 @@ for (let i = 1; i < parsed.length; i++) {
     hoverImage: hiResHover,
     cachedMainImage: mainImg,
     cachedHoverImage: hoverImg || mainImg,
-    category: category,
+    images: images,
+    allImages: images,
+    rawColumns: rawCols,
+    category: isMeta ? 'AI Glasses' : category,
     modelCode: specs.modelCode,
     description: description,
-    specs: specs
-  });
+    specs: specs,
+    brand: isMeta ? 'Ray-Ban | Meta' : 'Ray-Ban',
+    brandSlug: isMeta ? 'ai-glasses' : 'rayban'
+  };
+
+  if (isMeta) {
+    aiGlassesProducts.push(entry);
+  } else {
+    regularProducts.push(entry);
+  }
 }
 
-console.log(`Parsed and validated ${products.length} products out of ${parsed.length - 1} rows.`);
+function getRayBanAngles(mainUrl, hoverUrl) {
+  const angles = [];
+  const seen = new Set();
+  function add(u) {
+    if (!u) return;
+    let clean = u.trim();
+    clean = clean.replace(/\/cache\/[a-f0-9]+\//i, '/');
+    clean = clean.replace(/([?&])(width|height|size|thumb|w|h)=\d+/gi, '');
+    if (!seen.has(clean)) { seen.add(clean); angles.push(clean); }
+  }
+  add(mainUrl); add(hoverUrl);
 
-// Write JSON format
-fs.writeFileSync('rayban-products.json', JSON.stringify(products, null, 2), 'utf8');
+  const src = (mainUrl && mainUrl.includes('shad')) ? mainUrl : (hoverUrl && hoverUrl.includes('shad') ? hoverUrl : null);
+  if (src) {
+    const m = src.match(/(.*shad__?)/i);
+    if (m) {
+      const base = m[1];
+      add(base + 'qt.png'); add(base + 'fr.png'); add(base + 'bk.png'); add(base + 'cfr.png'); add(base + 'al2.png'); add(base + 'lt.png');
+    }
+  }
+
+  const photoMatch = (mainUrl && mainUrl.match(/(.*)_([1-9])\.(png|jpg|jpeg)$/i)) || (hoverUrl && hoverUrl.match(/(.*)_([1-9])\.(png|jpg|jpeg)$/i));
+  if (photoMatch) {
+    const base = photoMatch[1] + '_'; const ext = '.' + photoMatch[3];
+    for (let i = 1; i <= 6; i++) add(base + i + ext);
+  }
+
+  const numMatch = (mainUrl && (mainUrl.match(/(.*\/[0-9]+)_([0-9]{3})\.(jpg|png)/i) || mainUrl.match(/(.*_[0-9]+)_([0-9]{3})\.(jpg|png)/i))) ||
+                   (hoverUrl && (hoverUrl.match(/(.*\/[0-9]+)_([0-9]{3})\.(jpg|png)/i) || hoverUrl.match(/(.*_[0-9]+)_([0-9]{3})\.(jpg|png)/i)));
+  if (numMatch) {
+    const base = numMatch[1] + '_'; const ext = '.' + numMatch[3];
+    for (let i = 1; i <= 6; i++) add(base + String(i).padStart(3, '0') + ext);
+  }
+
+  const codeAMatch = (mainUrl && mainUrl.match(/(.*_)([0-9]{3})a([^.]*)\.(png|jpg)/i)) || (hoverUrl && hoverUrl.match(/(.*_)([0-9]{3})a([^.]*)\.(png|jpg)/i));
+  if (codeAMatch) {
+    const base = codeAMatch[1]; const mod = codeAMatch[3]; const ext = '.' + codeAMatch[4];
+    add(base + '000a' + mod + ext); add(base + '030a' + mod + ext); add(base + '060a' + mod + ext); add(base + '090a' + mod + ext);
+  }
+
+  if (mainUrl && mainUrl.includes('qt')) {
+    add(mainUrl.replace('qt', 'bk')); add(mainUrl.replace('qt', 'cfr'));
+  }
+
+  return angles;
+}
+
+console.log(`Parsed and validated ${regularProducts.length} regular Ray-Ban products and ${aiGlassesProducts.length} Ray-Ban Meta AI Glasses out of ${parsed.length - 1} rows.`);
+
+// Write JSON formats
+fs.writeFileSync('rayban-products.json', JSON.stringify(regularProducts, null, 2), 'utf8');
+fs.writeFileSync('ai-glasses-products.json', JSON.stringify(aiGlassesProducts, null, 2), 'utf8');
 
 // Write JS format (works in browser and node)
 const jsContent = `(function(root) {
-  var products = ${JSON.stringify(products, null, 2)};
+  var products = ${JSON.stringify(regularProducts, null, 2)};
   if (typeof window !== 'undefined') {
     window.RAYBAN_PRODUCTS = products;
   }
@@ -266,4 +342,15 @@ const jsContent = `(function(root) {
   }
 })(this);`;
 fs.writeFileSync('rayban-data.js', jsContent, 'utf8');
-console.log('Saved to rayban-data.js and rayban-products.json successfully.');
+
+const aiJsContent = `(function(root) {
+  var products = ${JSON.stringify(aiGlassesProducts, null, 2)};
+  if (typeof window !== 'undefined') {
+    window.AI_GLASSES_PRODUCTS = products;
+  }
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = products;
+  }
+})(this);`;
+fs.writeFileSync('ai-glasses-data.js', aiJsContent, 'utf8');
+console.log('Saved to rayban-data.js, rayban-products.json, ai-glasses-data.js, and ai-glasses-products.json successfully.');

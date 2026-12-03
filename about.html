@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#020409" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="About EYE CARE — 360° 3D Cylindrical Showroom Rotunda, Bespoke Eyewear Atelier, and Optical Archive." />
+  <title>About Us | 3D Showroom Rotunda | EYE CARE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Gucci Sans"', '"GucciSans"', '"Plus Jakarta Sans"', 'Satoshi', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body, button, input, select, textarea, a, span, p, h1, h2, h3, h4, h5, h6 {
+      font-family: 'Gucci Sans', 'GucciSans', 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    }
+  </style>
+  <link rel="stylesheet" href="style.css?v=326" />
+  <link rel="stylesheet" href="showroom-rotunda.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body class="bg-slate-950 text-white selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- Fixed Translucent Luxury Navigation Bar -->
+  <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-slate-950/80 backdrop-blur-xl border-b border-white/10 text-white" id="mainHeader">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-2 cursor-pointer group">
+        <img src="eyecare-nav-logo.png?v=9" alt="EYE CARE" class="h-6 sm:h-7 md:h-8 w-auto object-contain transition-transform group-hover:scale-105 filter brightness-0 invert" />
+        <span class="sr-only">EYE CARE</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-xs font-bold tracking-widest uppercase text-white">
+        <a href="index.html" class="hover:text-amber-400 transition-colors py-2">HOME</a>
+        <a href="balmain.html" class="hover:text-amber-400 transition-colors py-2">BALMAIN</a>
+        <a href="philipp-plein.html" class="hover:text-amber-400 transition-colors py-2">PHILIP PLEIN</a>
+        <a href="police.html" class="hover:text-amber-400 transition-colors py-2">POLICE</a>
+        <a href="tomford.html" class="hover:text-amber-400 transition-colors py-2">TOM FORD</a>
+        <a href="rayban.html" class="hover:text-amber-400 transition-colors py-2">RAY-BAN</a>
+        <a href="category.html?cat=all" class="hover:text-amber-400 transition-colors py-2">CATALOG</a>
+        <a href="#about-rotunda" class="text-amber-400 py-2 flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping"></span>3D ROTUNDA</a>
+      </nav>
+
+      <!-- Back to Shop Button -->
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-slate-950 border border-white/20 text-xs font-bold uppercase tracking-wider transition-all">
+          ← BACK TO SHOWCASE
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Hero Header Section -->
+  <section class="relative pt-36 pb-16 lg:pt-44 lg:pb-20 overflow-hidden bg-slate-950">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_-20%,rgba(212,175,55,0.18),transparent_75%)] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-300 text-xs font-mono font-bold tracking-widest uppercase mb-6 shadow-xl">
+        <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+        ABOUT EYE CARE • ARCHITECTURAL ARCHIVE
+      </div>
+      
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-black text-white tracking-tight uppercase leading-none mb-6">
+        THE 3D SHOWROOM ROTUNDA
+      </h1>
+      
+      <p class="max-w-3xl mx-auto text-base sm:text-lg text-slate-300 leading-relaxed font-normal mb-8">
+        Immerse yourself in our cylindrical pavilion. Arranged in a complete 360-degree circular matrix around a central viewpoint, experience our heritage, bespoke titanium craft, and visionary silhouettes with smooth momentum physics.
+      </p>
+
+      <!-- Quick Control Badges -->
+      <div class="flex flex-wrap items-center justify-center gap-3 text-xs text-slate-400 font-mono">
+        <span class="px-3.5 py-1.5 rounded-xl bg-white/5 border border-white/10 flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5"/></svg>
+          CLICK & DRAG TO SPIN
+        </span>
+        <span class="px-3.5 py-1.5 rounded-xl bg-white/5 border border-white/10 flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"/></svg>
+          MOUSE SCROLL WHEEL
+        </span>
+        <span class="px-3.5 py-1.5 rounded-xl bg-white/5 border border-white/10 flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+          MOBILE TOUCH & PINCH ZOOM
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- The 3D Cylindrical Showroom Rotunda Showcase Section -->
+  <section id="about-rotunda" class="relative z-20 w-full py-6 sm:py-12 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <!-- 3D Three.js Container -->
+      <div class="relative w-full rounded-3xl overflow-hidden border border-slate-800 shadow-[0_30px_100px_rgba(0,0,0,0.95)] bg-[#020409]">
+        <div id="about-showroom-rotunda-container" class="w-full h-[640px] sm:h-[740px] lg:h-[820px] relative">
+          <!-- ShowroomRotunda mounts here -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Atelier Craftsmanship Pillars -->
+  <section class="py-20 lg:py-28 bg-slate-900/60 border-t border-b border-slate-800 text-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-mono font-bold text-amber-400 uppercase tracking-widest block mb-2">HERITAGE & CRAFTSMANSHIP</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold uppercase tracking-tight">THE ARCHITECTURAL PILLARS</h2>
+        <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+          Behind every curve and titanium bevel lies decades of haute optical mastery, engineered to harmonize aesthetic refinement with biometric comfort.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Pillar 1 -->
+        <div class="p-8 rounded-3xl bg-slate-950 border border-slate-800/80 hover:border-amber-400/40 transition-all shadow-xl group">
+          <div class="w-12 h-12 rounded-2xl bg-amber-400/10 border border-amber-400/20 text-amber-400 flex items-center justify-center font-black text-lg mb-6 group-hover:scale-110 transition-transform">
+            01
+          </div>
+          <h3 class="text-xl font-bold uppercase tracking-tight mb-3 text-white">JAPANESE BETA-TITANIUM</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Forged in Sabae, Japan, our beta-titanium silhouetting provides unmatched tensile elasticity at a fraction of standard steel density, ensuring featherweight longevity.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="p-8 rounded-3xl bg-slate-950 border border-slate-800/80 hover:border-amber-400/40 transition-all shadow-xl group">
+          <div class="w-12 h-12 rounded-2xl bg-amber-400/10 border border-amber-400/20 text-amber-400 flex items-center justify-center font-black text-lg mb-6 group-hover:scale-110 transition-transform">
+            02
+          </div>
+          <h3 class="text-xl font-bold uppercase tracking-tight mb-3 text-white">ZEISS WAVEFRONT OPTICS</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Multi-layer anti-reflective coatings and 1,500 corneal mapping points virtually eradicate night-glare chromatic aberrations while shielding 100% of UVA/UVB wavelengths.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="p-8 rounded-3xl bg-slate-950 border border-slate-800/80 hover:border-amber-400/40 transition-all shadow-xl group">
+          <div class="w-12 h-12 rounded-2xl bg-amber-400/10 border border-amber-400/20 text-amber-400 flex items-center justify-center font-black text-lg mb-6 group-hover:scale-110 transition-transform">
+            03
+          </div>
+          <h3 class="text-xl font-bold uppercase tracking-tight mb-3 text-white">BESPOKE BIOMETRIC FIT</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Every nose bridge and temple length is calibrated with sub-millimeter precision, achieving flawless weight distribution across the temporal bone structure.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-100 text-slate-400 text-xs py-12 px-6 text-center relative z-20">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-slate-400">© 2026 EYE CARE. All rights reserved.</p>
+      <div class="flex flex-wrap gap-6 text-slate-400 font-bold uppercase tracking-wider">
+        <a href="index.html" class="hover:text-slate-950 transition-colors">HOME</a>
+        <a href="balmain.html" class="hover:text-slate-950 transition-colors">BALMAIN</a>
+        <a href="philipp-plein.html" class="hover:text-slate-950 transition-colors">PHILIP PLEIN</a>
+        <a href="police.html" class="hover:text-slate-950 transition-colors">POLICE</a>
+        <a href="tomford.html" class="hover:text-slate-950 transition-colors">TOM FORD</a>
+        <a href="rayban.html" class="hover:text-slate-950 transition-colors">RAY-BAN</a>
+        <a href="#about-rotunda" class="hover:text-slate-950 transition-colors">3D ROTUNDA</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="showroom-rotunda.js?v=raf_perf_v3"></script>
+  <script>
+    // Initialize 3D Showroom Rotunda on About page
+    document.addEventListener('DOMContentLoaded', () => {
+      const container = document.getElementById('about-showroom-rotunda-container');
+      if (container && typeof ShowroomRotunda !== 'undefined') {
+        window.aboutShowroomRotunda = new ShowroomRotunda({
+          container: container,
+          panelCount: 11,
+          radius: 8.5,
+          panelWidth: 3.2,
+          panelHeight: 4.8,
+          curvedPanels: true,
+          damping: 0.055,
+          friction: 0.952,
+          wheelSensitivity: 0.0014,
+          dragSensitivity: 0.0032,
+          autoRotate: true,
+          autoRotateSpeed: 0.0009
+        });
+      }
+    });
+  </script>
+</body>
+</html>

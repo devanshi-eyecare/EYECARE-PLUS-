@@ -1,638 +1,1774 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="EYECARE LUXURY — Haute Optics & Eyewear with Mouse Tracking Reveal, Scroll Animation Sequence, and 3D Showcase." />
-  <title>EYECARE LUXURY | Haute Optics & Eyewear</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#020409" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="description"
+    content="EYE CARE — Premier Luxury Eyewear Atelier & Authorized Designer Stockist in Ahmedabad. Curating Ray-Ban, Balmain Paris, and Tom Ford with bespoke digital lens dispensing." />
+  <title>EYE CARE | Luxury Eyewear Atelier & Boutique</title>
+
+  <!-- Canonical & Social Metadata -->
+  <link rel="canonical" href="https://eyecareluxury.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="EYE CARE" />
+  <meta property="og:title" content="EYE CARE | Luxury Eyewear Atelier & Boutique" />
+  <meta property="og:description"
+    content="Official luxury optical boutique curating authentic Ray-Ban, Balmain Paris, and Tom Ford eyewear with bespoke digital lens dispensing." />
+  <meta property="og:image" content="hero-reveal.jpg" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EYE CARE | Luxury Eyewear Atelier & Boutique" />
+  <meta name="twitter:description"
+    content="Discover 990+ curated luxury frames, Ray-Ban Meta AI smart glasses, and Parisian designer eyewear." />
+  <meta name="twitter:image" content="hero-reveal.jpg" />
+
+  <!-- JSON-LD Structured Data Schema: OpticalShop & LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["OpticalShop", "LocalBusiness", "MedicalBusiness"],
+        "@id": "https://eyecareluxury.com/#opticalshop",
+        "name": "EYE CARE",
+        "alternateName": "EYE CARE Eyewear Atelier",
+        "legalName": "EYE CARE Atelier & Opticians Pvt. Ltd.",
+        "url": "https://eyecareluxury.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://eyecareluxury.com/eyecare-nav-logo.png",
+          "caption": "EYE CARE Logo"
+        },
+        "image": "https://eyecareluxury.com/hero-reveal.jpg",
+        "description": "Premier haute optical boutique and authorized luxury eyewear stockist in Ahmedabad, Gujarat, India. Curating iconic designer prescription frames, polarized sunglasses, and smart AI glasses from Ray-Ban, Balmain Paris, and Tom Ford with bespoke digital lens fitting.",
+        "telephone": "+91-79-2646-0000",
+        "email": "concierge@eyecareluxury.com",
+        "priceRange": "$$$$",
+        "currenciesAccepted": "INR, USD, EUR, GBP",
+        "paymentAccepted": "Cash, Credit Card, Debit Card, UPI, Net Banking, Apple Pay",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "C.G. Road, Navrangpura",
+          "addressLocality": "Ahmedabad",
+          "addressRegion": "Gujarat",
+          "postalCode": "380009",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 23.0338,
+          "longitude": 72.5567
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "10:30",
+            "closes": "20:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Sunday"],
+            "opens": "11:00",
+            "closes": "19:00"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Haute Eyewear & Optics Collections",
+          "itemListElement": [
+            {
+              "@type": "OfferCatalog",
+              "name": "Ray-Ban Eyewear Heritage Collection",
+              "url": "https://eyecareluxury.com/rayban.html",
+              "numberOfItems": 785
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "AI Smart Glasses (Ray-Ban | Meta)",
+              "url": "https://eyecareluxury.com/category.html?cat=ai-glasses",
+              "numberOfItems": 21
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Tom Ford Eyewear & Private Collection",
+              "url": "https://eyecareluxury.com/tomford.html",
+              "numberOfItems": 231
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Balmain Paris Architectural Eyewear",
+              "url": "https://eyecareluxury.com/balmain.html",
+              "numberOfItems": 31
+            },
+            {
+              "@type": "OfferCatalog",
+              "name": "Armani Exchange Contemporary Eyewear",
+              "url": "https://eyecareluxury.com/armani-exchange.html",
+              "numberOfItems": 70
+            }
+          ]
+        },
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Comprehensive Digital Eye Examination",
+              "description": "Corneal wave-front topography and high-definition computerized refraction by licensed optometrists."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bespoke Prescription Lens Fitting",
+              "description": "Custom glazing of Zeiss, Essilor Crizal, and anti-reflective polarized optical lenses."
+            }
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "384",
+          "bestRating": "5",
+          "worstRating": "1"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://eyecareluxury.com/#website",
+        "url": "https://eyecareluxury.com/",
+        "name": "EYE CARE",
+        "description": "Haute Optics, Designer Eyewear & AI Smart Glasses Showcase",
+        "publisher": {
+          "@id": "https://eyecareluxury.com/#opticalshop"
+        }
+      }
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Swiper.js 3D Coverflow CSS & JS + GSAP Animation Library -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <link rel="stylesheet" href="style.css?v=325" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="preload" as="image" href="assets/pc-hero/pc-hero-static-idle-4k.webp?v=v18_static_4k" type="image/webp" media="(min-width: 769px)" />
+  <link rel="preload" as="image" href="zip/mobile_webp/ezgif-frame-001.webp" type="image/webp" media="(max-width: 768px)" />
+  <link rel="preload" as="image" href="zip/mobile_webp/ezgif-frame-160.webp" type="image/webp" media="(max-width: 768px)" />
+  <script src="lib/tailwind.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Gucci Sans"', '"GucciSans"', '"Plus Jakarta Sans"', 'Satoshi', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body,
+    button,
+    input,
+    select,
+    textarea,
+    a,
+    span,
+    p,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: 'Gucci Sans', 'GucciSans', 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    }
+  </style>
+  <!-- Swiper.js 3D Coverflow CSS & JS + GSAP Animation Library (Deferred for Fast FCP) -->
+  <link rel="stylesheet" href="lib/swiper-bundle.min.css" />
+  <script src="lib/swiper-bundle.min.js" defer></script>
+  <script src="lib/gsap.min.js" defer></script>
+  <script src="lib/ScrollTrigger.min.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=v12_initial_scene_fix" />
+  <link rel="stylesheet" href="showroom-rotunda.css" />
+  <link rel="stylesheet" href="assets/circular-grid/circular-grid.css?v=v14_spread_essentials" />
+  <link rel="stylesheet" href="assets/mobile-hero/mobile-hero.css?v=v6_edge_to_edge" />
+  <link rel="stylesheet" href="assets/pc-hero/pc-hero.css?v=v18_static_4k" />
 </head>
-<body class="bg-slate-950 text-white cursor-active selection:bg-amber-400 selection:text-slate-950">
+
+<body class="bg-white text-slate-950 selection:bg-amber-400 selection:text-slate-950">
 
   <!-- Translucent Luxury Navigation Bar -->
-  <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent text-white" id="mainHeader">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-      
+  <header
+    class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/85 backdrop-blur-md border-b border-slate-200/60 text-slate-900 shadow-sm"
+    id="mainHeader">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
+
       <!-- Brand Logo -->
-      <a href="#hero" class="group flex items-center">
-        <span class="font-extrabold text-lg tracking-widest uppercase leading-none text-white transition-colors" id="navLogoText">EYECARE LUXURY</span>
+      <a href="#hero" onclick="handleNavbarTitleClick(event)" class="group flex items-center gap-2 cursor-pointer"
+        title="EYE CARE">
+        <img src="eyecare-nav-logo.png?v=9" alt="EYE CARE"
+          class="h-6 sm:h-7 md:h-8 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+          id="navLogoImg" />
+        <span class="sr-only" id="navLogoText">EYE CARE</span>
       </a>
 
-      <!-- Navigation Links -->
-      <nav class="hidden md:flex items-center gap-8 text-xs font-bold tracking-widest uppercase text-white transition-colors" id="mainNav">
-        <a href="rayban.html" class="hover:text-amber-400 transition-colors py-1 flex items-center gap-1.5 font-black text-amber-300">
-          <span class="w-1.5 h-1.5 rounded-full bg-red-500"></span>
-          <span>RAY-BAN CATALOG</span>
-        </a>
-        <a href="#hero" class="hover:opacity-70 transition-opacity py-1">BRANDS</a>
-        <a href="#grid-showcase" class="hover:opacity-70 transition-opacity py-1">CATEGORIES</a>
-        <a href="#showcase-skyler" class="hover:opacity-70 transition-opacity py-1">META GLASSES</a>
+      <!-- Desktop Navigation Links -->
+      <nav
+        class="hidden lg:flex items-center gap-8 text-xs font-bold tracking-widest uppercase text-slate-900 transition-colors"
+        id="mainNav">
+        <!-- BRANDS with Translucent Luxury Dropdown -->
+        <div class="relative group" id="brandsDropdownContainer">
+          <button id="brandsNavBtn" onclick="toggleBrandsDropdown(event)"
+            class="hover:text-amber-400 transition-colors py-2 flex items-center gap-1.5 font-extrabold tracking-widest uppercase cursor-pointer">
+            <span>BRANDS</span>
+            <svg id="brandsChevron"
+              class="w-3.5 h-3.5 opacity-70 group-hover:rotate-180 transition-transform duration-200" fill="none"
+              stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <!-- Pure White Frosted Glass Dropdown -->
+          <div id="brandsDropdownMenu"
+            class="absolute top-full left-0 mt-2 w-64 p-3 bg-white/98 backdrop-blur-2xl border border-slate-200 rounded-2xl shadow-2xl opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50 text-slate-900">
+            <a href="arnette.html"
+              class="flex items-center justify-between px-4 py-2.5 rounded-xl hover:bg-slate-100 text-slate-800 hover:text-slate-950 transition-all text-xs font-bold tracking-widest uppercase">
+              <span>ARNETTE</span>
+              <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="armani-exchange.html"
+              class="flex items-center justify-between px-4 py-2.5 rounded-xl hover:bg-slate-100 text-slate-800 hover:text-slate-950 transition-all text-xs font-bold tracking-widest uppercase mt-1">
+              <span>ARMANI EXCHANGE</span>
+              <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="balmain.html"
+              class="flex items-center justify-between px-4 py-2.5 rounded-xl hover:bg-slate-100 text-slate-800 hover:text-slate-950 transition-all text-xs font-bold tracking-widest uppercase mt-1">
+              <span>BALMAIN PARIS</span>
+              <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="philipp-plein.html"
+              class="flex items-center justify-between px-4 py-2.5 rounded-xl hover:bg-slate-100 text-slate-800 hover:text-slate-950 transition-all text-xs font-bold tracking-widest uppercase mt-1">
+              <span>PHILIP PLEIN</span>
+              <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="police.html"
+              class="flex items-center justify-between px-4 py-2.5 rounded-xl hover:bg-slate-100 text-slate-800 hover:text-slate-950 transition-all text-xs font-bold tracking-widest uppercase mt-1">
+              <span>POLICE</span>
+              <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="rayban.html"
+              class="flex items-center justify-between px-4 py-2.5 rounded-xl hover:bg-slate-100 text-slate-800 hover:text-slate-950 transition-all text-xs font-bold tracking-widest uppercase mt-1">
+              <span>RAY-BAN</span>
+              <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="tomford.html"
+              class="flex items-center justify-between px-4 py-2.5 rounded-xl hover:bg-slate-100 text-slate-800 hover:text-slate-950 transition-all text-xs font-bold tracking-widest uppercase mt-1">
+              <span>TOM FORD</span>
+              <svg class="w-3.5 h-3.5 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Translucent Frosted Glass Dropdown for Categories -->
+        <div class="relative group" id="categoriesDropdownContainer">
+          <button id="categoriesNavBtn" onclick="toggleCategoriesDropdown(event)"
+            class="hover:text-amber-400 transition-colors py-2 flex items-center gap-1.5 font-extrabold tracking-widest uppercase cursor-pointer">
+            <span>CATEGORIES</span>
+            <svg id="categoriesChevron"
+              class="w-3.5 h-3.5 opacity-70 group-hover:rotate-180 transition-transform duration-200" fill="none"
+              stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <!-- Pure White Frosted Glass Dropdown Menu -->
+          <div id="categoriesDropdownMenu"
+            class="absolute top-full left-0 mt-2 w-72 p-3 bg-white/98 backdrop-blur-2xl border border-slate-200 rounded-2xl shadow-2xl opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50 text-slate-900">
+            <div
+              class="px-3 py-1 text-[10px] font-mono tracking-widest uppercase text-slate-400 font-bold border-b border-slate-100 mb-2">
+              HAUTE CATEGORIES
+            </div>
+
+            <!-- MAN -->
+            <div class="mb-2.5">
+              <div
+                class="px-3 py-0.5 text-[11px] font-extrabold tracking-widest uppercase text-slate-900 flex items-center justify-between">
+                <span>MAN</span>
+                <span class="text-[9px] font-mono text-slate-400 font-semibold">859 PIECES</span>
+              </div>
+              <div class="mt-1 space-y-0.5 pl-1.5 border-l-2 border-slate-200 ml-3">
+                <a href="category.html?cat=mens-sunglasses"
+                  class="flex items-center justify-between px-2.5 py-1.5 rounded-lg hover:bg-slate-100 text-slate-700 hover:text-slate-950 transition-all text-xs font-medium tracking-wide">
+                  <span>SUNGLASSES</span>
+                  <span class="text-[10px] opacity-60 font-mono">693</span>
+                </a>
+                <a href="category.html?cat=mens-eyeglasses"
+                  class="flex items-center justify-between px-2.5 py-1.5 rounded-lg hover:bg-slate-100 text-slate-700 hover:text-slate-950 transition-all text-xs font-medium tracking-wide">
+                  <span>PRESCRIPTION GLASSES</span>
+                  <span class="text-[10px] opacity-60 font-mono">166</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- WOMEN -->
+            <div class="mb-2.5">
+              <div
+                class="px-3 py-0.5 text-[11px] font-extrabold tracking-widest uppercase text-slate-900 flex items-center justify-between">
+                <span>WOMEN</span>
+                <span class="text-[9px] font-mono text-slate-400 font-semibold">709 PIECES</span>
+              </div>
+              <div class="mt-1 space-y-0.5 pl-1.5 border-l-2 border-slate-200 ml-3">
+                <a href="category.html?cat=womens-sunglasses"
+                  class="flex items-center justify-between px-2.5 py-1.5 rounded-lg hover:bg-slate-100 text-slate-700 hover:text-slate-950 transition-all text-xs font-medium tracking-wide">
+                  <span>SUNGLASSES</span>
+                  <span class="text-[10px] opacity-60 font-mono">619</span>
+                </a>
+                <a href="category.html?cat=womens-eyeglasses"
+                  class="flex items-center justify-between px-2.5 py-1.5 rounded-lg hover:bg-slate-100 text-slate-700 hover:text-slate-950 transition-all text-xs font-medium tracking-wide">
+                  <span>PRESCRIPTION GLASSES</span>
+                  <span class="text-[10px] opacity-60 font-mono">90</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- KIDS -->
+            <div class="mb-2">
+              <div
+                class="px-3 py-0.5 text-[11px] font-extrabold tracking-widest uppercase text-slate-900 flex items-center justify-between">
+                <span>KIDS</span>
+                <span class="text-[9px] font-mono text-slate-400 font-semibold">71 PIECES</span>
+              </div>
+              <div class="mt-1 space-y-0.5 pl-1.5 border-l-2 border-slate-200 ml-3">
+                <a href="category.html?cat=kids-sunglasses"
+                  class="flex items-center justify-between px-2.5 py-1.5 rounded-lg hover:bg-slate-100 text-slate-700 hover:text-slate-950 transition-all text-xs font-medium tracking-wide">
+                  <span>SUNGLASSES</span>
+                  <span class="text-[10px] opacity-60 font-mono">60</span>
+                </a>
+                <a href="category.html?cat=kids-eyeglasses"
+                  class="flex items-center justify-between px-2.5 py-1.5 rounded-lg hover:bg-slate-100 text-slate-700 hover:text-slate-950 transition-all text-xs font-medium tracking-wide">
+                  <span>PRESCRIPTION GLASSES</span>
+                  <span class="text-[10px] opacity-60 font-mono">11</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="border-t border-slate-100 my-1 pt-1.5"></div>
+            <a href="category.html?cat=ai-glasses"
+              class="flex items-center justify-between px-3.5 py-2 mb-1 rounded-xl hover:bg-slate-100 text-slate-900 transition-all text-xs font-bold tracking-wider uppercase">
+              <span>AI Glasses (Meta)</span>
+              <span class="text-[10px] font-mono text-slate-500">21</span>
+            </a>
+            <a href="category.html?cat=all"
+              class="flex items-center justify-between px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white transition-all text-xs font-bold tracking-wider uppercase">
+              <span>View All Pieces</span>
+              <span class="text-[10px] font-mono">1308</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="#showcase-skyler" onclick="closeAllNavOverlays()" class="hover:opacity-70 transition-opacity py-2">AI
+          GLASSES</a>
+        <a href="#about-showroom-section" onclick="closeAllNavOverlays()"
+          class="hover:text-amber-400 transition-colors py-2 flex items-center gap-1.5"><span
+            class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>ABOUT SHOWROOM</a>
       </nav>
 
-      <!-- Right Header Actions: Search, Profile, Shopping Bag -->
-      <div class="flex items-center gap-3">
+      <!-- Right Header Actions: Search, Profile, Shopping Bag, Mobile Menu -->
+      <div class="flex items-center gap-2 sm:gap-3">
         <!-- Search Button -->
-        <button id="searchBtn" title="Search Collection" aria-label="Search" class="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-slate-950 hover:border-white transition-all shadow-md">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+        <button id="searchBtn" title="Search Collection" aria-label="Search"
+          class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-100 backdrop-blur-md border border-slate-300 flex items-center justify-center text-slate-950 hover:bg-slate-950 hover:text-white transition-all shadow-sm">
+          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
           </svg>
         </button>
 
         <!-- User Profile Button -->
-        <button id="profileBtn" title="User Profile" aria-label="User Profile" class="w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-slate-950 hover:border-white transition-all shadow-md">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+        <button id="profileBtn" title="User Profile" aria-label="User Profile"
+          class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-100 backdrop-blur-md border border-slate-300 flex items-center justify-center text-slate-950 hover:bg-slate-950 hover:text-white transition-all shadow-sm">
+          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
           </svg>
         </button>
 
         <!-- Shopping Bag / Cart Button -->
-        <button id="cartBtn" title="Shopping Bag" aria-label="Shopping Bag" class="relative w-9 h-9 rounded-full bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-slate-950 hover:border-white transition-all shadow-md">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+        <button id="cartBtn" title="Shopping Bag" aria-label="Shopping Bag"
+          class="relative w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-100 backdrop-blur-md border border-slate-300 flex items-center justify-center text-slate-950 hover:bg-slate-950 hover:text-white transition-all shadow-sm">
+          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
           </svg>
-          <span id="cartCountBadge" class="absolute -top-1 -right-1 bg-amber-400 text-slate-950 text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center shadow-sm">0</span>
+          <span id="cartCountBadge"
+            class="absolute -top-1 -right-1 bg-amber-400 text-slate-950 text-[9px] font-black w-3.5 h-3.5 sm:w-4 sm:h-4 rounded-full flex items-center justify-center shadow-sm">0</span>
+        </button>
+
+        <!-- Mobile Navigation Menu Toggle Button -->
+        <button id="mobileMenuBtn" onclick="toggleMobileMenu()" title="Open Navigation Menu"
+          class="lg:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-slate-100 backdrop-blur-md border border-slate-300 flex items-center justify-center text-slate-950 hover:bg-slate-950 hover:text-white transition-all shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
         </button>
       </div>
 
     </div>
   </header>
 
-  <!-- Interactive 3D Scroll-Driven Hero Viewport Canvas -->
-  <section class="relative w-full h-[550vh]" id="hero">
-    <div class="viewport-stage" id="viewportStage">
-      <!-- High Performance Canvas Rendering Engine -->
-      <div class="canvas-wrapper">
-        <canvas id="animation-canvas"></canvas>
-      </div>
-
-      <!-- Custom Dynamic Glow Star Pointer -->
-      <div class="custom-star-cursor" id="starCursor">
-        <div class="cursor-glow-dot"></div>
-      </div>
-
-      <!-- Interactive Portrait Mask Reveal Layer -->
-      <div id="revealLayer" class="reveal-layer">
-        <img src="hero-reveal.jpg?v=302" alt="EYECARE LUXURY Reveal" class="reveal-portrait-img" id="revealPortraitImg" />
-      </div>
-    </div>
-
-    <!-- Scroll Runway Track (550vh for slow, focused scrubbing) -->
-    <div class="scroll-track relative w-full h-[550vh] z-0" id="scrollTrack"></div>
-  </section>
-
-  <!-- Section 2: 3D V-SHAPE COVERFLOW SLIDER (CRYSTAL WHITE PAGE) -->
-  <section id="grid-showcase" class="relative z-20 w-full min-h-screen bg-white text-slate-950 py-16 px-4 md:px-12 flex flex-col justify-center items-center overflow-hidden">
-    <div class="max-w-7xl mx-auto w-full flex flex-col items-center">
-
-      <!-- Swiper 3D V-Shape Coverflow Container -->
-      <div class="w-full relative px-4">
-        <div class="swiper v-coverflow-swiper w-full">
-          <div class="swiper-wrapper">
-            
-            <!-- Slide 1 -->
-            <div class="swiper-slide cursor-pointer group" data-title="MONOLITH TITANIUM I" data-price="$850" data-desc="Precision beta-titanium frame with geometric clear anti-reflective optics.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face (Brand Photo) -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg" alt="MONOLITH TITANIUM I" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face (Brand Photo Reverse Side) -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg" alt="MONOLITH TITANIUM I Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 2 -->
-            <div class="swiper-slide cursor-pointer group" data-title="AURA ECLIPSE SOL" data-price="$920" data-desc="Deep noir cellulose acetate frame with hand-polished beveling and solar tint.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg" alt="AURA ECLIPSE SOL" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg" alt="AURA ECLIPSE SOL Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 3 -->
-            <div class="swiper-slide cursor-pointer group" data-title="LUMEN CHRONO" data-price="$780" data-desc="Featherlight rimless silhouette engineered for seamless ergonomic balance.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/78a6b2ec7b9b897f61ee684445da9a14.jpg.jpeg" alt="LUMEN CHRONO" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/78a6b2ec7b9b897f61ee684445da9a14.jpg.jpeg" alt="LUMEN CHRONO Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/78a6b2ec7b9b897f61ee684445da9a14.jpg.jpeg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/78a6b2ec7b9b897f61ee684445da9a14.jpg.jpeg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/78a6b2ec7b9b897f61ee684445da9a14.jpg.jpeg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/78a6b2ec7b9b897f61ee684445da9a14.jpg.jpeg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 4 -->
-            <div class="swiper-slide cursor-pointer group" data-title="VORTEX SPECTRA SOL" data-price="$960" data-desc="Sculpted aviation-inspired browline with dual-bridge reinforcement.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg" alt="VORTEX SPECTRA SOL" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg" alt="VORTEX SPECTRA SOL Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 5 -->
-            <div class="swiper-slide cursor-pointer group" data-title="NEO-CLASSIC SOL" data-price="$890" data-desc="Bold proportions crafted from hand-polished Japanese organic cellulose acetate.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg" alt="NEO-CLASSIC SOL" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg" alt="NEO-CLASSIC SOL Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 6 -->
-            <div class="swiper-slide cursor-pointer group" data-title="MIRAGE HORIZON" data-price="$820" data-desc="Minimalist rectangular silhouette with diamond beveling for everyday luxury.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg" alt="MIRAGE HORIZON" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg" alt="MIRAGE HORIZON Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 7 -->
-            <div class="swiper-slide cursor-pointer group" data-title="HAUTE TITANIUM VII" data-price="$990" data-desc="Masterpiece edition crafted with ultra-light Beta-Titanium and solar shielding.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/f3982e9c01a34abee2782dcce962fa70.jpg.jpeg" alt="HAUTE TITANIUM VII" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/f3982e9c01a34abee2782dcce962fa70.jpg.jpeg" alt="HAUTE TITANIUM VII Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/f3982e9c01a34abee2782dcce962fa70.jpg.jpeg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/f3982e9c01a34abee2782dcce962fa70.jpg.jpeg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/f3982e9c01a34abee2782dcce962fa70.jpg.jpeg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/f3982e9c01a34abee2782dcce962fa70.jpg.jpeg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 8: BALMAIN COUTURE I -->
-            <div class="swiper-slide cursor-pointer group" data-title="BALMAIN COUTURE I" data-price="$1,150" data-desc="Architectural gold-plated shield with signature Balmain Paris medallion temples.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/balmain-couture-i.jpg" alt="BALMAIN COUTURE I" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/balmain-couture-i.jpg" alt="BALMAIN COUTURE Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/balmain-couture-i.jpg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/balmain-couture-i.jpg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/balmain-couture-i.jpg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/balmain-couture-i.jpg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 9: YVES SAINT LAURENT SOLARIS -->
-            <div class="swiper-slide cursor-pointer group" data-title="YVES SAINT LAURENT SOLARIS" data-price="$1,280" data-desc="High-fashion oversized cat-eye silhouette in hand-polished bevelled noir acetate.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/ysl-solaris-ii.jpg" alt="YVES SAINT LAURENT SOLARIS" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/ysl-solaris-ii.jpg" alt="YVES SAINT LAURENT SOLARIS Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/ysl-solaris-ii.jpg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/ysl-solaris-ii.jpg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/ysl-solaris-ii.jpg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/ysl-solaris-ii.jpg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 10: BALMAIN MONOLITH TITANIUM -->
-            <div class="swiper-slide cursor-pointer group" data-title="BALMAIN MONOLITH TITANIUM" data-price="$1,350" data-desc="Limited edition sculptured titanium browline with integrated solar filters.">
-              <div class="w-full h-full relative slide-3d-block">
-                <div class="block-inner w-full h-full relative">
-                  <!-- Front Face -->
-                  <div class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/balmain-monolith-iii.jpg" alt="BALMAIN MONOLITH TITANIUM" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Back Face -->
-                  <div class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
-                    <img src="photos/newww/balmain-monolith-iii.jpg" alt="BALMAIN MONOLITH Reverse" class="w-full h-full object-cover" />
-                  </div>
-                  <!-- Physical 3D Extruded Side Walls -->
-                  <div class="block-side block-side-left">
-                    <img src="photos/newww/balmain-monolith-iii.jpg" alt="" class="w-full h-full object-cover object-left" />
-                    <div class="side-lighting-overlay side-lighting-left"></div>
-                  </div>
-                  <div class="block-side block-side-right">
-                    <img src="photos/newww/balmain-monolith-iii.jpg" alt="" class="w-full h-full object-cover object-right" />
-                    <div class="side-lighting-overlay side-lighting-right"></div>
-                  </div>
-                  <div class="block-side block-side-top">
-                    <img src="photos/newww/balmain-monolith-iii.jpg" alt="" class="w-full h-full object-cover object-top" />
-                    <div class="side-lighting-overlay side-lighting-top"></div>
-                  </div>
-                  <div class="block-side block-side-bottom">
-                    <img src="photos/newww/balmain-monolith-iii.jpg" alt="" class="w-full h-full object-cover object-bottom" />
-                    <div class="side-lighting-overlay side-lighting-bottom"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          <!-- Swiper Controls -->
-          <div class="swiper-pagination mt-6"></div>
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Section 3: MASTER GSAP 3D SCROLL SEQUENCE - RAY-BAN META SHOWCASE (WAYFARER & SKYLER) -->
-  <section class="meta-pinned-section relative z-20 w-full h-screen p-0 m-0 overflow-hidden cursor-pointer" id="showcase-skyler" data-product-id="meta" title="Click to view Ray-Ban Meta Details">
-    <div id="meta-parallax-track" class="meta-track-container w-full h-screen relative overflow-hidden flex items-center justify-center">
-        
-        <!-- Persistent Brand Header Logo Badge (Z-Index 40) -->
-        <div class="meta-logo-layer absolute top-6 md:top-8 left-1/2 -translate-x-1/2 z-40 pointer-events-none">
-          <div class="meta-logo-box relative flex items-center justify-center min-w-[280px] min-h-[64px] md:min-h-[96px] lg:min-h-[120px]">
-            <img src="meta/rayban-meta-logo.png" alt="Ray-Ban | Meta" class="meta-logo-rayban h-12 md:h-16 lg:h-20 w-auto object-contain select-none filter brightness-0 invert drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)]" />
-            <img src="meta/oakley-meta-logo.png" alt="Oakley | Meta" class="meta-logo-oakley absolute inset-0 m-auto h-20 md:h-28 lg:h-36 max-w-none w-auto object-contain select-none filter brightness-0 invert drop-shadow-[0_12px_30px_rgba(0,0,0,0.9)] opacity-0" />
-          </div>
-        </div>
-
-        <!-- ================= SCENE 1: WAYFARER (SNOWY MOUNTAINS) ================= -->
-        <div id="meta-scene-1" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
-          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
-          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
-            <img src="meta/new meta section/scene1_top_bg.png" alt="Wayfarer Mountain Sky Top" class="scene1-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
-            <img src="meta/new meta section/scene1_bottom_bg.png" alt="Wayfarer Ice Ground Bottom" class="scene1-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
-            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60 pointer-events-none"></div>
-          </div>
-
-          <!-- Layer 2: Text "WAYFARER" (Z-Index 2) -->
-          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <h1 class="scene1-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">WAYFARER</h1>
-          </div>
-
-          <!-- Layer 3: Sunglasses Wayfarer (Z-Index 3) -->
-          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <div class="meta-product-wrapper scene1-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
-              <img src="meta/new meta section/329269-removebg-preview (1).png" alt="Ray-Ban Meta Wayfarer" class="scene1-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(0,0,0,0.7)] select-none pointer-events-auto cursor-pointer" />
-            </div>
-          </div>
-
-          <!-- Interactive Action Hint (Z-Index 40) -->
-          <div class="scene1-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-2xl pointer-events-auto">
-            <span>EXPLORE WAYFARER</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          </div>
-        </div>
-
-        <!-- ================= SCENE 2: SKYLER (SPRING MOSS & BLOSSOM) ================= -->
-        <div id="meta-scene-2" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
-          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
-          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
-            <img src="meta/new meta section/scene2_top_bg.png" alt="Skyler Blossom Sky Top" class="scene2-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
-            <img src="meta/new meta section/scene2_bottom_bg.png" alt="Skyler Moss Ground Bottom" class="scene2-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
-            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/50 pointer-events-none"></div>
-          </div>
-
-          <!-- Layer 2: Text "SKYLER" (Z-Index 2) -->
-          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <h1 class="scene2-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">SKYLER</h1>
-          </div>
-
-          <!-- Layer 3: Sunglasses Skyler (Z-Index 3) -->
-          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <div class="meta-product-wrapper scene2-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
-              <img src="meta/new meta section/329281-removebg-preview (1).png" alt="Ray-Ban Meta Skyler" class="scene2-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(230,120,150,0.5)] select-none pointer-events-auto cursor-pointer" />
-            </div>
-          </div>
-
-          <!-- Interactive Action Hint (Z-Index 40) -->
-          <div class="scene2-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/30 backdrop-blur-md border border-white/50 px-6 py-2.5 rounded-full text-slate-950 text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-slate-950 hover:text-white transition-all shadow-xl pointer-events-auto">
-            <span>EXPLORE SKYLER</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          </div>
-        </div>
-
-        <!-- ================= SCENE 3: HSTN (DESERT DUNES) ================= -->
-        <div id="meta-scene-3" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
-          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
-          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
-            <img src="meta/new meta section/scene3_top_bg.png" alt="HSTN Desert Sky Top" class="scene3-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
-            <img src="meta/new meta section/scene3_bottom_bg.png" alt="HSTN Sand Dunes Bottom" class="scene3-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
-            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/50 pointer-events-none"></div>
-          </div>
-
-          <!-- Layer 2: Text "HSTN" (Z-Index 2) -->
-          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <h1 class="scene3-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">HSTN</h1>
-          </div>
-
-          <!-- Layer 3: Sunglasses HSTN (Z-Index 3) -->
-          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <div class="meta-product-wrapper scene3-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
-              <img src="meta/new meta section/scene3_glasses.png" alt="Oakley Meta HSTN" class="scene3-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(215,160,50,0.5)] select-none pointer-events-auto cursor-pointer" />
-            </div>
-          </div>
-
-          <!-- Interactive Action Hint (Z-Index 40) -->
-          <div class="scene3-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-xl pointer-events-auto">
-            <span>EXPLORE HSTN</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          </div>
-        </div>
-
-        <!-- ================= SCENE 4: VANGUARD (STADIUM & VOLCANIC SKY) ================= -->
-        <div id="meta-scene-4" class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
-          <!-- Layer 1: Background Layer (Z-Index 1) -->
-          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
-            <img src="meta/new meta section/scene4_bg.jpg" alt="Vanguard Red Stadium Sky" class="scene4-bg absolute inset-0 w-full h-full object-cover select-none" />
-            <div class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60 pointer-events-none"></div>
-          </div>
-
-          <!-- Layer 2: Text "VANGUARD" (Z-Index 2) -->
-          <div class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <h1 class="scene4-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">VANGUARD</h1>
-          </div>
-
-          <!-- Layer 3: Sunglasses Vanguard (Z-Index 3) -->
-          <div class="meta-layer meta-product-layer z-3 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
-            <div class="meta-product-wrapper scene4-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
-              <img src="meta/new meta section/scene4_glasses.png" alt="Oakley Meta Vanguard" class="scene4-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(220,40,30,0.6)] select-none pointer-events-auto cursor-pointer" />
-            </div>
-          </div>
-
-          <!-- Interactive Action Hint (Z-Index 40) -->
-          <div class="scene4-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-xl pointer-events-auto">
-            <span>EXPLORE VANGUARD</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          </div>
-        </div>
-
-    </div>
-  </section>
-
-
-  <!-- Interactive Product Detail Modal Viewport Overlay -->
-  <div id="productModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-8 opacity-0 pointer-events-none transition-all duration-300">
-    <!-- Backdrop overlay -->
-    <div id="modalBackdrop" class="absolute inset-0 bg-slate-950/80 backdrop-blur-xl"></div>
-
-    <!-- Modal Card Container -->
-    <div id="modalContent" class="relative z-10 w-full max-w-4xl bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl transform scale-95 transition-all duration-300 flex flex-col md:flex-row max-h-[90vh]">
-      <!-- Close Button -->
-      <button id="modalCloseBtn" aria-label="Close Product View" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/10 hover:bg-white hover:text-slate-950 text-white flex items-center justify-center transition-all">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+  <!-- Mobile Live Preview QR Modal -->
+  <div id="mobileQrModal"
+    class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300 px-4">
+    <div
+      class="bg-white rounded-3xl p-6 sm:p-8 max-w-sm w-full shadow-2xl text-slate-900 text-center relative border border-slate-100 transform scale-95 transition-transform duration-300"
+      id="mobileQrModalCard">
+      <button onclick="toggleMobileQrModal()"
+        class="absolute top-4 right-4 p-2 text-slate-400 hover:text-slate-900 transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
       </button>
-
-      <!-- Modal Product Image Preview Column -->
-      <div class="w-full md:w-1/2 bg-slate-950/50 p-8 flex items-center justify-center relative overflow-hidden min-h-[300px]">
-        <img id="modalProductImg" src="" alt="Product" class="max-h-[70vh] w-auto object-contain transition-transform duration-500 hover:scale-105" />
+      <div
+        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold uppercase tracking-wider mb-4">
+        <span>📱 Mobile Experience</span>
       </div>
-
-      <!-- Modal Product Information & Details Column -->
-      <div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col justify-between overflow-y-auto">
-        <div>
-          <!-- Brand Badge & Category -->
-          <div class="flex items-center gap-2 mb-3">
-            <span id="modalBrandBadge" class="px-3 py-1 bg-amber-400/20 text-amber-300 text-[10px] font-black uppercase tracking-widest rounded-full">HAUTE OPTICS</span>
-            <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">LIMITED EDITION</span>
-          </div>
-
-          <!-- Product Title & Price -->
-          <h2 id="modalProductTitle" class="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-2"></h2>
-          <div class="text-xl md:text-2xl font-black text-amber-400 mb-4" id="modalProductPrice"></div>
-
-          <!-- Description -->
-          <p id="modalProductDesc" class="text-sm text-slate-300 leading-relaxed mb-6"></p>
-
-          <!-- Specifications List -->
-          <div class="border-t border-b border-slate-800 py-4 mb-6 space-y-2 text-xs">
-            <div class="flex justify-between"><span class="text-slate-400 font-semibold">Optical Lens:</span><span class="text-white font-medium" id="modalSpecLens">Ultra Anti-Reflective Optics</span></div>
-            <div class="flex justify-between"><span class="text-slate-400 font-semibold">Frame Material:</span><span class="text-white font-medium" id="modalSpecFrame">Cellulose Acetate & Titanium</span></div>
-            <div class="flex justify-between"><span class="text-slate-400 font-semibold">Smart Meta Integration:</span><span class="text-white font-medium" id="modalSpecSmart">Dual Ultra-HD Camera & Speakers</span></div>
-          </div>
-        </div>
-
-        <!-- Modal Actions -->
-        <div class="space-y-3">
-          <button id="modalAddToCartBtn" class="w-full py-3.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm tracking-wider uppercase rounded-xl transition-all shadow-lg hover:shadow-amber-400/20 flex items-center justify-center gap-2">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
-            <span>ADD TO CART</span>
-          </button>
-          <button id="modalBuyNowBtn" class="w-full py-3.5 bg-white/10 hover:bg-white text-white hover:text-slate-950 border border-white/20 font-bold text-sm tracking-wider uppercase rounded-xl transition-all flex items-center justify-center gap-2">
-            <span>BUY NOW WITH ONE-CLICK</span>
-          </button>
-        </div>
-
+      <h3 class="text-lg font-black tracking-tight text-slate-950 mb-1">Scan to Test on Mobile</h3>
+      <p class="text-xs text-slate-500 mb-4">Scan with your smartphone camera on Wi-Fi to test the mobile vertical
+        scroll animation live.</p>
+      <div class="p-3 bg-slate-50 rounded-2xl inline-block border border-slate-200 shadow-inner mb-4">
+        <img src="mobile-qr.png" alt="Mobile Preview QR Code" class="w-48 h-48 rounded-xl object-contain mx-auto" />
+      </div>
+      <div
+        class="bg-slate-100 rounded-xl p-2.5 text-xs font-mono text-slate-800 select-all border border-slate-200 mb-3 break-all">
+        http://192.168.0.110:8080/
+      </div>
+      <a href="http://192.168.0.110:8080/" target="_blank"
+        class="block w-full py-2.5 px-4 bg-slate-950 hover:bg-slate-800 text-white rounded-xl text-xs font-bold tracking-widest uppercase transition-colors">
+        Open Mobile URL →
+      </a>
+      <div class="mt-2.5 pt-2.5 border-t border-slate-100">
+        <a href="mobile-preview.html"
+          class="block w-full py-2 px-3 bg-slate-100 hover:bg-slate-200 text-slate-900 rounded-xl text-xs font-semibold transition-colors">
+          💻 Open Desktop Phone Simulator →
+        </a>
       </div>
     </div>
   </div>
 
-  <!-- Footer (Crystal White Base) -->
-  <footer id="about" class="bg-white border-t border-slate-100 text-slate-400 text-xs py-12 px-6 text-center relative z-20">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-      <p class="text-slate-400">© 2026 All rights reserved.</p>
-      <div class="flex gap-6 text-slate-400 font-bold uppercase tracking-wider">
-        <a href="#hero" class="hover:text-slate-950 transition-colors">BRANDS</a>
-        <a href="#grid-showcase" class="hover:text-slate-950 transition-colors">CATEGORIES</a>
-        <a href="#showcase-skyler" class="hover:text-slate-950 transition-colors">SKYLER</a>
+  <!-- Global Navigation Backdrop Overlay (Frosted Glass) -->
+  <div id="navGlobalBackdrop" onclick="closeAllNavOverlays()"
+    class="fixed inset-0 z-40 bg-black/40 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300">
+  </div>
+
+  <!-- Luxury Search Modal / Bar -->
+  <div id="luxurySearchModal"
+    class="fixed top-0 left-0 w-full z-50 opacity-0 pointer-events-none -translate-y-4 transition-all duration-300 px-4">
+    <div
+      class="max-w-3xl mx-auto mt-20 p-6 bg-white/98 backdrop-blur-2xl border border-slate-200 rounded-3xl shadow-2xl text-slate-900">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <div class="flex items-center gap-3 w-full pr-4">
+          <svg class="w-5 h-5 text-amber-500 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <input type="text" id="globalSearchInput"
+            placeholder="Search EYE CARE (e.g. Tom Ford, Ray-Ban, Aviator, Wayfarer, Titanium)..."
+            class="w-full bg-transparent text-sm md:text-base text-slate-900 placeholder-slate-400 focus:outline-none tracking-wide font-sans" />
+        </div>
+        <button onclick="closeAllNavOverlays()"
+          class="p-2 rounded-full hover:bg-slate-100 text-slate-400 hover:text-slate-900 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <!-- Quick Search Suggestions -->
+      <div class="mt-4 flex flex-wrap items-center gap-2 text-xs">
+        <span class="text-slate-400 font-mono text-[10px] uppercase tracking-wider mr-2">Featured Archives:</span>
+
+        <a href="police.html"
+          class="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors font-bold border border-slate-200">Police
+          (41)</a>
+        <a href="philipp-plein.html"
+          class="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors font-bold border border-slate-200">Philipp
+          Plein (69)</a>
+        <a href="tomford.html"
+          class="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors font-bold border border-slate-200">Tom
+          Ford (231)</a>
+        <a href="rayban.html"
+          class="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors font-bold border border-slate-200">Ray-Ban
+          (785)</a>
+        <a href="#grid-showcase" onclick="closeAllNavOverlays()"
+          class="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors font-semibold border border-slate-200">Titanium
+          Monolith</a>
+        <a href="category.html?cat=ai-glasses" onclick="closeAllNavOverlays()"
+          class="px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-900 transition-colors font-semibold border border-slate-200">AI
+          Smart Glasses (21)</a>
       </div>
     </div>
-  </footer>
+  </div>
 
-  <script src="app.js?v=702"></script>
+  <!-- Luxury Profile VIP Lounge Drawer -->
+  <div id="luxuryProfileModal"
+    class="fixed top-0 right-0 h-full w-full max-w-sm z-50 bg-white border-l border-slate-200 text-slate-900 p-6 flex flex-col justify-between shadow-2xl translate-x-full transition-transform duration-300">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <div class="flex items-center gap-2.5">
+          <div
+            class="w-8 h-8 rounded-full bg-gradient-to-tr from-amber-400 to-amber-200 flex items-center justify-center font-black text-slate-950 text-xs shadow-md">
+            VIP</div>
+          <span class="font-extrabold text-sm tracking-widest uppercase text-slate-950">Client Concierge</span>
+        </div>
+        <button onclick="closeAllNavOverlays()" class="p-2 text-slate-400 hover:text-slate-950 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="mt-6 space-y-4 text-xs">
+        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+          <span
+            class="text-[10px] font-mono uppercase tracking-widest text-amber-700 block mb-1 font-bold">Status</span>
+          <h4 class="text-sm font-bold text-slate-950">VIP Private Collector</h4>
+          <p class="text-slate-500 text-[11px] mt-1 leading-relaxed">Complimentary white-glove courier & priority
+            atelier reservations active.</p>
+        </div>
+        <div class="space-y-2">
+          <a href="tomford.html"
+            class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-colors border border-slate-200">
+            <span>Explore Tom Ford Private Horn</span>
+            <span>→</span>
+          </a>
+          <a href="rayban.html"
+            class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-colors border border-slate-200">
+            <span>Explore Ray-Ban Classics & Scuderia</span>
+            <span>→</span>
+          </a>
+          <a href="category.html?cat=ai-glasses"
+            class="flex items-center justify-between p-3.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-colors border border-slate-200">
+            <span>Explore AI Smart Glasses (Meta)</span>
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="pt-4 border-t border-slate-100 text-center text-[11px] text-slate-400">
+      EYE CARE Authorized Atelier
+    </div>
+  </div>
+
+  <!-- Luxury Shopping Bag Drawer -->
+  <div id="luxuryCartModal"
+    class="fixed top-0 right-0 h-full w-full max-w-sm z-50 bg-white border-l border-slate-200 text-slate-900 p-6 flex flex-col justify-between shadow-2xl translate-x-full transition-transform duration-300">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <div class="flex items-center gap-2">
+          <span class="font-extrabold text-sm tracking-widest uppercase text-slate-950">Shopping Bag</span>
+          <span id="luxuryCartCount" class="text-xs font-mono text-slate-500 font-bold">(0)</span>
+        </div>
+        <button onclick="closeAllNavOverlays()" class="p-2 text-slate-400 hover:text-slate-950 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="luxuryCartItems" class="mt-6 space-y-4 max-h-[60vh] overflow-y-auto pr-1">
+        <p class="text-xs text-slate-400 text-center py-12">Your luxury bag is currently empty.</p>
+      </div>
+    </div>
+    <div class="pt-5 border-t border-slate-100 space-y-3">
+      <div class="flex justify-between text-xs font-bold">
+        <span class="text-slate-500">Subtotal</span>
+        <span id="luxuryCartTotal" class="text-slate-950 font-mono font-bold">₹0</span>
+      </div>
+      <a href="tomford.html"
+        class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg">
+        Browse Tom Ford Collection →
+      </a>
+      <a href="rayban.html"
+        class="block w-full py-3 bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg">
+        Browse Ray-Ban Collection →
+      </a>
+    </div>
+  </div>
+
+  <!-- Slide-out Luxury Mobile Navigation Drawer -->
+  <div id="mobileMenuDrawer" class="fixed inset-0 z-50 pointer-events-none transition-opacity duration-300 opacity-0">
+    <div id="mobileMenuBackdrop" onclick="toggleMobileMenu()" class="absolute inset-0 bg-black/60 backdrop-blur-sm">
+    </div>
+    <div
+      class="absolute top-0 right-0 h-full w-[82vw] max-w-xs bg-white text-slate-900 border-l border-slate-200 p-6 flex flex-col justify-between shadow-2xl transform translate-x-full transition-transform duration-300 pointer-events-auto"
+      id="mobileDrawerPanel">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-slate-100">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-red-600"></span>
+            <img src="eyecare-nav-logo.png?v=9" alt="EYE CARE" class="h-5 sm:h-6 w-auto object-contain" />
+          </div>
+          <button onclick="toggleMobileMenu()" class="p-2 text-slate-400 hover:text-slate-950">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="mt-6 space-y-3 text-xs font-bold tracking-widest uppercase">
+          <div class="px-3 py-1.5 text-slate-400 font-extrabold text-[11px] tracking-widest">
+            BRANDS
+          </div>
+          <div class="pl-2 space-y-2 border-l border-slate-200 ml-2">
+            <a href="armani-exchange.html"
+              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+              <span>ARMANI EXCHANGE</span>
+              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="arnette.html"
+              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+              <span>ARNETTE</span>
+              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="balmain.html"
+              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+              <span>BALMAIN PARIS</span>
+              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="philipp-plein.html"
+              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+              <span>PHILIP PLEIN</span>
+              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="police.html"
+              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+              <span>POLICE</span>
+              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="rayban.html"
+              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+              <span>RAY-BAN</span>
+              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="tomford.html"
+              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+              <span>TOM FORD</span>
+              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+          <div class="px-3 py-1.5 text-slate-400 font-extrabold text-[11px] tracking-widest mt-1 uppercase">
+            CATEGORIES
+          </div>
+          <div class="space-y-2.5 px-2">
+            <!-- MAN -->
+            <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
+              <div
+                class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
+                <span>MAN</span>
+                <span class="text-[9px] font-mono text-slate-400">859 PIECES</span>
+              </div>
+              <div class="space-y-1">
+                <a href="category.html?cat=mens-sunglasses" onclick="toggleMobileMenu()"
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                  <span>SUNGLASSES</span>
+                  <span class="text-[9px] font-mono text-slate-400">693</span>
+                </a>
+                <a href="category.html?cat=mens-eyeglasses" onclick="toggleMobileMenu()"
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                  <span>PRESCRIPTION GLASSES</span>
+                  <span class="text-[9px] font-mono text-slate-400">166</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- WOMEN -->
+            <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
+              <div
+                class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
+                <span>WOMEN</span>
+                <span class="text-[9px] font-mono text-slate-400">709 PIECES</span>
+              </div>
+              <div class="space-y-1">
+                <a href="category.html?cat=womens-sunglasses" onclick="toggleMobileMenu()"
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                  <span>SUNGLASSES</span>
+                  <span class="text-[9px] font-mono text-slate-400">619</span>
+                </a>
+                <a href="category.html?cat=womens-eyeglasses" onclick="toggleMobileMenu()"
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                  <span>PRESCRIPTION GLASSES</span>
+                  <span class="text-[9px] font-mono text-slate-400">90</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- KIDS -->
+            <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
+              <div
+                class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
+                <span>KIDS</span>
+                <span class="text-[9px] font-mono text-slate-400">71 PIECES</span>
+              </div>
+              <div class="space-y-1">
+                <a href="category.html?cat=kids-sunglasses" onclick="toggleMobileMenu()"
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                  <span>SUNGLASSES</span>
+                  <span class="text-[9px] font-mono text-slate-400">60</span>
+                </a>
+                <a href="category.html?cat=kids-eyeglasses" onclick="toggleMobileMenu()"
+                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                  <span>PRESCRIPTION GLASSES</span>
+                  <span class="text-[9px] font-mono text-slate-400">11</span>
+                </a>
+              </div>
+            </div>
+
+            <a href="category.html?cat=ai-glasses" onclick="toggleMobileMenu()"
+              class="flex items-center justify-between p-2.5 rounded-xl bg-slate-100 text-slate-900 font-bold tracking-wider hover:bg-slate-200 transition-all text-xs mb-1.5">
+              <span>AI Glasses (Ray-Ban | Meta)</span>
+              <span class="text-[9px] font-mono text-slate-500">21</span>
+            </a>
+            <a href="category.html?cat=all" onclick="toggleMobileMenu()"
+              class="flex items-center justify-between p-2.5 rounded-xl bg-slate-900 text-white font-bold tracking-wider hover:bg-slate-800 transition-all text-xs">
+              <span>View All Pieces</span>
+              <span class="text-[9px] font-mono text-slate-300">1308</span>
+            </a>
+          </div>
+          <a href="category.html?cat=ai-glasses" onclick="toggleMobileMenu()"
+            class="block p-3 rounded-xl hover:bg-slate-100 text-slate-800 transition-all font-semibold">
+            RAY-BAN | AI GLASSES
+          </a>
+          <a href="#about-showroom-section" onclick="toggleMobileMenu()"
+            class="block p-3 rounded-xl hover:bg-slate-100 text-slate-900 transition-all font-bold flex items-center justify-between">
+            <span>ABOUT 3D SHOWROOM</span>
+            <span class="text-[10px] font-mono text-amber-600 bg-amber-100 px-2 py-0.5 rounded-full font-bold">360°
+              ROTUNDA</span>
+          </a>
+          <a href="#hero" onclick="toggleMobileMenu()"
+            class="block p-3 rounded-xl hover:bg-slate-100 text-slate-800 transition-all font-semibold">
+            HAUTE EYEWEAR ATELIER
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-5 border-t border-slate-100">
+        <a href="rayban.html"
+          class="w-full py-3 bg-slate-950 hover:bg-slate-800 text-white font-black text-xs tracking-widest uppercase rounded-xl flex items-center justify-center gap-2 shadow-lg transition-colors">
+          <span>VIEW FULL 785+ PIECES →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Semantic Main Landmark (AI Crawling & Accessibility) -->
+  <main id="mainContent" itemscope itemtype="https://schema.org/OpticalShop">
+
+    <!-- ======================================================== -->
+    <!-- PC INTERACTIVE 3D HERO CHARACTER (DESKTOP ONLY: >= 769px) -->
+    <!-- Mouse-Tracking 3D Character Video beneath Navigation Bar -->
+    <!-- ======================================================== -->
+    <section id="pc-hero-interactive" class="pc-hero-section relative w-full"
+      aria-label="Eye Care Haute Eyewear Atelier Hero">
+      <div class="pc-hero-wrapper w-full flex flex-col items-center justify-center">
+
+        <!-- Widescreen Interactive Stage Container (Strict 848:478 Landscape Containment) -->
+        <div class="pc-hero-stage-container relative overflow-hidden">
+
+          <!-- Base Idle Poster Image (Zero-Delay Paint of Character Looking Straight Ahead) -->
+          <img id="pcHeroPoster" src="assets/pc-hero/pc-hero-static-idle-4k.webp?v=v18_static_4k"
+            alt="EYE CARE 3D Streetwear Character on Chrome Logo"
+            class="pc-hero-asset pc-hero-poster absolute inset-0 w-full h-full select-none pointer-events-none"
+            loading="eager" />
+
+          <!-- High-Performance Interactive Canvas (Butter-Smooth 60/120fps Cursor Tracking) -->
+          <canvas id="pcHeroCanvas"
+            class="pc-hero-asset pc-hero-canvas absolute inset-0 w-full h-full select-none pointer-events-none"></canvas>
+
+          <!-- Mouse Interaction Surface Spanning the Full Stage -->
+          <div id="pcHeroSurface" class="pc-hero-hover-surface absolute inset-0 z-10 cursor-default"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================== -->
+    <!-- INTERACTIVE 3D HERO CHARACTER (CROSS-DEVICE NATIVE HERO) -->
+    <!-- ======================================================== -->
+    <section id="mobile-hero-interactive" class="mobile-gaze-section relative w-full bg-white">
+      <div class="mobile-gaze-wrapper w-full flex flex-col items-center justify-center">
+
+        <!-- Portrait Interactive Stage Container (Seamless Full-Bleed 504:850 Native Hero) -->
+        <div class="mobile-gaze-stage-container relative aspect-[504/850] overflow-hidden bg-white">
+
+          <!-- Base Idle Poster Image (Instant Zero-Delay Paint) -->
+          <img id="mobileGazePoster" src="assets/mobile-hero/idle-poster.webp?v=v3_atlas64"
+            alt="Eye Care 3D Character Sitting on Chrome Logo"
+            class="mobile-gaze-asset mobile-gaze-poster absolute inset-0 w-full h-full select-none pointer-events-none"
+            loading="eager" />
+
+          <!-- High-Performance Interactive Sprite-Sheet Canvas (Butter-Smooth 60/120fps) -->
+          <canvas id="mobileGazeCanvas"
+            class="mobile-gaze-asset mobile-gaze-canvas absolute inset-0 w-full h-full select-none pointer-events-none"></canvas>
+
+          <!-- Pointer & Touch Interaction Surface (Smooth Gaze Tracking Across Screen) -->
+          <div id="mobileGazeTouchSurface" class="mobile-gaze-touch-surface absolute inset-0 z-10 cursor-default"></div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <section id="grid-showcase"
+      class="relative z-20 w-full bg-white text-slate-950 py-6 sm:py-10 px-4 md:px-8 flex flex-col items-center">
+      <div class="max-w-7xl mx-auto w-full flex flex-col items-center">
+
+        <!-- Swiper 3D V-Shape Coverflow Container -->
+        <div class="w-full relative">
+          <div class="swiper v-coverflow-swiper w-full">
+            <div class="swiper-wrapper">
+
+              <!-- Slide 1 -->
+              <div class="swiper-slide cursor-pointer group" data-title="MONOLITH TITANIUM I" data-price="$850"
+                data-desc="Precision beta-titanium frame with geometric clear anti-reflective optics.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face (Brand Photo) -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg"
+                        alt="MONOLITH TITANIUM I" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face (Brand Photo Reverse Side) -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg"
+                        alt="MONOLITH TITANIUM I Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/13c5955024d05428c129bc324f9d5fc0.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="swiper-slide cursor-pointer group" data-title="AURA ECLIPSE SOL" data-price="$920"
+                data-desc="Deep noir cellulose acetate frame with hand-polished beveling and solar tint.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg"
+                        alt="AURA ECLIPSE SOL" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg"
+                        alt="AURA ECLIPSE SOL Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/43c91301be7d1e569bb26bc40da3cf16.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="swiper-slide cursor-pointer group" data-title="LUMEN CHRONO" data-price="$780"
+                data-desc="Featherlight rimless silhouette engineered for seamless ergonomic balance.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/swarovski_framed.jpg" alt="LUMEN CHRONO"
+                        class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/swarovski_framed.jpg"
+                        alt="LUMEN CHRONO Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/swarovski_framed.jpg" alt=""
+                        class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/swarovski_framed.jpg" alt=""
+                        class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/swarovski_framed.jpg" alt=""
+                        class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/swarovski_framed.jpg" alt=""
+                        class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="swiper-slide cursor-pointer group" data-title="VORTEX SPECTRA SOL" data-price="$960"
+                data-desc="Sculpted aviation-inspired browline with dual-bridge reinforcement.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg"
+                        alt="VORTEX SPECTRA SOL" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg"
+                        alt="VORTEX SPECTRA SOL Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/Picsart_26-09-02_21-00-13-386.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="swiper-slide cursor-pointer group" data-title="NEO-CLASSIC SOL" data-price="$890"
+                data-desc="Bold proportions crafted from hand-polished Japanese organic cellulose acetate.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg"
+                        alt="NEO-CLASSIC SOL" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg"
+                        alt="NEO-CLASSIC SOL Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/c1c3ccb00f3f7a4be85a6ab19bef8c35.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 6 -->
+              <div class="swiper-slide cursor-pointer group" data-title="MIRAGE HORIZON" data-price="$820"
+                data-desc="Minimalist rectangular silhouette with diamond beveling for everyday luxury.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg"
+                        alt="MIRAGE HORIZON" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg"
+                        alt="MIRAGE HORIZON Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/ccb8a6e9ace75d9e35757561a88e2f25.jpg.jpeg"
+                        alt="" class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 7 -->
+              <div class="swiper-slide cursor-pointer group" data-title="HAUTE TITANIUM VII" data-price="$990"
+                data-desc="Masterpiece edition crafted with ultra-light Beta-Titanium and solar shielding.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/gucci_framed.jpg?v=ultra_v2"
+                        alt="HAUTE TITANIUM VII" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/gucci_framed.jpg?v=ultra_v2"
+                        alt="HAUTE TITANIUM VII Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls (Image Extruded Across Z-Axis) -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/gucci_framed.jpg?v=ultra_v2" alt=""
+                        class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/gucci_framed.jpg?v=ultra_v2" alt=""
+                        class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/gucci_framed.jpg?v=ultra_v2" alt=""
+                        class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/gucci_framed.jpg?v=ultra_v2" alt=""
+                        class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 8: BALMAIN COUTURE I -->
+              <div class="swiper-slide cursor-pointer group" data-title="BALMAIN COUTURE I" data-price="$1,150"
+                data-desc="Architectural gold-plated shield with signature Balmain Paris medallion temples.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-couture-i.jpg"
+                        alt="BALMAIN COUTURE I" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-couture-i.jpg"
+                        alt="BALMAIN COUTURE Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-couture-i.jpg" alt=""
+                        class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-couture-i.jpg" alt=""
+                        class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-couture-i.jpg" alt=""
+                        class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-couture-i.jpg" alt=""
+                        class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 9: YVES SAINT LAURENT SOLARIS -->
+              <div class="swiper-slide cursor-pointer group" data-title="YVES SAINT LAURENT SOLARIS" data-price="$1,280"
+                data-desc="High-fashion oversized cat-eye silhouette in hand-polished bevelled noir acetate.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/ysl-solaris-ii.jpg"
+                        alt="YVES SAINT LAURENT SOLARIS" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/ysl-solaris-ii.jpg"
+                        alt="YVES SAINT LAURENT SOLARIS Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/ysl-solaris-ii.jpg" alt=""
+                        class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/ysl-solaris-ii.jpg" alt=""
+                        class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/ysl-solaris-ii.jpg" alt=""
+                        class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/ysl-solaris-ii.jpg" alt=""
+                        class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 10: BALMAIN MONOLITH TITANIUM -->
+              <div class="swiper-slide cursor-pointer group" data-title="BALMAIN MONOLITH TITANIUM" data-price="$1,350"
+                data-desc="Limited edition sculptured titanium browline with integrated solar filters.">
+                <div class="w-full h-full relative slide-3d-block">
+                  <div class="block-inner w-full h-full relative">
+                    <!-- Front Face -->
+                    <div
+                      class="block-face block-face-front w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-monolith-iii.jpg"
+                        alt="BALMAIN MONOLITH TITANIUM" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Back Face -->
+                    <div
+                      class="block-face block-face-back w-full h-full rounded-3xl overflow-hidden shadow-2xl absolute inset-0">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-monolith-iii.jpg"
+                        alt="BALMAIN MONOLITH Reverse" class="w-full h-full object-cover" />
+                    </div>
+                    <!-- Physical 3D Extruded Side Walls -->
+                    <div class="block-side block-side-left">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-monolith-iii.jpg" alt=""
+                        class="w-full h-full object-cover object-left" />
+                      <div class="side-lighting-overlay side-lighting-left"></div>
+                    </div>
+                    <div class="block-side block-side-right">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-monolith-iii.jpg" alt=""
+                        class="w-full h-full object-cover object-right" />
+                      <div class="side-lighting-overlay side-lighting-right"></div>
+                    </div>
+                    <div class="block-side block-side-top">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-monolith-iii.jpg" alt=""
+                        class="w-full h-full object-cover object-top" />
+                      <div class="side-lighting-overlay side-lighting-top"></div>
+                    </div>
+                    <div class="block-side block-side-bottom">
+                      <img loading="lazy" decoding="async" src="photos/newww/balmain-monolith-iii.jpg" alt=""
+                        class="w-full h-full object-cover object-bottom" />
+                      <div class="side-lighting-overlay side-lighting-bottom"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Swiper Controls -->
+              <div class="swiper-pagination mt-6"></div>
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+            </div>
+          </div>
+
+        </div>
+    </section>
+
+    <!-- =======================================================================
+       3D CIRCULAR ROTATING CARD GRID SECTION (REFERENCE VIDEO SPECIFICATION)
+       Clean square cards, right-to-left depth scaling, central "Push", and smooth angular drag.
+       ======================================================================= -->
+    <section class="circular-grid-section" id="circularGridSection" aria-label="Interactive 3D Circular Grid Gallery">
+
+      <!-- Central Centerpiece: Metallic Chrome 3D "Essentials" Image & Cursive Fallback -->
+      <div class="circular-center-badge" id="circularCenterBadge">
+        <picture>
+          <source srcset="assets/circular-grid/opt_essentials-chrome.webp" type="image/webp">
+          <img src="assets/circular-grid/opt_essentials-chrome.webp" alt="Essentials" class="circular-center-img"
+            loading="eager" fetchpriority="high" decoding="sync" />
+        </picture>
+        <div id="circularScriptFallback" class="circular-script-fallback">
+          <span class="central-script-word">essentials</span>
+        </div>
+      </div>
+
+      <!-- Orbit Stage: Square Cards Orbiting Around Central Text -->
+      <div class="circular-stage" id="circularGridStage">
+        <!-- Populated via assets/circular-grid/circular-grid.js -->
+      </div>
+
+    </section>
+
+    <!-- Section 3: MASTER GSAP 3D SCROLL SEQUENCE - RAY-BAN META SHOWCASE (WAYFARER & SKYLER) -->
+    <section class="meta-pinned-section relative z-20 w-full h-screen p-0 m-0 overflow-hidden" id="showcase-skyler"
+      data-product-id="meta">
+      <div id="meta-parallax-track"
+        class="meta-track-container w-full h-screen relative overflow-hidden flex items-center justify-center">
+
+        <!-- Persistent Brand Header Logo Badge (Z-Index 40, Positioned Cleanly Below Navbar) -->
+        <div
+          class="meta-logo-layer absolute top-[84px] sm:top-[92px] md:top-[100px] left-1/2 -translate-x-1/2 z-40 pointer-events-none">
+          <div
+            class="meta-logo-box relative flex items-center justify-center min-w-[280px] min-h-[50px] md:min-h-[72px] lg:min-h-[88px]">
+            <img src="meta/rayban-meta-logo.png" alt="Ray-Ban | Meta"
+              class="meta-logo-rayban h-10 md:h-14 lg:h-16 w-auto object-contain select-none filter brightness-0 invert drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)]" />
+            <img src="meta/oakley-meta-logo.png" alt="Oakley | Meta"
+              class="meta-logo-oakley absolute inset-0 m-auto h-16 md:h-22 lg:h-26 max-w-none w-auto object-contain select-none filter brightness-0 invert drop-shadow-[0_12px_30px_rgba(0,0,0,0.9)] opacity-0" />
+          </div>
+        </div>
+
+        <!-- ================= SCENE 0: AVIATOR (DESERT SAND & DRIFTWOOD) ================= -->
+        <div id="meta-scene-0"
+          class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Layer (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <picture class="block w-full h-full">
+              <source media="(max-width: 768px)" srcset="meta/scene0_bg_mobile.jpg">
+              <img src="meta/new meta section/scene0_bg.jpg" alt="Ray-Ban Meta Aviator Background"
+                class="scene0-bg absolute inset-0 w-full h-full object-cover select-none" />
+            </picture>
+            <div
+              class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/45 pointer-events-none">
+            </div>
+          </div>
+
+          <!-- Layer 2: Text "AVIATOR" (Z-Index 2) -->
+          <div
+            class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1
+              class="scene0-text-img font-black uppercase leading-none select-none filter whitespace-nowrap text-center">
+              AVIATOR</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses Aviator (Z-Index 10) -->
+          <div
+            class="meta-layer meta-product-layer z-10 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div
+              class="meta-product-wrapper scene0-product-wrapper w-[82vw] md:w-[52vw] max-w-3xl flex items-center justify-center">
+              <a href="product.html?id=meta-aviator" class="scene-product-link pointer-events-auto block cursor-pointer"
+                aria-label="View Ray-Ban Meta Aviator Product Page">
+                <img src="meta/new meta section/scene0_glasses.png" alt="Ray-Ban Meta Aviator"
+                  class="scene0-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(70,40,15,0.7)] select-none pointer-events-auto" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <a href="product.html?id=meta-aviator"
+            class="scene0-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-2xl pointer-events-auto">
+            <span>EXPLORE AVIATOR</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- ================= SCENE 1: WAYFARER (SNOWY MOUNTAINS) ================= -->
+        <div id="meta-scene-1"
+          class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene1_top_bg.png" alt="Wayfarer Mountain Sky Top"
+              class="scene1-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
+            <img src="meta/new meta section/scene1_bottom_bg.png" alt="Wayfarer Ice Ground Bottom"
+              class="scene1-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
+            <div
+              class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60 pointer-events-none">
+            </div>
+          </div>
+
+          <!-- Layer 2: Text "WAYFARER" (Z-Index 2) -->
+          <div
+            class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1
+              class="scene1-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">
+              WAYFARER</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses Wayfarer (Z-Index 10) -->
+          <div
+            class="meta-layer meta-product-layer z-10 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div
+              class="meta-product-wrapper scene1-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <a href="product.html?id=meta-wayfarer"
+                class="scene-product-link pointer-events-auto block cursor-pointer"
+                aria-label="View Ray-Ban Meta Wayfarer Product Page">
+                <img src="meta/new meta section/329269-removebg-preview (1).png" alt="Ray-Ban Meta Wayfarer"
+                  class="scene1-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(0,0,0,0.7)] select-none pointer-events-auto" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <a href="product.html?id=meta-wayfarer"
+            class="scene1-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-2xl pointer-events-auto">
+            <span>EXPLORE WAYFARER</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- ================= SCENE 2: SKYLER (SPRING MOSS & BLOSSOM) ================= -->
+        <div id="meta-scene-2"
+          class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene2_top_bg.png" alt="Skyler Blossom Sky Top"
+              class="scene2-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
+            <img src="meta/new meta section/scene2_bottom_bg.png" alt="Skyler Moss Ground Bottom"
+              class="scene2-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
+            <div
+              class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/50 pointer-events-none">
+            </div>
+          </div>
+
+          <!-- Layer 2: Text "SKYLER" (Z-Index 2) -->
+          <div
+            class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1
+              class="scene2-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">
+              SKYLER</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses Skyler (Z-Index 10) -->
+          <div
+            class="meta-layer meta-product-layer z-10 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div
+              class="meta-product-wrapper scene2-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <a href="product.html?id=meta-skyler" class="scene-product-link pointer-events-auto block cursor-pointer"
+                aria-label="View Ray-Ban Meta Skyler Product Page">
+                <img src="meta/new meta section/329281-removebg-preview (1).png" alt="Ray-Ban Meta Skyler"
+                  class="scene2-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(230,120,150,0.5)] select-none pointer-events-auto" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <a href="product.html?id=meta-skyler"
+            class="scene2-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/30 backdrop-blur-md border border-white/50 px-6 py-2.5 rounded-full text-slate-950 text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-slate-950 hover:text-white transition-all shadow-xl pointer-events-auto">
+            <span>EXPLORE SKYLER</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- ================= SCENE 3: HSTN (DESERT DUNES) ================= -->
+        <div id="meta-scene-3"
+          class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Split Halves (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene3_top_bg.png" alt="HSTN Desert Sky Top"
+              class="scene3-bg-top absolute inset-0 w-full h-full object-cover object-top select-none" />
+            <img src="meta/new meta section/scene3_bottom_bg.png" alt="HSTN Sand Dunes Bottom"
+              class="scene3-bg-bottom absolute inset-0 w-full h-full object-cover object-bottom select-none" />
+            <div
+              class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/50 pointer-events-none">
+            </div>
+          </div>
+
+          <!-- Layer 2: Text "HSTN" (Z-Index 2) -->
+          <div
+            class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1
+              class="scene3-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">
+              HSTN</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses HSTN (Z-Index 10) -->
+          <div
+            class="meta-layer meta-product-layer z-10 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div
+              class="meta-product-wrapper scene3-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <a href="product.html?id=meta-hstn" class="scene-product-link pointer-events-auto block cursor-pointer"
+                aria-label="View Oakley Meta HSTN Product Page">
+                <img src="meta/new meta section/scene3_glasses.png" alt="Oakley Meta HSTN"
+                  class="scene3-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(215,160,50,0.5)] select-none pointer-events-auto" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <a href="product.html?id=meta-hstn"
+            class="scene3-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-xl pointer-events-auto">
+            <span>EXPLORE HSTN</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- ================= SCENE 4: VANGUARD (STADIUM & VOLCANIC SKY) ================= -->
+        <div id="meta-scene-4"
+          class="meta-scene-container absolute inset-0 w-full h-full flex items-center justify-center">
+          <!-- Layer 1: Background Layer (Z-Index 1) -->
+          <div class="meta-layer meta-bg-layer z-1 absolute inset-0 w-full h-full overflow-hidden">
+            <img src="meta/new meta section/scene4_bg.jpg" alt="Vanguard Red Stadium Sky"
+              class="scene4-bg absolute inset-0 w-full h-full object-cover select-none" />
+            <div
+              class="meta-vignette absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60 pointer-events-none">
+            </div>
+          </div>
+
+          <!-- Layer 2: Text "VANGUARD" (Z-Index 2) -->
+          <div
+            class="meta-layer meta-text-layer z-2 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <h1
+              class="scene4-text-img font-black text-white/95 uppercase leading-none select-none filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] whitespace-nowrap text-center">
+              VANGUARD</h1>
+          </div>
+
+          <!-- Layer 3: Sunglasses Vanguard (Z-Index 10) -->
+          <div
+            class="meta-layer meta-product-layer z-10 absolute inset-0 w-full h-full flex items-center justify-center pointer-events-none">
+            <div
+              class="meta-product-wrapper scene4-product-wrapper w-[80vw] md:w-[50vw] max-w-3xl flex items-center justify-center">
+              <a href="product.html?id=meta-vanguard"
+                class="scene-product-link pointer-events-auto block cursor-pointer"
+                aria-label="View Oakley Meta Vanguard Product Page">
+                <img src="meta/new meta section/scene4_glasses.png" alt="Oakley Meta Vanguard"
+                  class="scene4-glasses-img w-full h-auto object-contain filter drop-shadow-[0_35px_60px_rgba(220,40,30,0.6)] select-none pointer-events-auto" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Action Hint (Z-Index 40) -->
+          <a href="product.html?id=meta-vanguard"
+            class="scene4-action-hint absolute bottom-8 left-1/2 -translate-x-1/2 z-40 bg-white/20 backdrop-blur-md border border-white/40 px-6 py-2.5 rounded-full text-white text-xs font-bold tracking-widest uppercase flex items-center gap-2 hover:bg-white hover:text-slate-950 transition-all shadow-xl pointer-events-auto">
+            <span>EXPLORE VANGUARD</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= SECTION: 3D CYLINDRICAL SHOWROOM ROTUNDA (ABOUT US ARCHIVE) ================= -->
+    <section id="about-showroom-section"
+      class="showroom-rotunda-section relative z-20 w-full bg-white text-slate-950 overflow-hidden py-6 sm:py-10">
+      <!-- Clean Minimal Header: About "EYE CARE" (Placed EYECARE LOGO) -->
+      <div class="w-full px-4 mb-4 text-center">
+        <div class="inline-flex items-center justify-center gap-3">
+          <span class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-950 tracking-tight">About</span>
+          <img src="eyecare-nav-logo.png?v=9" alt="EYE CARE"
+            class="h-7 sm:h-9 md:h-10 w-auto object-contain inline-block align-middle" />
+        </div>
+      </div>
+
+      <!-- Full Scale Panoramic 3D Showroom Rotunda Viewport (Edge-to-Edge Full Scale, Not In A Box) -->
+      <div class="relative w-full h-[460px] sm:h-[620px] lg:h-[760px] bg-white overflow-hidden">
+        <div id="showroom-rotunda-container" class="w-full h-full relative">
+          <!-- Three.js Canvas mounts here dynamically -->
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Interactive Product Detail Modal Viewport Overlay -->
+    <div id="productModal"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-8 opacity-0 pointer-events-none transition-all duration-300">
+      <!-- Backdrop overlay -->
+      <div id="modalBackdrop" class="absolute inset-0 bg-slate-950/80 backdrop-blur-xl"></div>
+
+      <!-- Modal Card Container -->
+      <div id="modalContent"
+        class="relative z-10 w-full max-w-4xl bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl transform scale-95 transition-all duration-300 flex flex-col md:flex-row max-h-[90vh]">
+        <!-- Close Button -->
+        <button id="modalCloseBtn" aria-label="Close Product View"
+          class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/10 hover:bg-white hover:text-slate-950 text-white flex items-center justify-center transition-all">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+
+        <!-- Modal Product Image Preview Column -->
+        <div
+          class="w-full md:w-1/2 bg-slate-950/50 p-8 flex items-center justify-center relative overflow-hidden min-h-[300px]">
+          <img id="modalProductImg" src="" alt="Product"
+            class="max-h-[70vh] w-auto object-contain transition-transform duration-500 hover:scale-105" />
+        </div>
+
+        <!-- Modal Product Information & Details Column -->
+        <div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col justify-between overflow-y-auto">
+          <div>
+            <!-- Brand Badge & Category -->
+            <div class="flex items-center gap-2 mb-3">
+              <span id="modalBrandBadge"
+                class="px-3 py-1 bg-amber-400/20 text-amber-300 text-[10px] font-black uppercase tracking-widest rounded-full">EYE
+                CARE</span>
+              <span class="text-xs text-slate-500 font-bold uppercase tracking-wider">LIMITED EDITION</span>
+            </div>
+
+            <!-- Product Title & Price -->
+            <h2 id="modalProductTitle" class="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-2"></h2>
+            <div class="text-xl md:text-2xl font-black text-amber-400 mb-4" id="modalProductPrice"></div>
+
+            <!-- Description -->
+            <p id="modalProductDesc" class="text-sm text-slate-300 leading-relaxed mb-6"></p>
+
+            <!-- Specifications List -->
+            <div class="border-t border-b border-slate-800 py-4 mb-6 space-y-2 text-xs">
+              <div class="flex justify-between"><span class="text-slate-400 font-semibold">Optical Lens:</span><span
+                  class="text-white font-medium" id="modalSpecLens">Ultra Anti-Reflective Optics</span></div>
+              <div class="flex justify-between"><span class="text-slate-400 font-semibold">Frame Material:</span><span
+                  class="text-white font-medium" id="modalSpecFrame">Cellulose Acetate & Titanium</span></div>
+              <div class="flex justify-between"><span class="text-slate-400 font-semibold">Smart Meta
+                  Integration:</span><span class="text-white font-medium" id="modalSpecSmart">Dual Ultra-HD Camera &
+                  Speakers</span></div>
+            </div>
+          </div>
+
+          <!-- Modal Actions -->
+          <div class="space-y-3">
+            <button id="modalAddToCartBtn"
+              class="w-full py-3.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm tracking-wider uppercase rounded-xl transition-all shadow-lg hover:shadow-amber-400/20 flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+              </svg>
+              <span>ADD TO CART</span>
+            </button>
+            <a id="modalCatalogBtn" href="category.html?cat=ai-glasses"
+              class="w-full py-3.5 bg-red-600 hover:bg-red-500 text-white font-black text-xs tracking-widest uppercase rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg">
+              <span>EXPLORE AI GLASSES ARCHIVE (21 PIECES) →</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- Footer (Crystal White Base) -->
+    <footer id="about" class="bg-white text-slate-400 text-xs py-8 px-4 text-center relative z-20">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-slate-400">© 2026 All rights reserved.</p>
+        <div class="flex flex-wrap gap-4 sm:gap-6 text-slate-400 font-bold uppercase tracking-wider">
+          <a href="armani-exchange.html" class="hover:text-slate-950 transition-colors">ARMANI EXCHANGE</a>
+          <a href="arnette.html" class="hover:text-slate-950 transition-colors">ARNETTE</a>
+          <a href="balmain.html" class="hover:text-slate-950 transition-colors">BALMAIN</a>
+          <a href="philipp-plein.html" class="hover:text-slate-950 transition-colors">PHILIP PLEIN</a>
+          <a href="police.html" class="hover:text-slate-950 transition-colors">POLICE</a>
+          <a href="tomford.html" class="hover:text-slate-950 transition-colors">TOM FORD</a>
+          <a href="rayban.html" class="hover:text-slate-950 transition-colors">RAY-BAN</a>
+          <a href="#grid-showcase" class="hover:text-slate-950 transition-colors">CATEGORIES</a>
+          <a href="#about-showroom-section" class="hover:text-slate-950 transition-colors">3D SHOWROOM</a>
+          <a href="about.html" class="hover:text-slate-950 transition-colors">ABOUT US</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js?v=v12_initial_scene_fix"></script>
+    <script src="lib/three.min.js" defer></script>
+    <script src="showroom-rotunda.js?v=raf_perf_v3" defer></script>
+    <script>
+        // High-Performance On-Demand WebGL Initializer: Only creates 3D WebGL scenes when scrolled within view
+        (function setupLazyWebGLScenes() {
+          function initWebGL() {
+            // 3D Showroom Rotunda on-demand initialization
+            const rotundaContainer = document.getElementById('showroom-rotunda-container');
+            if (rotundaContainer && 'IntersectionObserver' in window) {
+              const obs = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting && typeof ShowroomRotunda !== 'undefined' && !window.eyecareShowroomRotunda) {
+                  window.eyecareShowroomRotunda = new ShowroomRotunda({
+                    container: rotundaContainer,
+                    panelCount: 11,
+                    radius: 8.5,
+                    panelWidth: 3.2,
+                    panelHeight: 4.8,
+                    curvedPanels: true,
+                    damping: 0.055,
+                    friction: 0.952,
+                    wheelSensitivity: 0.0014,
+                    dragSensitivity: 0.0032,
+                    autoRotate: true,
+                    autoRotateSpeed: 0.0009,
+                    showDreamSky: false
+                  });
+                  obs.disconnect();
+                }
+              }, { rootMargin: '300px' });
+              obs.observe(rotundaContainer);
+            }
+          }
+
+          if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initWebGL);
+          } else {
+            initWebGL();
+          }
+        })();
+    </script>
+
+    <!-- 3D Circular Rotating Grid Engine (Reference Video Specification) -->
+    <script src="assets/circular-grid/circular-grid.js?v=v14_spread_essentials"></script>
+
+    <!-- Mobile Touch-Optimized Interactive Gaze Engine (Activates after scroll animation) -->
+    <script src="assets/mobile-hero/mobile-touch-tracker.js?v=v6_edge_to_edge"></script>
+
+    <!-- PC Mouse-Tracking Interactive 3D Character Engine (Desktop Only: >= 769px) -->
+    <script src="assets/pc-hero/pc-hero.js?v=v17_static_idle_crossfade"></script>
+    <footer <footer class="bg-gray-900 text-gray-200 py-10 px-6 md:px-16 border-t border-gray-800">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+
+        <!-- Brand / Info Column -->
+        <div>
+          <h3 class="text-xl font-bold tracking-wider text-white mb-3">EYE CARE</h3>
+          <p class="text-sm text-gray-400">Modern Vision, Timeless Luxury.</p>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="space-y-3">
+          <h4 class="text-lg font-semibold text-white">Contact Us</h4>
+          <p class="text-sm">
+            <span class="font-medium text-gray-300">Email:</span>
+            <a href="mailto:eyecare@gmail.com" class="hover:underline text-blue-400 ml-1">eyecare@gmail.com</a>
+          </p>
+          <p class="text-sm">
+            <span class="font-medium text-gray-300">Phone:</span>
+            <a href="tel:+918160978349" class="hover:underline text-blue-400 ml-1">+91 8160978349</a>
+          </p>
+        </div>
+
+        <!-- Social Links -->
+        <div class="space-y-3">
+          <h4 class="text-lg font-semibold text-white">Connect</h4>
+          <div class="flex flex-col space-y-2">
+            <!-- Instagram Link -->
+            <a href="https://www.instagram.com/eyecare_plus?xtok=bXhuYjVrdjV5Znlt" target="_blank"
+              rel="noopener noreferrer" class="text-sm hover:text-white text-blue-400 inline-flex items-center">
+              Instagram: @eyecare_plus
+            </a>
+            <!-- WhatsApp Direct Chat Link -->
+            <a href="https://wa.me/918160978349" target="_blank" rel="noopener noreferrer"
+              class="text-sm hover:text-white text-green-400 inline-flex items-center">
+              WhatsApp: +91 8160978349
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright / Bottom Bar -->
+      <div class="max-w-7xl mx-auto mt-8 pt-6 border-t border-gray-800 text-center text-xs text-gray-500">
+        &copy; 2026 EYE CARE. All rights reserved.
+      </div>
+    </footer>
 </body>
+
 </html>

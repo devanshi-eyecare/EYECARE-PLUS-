@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EYE CARE — Mobile Viewport Interactive Simulator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 50% 20%, #151b28 0%, #06090e 70%, #020306 100%);
+      color: #f8fafc;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Luxury Device Phone Frame Mockup */
+    .device-chassis {
+      position: relative;
+      border: 12px solid #232a3b;
+      border-radius: 54px;
+      box-shadow: 
+        0 0 0 2px #475569,
+        0 25px 65px -12px rgba(0, 0, 0, 0.75),
+        0 0 90px rgba(56, 189, 248, 0.12);
+      transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1), height 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s ease;
+      background: #000;
+      overflow: hidden;
+    }
+
+    /* Dynamic Island pill */
+    .dynamic-island {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 105px;
+      height: 26px;
+      background: #000000;
+      border-radius: 20px;
+      z-index: 50;
+      pointer-events: none;
+      box-shadow: 0 0 2px rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 10px;
+    }
+    .dynamic-island-lens {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #0d121c;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    /* Phone Speaker Ear Piece */
+    .speaker-slot {
+      position: absolute;
+      top: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 44px;
+      height: 3px;
+      background: #2b3345;
+      border-radius: 3px;
+      z-index: 50;
+      pointer-events: none;
+    }
+
+    /* Interactive Frame */
+    #previewFrame {
+      width: 100%;
+      height: 100%;
+      border: none;
+      outline: none;
+      background: #020409;
+      display: block;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    #previewFrame::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    .preset-btn.active {
+      background: #ffffff !important;
+      color: #020617 !important;
+      font-weight: 700 !important;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+  </style>
+</head>
+<body class="flex flex-col items-center py-6 px-4">
+
+  <!-- Header Bar -->
+  <header class="w-full max-w-5xl flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-white/10 mb-6">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded-xl bg-amber-400 text-slate-950 font-black flex items-center justify-center text-sm shadow-lg shadow-amber-400/20">
+        📱
+      </div>
+      <div>
+        <h1 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center gap-2">
+          <span>EYE CARE — Mobile Live Simulator</span>
+          <span class="text-[10px] font-mono uppercase bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 px-2 py-0.5 rounded-full font-bold">160 Full-Sequence High-Res Frames</span>
+        </h1>
+        <p class="text-xs text-slate-400">Interact and scroll inside the phone mockup below to test the complete mobile scroll animation on desktop.</p>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="flex items-center gap-2 text-xs">
+      <button onclick="document.getElementById('qrModal').classList.toggle('hidden')" class="px-3.5 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 font-medium border border-amber-500/30 transition-colors flex items-center gap-1.5 shadow-sm">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/></svg>
+        <span>📱 QR Code</span>
+      </button>
+      <a href="index.html" class="px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium border border-white/10 transition-colors flex items-center gap-1.5">
+        <span>Desktop Version</span>
+        <span>↗</span>
+      </a>
+      <button onclick="reloadFrame()" class="px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium border border-white/10 transition-colors flex items-center gap-1.5">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+        <span>Refresh</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- QR Code Modal -->
+  <div id="qrModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4" onclick="if(event.target === this) this.classList.add('hidden')">
+    <div class="bg-slate-900 border border-amber-500/30 rounded-3xl p-6 max-w-sm w-full text-center shadow-2xl relative">
+      <button onclick="document.getElementById('qrModal').classList.add('hidden')" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg">✕</button>
+      <h3 class="text-base font-bold text-white mb-1">Scan for Live Mobile View</h3>
+      <p class="text-xs text-slate-400 mb-4">Connect phone to same Wi-Fi and point camera:</p>
+      <div class="bg-white p-3 rounded-2xl inline-block shadow-lg mx-auto mb-4">
+        <img src="qr-mobile-hero.png" alt="Mobile Hero QR Code" class="w-56 h-56 object-contain" />
+      </div>
+      <p class="text-xs font-mono text-emerald-300 bg-emerald-500/10 py-1.5 px-3 rounded-lg border border-emerald-500/20 break-all select-all mb-2">
+        https://listening-yields-stack-met.trycloudflare.com/?mode=mobile#mobile-hero-interactive
+      </p>
+      <p class="text-[11px] font-mono text-slate-400">
+        Local Wi-Fi: http://192.168.29.114:8080/?mode=mobile
+      </p>
+    </div>
+  </div>
+
+  <!-- Simulator Controls Toolbar -->
+  <div class="w-full max-w-2xl bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-2xl p-2.5 flex flex-wrap items-center justify-between gap-3 mb-6 shadow-xl">
+    <!-- Device Presets -->
+    <div class="flex items-center gap-1.5 text-xs">
+      <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider px-2">Preset:</span>
+      <button onclick="setDevice(393, 852, 'iPhone 15 Pro', this)" class="preset-btn active px-3 py-1.5 rounded-lg bg-white/10 text-slate-300 hover:text-white transition-all text-xs">
+        iPhone 15 Pro (393×852)
+      </button>
+      <button onclick="setDevice(405, 720, 'Native 9:16 Video', this)" class="preset-btn px-3 py-1.5 rounded-lg bg-white/10 text-slate-300 hover:text-white transition-all text-xs">
+        Native 9:16 (405×720)
+      </button>
+      <button onclick="setDevice(360, 800, 'Galaxy S24', this)" class="preset-btn px-3 py-1.5 rounded-lg bg-white/10 text-slate-300 hover:text-white transition-all text-xs">
+        Galaxy S24 (360×800)
+      </button>
+    </div>
+
+    <!-- Zoom / Scale Control -->
+    <div class="flex items-center gap-2 text-xs">
+      <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider">Scale:</span>
+      <select id="scaleSelect" onchange="setScale(this.value)" class="bg-slate-800 text-white rounded-lg px-2 py-1 text-xs border border-white/10 focus:outline-none">
+        <option value="1">100%</option>
+        <option value="0.9" selected>90% (Comfortable)</option>
+        <option value="0.8">80% (Compact)</option>
+        <option value="0.75">75%</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Interactive Instruction Banner -->
+  <div class="w-full max-w-xl text-center mb-4 space-y-2">
+    <p class="text-xs text-amber-300/90 bg-amber-500/10 border border-amber-500/20 py-2 px-4 rounded-xl inline-block">
+      ✨ <strong>Touch to Reveal:</strong> Click &amp; drag / slide on the 1st landing screen to reveal the luxury chrome botanical art with minor motion.<br>
+      📜 <strong>Scroll Animation:</strong> Scroll with wheel/touchpad to scrub through the 135-frame portrait sequence. Reveal layer hides during scroll.
+    </p>
+  </div>
+
+  <!-- Phone Stage Wrapper -->
+  <div class="relative flex items-center justify-center my-2" id="chassisWrapper">
+    <div class="device-chassis" id="deviceChassis" style="width: 393px; height: 852px; transform: scale(0.9); transform-origin: top center;">
+      <!-- Speaker slot -->
+      <div class="speaker-slot"></div>
+      <!-- Dynamic Island notch -->
+      <div class="dynamic-island">
+        <div class="dynamic-island-lens"></div>
+      </div>
+      <!-- Embedded Live Page -->
+      <iframe src="index.html?mode=mobile&v=seq5" id="previewFrame" title="EYE CARE Mobile Preview"></iframe>
+    </div>
+  </div>
+
+  <footer class="mt-8 text-center text-xs text-slate-500">
+    <p>EYE CARE • Mobile Scroll Animation &amp; Touch Reveal Test Environment</p>
+  </footer>
+
+  <script>
+    const chassis = document.getElementById('deviceChassis');
+    const scaleSelect = document.getElementById('scaleSelect');
+    const previewFrame = document.getElementById('previewFrame');
+
+    function setDevice(w, h, name, btn) {
+      document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      chassis.style.width = w + 'px';
+      chassis.style.height = h + 'px';
+    }
+
+    function setScale(scale) {
+      chassis.style.transform = `scale(${scale})`;
+    }
+
+    function reloadFrame() {
+      if (previewFrame) {
+        previewFrame.src = 'index.html?mode=mobile&v=' + Date.now();
+      }
+    }
+
+    // Auto-adjust scale on small laptop screens
+    function autoFitScale() {
+      if (window.innerHeight < 950) {
+        scaleSelect.value = "0.85";
+        setScale(0.85);
+      }
+    }
+    window.addEventListener('load', autoFitScale);
+  </script>
+</body>
+</html>

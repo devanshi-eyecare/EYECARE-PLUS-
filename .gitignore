@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+scratch/
+.backups_before_tomford_purge/
+.backups_philipp_plein/
+zip/mobile_backup_135/

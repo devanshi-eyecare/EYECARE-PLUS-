@@ -1,0 +1,55 @@
+/* ============================================================================
+   SHOWROOM ROTUNDA — 3D CYLINDRICAL COMPONENT STYLES
+   ============================================================================ */
+
+.showroom-rotunda-section {
+  position: relative;
+  width: 100%;
+  background: #ffffff;
+  color: #0f172a;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.rotunda-canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  cursor: grab;
+  outline: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.rotunda-canvas:active {
+  cursor: grabbing;
+}
+
+.rotunda-ui-overlay {
+  pointer-events: none;
+  font-family: var(--font-gucci, 'Plus Jakarta Sans', sans-serif);
+}
+
+.rotunda-ui-overlay button {
+  pointer-events: auto;
+}
+
+/* Modal styling for rotunda inspection */
+#rotundaInspectModal {
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+/* Subtle glow pulse on rotunda active elements */
+@keyframes rotundaGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(212, 175, 55, 0.45);
+  }
+}
+
+.rotunda-glow-box {
+  animation: rotundaGlowPulse 4s infinite ease-in-out;
+}

@@ -1,0 +1,358 @@
+/* ========================================================
+   CURVED MARQUEE GALLERY — EXACT REFERENCE DESIGN & PHYSICS
+   Pure White Canvas (#FFFFFF) • Zero Card Frames • Zero Borders
+   Symmetrical Curved Arc • Wide Edges & Compressed Center
+   Native Aspect Ratios • Fluid Marquee & Inertia Drag
+   ======================================================== */
+
+.curved-marquee-section {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  height: 560px;
+  max-height: 680px;
+  background-color: #ffffff !important;
+  color: #000000;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  scroll-margin-top: 80px;
+  box-sizing: border-box;
+  border: none !important;
+}
+
+@media (max-width: 768px) {
+  .curved-marquee-section {
+    min-height: 380px !important;
+    height: 420px !important;
+    max-height: 440px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+  }
+}
+
+html.mode-mobile .curved-marquee-section,
+body.mode-mobile .curved-marquee-section {
+  min-height: 380px !important;
+  height: 420px !important;
+  max-height: 440px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+/* Master Perspective Viewport (Full Bleed, Pure White) */
+.curved-marquee-viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  background: #ffffff !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
+  cursor: grab;
+}
+
+.curved-marquee-viewport.is-dragging {
+  cursor: grabbing !important;
+}
+
+/* Continuous 3D Stage Anchor (Centered at Screen 0,0) */
+.curved-cylinder-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+/* Single Marquee Item: Zero Frames, Zero Borders, Zero Shadows */
+.curved-cylinder-item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: center center;
+  transform-style: preserve-3d;
+  will-change: transform, opacity;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Raw Image / Video Media: Native Aspect Ratio, Object-Fit Contain, 100% Unclipped */
+.curved-cylinder-media {
+  display: block;
+  width: auto;
+  max-width: 440px;
+  height: 280px;
+  max-height: 310px;
+  object-fit: contain;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  pointer-events: none;
+}
+
+@media (max-width: 1024px) {
+  .curved-cylinder-media {
+    max-width: 350px;
+    height: 240px;
+    max-height: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .curved-cylinder-media {
+    max-width: 270px;
+    height: 195px;
+    max-height: 215px;
+  }
+}
+
+/* Minimalist Editorial Typography Block (Zero Card Frames, Directly on Canvas) */
+.curved-cylinder-typo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 340px;
+  max-width: 90vw;
+  height: 300px;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+  pointer-events: none;
+  user-select: none;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (max-width: 768px) {
+  .curved-cylinder-typo {
+    width: 260px;
+    height: 200px;
+    padding: 12px;
+  }
+}
+
+.curved-typo-tag {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.45);
+  margin-bottom: 12px;
+}
+
+.curved-typo-headline {
+  font-size: clamp(30px, 3.6vw, 48px);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  line-height: 0.95;
+  color: #000000;
+  margin: 0;
+}
+
+.curved-typo-sub {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.45);
+  margin-top: 14px;
+}
+
+/* ========================================================
+   EDITORIAL CORNER OVERLAYS (STRICT MATCH TO REFERENCE)
+   ======================================================== */
+
+.curved-editorial-corner {
+  position: absolute;
+  z-index: 30;
+  pointer-events: auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Top Left: 'movo' Branding */
+.curved-corner-tl {
+  top: 28px;
+  left: 36px;
+}
+
+.curved-editorial-logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: #000000;
+  line-height: 1;
+}
+
+.curved-editorial-sub {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(0, 0, 0, 0.45);
+  margin-top: 4px;
+}
+
+/* Bottom Left: 'Orbit' Interaction Pill */
+.curved-corner-bl {
+  bottom: 28px;
+  left: 36px;
+}
+
+.curved-orbit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  padding: 7px 16px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #000000;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.curved-orbit-btn:hover {
+  background: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+.curved-orbit-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+  transition: background 0.25s ease;
+}
+
+.curved-orbit-btn.is-paused .curved-orbit-dot {
+  background: #ef4444;
+}
+
+/* Bottom Right Projection Tag */
+.curved-corner-br {
+  bottom: 28px;
+  right: 36px;
+  text-align: right;
+}
+
+.curved-editorial-tag {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #000000;
+}
+
+/* Top Right Live Hover Inspector */
+.curved-hover-inspector {
+  position: absolute;
+  top: 28px;
+  right: 36px;
+  z-index: 30;
+  text-align: right;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.curved-hover-inspector.is-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.curved-inspector-title {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+.curved-inspector-sub {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: rgba(0, 0, 0, 0.45);
+  margin-top: 2px;
+}
+
+/* Floating Center Drag & Slide Hint Pill */
+.curved-drag-hint-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 8px 16px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #000000;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.curved-pulse-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #000000;
+  animation: curvedPulse 2s infinite ease-in-out;
+}
+
+@keyframes curvedPulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.6); opacity: 0.3; }
+}
+
+.curved-scrub-badge {
+  background: #000000;
+  color: #ffffff;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  margin-left: 4px;
+}

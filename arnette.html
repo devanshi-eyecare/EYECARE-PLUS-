@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="description" content="Explore the complete Arnette Eyewear Collection at EYE CARE. Authentic California youth-culture heritage, sustainable bio-based materials, and crisp optical lenses." />
+  <title>ARNETTE | Complete Eyewear Collection (81 Pieces) — EYE CARE</title>
+  
+  <!-- Canonical & Social Metadata -->
+  <link rel="canonical" href="https://eyecareluxury.com/arnette.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="EYE CARE" />
+  <meta property="og:title" content="ARNETTE Eyewear Collection (81 Pieces) — EYE CARE" />
+  <meta property="og:description" content="Official authorized stockist presenting the complete 81-piece Arnette Eyewear collection featuring bio-acetate frames, polarized shields, and 4K optical clarity." />
+  <meta property="og:image" content="eyecare-nav-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ARNETTE Eyewear Collection — EYE CARE" />
+  <meta name="twitter:description" content="California youth-culture heritage and Italian precision optical craftsmanship across 81 authenticated pieces." />
+
+  <!-- Google Fonts: Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --font-sans: 'Inter', sans-serif;
+      --font-serif: 'Playfair Display', serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: #ffffff;
+      color: #0b0c0e;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .font-serif-luxury {
+      font-family: var(--font-serif);
+    }
+
+    /* Grid Layout Switcher */
+    .grid-layout-btn {
+      color: #64748b;
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .grid-layout-btn:hover {
+      color: #0f172a;
+    }
+    .grid-layout-btn.active {
+      background: #0f172a !important;
+      color: #ffffff !important;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    .arnette-grid {
+      display: grid;
+      grid-auto-rows: 1fr;
+      align-items: stretch;
+      border-top: 1px solid #e5e7eb;
+      border-left: 1px solid #e5e7eb;
+      background: #ffffff;
+      gap: 0;
+    }
+
+    .arnette-grid.grid-view-1 {
+      grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+    .arnette-grid.grid-view-4 {
+      grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    }
+    @media (min-width: 640px) {
+      .arnette-grid.grid-view-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+    }
+    @media (min-width: 1024px) {
+      .arnette-grid.grid-view-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      }
+    }
+    .arnette-grid.grid-view-6 {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+    @media (min-width: 768px) {
+      .arnette-grid.grid-view-6 {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+      }
+    }
+    @media (min-width: 1280px) {
+      .arnette-grid.grid-view-6 {
+        grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+      }
+    }
+
+    /* Single clean white transparent base container with Tom Ford border structure */
+    .arnette-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-right: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      background: #ffffff;
+      transition: background-color 0.2s ease;
+      height: 100%;
+    }
+    .arnette-card:hover {
+      background: #fbfbfb;
+    }
+
+    /* Architectural filler cells to complete the grid in the final row */
+    .arnette-card-filler {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      background: #ffffff;
+      height: 100%;
+      min-height: 100%;
+    }
+
+    /* Standardized image wrapper container with fixed proportion and centering (matching Tom Ford) */
+    .arnette-photo-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #ffffff;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .arnette-photo-stage::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url('eyecare-nav-logo.png?v=10');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: clamp(90px, 40%, 180px) auto;
+      opacity: 0.06;
+      filter: grayscale(100%);
+      pointer-events: none;
+      z-index: 0;
+      user-select: none;
+    }
+
+    /* Standardized sunglasses master photography layers (matching Tom Ford) */
+    .arnette-photo-stage img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      padding: 1rem;
+      transition: opacity 0.35s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      image-rendering: auto;
+      image-rendering: high-quality;
+    }
+
+    /* Responsive grid-specific padding */
+    .arnette-grid.grid-view-4 .arnette-photo-stage img {
+      padding: 1.15rem !important;
+    }
+    .arnette-grid.grid-view-6 .arnette-photo-stage img {
+      padding: 0.55rem !important;
+    }
+
+    /* Standardized View Angle Swap */
+    .arnette-img-primary {
+      opacity: 1;
+      transform: scale(1);
+    }
+    .arnette-img-secondary {
+      opacity: 0;
+      transform: scale(1);
+    }
+    .arnette-card:hover .arnette-img-primary.has-alt {
+      opacity: 0;
+      transform: scale(1.03);
+    }
+    .arnette-card:hover .arnette-img-secondary {
+      opacity: 1;
+      transform: scale(1.03);
+    }
+    .arnette-card:hover .arnette-img-primary:not(.has-alt),
+    .arnette-card:hover .arnette-img-primary.no-alt,
+    .arnette-card:hover .arnette-img-primary:only-child {
+      opacity: 1;
+      transform: scale(1.03);
+    }
+
+    .arnette-hover-action {
+      display: none !important;
+    }
+
+    /* Dense 6-grid mode optimizations */
+    .arnette-grid.grid-view-6 .arnette-hover-action {
+      display: none !important;
+    }
+    .arnette-grid.grid-view-6 .arnette-card-info {
+      padding: 0.6rem !important;
+    }
+    .arnette-grid.grid-view-6 .arnette-title {
+      font-size: 0.68rem !important;
+    }
+    .arnette-grid.grid-view-6 .arnette-price {
+      font-size: 0.72rem !important;
+    }
+
+    /* Filter Chips */
+    .filter-chip {
+      padding: 0.45rem 1rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: #f1f5f9;
+      color: #334155;
+      border: 1px solid #e2e8f0;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .filter-chip:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .filter-chip.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.15);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-white">
+
+  <!-- Top Announcement Bar -->
+  <aside aria-label="Announcement" class="bg-slate-950 text-white text-[11px] font-semibold tracking-widest py-2 px-4 text-center uppercase border-b border-slate-900">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <span class="hidden sm:inline">Arnette Atelier • Official Certified Optical Collection</span>
+      <span class="mx-auto sm:mx-0">Complimentary Global Insured Delivery & Optical Fitting Concierge</span>
+      <span class="hidden sm:inline text-amber-400 font-bold">100% Authentic Luxury Guarantee</span>
+    </div>
+  </aside>
+
+  <!-- Sticky Luxury Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      
+      <!-- Left Header Actions -->
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-700 hover:text-slate-950 transition-colors" title="Back to Home Atelier">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          <span class="hidden sm:inline">Home Atelier</span>
+        </a>
+        <a href="category.html?cat=all" class="text-xs font-semibold uppercase tracking-[0.16em] text-slate-600 hover:text-slate-950 transition-colors hidden md:inline">
+          Categories
+        </a>
+      </div>
+
+      <!-- Arnette Official Presentation -->
+      <div class="flex items-center justify-center gap-3">
+        <a href="arnette.html" class="flex items-center group" aria-label="Arnette Home">
+          <span class="font-black text-base sm:text-lg tracking-[0.24em] text-slate-950 uppercase">ARNETTE</span>
+        </a>
+        <span class="w-[1px] h-4 bg-slate-300 inline-block self-center"></span>
+        <a href="index.html" class="inline-flex items-center group" title="EYE CARE">
+          <img src="eyecare-nav-logo.png?v=9" alt="EYE CARE" class="h-5 sm:h-6 w-auto object-contain transition-transform group-hover:scale-105" />
+          <span class="sr-only">EYE CARE</span>
+        </a>
+      </div>
+
+      <!-- Right Header Actions (Brand Switcher) -->
+      <div class="flex items-center gap-3">
+        <!-- Shopping Bag Trigger -->
+        <button onclick="toggleCart()" class="relative p-2 text-slate-900 hover:text-amber-600 transition-colors" title="View Shopping Bag">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span id="headerCartCount" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center">0</span>
+        </button>
+
+        <!-- Brand Switcher Pills -->
+        <div class="hidden sm:flex items-center p-1 bg-slate-100 rounded-full text-[11px] font-medium tracking-wider">
+          <span class="px-3 py-1 rounded-full bg-slate-950 text-white font-bold shadow-xs">ARNETTE (81)</span>
+          <a href="armani-exchange.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">A|X (70)</a>
+          <a href="balmain.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">BALMAIN (31)</a>
+          <a href="philipp-plein.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">PHILIP PLEIN (69)</a>
+          <a href="police.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">POLICE (41)</a>
+          <a href="rayban.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">RAY-BAN (785)</a>
+          <a href="category.html?cat=ai-glasses" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">AI GLASSES (21)</a>
+          <a href="tomford.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">TOM FORD (231)</a>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Semantic Main Landmark -->
+  <main id="mainContent">
+
+    <!-- Editorial Brand Hero Section -->
+    <section class="relative bg-gradient-to-b from-white via-slate-50/70 to-white py-12 md:py-16 px-6 border-b border-slate-200">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-800 text-[10px] font-mono font-bold uppercase tracking-widest mb-6 shadow-xs">
+          <span class="w-2 h-2 rounded-full bg-slate-900"></span>
+          <span>AUTHENTIC ATELIER STOCKIST • 81 PIECES</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-black uppercase tracking-[0.24em] text-slate-950 mb-4">
+          ARNETTE
+        </h1>
+        <p class="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto font-normal leading-relaxed mb-6">
+          California youth-culture heritage meets Italian precision optical craftsmanship. Bio-based lightweight frames and high-contrast UV shields designed for fearless expression.
+        </p>
+
+        <!-- Category Filter Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-2">
+          <button class="filter-chip active" data-filter="all" onclick="setFilter('all')">
+            All Arnette (<span id="catCount_all">81</span>)
+          </button>
+          <button class="filter-chip" data-filter="Sunglasses" onclick="setFilter('Sunglasses')">
+            Sunglasses (<span id="catCount_sun">35</span>)
+          </button>
+          <button class="filter-chip" data-filter="Optical Frames" onclick="setFilter('Optical Frames')">
+            Optical Frames (<span id="catCount_optical">41</span>)
+          </button>
+          <button class="filter-chip" data-filter="Clip-On" onclick="setFilter('Clip-On')">
+            Clip-On (<span id="catCount_clip">5</span>)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search & Sorting Bar -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4 border-b border-slate-100">
+      <div class="flex items-center gap-2 px-3.5 py-1.5 bg-slate-50 rounded-full border border-slate-200 w-full sm:w-80">
+        <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <input 
+          type="text" 
+          id="arnetteSearchInput" 
+          placeholder="Search Arnette (e.g. 0AN6152, Blue, Black)..." 
+          oninput="handleSearch(this.value)"
+          class="bg-transparent text-xs text-slate-900 placeholder-slate-400 focus:outline-none w-full"
+        />
+        <button id="clearSearchBtn" onclick="clearSearch()" class="hidden text-slate-400 hover:text-slate-600 text-xs">✕</button>
+      </div>
+
+      <div class="flex items-center gap-3 w-full sm:w-auto justify-between sm:justify-end">
+        <!-- Layout Switcher (1, 4, 6) -->
+        <div class="flex items-center gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200">
+          <button onclick="setLayout(1)" id="layoutBtn1" class="grid-layout-btn px-2.5 py-1 rounded-lg text-[10px] font-bold" title="1 Grid (Full Width)">1 GRID</button>
+          <button onclick="setLayout(4)" id="layoutBtn4" class="grid-layout-btn active px-2.5 py-1 rounded-lg text-[10px] font-bold" title="4 Grid (Standard Atelier)">4 GRID</button>
+          <button onclick="setLayout(6)" id="layoutBtn6" class="grid-layout-btn px-2.5 py-1 rounded-lg text-[10px] font-bold" title="6 Grid (High Density)">6 GRID</button>
+        </div>
+
+        <!-- Result count & Sort dropdown -->
+        <div class="flex items-center gap-3">
+          <span id="resultsCountLabel" class="text-xs font-mono text-slate-400">Showing 81 pieces</span>
+          <select id="sortSelect" onchange="handleSort(this.value)" class="text-xs font-bold text-slate-800 bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 focus:outline-none cursor-pointer">
+            <option value="featured">Featured Curations</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Alphabetical (A-Z)</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Grid View -->
+    <section class="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="flex items-center justify-between pb-3.5 mb-6 border-b border-slate-200">
+        <div class="flex items-center gap-3">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-slate-950">ALL EYEWEAR</span>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 hidden sm:inline">• Certified Luxottica Catalog</span>
+        </div>
+        <span id="resultsCountHeader" class="text-[11px] text-slate-500 uppercase tracking-widest font-mono">81 Pieces</span>
+      </div>
+
+      <div id="arnetteProductGrid" class="arnette-grid grid-view-4">
+        <!-- Dynamically populated product cards -->
+      </div>
+
+      <!-- Empty state notice -->
+      <div id="emptyNotice" class="hidden text-center py-20">
+        <p class="text-sm font-bold text-slate-900 mb-1">No matching Arnette frames located.</p>
+        <p class="text-xs text-slate-400 mb-4">Try refining your search terms or clearing active filters.</p>
+        <button onclick="resetFilters()" class="text-xs font-bold uppercase tracking-wider text-slate-950 underline cursor-pointer">Reset All Filters</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="fixed inset-y-0 right-0 w-full max-w-md bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out border-l border-slate-200 flex flex-col">
+    <div class="p-6 border-b border-slate-100 flex items-center justify-between">
+      <h3 class="font-black text-sm tracking-widest text-slate-900 uppercase">Shopping Bag (<span id="cartCountBadge">0</span>)</h3>
+      <button onclick="toggleCart()" class="text-slate-400 hover:text-slate-900 text-sm">✕</button>
+    </div>
+    <div id="cartItemsContainer" class="flex-grow overflow-y-auto p-6 space-y-4">
+      <p class="text-xs text-slate-400 text-center py-12">Your shopping bag is currently empty.</p>
+    </div>
+    <div class="p-6 border-t border-slate-100 bg-slate-50">
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-xs font-bold uppercase text-slate-500">Estimated Total</span>
+        <span id="cartTotalPrice" class="text-base font-black text-slate-950">₹0</span>
+      </div>
+      <button onclick="checkoutCart()" class="w-full bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest py-3.5 rounded-full transition-colors cursor-pointer">
+        Proceed to Checkout
+      </button>
+    </div>
+  </div>
+  <div id="cartBackdrop" onclick="toggleCart()" class="fixed inset-0 bg-slate-950/40 backdrop-blur-xs z-40 hidden transition-opacity"></div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-12 px-6 text-center text-xs text-slate-400 mt-auto">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-black uppercase tracking-widest text-slate-950">ARNETTE</span>
+        <span class="text-slate-500">• Authorized Luxottica Partner</span>
+      </div>
+      <p>© 2026 EYE CARE. Authentic luxury eyewear distribution sourced from Luxottica Group.</p>
+      <a href="category.html?cat=all" class="font-bold text-slate-800 hover:text-amber-500 transition-colors">Catalog Overview →</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="arnette-data.js?v=2.2"></script>
+  <script>
+    let allProducts = window.ARNETTE_PRODUCTS || [];
+    let activeFilter = 'all';
+    let searchQuery = '';
+    let currentSort = 'featured';
+    let currentLayout = 4;
+
+    function initCatalog() {
+      if (!allProducts || !allProducts.length) {
+        if (window.ARNETTE_PRODUCTS) allProducts = window.ARNETTE_PRODUCTS;
+      }
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const q = urlParams.get('q') || urlParams.get('search');
+      if (q) {
+        searchQuery = q;
+        const searchInput = document.getElementById('arnetteSearchInput');
+        if (searchInput) searchInput.value = q;
+        const clearBtn = document.getElementById('clearSearchBtn');
+        if (clearBtn) clearBtn.classList.remove('hidden');
+      }
+      const cat = urlParams.get('cat') || urlParams.get('category');
+      if (cat) {
+        activeFilter = cat;
+        document.querySelectorAll('.filter-chip').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.filter === cat);
+        });
+      }
+
+      updateCategoryCounts();
+      renderCatalog();
+      updateCartUI();
+    }
+
+    function updateCategoryCounts() {
+      const elAll = document.getElementById('catCount_all');
+      const elSun = document.getElementById('catCount_sun');
+      const elOpt = document.getElementById('catCount_optical');
+      const elClip = document.getElementById('catCount_clip');
+
+      if (elAll) elAll.textContent = allProducts.length;
+      if (elSun) elSun.textContent = allProducts.filter(p => p.category === 'Sunglasses').length;
+      if (elOpt) elOpt.textContent = allProducts.filter(p => p.category === 'Optical Frames').length;
+      if (elClip) elClip.textContent = allProducts.filter(p => p.category === 'Clip-On').length;
+    }
+
+    function getFilteredProducts() {
+      let list = [...allProducts];
+
+      // Category Filter
+      if (activeFilter !== 'all') {
+        list = list.filter(p => p.category === activeFilter);
+      }
+
+      // Search Filter
+      if (searchQuery.trim().length > 0) {
+        const q = searchQuery.toLowerCase().trim();
+        list = list.filter(p => {
+          const t = (p.title || '').toLowerCase();
+          const m = (p.modelCode || '').toLowerCase();
+          const c = (p.color || '').toLowerCase();
+          const s = (p.specs && p.specs.shape || '').toLowerCase();
+          return t.includes(q) || m.includes(q) || c.includes(q) || s.includes(q);
+        });
+      }
+
+      // Sort
+      if (currentSort === 'price-asc') {
+        list.sort((a, b) => a.price - b.price);
+      } else if (currentSort === 'price-desc') {
+        list.sort((a, b) => b.price - a.price);
+      } else if (currentSort === 'name-asc') {
+        list.sort((a, b) => (a.title || '').localeCompare(b.title || ''));
+      }
+
+      return list;
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('arnetteProductGrid');
+      const empty = document.getElementById('emptyNotice');
+      const countLabel = document.getElementById('resultsCountLabel');
+      const countHeader = document.getElementById('resultsCountHeader');
+
+      if (!grid) return;
+
+      const items = getFilteredProducts();
+      if (countLabel) countLabel.textContent = `Showing ${items.length} of ${allProducts.length} pieces`;
+      if (countHeader) countHeader.textContent = `${items.length} Pieces`;
+
+      if (items.length === 0) {
+        grid.innerHTML = '';
+        if (empty) empty.classList.remove('hidden');
+        return;
+      }
+
+      if (empty) empty.classList.add('hidden');
+
+      grid.innerHTML = items.map(p => {
+        const mainImg = p.mainImage || (p.images && p.images[0]) || '';
+        const hoverCandidate = p.hoverImage || (p.images && p.images.length > 1 && p.images[1]) || '';
+        const hasAlt = Boolean(hoverCandidate && hoverCandidate !== mainImg);
+        const cleanTitle = (p.title || 'Arnette Eyewear').trim();
+        const isInquire = p.stockStatus === 'Inquire Now';
+
+        return `
+          <article id="card-${p.id}" class="arnette-card group">
+            <div class="flex flex-col h-full justify-between">
+              <!-- Standardized Centered Photo Stage with Hover View-Angle Swap -->
+              <div class="arnette-photo-stage">
+                <a href="product.html?id=${p.id}" class="absolute inset-0 block" aria-label="${cleanTitle}">
+                  <img 
+                    src="${mainImg}" 
+                    alt="${cleanTitle}" 
+                    class="arnette-img-primary ${hasAlt ? 'has-alt' : 'no-alt'}" 
+                    loading="eager" 
+                    decoding="async"
+                    onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='eyewear-product.jpg';}"
+                  />
+                  ${hasAlt ? `
+                  <img 
+                    src="${hoverCandidate}" 
+                    alt="${cleanTitle} Alternate Perspective" 
+                    class="arnette-img-secondary" 
+                    loading="lazy" 
+                    decoding="async"
+                    onerror="this.style.display='none'; const p = this.previousElementSibling; if(p) { p.classList.remove('has-alt'); p.classList.add('no-alt'); }"
+                  />` : ''}
+                </a>
+
+                <!-- Top Left Direct Brand Name Tag -->
+                <div class="absolute top-3 left-3 z-10 pointer-events-none">
+                  <span class="text-[10px] font-black uppercase tracking-[0.22em] text-slate-900/85">ARNETTE</span>
+                </div>
+
+                <!-- Top Right Model Code Tag -->
+                <span class="absolute top-3 right-3 text-[9px] font-mono tracking-wider text-slate-400 font-medium">
+                  ${p.modelCode || ''}
+                </span>
+
+              </div>
+
+              <!-- Locked Typography Info Area (Uniform Height Zones Across Rows) -->
+              <div class="arnette-card-info p-4 sm:p-5 flex flex-col justify-between flex-grow">
+                <div>
+                  <!-- Fixed Zone 1: Model Code & Category Pill -->
+                  <div class="flex items-center justify-between gap-2 mb-1.5 h-5">
+                    <span class="text-[10px] font-mono tracking-widest text-slate-400 uppercase truncate">${p.modelCode || ''}</span>
+                    <span class="text-[9px] font-semibold tracking-wider text-slate-500 uppercase bg-slate-100/90 px-2 py-0.5 rounded-full whitespace-nowrap">${p.category || 'Sunglasses'}</span>
+                  </div>
+
+                  <!-- Fixed Zone 2: Title Zone (Uniform 40px Height, Top-Aligned Baseline) -->
+                  <div class="h-10 flex items-start mb-1 overflow-hidden">
+                    <a href="product.html?id=${p.id}" class="block group-hover:text-amber-800 transition-colors">
+                      <h3 class="arnette-title text-xs sm:text-[13px] font-bold text-slate-900 leading-snug line-clamp-2">
+                        ${cleanTitle}
+                      </h3>
+                    </a>
+                  </div>
+
+                  <!-- Fixed Zone 3: Color Variant Zone (Uniform 18px Height) -->
+                  <div class="h-[18px] mb-3 overflow-hidden">
+                    <span class="text-[11px] text-slate-400 font-medium block truncate">${p.color || ''}</span>
+                  </div>
+                </div>
+
+                <!-- Fixed Zone 4: Price & Stock Status (Locked Bottom Row) -->
+                <div class="pt-3 border-t border-slate-100 flex items-center justify-between mt-auto h-10 gap-2 flex-nowrap overflow-hidden">
+                  <span class="arnette-price text-xs sm:text-sm font-black text-slate-950 whitespace-nowrap shrink-0">${p.formattedPrice}</span>
+                  <div class="card-stock-badge flex items-center shrink-0">
+                    ${isInquire ? `
+                      <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-300 shadow-sm whitespace-nowrap">Inquire</span>
+                    ` : `
+                      <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 whitespace-nowrap">In Stock</span>
+                    `}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // Complete the final row with architectural empty cells so grid borders remain unbroken
+      function getActiveColumns() {
+        const w = window.innerWidth;
+        if (currentLayout === 1) return 1;
+        if (currentLayout === 6) {
+          if (w >= 1280) return 6;
+          if (w >= 768) return 3;
+          return 2;
+        }
+        // default currentLayout === 4
+        if (w >= 1024) return 4;
+        if (w >= 640) return 2;
+        return 1;
+      }
+
+      const activeCols = getActiveColumns();
+      if (activeCols > 1) {
+        const remainder = items.length % activeCols;
+        if (remainder !== 0) {
+          const fillers = activeCols - remainder;
+          for (let i = 0; i < fillers; i++) {
+            grid.innerHTML += `
+              <div class="arnette-card-filler" aria-hidden="true"></div>
+            `;
+          }
+        }
+      }
+    }
+
+    function quickAddToCart(id) {
+      const product = allProducts.find(p => p.id === id);
+      if (!product) return;
+      const cart = getCart();
+      const existing = cart.find(item => item.id === id);
+      if (existing) {
+        existing.quantity = (existing.quantity || 1) + 1;
+      } else {
+        cart.push({
+          id: product.id,
+          title: product.title,
+          price: product.price,
+          formattedPrice: product.formattedPrice,
+          image: product.mainImage || (product.images && product.images[0]) || '',
+          quantity: 1
+        });
+      }
+      try {
+        localStorage.setItem('luxury_cart', JSON.stringify(cart));
+      } catch (e) {}
+      updateCartUI();
+      toggleCart();
+    }
+
+    function setFilter(cat) {
+      activeFilter = cat;
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.filter === cat);
+      });
+      renderCatalog();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val;
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (clearBtn) clearBtn.classList.toggle('hidden', !val);
+      renderCatalog();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById('arnetteSearchInput');
+      if (input) input.value = '';
+      searchQuery = '';
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (clearBtn) clearBtn.classList.add('hidden');
+      renderCatalog();
+    }
+
+    function handleSort(val) {
+      currentSort = val;
+      renderCatalog();
+    }
+
+    function resetFilters() {
+      activeFilter = 'all';
+      searchQuery = '';
+      currentSort = 'featured';
+      const input = document.getElementById('arnetteSearchInput');
+      if (input) input.value = '';
+      const sortSelect = document.getElementById('sortSelect');
+      if (sortSelect) sortSelect.value = 'featured';
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.filter === 'all');
+      });
+      renderCatalog();
+    }
+
+    function setLayout(cols) {
+      currentLayout = cols;
+      const grid = document.getElementById('arnetteProductGrid');
+      if (!grid) return;
+      grid.classList.remove('grid-view-1', 'grid-view-4', 'grid-view-6');
+      grid.classList.add(`grid-view-${cols}`);
+
+      document.querySelectorAll('.grid-layout-btn').forEach(b => b.classList.remove('active'));
+      const activeBtn = document.getElementById(`layoutBtn${cols}`);
+      if (activeBtn) activeBtn.classList.add('active');
+
+      renderCatalog();
+    }
+
+    // Cart Drawer Management
+    function getCart() {
+      try {
+        return JSON.parse(localStorage.getItem('luxury_cart') || '[]');
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function updateCartUI() {
+      const cart = getCart();
+      const countEl = document.getElementById('headerCartCount');
+      const badgeEl = document.getElementById('cartCountBadge');
+      const totalEl = document.getElementById('cartTotalPrice');
+      const container = document.getElementById('cartItemsContainer');
+
+      const totalItems = cart.reduce((sum, item) => sum + (item.quantity || 1), 0);
+      if (countEl) countEl.textContent = totalItems;
+      if (badgeEl) badgeEl.textContent = totalItems;
+
+      if (container) {
+        if (cart.length === 0) {
+          container.innerHTML = '<p class="text-xs text-slate-400 text-center py-12">Your shopping bag is currently empty.</p>';
+          if (totalEl) totalEl.textContent = '₹0';
+          return;
+        }
+
+        let total = 0;
+        container.innerHTML = cart.map(item => {
+          total += (item.price || 0) * (item.quantity || 1);
+          return `
+            <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100">
+              <img src="${item.image || ''}" alt="${item.title}" class="w-12 h-12 object-contain bg-white rounded-lg p-1 border" />
+              <div class="flex-grow min-w-0">
+                <h4 class="text-xs font-bold text-slate-900 truncate">${item.title}</h4>
+                <p class="text-[11px] text-slate-500 font-mono">${item.formattedPrice || '₹' + item.price} × ${item.quantity || 1}</p>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        if (totalEl) totalEl.textContent = '₹' + total.toLocaleString('en-IN');
+      }
+    }
+
+    function toggleCart() {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('cartBackdrop');
+      if (!drawer) return;
+      const isOpen = !drawer.classList.contains('translate-x-full');
+      if (isOpen) {
+        drawer.classList.add('translate-x-full');
+        if (backdrop) backdrop.classList.add('hidden');
+      } else {
+        updateCartUI();
+        drawer.classList.remove('translate-x-full');
+        if (backdrop) backdrop.classList.remove('hidden');
+      }
+    }
+
+    function checkoutCart() {
+      const cart = getCart();
+      if (!cart.length) {
+        alert('Your shopping bag is empty.');
+        return;
+      }
+      alert(`Proceeding to luxury checkout with ${cart.length} item(s). Our white-glove concierge will finalize your order.`);
+    }
+
+    document.addEventListener('DOMContentLoaded', initCatalog);
+    window.addEventListener('load', initCatalog);
+
+    let resizeDebounce;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeDebounce);
+      resizeDebounce = setTimeout(() => {
+        renderCatalog();
+      }, 120);
+    });
+  </script>
+</body>
+</html>
