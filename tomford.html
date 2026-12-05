@@ -713,6 +713,7 @@
 
   <!-- Scripts -->
   <script src="tomford-data.js?v=3.1"></script>
+  <script src="shopify-storefront.js?v=1.0"></script>
   <script>
     const PAGE_SIZE = 24;
     let visibleCount = PAGE_SIZE;
@@ -874,9 +875,15 @@
       const colorLabel = card.querySelector('.card-color-name');
       if (colorLabel) colorLabel.textContent = formatCardColor(variant.color, variant.altColor);
 
-      // Update stock badge
+      // Update live stock action button for selected variant
       const stockEl = card.querySelector('.card-stock-badge');
-      if (stockEl && variant.stockStatus) stockEl.innerHTML = getStockBadge(variant.stockStatus);
+      if (stockEl) {
+        stockEl.setAttribute('data-product-id', variant.id);
+        stockEl.innerHTML = window.ShopifyStorefront
+          ? window.ShopifyStorefront.renderCardActionHtml(variant)
+          : getStockBadge(variant.stockStatus);
+        if (window.ShopifyStorefront) window.ShopifyStorefront.syncVisibleCards([variant]);
+      }
 
       // Update active dot styling
       const dots = card.querySelectorAll('.color-dot');
@@ -1030,14 +1037,19 @@
               <!-- Price & Stock Badge Pinned to Bottom Baseline -->
               <div class="balmain-price-row">
                 <span class="card-price balmain-price">${item.formattedPrice}</span>
-                <div class="card-stock-badge">
-                  ${getStockBadge(item.stockStatus)}
+                <div class="card-stock-badge" data-product-id="${item.id}">
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(item) : getStockBadge(item.stockStatus)}
                 </div>
               </div>
             </div>
           </article>
         `;
       }).join('');
+
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(currentSlice);
+        window.ShopifyStorefront.enableAutoResync(() => filteredList.slice(0, visibleCount));
+      }
     }
 
     function setFilter(category, buttonEl) {
@@ -1187,12 +1199,15 @@
     }
 
     function checkoutCart() {
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.proceedToCheckout();
+        return;
+      }
       const cart = getCart();
       if (cart.length === 0) {
         alert('Your shopping bag is empty.');
         return;
       }
-      alert(`Proceeding to luxury checkout with ${cart.length} item(s). Our white-glove team will finalize your order.`);
     }
 
     function rememberProductClick(id) {

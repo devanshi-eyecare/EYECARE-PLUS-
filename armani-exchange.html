@@ -438,6 +438,7 @@
   <!-- Product Data Scripts -->
   <script src="armani-exchange-data.js?v=2.2"></script>
   <script src="store-data.js?v=3.0"></script>
+  <script src="shopify-storefront.js?v=1.0"></script>
 
   <script>
     let armaniProducts = [];
@@ -611,18 +612,19 @@
 
               <div class="mt-3.5 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 flex-nowrap overflow-hidden mt-auto">
                 <span class="text-sm font-black text-slate-950 whitespace-nowrap shrink-0">${p.formattedPrice}</span>
-                <div class="card-stock-badge shrink-0">
-                  ${isInquire ? `
-                    <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-300 shadow-sm whitespace-nowrap">Inquire</span>
-                  ` : `
-                    <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 whitespace-nowrap">In Stock</span>
-                  `}
+                <div class="card-stock-badge shrink-0" data-product-id="${p.id}">
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p, { compact: true }) : ''}
                 </div>
               </div>
             </div>
           </div>
         `;
       }).join('');
+
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(filteredList);
+        window.ShopifyStorefront.enableAutoResync(() => filteredList);
+      }
     }
 
     function quickAddToCart(productId) {
@@ -649,14 +651,14 @@
     // Shopping bag drawer logic
     function getCart() {
       try {
-        return JSON.parse(localStorage.getItem('luxury_cart_items') || '[]');
+        return JSON.parse(localStorage.getItem('luxury_cart') || '[]');
       } catch (e) {
         return [];
       }
     }
 
     function saveCart(cart) {
-      localStorage.setItem('luxury_cart_items', JSON.stringify(cart));
+      localStorage.setItem('luxury_cart', JSON.stringify(cart));
       updateCartBadge();
     }
 
@@ -724,12 +726,15 @@
     }
 
     function checkoutBag() {
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.proceedToCheckout();
+        return;
+      }
       const cart = getCart();
       if (!cart.length) {
         alert('Your shopping bag is empty.');
         return;
       }
-      alert(`Private Concierge Checkout Initiated for ${cart.reduce((sum, i) => sum + i.qty, 0)} item(s). An Atelier Specialist will finalize your bespoke order.`);
     }
 
     window.addEventListener('DOMContentLoaded', () => initPage());

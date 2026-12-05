@@ -1980,9 +1980,35 @@
     const specFrame = document.getElementById('modalSpecFrame');
     const specSmart = document.getElementById('modalSpecSmart');
     const addToCartBtn = document.getElementById('modalAddToCartBtn');
+    const inquireBtn = document.getElementById('modalInquireNowBtn');
     const cartBadge = document.getElementById('cartCountBadge');
 
     let cartCount = 0;
+    let activeModalProduct = null;
+
+    function syncModalAvailability(prod) {
+      if (!window.ShopifyStorefront || !prod) return;
+      const applyModalState = p => {
+        const st = window.ShopifyStorefront.getAvailabilityState(p);
+        if (addToCartBtn && inquireBtn) {
+          if (st.canAddToCart) {
+            addToCartBtn.classList.remove('hidden');
+            inquireBtn.classList.add('hidden');
+          } else {
+            addToCartBtn.classList.add('hidden');
+            inquireBtn.href = st.whatsappUrl;
+            inquireBtn.classList.remove('hidden');
+          }
+        }
+      };
+      applyModalState(prod);
+      window.ShopifyStorefront.fetchLiveProductStatus(prod).then(live => {
+        if (live && activeModalProduct === prod) {
+          window.ShopifyStorefront.mergeLiveIntoProduct(prod, live);
+          applyModalState(prod);
+        }
+      }).catch(() => {});
+    }
 
     function openModal(data) {
       if (!modal || !data) return;
@@ -1994,6 +2020,17 @@
       if (specLens) specLens.textContent = data.lens || 'Anti-Reflective Optical Glass';
       if (specFrame) specFrame.textContent = data.frame || 'Japanese Titanium & Acetate';
       if (specSmart) specSmart.textContent = data.smart || 'Meta AI Voice & Open-Ear Audio';
+
+      activeModalProduct = {
+        id: data.sku || data.title,
+        sku: data.sku || data.title,
+        title: data.title,
+        brand: data.brand,
+        price: parseFloat(String(data.price || '0').replace(/[^0-9.]/g, '')) || 0,
+        formattedPrice: data.price,
+        mainImage: data.img || ''
+      };
+      syncModalAvailability(activeModalProduct);
 
       modal.classList.add('modal-active');
       document.body.style.overflow = 'hidden';
@@ -2037,7 +2074,14 @@
     });
 
     if (addToCartBtn) {
-      addToCartBtn.addEventListener('click', () => {
+      addToCartBtn.addEventListener('click', async () => {
+        if (window.ShopifyStorefront && activeModalProduct) {
+          const res = await window.ShopifyStorefront.addToCart(activeModalProduct);
+          if (res && res.redirectedToWhatsApp) {
+            syncModalAvailability(activeModalProduct);
+            return;
+          }
+        }
         cartCount++;
         if (cartBadge) cartBadge.textContent = cartCount;
         addToCartBtn.textContent = 'ADDED TO CART!';

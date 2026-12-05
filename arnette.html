@@ -468,6 +468,7 @@
 
   <!-- Scripts -->
   <script src="arnette-data.js?v=2.2"></script>
+  <script src="shopify-storefront.js?v=1.0"></script>
   <script>
     let allProducts = window.ARNETTE_PRODUCTS || [];
     let activeFilter = 'all';
@@ -637,12 +638,8 @@
                 <!-- Fixed Zone 4: Price & Stock Status (Locked Bottom Row) -->
                 <div class="pt-3 border-t border-slate-100 flex items-center justify-between mt-auto h-10 gap-2 flex-nowrap overflow-hidden">
                   <span class="arnette-price text-xs sm:text-sm font-black text-slate-950 whitespace-nowrap shrink-0">${p.formattedPrice}</span>
-                  <div class="card-stock-badge flex items-center shrink-0">
-                    ${isInquire ? `
-                      <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-300 shadow-sm whitespace-nowrap">Inquire</span>
-                    ` : `
-                      <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 whitespace-nowrap">In Stock</span>
-                    `}
+                  <div class="card-stock-badge flex items-center shrink-0" data-product-id="${p.id}">
+                    ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p, { compact: true }) : ''}
                   </div>
                 </div>
               </div>
@@ -650,6 +647,11 @@
           </article>
         `;
       }).join('');
+
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(items);
+        window.ShopifyStorefront.enableAutoResync(() => getFilteredProducts());
+      }
 
       // Complete the final row with architectural empty cells so grid borders remain unbroken
       function getActiveColumns() {
@@ -822,12 +824,15 @@
     }
 
     function checkoutCart() {
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.proceedToCheckout();
+        return;
+      }
       const cart = getCart();
       if (!cart.length) {
         alert('Your shopping bag is empty.');
         return;
       }
-      alert(`Proceeding to luxury checkout with ${cart.length} item(s). Our white-glove concierge will finalize your order.`);
     }
 
     document.addEventListener('DOMContentLoaded', initCatalog);

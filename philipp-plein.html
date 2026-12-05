@@ -777,9 +777,9 @@
         <span id="drawerBagTotal" class="text-slate-950 font-mono text-sm">₹0</span>
       </div>
       <button
-        onclick="alert('Private Checkout Initiated. Our luxury eyewear atelier will contact you to confirm prescription specifications.');"
+        onclick="window.ShopifyStorefront ? window.ShopifyStorefront.proceedToCheckout() : null"
         class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg">
-        Proceed to Private Checkout →
+        Proceed to Checkout →
       </button>
     </div>
   </div>
@@ -806,6 +806,7 @@
 
   <!-- Load Master Philipp Plein Inventory Database -->
   <script src="philipp-plein-data.js"></script>
+  <script src="shopify-storefront.js?v=1.0"></script>
 
   <script>
     let products = [];
@@ -994,8 +995,8 @@
                   <span class="plein-price">${p.formattedPrice}</span>
                   ${p.formattedMrp ? `<span class="text-[10px] text-slate-400 line-through ml-1.5 font-mono">${p.formattedMrp}</span>` : ''}
                 </div>
-                <div class="card-stock-badge whitespace-nowrap flex-shrink-0">
-                  ${badgeHtml}
+                <div class="card-stock-badge whitespace-nowrap flex-shrink-0" data-product-id="${p.id}">
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p) : badgeHtml}
                 </div>
               </div>
             </div>
@@ -1003,6 +1004,10 @@
         `;
       }).join('');
 
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(list);
+        window.ShopifyStorefront.enableAutoResync(() => list);
+      }
       initCardTouchGestures();
     }
 

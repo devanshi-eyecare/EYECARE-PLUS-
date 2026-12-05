@@ -966,6 +966,7 @@
   <script src="philipp-plein-data.js?v=2.1"></script>
   <script src="police-data.js?v=2.1"></script>
   <script src="store-data.js?v=4.1"></script>
+  <script src="shopify-storefront.js?v=1.0"></script>
 
   <script>
     /* Category Catalog Controller & Architecture */
@@ -1579,18 +1580,22 @@
 
               <div class="mt-3.5 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 flex-nowrap overflow-hidden mt-auto">
                 <span class="balmain-price whitespace-nowrap shrink-0">${priceLabel}</span>
-                <div class="card-stock-badge shrink-0">
-                  ${(p.isInquire || (p.stock && p.stock.toLowerCase().includes('inquire')) || (p.stockStatus && p.stockStatus.toLowerCase().includes('inquire')) || (p.rawColumns && ((p.rawColumns['product-stock'] || p.rawColumns.stock || '').toLowerCase().includes('inquire')))) ? `
-                    <a href="product.html?id=${p.id}&inquire=1" class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-300 shadow-sm hover:bg-amber-100 transition-colors whitespace-nowrap">Inquire</a>
-                  ` : `
-                    <span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300 whitespace-nowrap">In Stock</span>
-                  `}
+                <div class="card-stock-badge shrink-0" data-product-id="${p.id}">
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p, { compact: true }) : ''}
                 </div>
               </div>
             </div>
           </div>
         `;
       }).join('');
+
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(pageSlice);
+        window.ShopifyStorefront.enableAutoResync(() => {
+          const s = (currentPage - 1) * ITEMS_PER_PAGE;
+          return filteredProducts.slice(s, s + ITEMS_PER_PAGE);
+        });
+      }
     }
 
     function renderPagination() {
@@ -1787,12 +1792,15 @@
     }
 
     function checkoutBag() {
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.proceedToCheckout();
+        return;
+      }
       const cart = getCart();
       if (!cart.length) {
         alert('Your shopping bag is empty.');
         return;
       }
-      alert(`Private Checkout Initiated for ${cart.reduce((sum, i) => sum + i.qty, 0)} item(s). An Haute Eyecare Concierge will confirm your order.`);
     }
 
     // Initialize catalog safely across all environments

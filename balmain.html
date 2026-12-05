@@ -576,8 +576,8 @@
         <span class="text-slate-500">Estimated Total</span>
         <span id="drawerBagTotal" class="text-slate-950 font-mono text-sm">₹0</span>
       </div>
-      <button onclick="alert('Private Checkout Initiated for Balmain Haute Optics. A personal optician will confirm your bespoke order.');" class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg">
-        Proceed to Private Checkout →
+      <button onclick="window.ShopifyStorefront ? window.ShopifyStorefront.proceedToCheckout() : null" class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg">
+        Proceed to Checkout →
       </button>
     </div>
   </div>
@@ -661,6 +661,7 @@
   <!-- Load Balmain Products Database -->
   <script src="balmain-data.js?v=2.3"></script>
   <script src="store-data.js?v=4.0"></script>
+  <script src="shopify-storefront.js?v=1.0"></script>
 
   <script>
     let products = [];
@@ -807,14 +808,19 @@
 
               <div class="mt-3.5 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 overflow-hidden flex-nowrap mt-auto">
                 <span class="balmain-price whitespace-nowrap flex-shrink-0">${p.formattedPrice}</span>
-                <div class="card-stock-badge whitespace-nowrap flex-shrink-0">
-                  <span class="text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-300 shadow-sm">Inquire Now</span>
+                <div class="card-stock-badge whitespace-nowrap flex-shrink-0" data-product-id="${p.id}">
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p) : ''}
                 </div>
               </div>
             </div>
           </div>
         `;
       }).join('');
+
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(list);
+        window.ShopifyStorefront.enableAutoResync(() => list);
+      }
     }
 
     /* Cart */

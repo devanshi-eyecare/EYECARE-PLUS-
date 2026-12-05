@@ -631,8 +631,8 @@
         <span class="text-slate-500">Estimated Total</span>
         <span id="drawerBagTotal" class="text-slate-950 font-mono text-sm">₹0</span>
       </div>
-      <button onclick="alert('Private Checkout Initiated. Our luxury eyewear atelier will contact you to confirm prescription specifications.');" class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg">
-        Proceed to Private Checkout →
+      <button onclick="window.ShopifyStorefront ? window.ShopifyStorefront.proceedToCheckout() : null" class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg">
+        Proceed to Checkout →
       </button>
     </div>
   </div>
@@ -658,6 +658,7 @@
 
   <!-- Load Police Inventory Database -->
   <script src="police-data.js?v=2.0"></script>
+  <script src="shopify-storefront.js?v=1.0"></script>
 
   <script>
     let products = [];
@@ -847,8 +848,8 @@
                   <span class="police-price">${p.formattedPrice}</span>
                   ${p.formattedMrp && p.mrp > p.price ? `<span class="text-[10px] text-slate-400 line-through ml-1.5 font-mono">${p.formattedMrp}</span>` : ''}
                 </div>
-                <div class="card-stock-badge whitespace-nowrap flex-shrink-0">
-                  ${badgeHtml}
+                <div class="card-stock-badge whitespace-nowrap flex-shrink-0" data-product-id="${p.id}">
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p) : badgeHtml}
                 </div>
               </div>
             </div>
@@ -856,6 +857,10 @@
         `;
       }).join('');
 
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(list);
+        window.ShopifyStorefront.enableAutoResync(() => list);
+      }
       initCardTouchGestures();
     }
 
