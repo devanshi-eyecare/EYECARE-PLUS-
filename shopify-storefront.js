@@ -384,7 +384,7 @@
   function buildWhatsAppUrl(title, sku) {
     const cleanTitle = String(title || 'Luxury Frame').replace(/\s+/g, ' ').trim();
     const cleanSku = String(sku || 'N/A').trim();
-    const message = `Hello EYE CARE, I would like to inquire about "${cleanTitle}" (SKU: ${cleanSku}).`;
+    const message = `Hi, I would like to inquire about ${cleanTitle} (${cleanSku})`;
     return `https://wa.me/${SHOPIFY_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
   }
 
@@ -480,6 +480,11 @@
     const stockEl = document.getElementById('stockStatusBadge');
     const inquirySlotsContainer = document.getElementById('inquirySlotsContainer');
     const waSlot = document.getElementById('inquiryWhatsappSlot');
+    const callSlot = document.getElementById('inquiryCallSlot');
+    const consultationBtn = document.getElementById('privateConsultationBtn');
+    const modalWaSlot = document.getElementById('modalWhatsappSlot');
+    const modalCallSlot = document.getElementById('modalCallSlot');
+    const dispatchNote = document.getElementById('dispatchTimingNote');
 
     if (stockEl) {
       if (state.isInquire) {
@@ -513,13 +518,42 @@
       }
     }
 
+    if (dispatchNote) {
+      if (state.canAddToCart) {
+        dispatchNote.classList.remove('hidden');
+      } else {
+        dispatchNote.classList.add('hidden');
+      }
+    }
+
     if (waSlot) {
       waSlot.href = state.whatsappUrl;
       waSlot.target = '_blank';
       waSlot.rel = 'noopener noreferrer';
       waSlot.removeAttribute('onclick');
-      const subLabel = waSlot.querySelector('.font-mono.text-slate-400');
-      if (subLabel) subLabel.textContent = '+91 81609 78349';
+    }
+
+    if (callSlot) {
+      callSlot.href = 'tel:+918160978349';
+      callSlot.removeAttribute('onclick');
+    }
+
+    if (consultationBtn) {
+      consultationBtn.href = state.whatsappUrl;
+      consultationBtn.target = '_blank';
+      consultationBtn.rel = 'noopener noreferrer';
+    }
+
+    if (modalWaSlot) {
+      modalWaSlot.href = state.whatsappUrl;
+      modalWaSlot.target = '_blank';
+      modalWaSlot.rel = 'noopener noreferrer';
+      modalWaSlot.removeAttribute('onclick');
+    }
+
+    if (modalCallSlot) {
+      modalCallSlot.href = 'tel:+918160978349';
+      modalCallSlot.removeAttribute('onclick');
     }
   }
 
