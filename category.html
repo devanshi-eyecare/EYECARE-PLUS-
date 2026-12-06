@@ -945,8 +945,7 @@
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
         <span class="font-serif-luxury text-sm font-bold tracking-[0.2em] text-slate-950">EYE CARE</span>
-        <p class="text-xs text-slate-400 mt-1">Authentic Certified Luxury Eyewear Atelier. Official Authorized Tom Ford
-          & Ray-Ban Stockist.</p>
+        <p class="text-xs text-slate-400 mt-1">Authentic Certified Luxury Eyewear Collection.</p>
       </div>
       <div class="flex items-center gap-6 text-xs font-bold tracking-widest uppercase text-slate-600">
         <a href="index.html" class="hover:text-slate-950">Home</a>
@@ -1478,6 +1477,8 @@
         filteredProducts.sort((a, b) => (b.price || 0) - (a.price || 0));
       } else if (currentSort === 'title-asc') {
         filteredProducts.sort((a, b) => (a.title || '').localeCompare(b.title || ''));
+      } else if (window.ShopifyStorefront) {
+        filteredProducts = window.ShopifyStorefront.sortAvailableFirst(filteredProducts);
       }
 
       // Update counters

@@ -311,7 +311,7 @@
       <div class="max-w-4xl mx-auto text-center">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-800 text-[10px] font-mono font-bold uppercase tracking-widest mb-6 shadow-xs">
           <span class="w-2 h-2 rounded-full bg-slate-900"></span>
-          <span>AUTHENTIC ATELIER STOCKIST • 70 PIECES</span>
+          <span>ARMANI EXCHANGE ARCHIVE • 70 PIECES</span>
         </div>
 
         <h1 class="text-3xl sm:text-5xl font-black uppercase tracking-[0.24em] text-slate-950 mb-4">
@@ -423,7 +423,7 @@
         <span class="font-black text-slate-950 tracking-widest uppercase">ARMANI EXCHANGE</span>
         <span>• Authorized Atelier Distribution</span>
       </div>
-      <p>© 2026 EYE CARE. Verified authentic stock engineered by Luxottica Group.</p>
+      <p>© 2026 EYE CARE. Curated Armani Exchange Optical Collection.</p>
       <div class="flex items-center gap-4 text-xs font-semibold uppercase tracking-wider text-slate-600 flex-wrap">
         <a href="index.html" class="hover:text-slate-950">Home</a>
         <a href="police.html" class="hover:text-slate-950">Police</a>
@@ -537,6 +537,8 @@
         filteredList.sort((a, b) => b.price - a.price);
       } else if (currentSort === 'title-asc') {
         filteredList.sort((a, b) => a.title.localeCompare(b.title));
+      } else if (window.ShopifyStorefront) {
+        filteredList = window.ShopifyStorefront.sortAvailableFirst(filteredList);
       }
 
       const counter = document.getElementById('axCounter');

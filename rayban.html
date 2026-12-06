@@ -462,7 +462,7 @@
       <!-- Official Stockist Badge -->
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600/10 border border-red-600/20 text-red-700 text-[11px] font-mono font-bold tracking-widest uppercase mb-6 shadow-xs">
         <span class="w-2 h-2 rounded-full bg-red-600"></span>
-        <span>AUTHORIZED LUXOTTICA STOCKIST • 785 CERTIFIED PIECES</span>
+        <span>RAY-BAN ARCHIVE • 785 PIECES</span>
       </div>
 
       <!-- Official Ray-Ban Logo Hero Showcase -->
@@ -634,7 +634,6 @@
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-2">
         <span class="font-black italic text-red-600">Ray•Ban</span>
-        <span class="text-slate-500">• Authorized Luxury Optical Partner</span>
       </div>
       <div class="flex items-center gap-4 flex-wrap justify-center">
         <a href="police.html" class="font-bold text-slate-900 hover:text-slate-600 transition-colors">Explore Police Catalog (41) →</a>
@@ -703,7 +702,7 @@
       } else if (activeSort === 'name') {
         return list.sort((a, b) => a.title.localeCompare(b.title));
       }
-      return list; // featured order as indexed in CSV
+      return window.ShopifyStorefront ? window.ShopifyStorefront.sortAvailableFirst(list) : list; // Available pieces initially, Inquire Now afterwards
     }
 
     function renderCatalog() {

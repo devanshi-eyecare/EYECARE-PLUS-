@@ -399,7 +399,7 @@
   <aside aria-label="Announcement" class="bg-slate-950 text-white text-[11px] font-medium tracking-widest uppercase py-2.5 px-4 text-center border-b border-slate-800">
     <div class="flex items-center justify-center gap-2">
       <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-      <span>Official POLICE Eyewear Partner • Guaranteed Genuine De Rigo Italy Authentication</span>
+      <span>POLICE Italian Eyewear Collection • Crafted in Longarone, Italy</span>
     </div>
   </aside>
 
@@ -467,7 +467,7 @@
     <div class="max-w-4xl mx-auto text-center relative z-10 pointer-events-none">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-slate-200 text-slate-800 text-[10px] font-mono font-bold uppercase tracking-widest mb-6 shadow-xs pointer-events-auto">
         <span class="w-2 h-2 rounded-full bg-slate-900 animate-pulse"></span>
-        <span>AUTHORIZED ATELIER STOCKIST • 41 CERTIFIED PIECES WITH 4K MULTI-ANGLE ASSETS</span>
+        <span>POLICE ARCHIVE • 41 PIECES WITH 4K MULTI-ANGLE ASSETS</span>
       </div>
 
       <!-- Official Logo Header -->
@@ -642,7 +642,7 @@
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
         <span class="font-serif-luxury text-sm font-bold tracking-[0.2em] text-slate-950">EYE CARE</span>
-        <p class="text-xs text-slate-400 mt-1">Official Authorized Stockist for Police, Philipp Plein, Balmain, Tom Ford & Ray-Ban.</p>
+        <p class="text-xs text-slate-400 mt-1">Curated Police, Philipp Plein, Balmain, Tom Ford & Ray-Ban Collection.</p>
       </div>
       <div class="flex items-center gap-6 text-xs font-bold tracking-widest uppercase text-slate-600 flex-wrap">
         <a href="index.html" class="hover:text-slate-950">Home</a>
@@ -751,6 +751,8 @@
         list.sort((a, b) => b.price - a.price);
       } else if (sortOption === 'title-asc') {
         list.sort((a, b) => a.title.localeCompare(b.title));
+      } else if (window.ShopifyStorefront) {
+        list = window.ShopifyStorefront.sortAvailableFirst(list);
       }
 
       if (counter) {

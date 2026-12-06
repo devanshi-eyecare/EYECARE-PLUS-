@@ -561,7 +561,7 @@
       <!-- Official Stockist Badge -->
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-800 text-[10px] font-mono font-bold tracking-widest uppercase mb-6 shadow-xs">
         <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-        <span>AUTHORIZED MARCOLIN ITALIAN PARTNER • 231 CERTIFIED PIECES</span>
+        <span>TOM FORD ARCHIVE • 231 PIECES</span>
       </div>
 
       <!-- Official Tom Ford Logo Hero Showcase -->
@@ -699,7 +699,7 @@
     <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
       <div>
         <span class="font-serif-luxury text-sm font-bold text-slate-950 tracking-widest block mb-1">EYE CARE</span>
-        <p>© 2026 EYE CARE. Authorized Luxury Eyewear Partner.</p>
+        <p>© 2026 EYE CARE. Luxury Optical Collection.</p>
       </div>
       <div class="flex items-center gap-6 text-xs uppercase tracking-wider flex-wrap">
         <a href="police.html" class="text-slate-500 hover:text-slate-950 transition-colors">Police (41)</a>
@@ -802,7 +802,10 @@
       } else if (activeSort === 'name') {
         return copy.sort((a, b) => a.title.localeCompare(b.title));
       }
-      // Default Featured Order: In Stock items appear initially, Inquire Now items appear afterwards
+      // Default Featured Order: In Stock / available items appear initially, Inquire Now items appear afterwards
+      if (window.ShopifyStorefront) {
+        return window.ShopifyStorefront.sortAvailableFirst(copy);
+      }
       return copy.sort((a, b) => {
         const aStock = a.inStock || (!a.isInquire && a.stockStatus && a.stockStatus.toLowerCase().includes('stock'));
         const bStock = b.inStock || (!b.isInquire && b.stockStatus && b.stockStatus.toLowerCase().includes('stock'));

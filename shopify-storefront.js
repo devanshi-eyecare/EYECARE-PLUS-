@@ -339,8 +339,19 @@
     root.addEventListener('focus', trigger);
   }
 
+  function isBalmainProduct(product) {
+    if (!product) return false;
+    const brandStr = `${product.brand || ''} ${product.brandName || ''} ${product.brandSlug || ''} ${product.vendor || ''}`;
+    if (/\bbalmain\b/i.test(brandStr)) return true;
+    const id = product.id;
+    if (typeof id === 'number' && id >= 2000 && id < 3000) return true;
+    if (typeof id === 'string' && /^balmain-/i.test(id)) return true;
+    return false;
+  }
+
   /**
    * Computes Add to Cart vs Inquire Now state per Shopify live rules:
+   * - Balmain catalog items always show Inquire Now (no Add to Cart).
    * - If `availableForSale === true` AND `quantityAvailable >= 1` AND NOT tagged `inquire-now`: Add to Cart.
    * - If `quantityAvailable <= 0` OR `availableForSale === false` OR tagged `inquire-now`: Inquire Now (WhatsApp).
    */
@@ -351,7 +362,7 @@
     const title = String(product.title || 'Luxury Eyewear Frame').trim();
     const sku = getProductSku(product);
     const tags = Array.isArray(product.tags) ? product.tags.map(t => String(t).trim().toLowerCase()) : [];
-    const hasInquireTag = Boolean(product.hasInquireTag) || tags.includes('inquire-now');
+    const hasInquireTag = Boolean(product.hasInquireTag) || tags.includes('inquire-now') || isBalmainProduct(product);
 
     let availableForSale;
     let quantityAvailable;
@@ -379,6 +390,17 @@
       title,
       whatsappUrl: buildWhatsAppUrl(title, sku)
     };
+  }
+
+  /**
+   * Orders catalog items so available (Add to Cart) pieces appear first and Inquire Now pieces afterwards.
+   */
+  function sortAvailableFirst(list) {
+    if (!Array.isArray(list)) return [];
+    return list
+      .map((item, idx) => ({ item, idx, rank: getAvailabilityState(item).canAddToCart ? 0 : 1 }))
+      .sort((a, b) => (a.rank - b.rank) || (a.idx - b.idx))
+      .map(entry => entry.item);
   }
 
   function buildWhatsAppUrl(title, sku) {
@@ -440,6 +462,7 @@
     const list = Array.isArray(productsList) ? productsList : [];
     const byId = new Map(list.map(p => [String(p.id), p]));
 
+    const cardEntries = [];
     document.querySelectorAll('.card-stock-badge[data-product-id], [data-shopify-card-id]').forEach(el => {
       const pid = el.getAttribute('data-product-id') || el.getAttribute('data-shopify-card-id');
       const prod = byId.get(String(pid)) || findProductByIdAnywhere(pid);
@@ -449,7 +472,32 @@
         mergeLiveIntoProduct(prod, live);
       }
       el.innerHTML = renderCardActionHtml(prod);
+      const cardEl = el.closest('.balmain-card, .police-card, .plein-card, .ax-card, .arnette-card');
+      if (cardEl && cardEl.parentElement) {
+        cardEntries.push({ cardEl, parent: cardEl.parentElement, rank: getAvailabilityState(prod).canAddToCart ? 0 : 1 });
+      }
     });
+
+    // Ensure available (Add to Cart) cards stay before Inquire Now cards even after live Shopify updates
+    if (cardEntries.length > 1) {
+      const parent = cardEntries[0].parent;
+      const allSameParent = cardEntries.every(e => e.parent === parent);
+      if (allSameParent) {
+        let seenInq = false;
+        let outOfOrder = false;
+        for (const e of cardEntries) {
+          if (e.rank === 1) seenInq = true;
+          else if (seenInq) { outOfOrder = true; break; }
+        }
+        if (outOfOrder) {
+          const ordered = [
+            ...cardEntries.filter(e => e.rank === 0),
+            ...cardEntries.filter(e => e.rank === 1)
+          ];
+          ordered.forEach(e => parent.appendChild(e.cardEl));
+        }
+      }
+    }
   }
 
   /**
@@ -776,6 +824,7 @@
     fetchLiveCatalog,
     fetchLiveProductStatus,
     getAvailabilityState,
+    sortAvailableFirst,
     buildWhatsAppUrl,
     renderCardActionHtml,
     syncVisibleCards,

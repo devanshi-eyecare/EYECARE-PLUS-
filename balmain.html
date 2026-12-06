@@ -486,7 +486,7 @@
     <div class="max-w-4xl mx-auto text-center">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-800 text-[10px] font-mono font-bold uppercase tracking-widest mb-6 shadow-xs">
         <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-        <span>AUTHORIZED AKONI GROUP STOCKIST • 31 HAUTE COUTURE PIECES</span>
+        <span>BALMAIN PARIS ARCHIVE • 31 HAUTE COUTURE PIECES</span>
       </div>
 
       <h1 class="text-3xl sm:text-5xl font-black uppercase tracking-widest text-slate-950 mb-6">
@@ -645,7 +645,7 @@
     <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
         <span class="font-serif-luxury text-sm font-bold tracking-[0.2em] text-slate-950">EYE CARE</span>
-        <p class="text-xs text-slate-400 mt-1">Official Authorized Stockist for Balmain Paris Eyewear, Tom Ford & Ray-Ban.</p>
+        <p class="text-xs text-slate-400 mt-1">Curated Balmain Paris Eyewear, Tom Ford & Ray-Ban Collection.</p>
       </div>
       <div class="flex items-center gap-6 text-xs font-bold tracking-widest uppercase text-slate-600">
         <a href="index.html" class="hover:text-slate-950">Home</a>
@@ -729,6 +729,8 @@
         list.sort((a, b) => b.price - a.price);
       } else if (sortOption === 'title-asc') {
         list.sort((a, b) => a.title.localeCompare(b.title));
+      } else if (window.ShopifyStorefront) {
+        list = window.ShopifyStorefront.sortAvailableFirst(list);
       }
 
       if (counter) {
@@ -809,7 +811,7 @@
               <div class="mt-3.5 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 overflow-hidden flex-nowrap mt-auto">
                 <span class="balmain-price whitespace-nowrap flex-shrink-0">${p.formattedPrice}</span>
                 <div class="card-stock-badge whitespace-nowrap flex-shrink-0" data-product-id="${p.id}">
-                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p) : ''}
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p) : `<a href="https://wa.me/918160978349?text=${encodeURIComponent(`Hi, I would like to inquire about ${p.title} (${p.modelCode || p.id})`)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" data-action="inquire-now" data-product-id="${p.id}" class="text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full transition-colors whitespace-nowrap inline-flex items-center justify-center bg-amber-50 text-amber-900 border border-amber-300 shadow-xs hover:bg-amber-100">Inquire Now</a>`}
                 </div>
               </div>
             </div>
@@ -967,7 +969,7 @@
       const phone = (document.getElementById('inquiryPhone').value || '').trim();
       const lens = document.getElementById('inquiryLensType').value;
       const msg = `Hello EYE CARE Balmain Concierge, I would like to inquire about purchasing:\n\n*${activeInquiryProduct.title}*\nModel Code: ${activeInquiryProduct.modelCode}\nPrice: ${activeInquiryProduct.formattedPrice}\nLens/Optical Option: ${lens}\n\nClient Name: ${name}${phone ? '\nContact Phone: ' + phone : ''}\n\nPlease confirm availability and private appointment viewing.`;
-      const url = `https://wa.me/919876543210?text=${encodeURIComponent(msg)}`;
+      const url = `https://wa.me/918160978349?text=${encodeURIComponent(msg)}`;
       window.open(url, '_blank');
       closeInquiryModal();
     }
