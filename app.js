@@ -1418,25 +1418,39 @@
         },
         slideChange(s) {
           bindSlideInteractions();
-        },
-        click(s, e) {
-          const target = e && e.target;
-          if (!target) return;
-          if (target.closest('.swiper-button-prev, .swiper-button-next, .swiper-pagination')) return;
-          const slide = target.closest('.swiper-slide');
-          if (!slide) return;
-          const idx = getSection2SlideIndex(slide, s);
-          const brandList = (window.EYECARE_BRAND_POSTERS && window.EYECARE_BRAND_POSTERS.section2) || [];
-          const entry = Number.isInteger(idx) ? brandList[idx] : null;
-          if (entry && window.EYECARE_BRAND_ROUTING) {
-            window.EYECARE_BRAND_ROUTING.handleBrandPosterClick(entry);
-          }
         }
       }
     });
 
     const swiperContainer = document.querySelector('.v-coverflow-swiper');
     if (swiperContainer) {
+      let s2DownX = 0;
+      let s2DownY = 0;
+      let s2PressedSlide = null;
+
+      swiperContainer.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('.swiper-button-prev, .swiper-button-next, .swiper-pagination')) {
+          s2PressedSlide = null;
+          return;
+        }
+        s2DownX = e.clientX;
+        s2DownY = e.clientY;
+        s2PressedSlide = e.target.closest('.swiper-slide');
+      }, { passive: true });
+
+      swiperContainer.addEventListener('pointerup', (e) => {
+        const slide = s2PressedSlide;
+        s2PressedSlide = null;
+        if (!slide) return;
+        if (e.target.closest('.swiper-button-prev, .swiper-button-next, .swiper-pagination')) return;
+        if (Math.hypot(e.clientX - s2DownX, e.clientY - s2DownY) > 8) return;
+        const idx = getSection2SlideIndex(slide, coverflowSwiperInstance);
+        const brandList = (window.EYECARE_BRAND_POSTERS && window.EYECARE_BRAND_POSTERS.section2) || [];
+        const entry = Number.isInteger(idx) ? brandList[idx] : null;
+        if (entry && window.EYECARE_BRAND_ROUTING) {
+          window.EYECARE_BRAND_ROUTING.handleBrandPosterClick(entry);
+        }
+      });
       let hoverTimer = null;
       let lastHoveredIndex = -1;
 

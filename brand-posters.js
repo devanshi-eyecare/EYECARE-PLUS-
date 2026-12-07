@@ -36,6 +36,13 @@
       { id: 'police', brand: 'POLICE', hasCatalogue: true, url: 'police.html', src: 'assets/circular-grid/opt_images (2).webp', w: 174, h: 260, alt: 'Police Eyewear' },
       { id: 'calvin-klein', brand: 'CALVIN KLEIN', hasCatalogue: false, url: 'calvin-klein.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-49-44-046.webp', w: 280, h: 233, alt: 'Calvin Klein Eyewear' },
       { id: 'irus', brand: 'IRUS EYEWEAR', hasCatalogue: false, url: 'irus.html', src: 'assets/circular-grid/opt_images.webp', w: 250, h: 250, alt: 'Irus Eyewear' }
+    ],
+    aiGlasses: [
+      { id: 'meta-aviator', brand: 'RAY-BAN | META — AVIATOR', hasCatalogue: false, url: 'product.html?id=meta-aviator' },
+      { id: 'meta-wayfarer', brand: 'RAY-BAN | META — WAYFARER', hasCatalogue: false, url: 'product.html?id=meta-wayfarer' },
+      { id: 'meta-skyler', brand: 'RAY-BAN | META — SKYLER', hasCatalogue: false, url: 'product.html?id=meta-skyler' },
+      { id: 'meta-hstn', brand: 'OAKLEY | META — HSTN', hasCatalogue: false, url: 'product.html?id=meta-hstn' },
+      { id: 'meta-vanguard', brand: 'OAKLEY | META — VANGUARD', hasCatalogue: false, url: 'product.html?id=meta-vanguard' }
     ]
   };
 
@@ -73,7 +80,11 @@
     }
 
     modal.setAttribute('aria-hidden', 'false');
+    modal.style.pointerEvents = 'auto';
     modal.classList.add('is-open');
+    requestAnimationFrame(() => {
+      modal.style.opacity = '1';
+    });
     document.body.style.overflow = 'hidden';
   }
 
@@ -81,6 +92,8 @@
     const modal = document.getElementById('curatingCollectionModal');
     if (!modal) return;
     modal.classList.remove('is-open');
+    modal.style.opacity = '';
+    modal.style.pointerEvents = '';
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
   }
@@ -100,11 +113,50 @@
     return `<span class="poster-hover-cue ${isLive ? 'is-live' : 'is-upcoming'}">${label}</span>`;
   }
 
+  function bindAiGlassesShowcase() {
+    const sec = document.getElementById('showcase-skyler');
+    if (!sec) return;
+
+    const list = EYECARE_BRAND_POSTERS.aiGlasses || [];
+    const byId = new Map(list.map(item => [item.id, item]));
+
+    sec.querySelectorAll('a[href*="id=meta-"]').forEach(link => {
+      if (link.dataset.aiRoutingBound) return;
+      link.dataset.aiRoutingBound = 'true';
+
+      const href = link.getAttribute('href') || '';
+      const match = href.match(/id=(meta-[a-z0-9-]+)/i);
+      const modelId = match ? match[1] : '';
+      const entry = byId.get(modelId);
+      if (!entry) return;
+
+      link.dataset.brandId = entry.id;
+      link.dataset.brandName = entry.brand;
+      link.dataset.hasCatalogue = entry.hasCatalogue ? 'true' : 'false';
+
+      link.addEventListener('click', (e) => {
+        if (entry.hasCatalogue === true && entry.url) {
+          return; // Navigate normally to live product page
+        }
+        e.preventDefault();
+        e.stopPropagation();
+        openCuratingModal(entry);
+      });
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bindAiGlassesShowcase);
+  } else {
+    bindAiGlassesShowcase();
+  }
+
   root.EYECARE_BRAND_POSTERS = EYECARE_BRAND_POSTERS;
   root.EYECARE_BRAND_ROUTING = {
     handleBrandPosterClick,
     openCuratingModal,
     closeCuratingModal,
-    buildHoverCueHtml
+    buildHoverCueHtml,
+    bindAiGlassesShowcase
   };
 })(typeof window !== 'undefined' ? window : globalThis);
