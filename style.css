@@ -2732,3 +2732,62 @@ body.nav-blur-active #mobileMenuBtn {
     max-height: 28px !important;
   }
 }
+
+/* Section 2 Brand Posters Hover Transition & Discreet Status Cue */
+.v-coverflow-swiper .block-face-front img {
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.v-coverflow-swiper .swiper-slide:hover .block-face-front img {
+  transform: scale(1.045);
+}
+
+.v-coverflow-swiper .poster-hover-cue {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%) translateY(6px);
+  opacity: 0;
+  z-index: 6;
+  pointer-events: none;
+  padding: 5px 14px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.v-coverflow-swiper .swiper-slide:hover .poster-hover-cue,
+.v-coverflow-swiper .swiper-slide:focus-visible .poster-hover-cue {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Luxury "Curating the Collection" Editorial Teaser Modal */
+.curating-modal {
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.curating-modal .curating-panel {
+  transform: translateY(10px) scale(0.97);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.curating-modal.is-open {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.curating-modal.is-open .curating-panel {
+  transform: translateY(0) scale(1);
+}

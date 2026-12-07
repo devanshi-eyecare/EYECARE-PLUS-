@@ -1361,6 +1361,7 @@
       loopedSlides: 8,
       loopAdditionalSlides: 4,
       speed: 500,
+      threshold: 6,
       touchRatio: 1.5,
       simulateTouch: true,
       passiveListeners: true,
@@ -1417,6 +1418,19 @@
         },
         slideChange(s) {
           bindSlideInteractions();
+        },
+        click(s, e) {
+          const target = e && e.target;
+          if (!target) return;
+          if (target.closest('.swiper-button-prev, .swiper-button-next, .swiper-pagination')) return;
+          const slide = target.closest('.swiper-slide');
+          if (!slide) return;
+          const idx = getSection2SlideIndex(slide, s);
+          const brandList = (window.EYECARE_BRAND_POSTERS && window.EYECARE_BRAND_POSTERS.section2) || [];
+          const entry = Number.isInteger(idx) ? brandList[idx] : null;
+          if (entry && window.EYECARE_BRAND_ROUTING) {
+            window.EYECARE_BRAND_ROUTING.handleBrandPosterClick(entry);
+          }
         }
       }
     });
@@ -1480,11 +1494,55 @@
       }, { passive: true });
     }
 
+    function getSection2SlideIndex(slide, swiperInst) {
+      if (!slide) return -1;
+      if (slide.hasAttribute('data-swiper-slide-index')) {
+        const idx = parseInt(slide.getAttribute('data-swiper-slide-index'), 10);
+        if (!Number.isNaN(idx)) return idx;
+      }
+      if (swiperInst && swiperInst.slides) {
+        return Array.from(swiperInst.slides).indexOf(slide) % 10;
+      }
+      return -1;
+    }
+
     function bindSlideInteractions() {
       const slides = document.querySelectorAll('.v-coverflow-swiper .swiper-slide');
+      const brandList = (window.EYECARE_BRAND_POSTERS && window.EYECARE_BRAND_POSTERS.section2) || [];
+
       slides.forEach((slide) => {
+        const sIdx = getSection2SlideIndex(slide, coverflowSwiperInstance);
+        const brandEntry = Number.isInteger(sIdx) ? brandList[sIdx] : null;
+        if (brandEntry) {
+          slide.dataset.brandId = brandEntry.id;
+          slide.dataset.brandName = brandEntry.brand;
+          slide.dataset.hasCatalogue = brandEntry.hasCatalogue ? 'true' : 'false';
+          slide.setAttribute('role', 'button');
+          slide.setAttribute('tabindex', '0');
+          slide.setAttribute('aria-label', `${brandEntry.brand} — ${brandEntry.hasCatalogue ? 'View Catalogue' : 'Curating the Collection'}`);
+
+          const frontFace = slide.querySelector('.block-face-front');
+          if (frontFace && !frontFace.querySelector('.poster-hover-cue')) {
+            const cue = document.createElement('span');
+            cue.className = `poster-hover-cue ${brandEntry.hasCatalogue ? 'is-live' : 'is-upcoming'}`;
+            cue.textContent = brandEntry.hasCatalogue ? 'VIEW COLLECTION' : 'CURATING';
+            frontFace.appendChild(cue);
+          }
+        }
+
         if (slide._bound3dEvents) return;
         slide._bound3dEvents = true;
+
+        if (brandEntry) {
+          slide.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              if (window.EYECARE_BRAND_ROUTING) {
+                window.EYECARE_BRAND_ROUTING.handleBrandPosterClick(brandEntry);
+              }
+            }
+          });
+        }
 
         const block = slide.querySelector('.slide-3d-block') || slide;
         const blockInner = slide.querySelector('.block-inner') || block;
@@ -2042,29 +2100,8 @@
       document.body.style.overflow = '';
     }
 
-    // Section 4 Sunglasses are now direct clickable product links leading to product.html
-
-    // Attach click triggers to all 3D V-Shape Coverflow cards
-    const swiperSlides = document.querySelectorAll('#grid-showcase .swiper-slide');
-    swiperSlides.forEach(slide => {
-      slide.addEventListener('click', () => {
-        const slideTitle = slide.getAttribute('data-title') || 'HAUTE OPTICS MODEL';
-        const slidePrice = slide.getAttribute('data-price') || '$850.00';
-        const slideDesc = slide.getAttribute('data-desc') || 'Masterpiece edition crafted with ultra-light Beta-Titanium and solar shielding.';
-        const slideImg = slide.querySelector('img') ? slide.querySelector('img').src : '';
-
-        openModal({
-          brand: 'EYE CARE COUTURE',
-          title: slideTitle,
-          price: slidePrice,
-          desc: slideDesc,
-          img: slideImg,
-          lens: 'HD Anti-Reflective Sapphire Solar Glass',
-          frame: 'Beta-Titanium & Hand-Polished Acetate',
-          smart: 'Standard Ergonomic Luxury Optics'
-        });
-      });
-    });
+    // Section 2 brand posters are routed dynamically via EYECARE_BRAND_ROUTING & EYECARE_BRAND_POSTERS.section2.
+    // Section 4 Sunglasses are direct clickable product links leading to product.html.
 
     if (closeBtn) closeBtn.addEventListener('click', closeModal);
     if (backdrop) backdrop.addEventListener('click', closeModal);

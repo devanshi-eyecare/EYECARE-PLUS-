@@ -156,7 +156,7 @@ body.mode-mobile .circular-center-text {
   border: 1px solid rgba(0, 0, 0, 0.04);
   transform-origin: center center;
   pointer-events: auto;
-  cursor: grab;
+  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -186,4 +186,37 @@ body.mode-mobile .circular-center-text {
   -webkit-user-drag: none;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.circular-card-item:hover img {
+  transform: scale(1.045);
+}
+
+.circular-card-item .poster-hover-cue {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  opacity: 0;
+  pointer-events: none;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.circular-card-item:hover .poster-hover-cue,
+.circular-card-item:focus-visible .poster-hover-cue {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }

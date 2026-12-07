@@ -197,9 +197,9 @@
   <script src="lib/swiper-bundle.min.js" defer></script>
   <script src="lib/gsap.min.js" defer></script>
   <script src="lib/ScrollTrigger.min.js" defer></script>
-  <link rel="stylesheet" href="style.css?v=v12_initial_scene_fix" />
+  <link rel="stylesheet" href="style.css?v=v13_brand_poster_routing" />
   <link rel="stylesheet" href="showroom-rotunda.css" />
-  <link rel="stylesheet" href="assets/circular-grid/circular-grid.css?v=v14_spread_essentials" />
+  <link rel="stylesheet" href="assets/circular-grid/circular-grid.css?v=v15_brand_routing" />
   <link rel="stylesheet" href="assets/mobile-hero/mobile-hero.css?v=v6_edge_to_edge" />
   <link rel="stylesheet" href="assets/pc-hero/pc-hero.css?v=v18_static_4k" />
 </head>
@@ -1658,6 +1658,45 @@
         </div>
       </div>
     </div>
+    <!-- Luxury Curating the Collection Editorial Modal (Upcoming Brands) -->
+    <div id="curatingCollectionModal" aria-hidden="true" role="dialog" aria-modal="true"
+      aria-labelledby="curatingHeadline"
+      class="curating-modal fixed inset-0 z-[70] flex items-center justify-center p-5 sm:p-8 opacity-0 pointer-events-none">
+      <div id="curatingBackdrop"
+        class="curating-backdrop absolute inset-0 bg-white/75 backdrop-blur-2xl"></div>
+
+      <div id="curatingModalPanel"
+        class="curating-panel relative z-10 w-full max-w-lg bg-white/95 border border-slate-200/80 rounded-2xl shadow-[0_32px_90px_-20px_rgba(15,23,42,0.18)] px-7 py-11 sm:px-12 sm:py-14 text-center">
+        <button id="curatingCloseBtn" type="button" aria-label="Close"
+          class="absolute top-4 right-4 w-9 h-9 rounded-full text-slate-400 hover:text-slate-950 hover:bg-slate-100/80 flex items-center justify-center transition-colors cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+
+        <span id="curatingBrandName"
+          class="inline-block text-[11px] font-bold tracking-[0.38em] uppercase text-slate-500">
+          ATELIER MAISON
+        </span>
+
+        <div class="w-10 h-px bg-slate-300 mx-auto my-5"></div>
+
+        <h2 id="curatingHeadline"
+          class="font-serif-luxury text-2xl sm:text-3xl tracking-[0.18em] uppercase text-slate-950 font-medium leading-tight">
+          CURATING THE COLLECTION
+        </h2>
+
+        <p class="text-xs sm:text-sm text-slate-500 font-light tracking-wide leading-relaxed mt-4 max-w-sm mx-auto">
+          Our upcoming showcase is being carefully assembled. Launching shortly.
+        </p>
+
+        <button id="curatingReturnBtn" type="button"
+          class="mt-8 inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-slate-950 hover:bg-slate-800 text-white text-[10px] font-bold tracking-[0.28em] uppercase transition-all duration-300 cursor-pointer shadow-lg shadow-slate-950/10">
+          Return to Collections
+        </button>
+      </div>
+    </div>
+
     <!-- Footer (Crystal White Base) -->
     <footer id="about" class="bg-white text-slate-400 text-xs py-8 px-4 text-center relative z-20">
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
@@ -1678,7 +1717,8 @@
     </footer>
 
     <script src="shopify-storefront.js?v=1.1"></script>
-    <script src="app.js?v=v12_initial_scene_fix"></script>
+    <script src="brand-posters.js?v=1.0"></script>
+    <script src="app.js?v=v13_brand_poster_routing"></script>
     <script src="lib/three.min.js" defer></script>
     <script src="showroom-rotunda.js?v=raf_perf_v3" defer></script>
     <script>
@@ -1721,7 +1761,7 @@
     </script>
 
     <!-- 3D Circular Rotating Grid Engine (Reference Video Specification) -->
-    <script src="assets/circular-grid/circular-grid.js?v=v14_spread_essentials"></script>
+    <script src="assets/circular-grid/circular-grid.js?v=v15_brand_routing"></script>
 
     <!-- Mobile Touch-Optimized Interactive Gaze Engine (Activates after scroll animation) -->
     <script src="assets/mobile-hero/mobile-touch-tracker.js?v=v6_edge_to_edge"></script>

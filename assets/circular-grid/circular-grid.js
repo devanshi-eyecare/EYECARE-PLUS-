@@ -12,23 +12,27 @@
 (function () {
   'use strict';
 
-  // 14 Pure Image Cards optimized to lightweight WebP with exact native aspect ratios
-  const GRID_ITEMS = [
-    { src: 'assets/circular-grid/opt_IMG_20261009_195241_161.jpg.webp', w: 280, h: 198, alt: 'Atelier Campaign I' },
-    { src: 'assets/circular-grid/opt_ray-ban-the-icons-2025-ad-campaign-the-impression-005-scaled.jpg.webp', w: 195, h: 260, alt: 'Ray-Ban The Icons' },
-    { src: 'assets/circular-grid/opt_brandposter_tommy_hilfiger_24_frames.webp', w: 280, h: 140, alt: 'Tommy Hilfiger 24 Frames' },
-    { src: 'assets/circular-grid/opt_Banner_WMGM.webp', w: 208, h: 260, alt: 'Optical Architecture' },
-    { src: 'assets/circular-grid/opt_IMG_67ca403a-edbc-44f3-9279-8f54acce6df1.jpg.webp', w: 280, h: 198, alt: 'Silhouette Atelier' },
-    { src: 'assets/circular-grid/opt_IMG_f169cfa9-ee62-4a95-9f9d-cb5fbee468a9.jpg.webp', w: 195, h: 260, alt: 'Reflective Chroma' },
-    { src: 'assets/circular-grid/opt_Picsart_26-10-09_19-48-31-056.jpg.webp', w: 250, h: 250, alt: 'Editorial Noir' },
-    { src: 'assets/circular-grid/opt_Picsart_26-10-09_19-42-19-318.webp', w: 280, h: 224, alt: 'Prism Geometry' },
-    { src: 'assets/circular-grid/opt_images (1).webp', w: 208, h: 260, alt: 'Classic Aviator Profile' },
-    { src: 'assets/circular-grid/opt_IMG_fa6819e9-4741-43ea-8400-8583afa480ce.jpg.webp', w: 250, h: 250, alt: 'Sculptural Shield' },
-    { src: 'assets/circular-grid/opt_IMG_8b8fcec3-9be2-4247-9f8a-62ee30da939c.jpg.webp', w: 250, h: 250, alt: 'Crystal Clear Focus' },
-    { src: 'assets/circular-grid/opt_images (2).webp', w: 174, h: 260, alt: 'Matte Onyx Minimal' },
-    { src: 'assets/circular-grid/opt_Picsart_26-10-09_19-49-44-046.webp', w: 280, h: 233, alt: 'Handcrafted Bevels' },
-    { src: 'assets/circular-grid/opt_images.webp', w: 250, h: 250, alt: 'Luxury Campaign' }
+  // 14 Brand Poster Cards read from central maintainable config (`hasCatalogue: true / false`)
+  const FALLBACK_GRID_ITEMS = [
+    { id: 'opium-aalim', brand: 'OPIUM', hasCatalogue: false, url: 'opium.html', src: 'assets/circular-grid/opt_IMG_20261009_195241_161.jpg.webp', w: 280, h: 198, alt: 'Opium x Aalim Hakim' },
+    { id: 'ray-ban', brand: 'RAY-BAN', hasCatalogue: true, url: 'rayban.html', src: 'assets/circular-grid/opt_ray-ban-the-icons-2025-ad-campaign-the-impression-005-scaled.jpg.webp', w: 195, h: 260, alt: 'Ray-Ban The Icons' },
+    { id: 'tommy-hilfiger', brand: 'TOMMY HILFIGER', hasCatalogue: false, url: 'tommy-hilfiger.html', src: 'assets/circular-grid/opt_brandposter_tommy_hilfiger_24_frames.webp', w: 280, h: 140, alt: 'Tommy Hilfiger 24 Frames' },
+    { id: 'david-jones', brand: 'DAVID JONES', hasCatalogue: false, url: 'david-jones.html', src: 'assets/circular-grid/opt_Banner_WMGM.webp', w: 208, h: 260, alt: 'David Jones Optical Architecture' },
+    { id: 'vogue', brand: 'VOGUE EYEWEAR', hasCatalogue: false, url: 'vogue.html', src: 'assets/circular-grid/opt_IMG_67ca403a-edbc-44f3-9279-8f54acce6df1.jpg.webp', w: 280, h: 198, alt: 'Vogue Eyewear' },
+    { id: 'pepe-jeans', brand: 'PEPE JEANS', hasCatalogue: false, url: 'pepe-jeans.html', src: 'assets/circular-grid/opt_IMG_f169cfa9-ee62-4a95-9f9d-cb5fbee468a9.jpg.webp', w: 195, h: 260, alt: 'Pepe Jeans London Eyewear' },
+    { id: 'rosvin-bugs', brand: 'ROSVIN BUGS', hasCatalogue: false, url: 'rosvin-bugs.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-48-31-056.jpg.webp', w: 250, h: 250, alt: 'Rosvin Bugs' },
+    { id: 'opium', brand: 'OPIUM', hasCatalogue: false, url: 'opium.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-42-19-318.webp', w: 280, h: 224, alt: 'Opium Eyewear' },
+    { id: 'scott', brand: 'SCOTT EYEWEAR', hasCatalogue: false, url: 'scott.html', src: 'assets/circular-grid/opt_images (1).webp', w: 208, h: 260, alt: 'Scott Eyewear' },
+    { id: 'if-eyewear', brand: 'iF EYEWEAR', hasCatalogue: false, url: 'if-eyewear.html', src: 'assets/circular-grid/opt_IMG_fa6819e9-4741-43ea-8400-8583afa480ce.jpg.webp', w: 250, h: 250, alt: 'iF Essential Series' },
+    { id: 'idee', brand: 'IDEE', hasCatalogue: false, url: 'idee.html', src: 'assets/circular-grid/opt_IMG_8b8fcec3-9be2-4247-9f8a-62ee30da939c.jpg.webp', w: 250, h: 250, alt: 'Idee Famewear' },
+    { id: 'police', brand: 'POLICE', hasCatalogue: true, url: 'police.html', src: 'assets/circular-grid/opt_images (2).webp', w: 174, h: 260, alt: 'Police Eyewear' },
+    { id: 'calvin-klein', brand: 'CALVIN KLEIN', hasCatalogue: false, url: 'calvin-klein.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-49-44-046.webp', w: 280, h: 233, alt: 'Calvin Klein Eyewear' },
+    { id: 'irus', brand: 'IRUS EYEWEAR', hasCatalogue: false, url: 'irus.html', src: 'assets/circular-grid/opt_images.webp', w: 250, h: 250, alt: 'Irus Eyewear' }
   ];
+
+  const GRID_ITEMS = (window.EYECARE_BRAND_POSTERS && Array.isArray(window.EYECARE_BRAND_POSTERS.section3))
+    ? window.EYECARE_BRAND_POSTERS.section3
+    : FALLBACK_GRID_ITEMS;
 
   let currentAngle = 0;
   let targetAngle = 0;
@@ -38,6 +42,10 @@
   let lastPointerAngle = 0;
   let lastPosX = 0;
   let lastPosY = 0;
+  let downPosX = 0;
+  let downPosY = 0;
+  let didDrag = false;
+  let pressedCardEl = null;
   let lastMoveTime = 0;
 
   let sectionEl = null;
@@ -56,15 +64,35 @@
       const card = document.createElement('div');
       card.className = 'circular-card-item';
       card.dataset.index = index;
+      card.dataset.brandId = item.id || '';
+      card.dataset.brandName = item.brand || '';
+      card.dataset.hasCatalogue = item.hasCatalogue ? 'true' : 'false';
+      card.setAttribute('role', 'button');
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('aria-label', `${item.brand || item.alt} — ${item.hasCatalogue ? 'Explore Collection' : 'Curating the Collection'}`);
       card.style.width = item.w + 'px';
       card.style.height = item.h + 'px';
 
       const img = document.createElement('img');
       img.src = item.src;
-      img.alt = item.alt || 'Grid Item';
+      img.alt = item.alt || item.brand || 'Grid Item';
       img.loading = 'eager';
       img.decoding = 'async';
       card.appendChild(img);
+
+      const cue = document.createElement('span');
+      cue.className = `poster-hover-cue ${item.hasCatalogue ? 'is-live' : 'is-upcoming'}`;
+      cue.textContent = item.hasCatalogue ? 'VIEW COLLECTION' : 'CURATING';
+      card.appendChild(cue);
+
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          if (window.EYECARE_BRAND_ROUTING) {
+            window.EYECARE_BRAND_ROUTING.handleBrandPosterClick(item);
+          }
+        }
+      });
 
       stageEl.appendChild(card);
       cardElements.push(card);
@@ -202,6 +230,10 @@
     if (sectionEl) sectionEl.classList.add('is-dragging');
 
     const pos = getPointerPos(e);
+    downPosX = pos.x;
+    downPosY = pos.y;
+    didDrag = false;
+    pressedCardEl = e.target && e.target.closest ? e.target.closest('.circular-card-item') : null;
     lastPosX = pos.x;
     lastPosY = pos.y;
     const { cx, cy } = getStageCenter();
@@ -213,6 +245,9 @@
     if (!isDragging) return;
 
     const pos = getPointerPos(e);
+    if (!didDrag && Math.hypot(pos.x - downPosX, pos.y - downPosY) > 6) {
+      didDrag = true;
+    }
     const { cx, cy } = getStageCenter();
     const newPointerAngle = Math.atan2(pos.y - cy, pos.x - cx);
 
@@ -249,11 +284,28 @@
     lastMoveTime = now;
   }
 
-  function onPointerUp() {
+  let lastTouchActivation = 0;
+  function onPointerUp(e) {
     if (!isDragging) return;
+    const wasTouch = isTouchDrag;
+    const clickedCard = !didDrag ? pressedCardEl : null;
     isDragging = false;
     isTouchDrag = false;
+    pressedCardEl = null;
     if (sectionEl) sectionEl.classList.remove('is-dragging');
+
+    if (clickedCard) {
+      if (wasTouch) {
+        lastTouchActivation = Date.now();
+      } else if (Date.now() - lastTouchActivation < 500) {
+        return; // Prevent synthetic mouseup following touch tap
+      }
+      const idx = parseInt(clickedCard.dataset.index, 10);
+      const item = Number.isInteger(idx) ? GRID_ITEMS[idx] : null;
+      if (item && window.EYECARE_BRAND_ROUTING) {
+        window.EYECARE_BRAND_ROUTING.handleBrandPosterClick(item);
+      }
+    }
   }
 
   function setupDragEvents() {
