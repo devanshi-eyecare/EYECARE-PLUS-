@@ -540,7 +540,7 @@
               <button onclick="selectCategory('ai-glasses')"
                 class="w-full flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-slate-100 text-slate-900 text-left text-xs font-bold tracking-wider uppercase transition-all mb-1">
                 <span>AI GLASSES (META)</span>
-                <span class="text-[10px] font-mono text-slate-400" id="ddCount_ai-glasses">21</span>
+                <span class="text-[10px] font-mono text-slate-400" id="ddCount_ai-glasses">0</span>
               </button>
               <button onclick="selectCategory('all')"
                 class="w-full flex items-center justify-between px-3.5 py-2 rounded-xl bg-slate-900 text-white text-left text-xs font-bold tracking-wider uppercase hover:bg-slate-800 transition-all">
@@ -637,7 +637,7 @@
           View All <span class="opacity-60 text-[10px] font-mono ml-1" id="pillCount_all">(1308)</span>
         </button>
         <button class="filter-chip" data-cat="ai-glasses" onclick="selectCategory('ai-glasses')">
-          AI Glasses <span class="opacity-60 text-[10px] font-mono ml-1" id="pillCount_ai-glasses">(21)</span>
+          AI Glasses <span class="opacity-60 text-[10px] font-mono ml-1" id="pillCount_ai-glasses">(0)</span>
         </button>
         <button class="filter-chip" data-cat="mens-sunglasses" onclick="selectCategory('mens-sunglasses')">
           Men's Sunglasses <span class="opacity-60 text-[10px] font-mono ml-1"
@@ -900,7 +900,7 @@
             <button onclick="selectCategory('ai-glasses'); toggleMobileNav();"
               class="w-full text-left p-2.5 text-xs font-bold text-slate-950 bg-slate-100 hover:bg-slate-200 rounded-xl flex items-center justify-between mt-1 transition-all">
               <span>AI Glasses (Ray-Ban | Meta)</span>
-              <span class="text-[9px] font-mono text-slate-500" id="mobileCount_ai-glasses">21</span>
+              <span class="text-[9px] font-mono text-slate-500" id="mobileCount_ai-glasses">0</span>
             </button>
             <button onclick="selectCategory('all'); toggleMobileNav();"
               class="w-full text-left p-2.5 text-xs font-bold text-slate-950 bg-slate-100 hover:bg-slate-200 rounded-xl flex items-center justify-between mt-1 transition-all">
@@ -916,7 +916,7 @@
           </div>
           <a href="category.html?cat=ai-glasses"
             onclick="selectCategory('ai-glasses'); toggleMobileNav(); return false;"
-            class="block px-3 py-2 rounded-lg bg-slate-950 text-white text-xs font-bold">AI GLASSES | META (21)</a>
+            class="block px-3 py-2 rounded-lg bg-slate-950 text-white text-xs font-bold">AI GLASSES | META</a>
           <a href="armani-exchange.html"
             class="block px-3 py-2 rounded-lg bg-slate-900 text-white text-xs font-bold">ARMANI EXCHANGE ATELIER
             (70)</a>
@@ -960,12 +960,12 @@
   </footer>
 
   <!-- Load Comprehensive Product Database -->
-  <script src="ai-glasses-data.js?v=1.0"></script>
+  <script src="ai-glasses-data.js?v=1.1"></script>
   <script src="armani-exchange-data.js?v=2.5"></script>
   <script src="arnette-data.js?v=2.5"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
-  <script src="store-data.js?v=4.2"></script>
+  <script src="store-data.js?v=4.3"></script>
   <script src="shopify-storefront.js?v=1.1"></script>
 
   <script>
@@ -1036,7 +1036,7 @@
       },
       'ai-glasses': {
         title: "AI Smart Glasses",
-        subtitle: "RAY-BAN | META GEN 1 & GEN 2 ARCHIVE",
+        subtitle: "RAY-BAN | META SMART EYEWEAR COLLECTION",
         description: "Next-generation smart eyewear combining iconic Ray-Ban silhouettes with ultra-wide 12MP cameras, open-ear spatial audio, and voice intelligence."
       },
       'all': {
@@ -1499,7 +1499,27 @@
 
       if (filteredProducts.length === 0) {
         grid.innerHTML = '';
-        if (emptyState) emptyState.classList.remove('hidden');
+        if (emptyState) {
+          const titleEl = emptyState.querySelector('h3');
+          const descEl = emptyState.querySelector('p');
+          const btnEl = emptyState.querySelector('button');
+          if (currentCategory === 'ai-glasses' && !currentSearch) {
+            if (titleEl) titleEl.textContent = 'Ray-Ban | Meta — Curating the Collection';
+            if (descEl) descEl.textContent = 'Our new AI Smart Glasses catalog is currently being prepared and will launch shortly.';
+            if (btnEl) {
+              btnEl.textContent = 'Explore All Collections';
+              btnEl.setAttribute('onclick', "selectCategory('all')");
+            }
+          } else {
+            if (titleEl) titleEl.textContent = 'No Eyewear Found';
+            if (descEl) descEl.textContent = 'We could not locate any pieces matching your current filters. Try adjusting your search query or switching category tabs.';
+            if (btnEl) {
+              btnEl.textContent = 'Reset All Filters';
+              btnEl.setAttribute('onclick', 'resetFilters()');
+            }
+          }
+          emptyState.classList.remove('hidden');
+        }
         if (counterEl) counterEl.textContent = 'Showing 0 pieces';
         return;
       }
@@ -1607,7 +1627,9 @@
 
       const totalPages = Math.ceil(filteredProducts.length / ITEMS_PER_PAGE) || 1;
       if (pageInfo) {
-        pageInfo.textContent = `Page ${currentPage} of ${totalPages} (${filteredProducts.length} total pieces)`;
+        pageInfo.textContent = filteredProducts.length === 0
+          ? ''
+          : `Page ${currentPage} of ${totalPages} (${filteredProducts.length} total pieces)`;
       }
 
       if (totalPages <= 1) {

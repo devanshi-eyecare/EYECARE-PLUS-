@@ -739,7 +739,7 @@
   </footer>
 
   <!-- Scripts with cache-busting -->
-  <script src="ai-glasses-data.js?v=1.0"></script>
+  <script src="ai-glasses-data.js?v=1.1"></script>
   <script src="balmain-data.js?v=2.3"></script>
   <script src="rayban-data.js?v=2.3"></script>
   <script src="tomford-data.js?v=3.2"></script>
@@ -757,158 +757,7 @@
       return urlParams.get(param);
     }
 
-    const META_SHOWCASE_PRODUCTS = [
-      {
-        id: 'meta-aviator',
-        slugId: 'meta-aviator',
-        altId: 0,
-        title: 'Ray-Ban Meta Aviator',
-        brand: 'RAY-BAN | META',
-        brandSlug: 'rayban',
-        price: 84990,
-        formattedPrice: '₹84,990',
-        mainImage: 'meta/new meta section/scene0_glasses.png',
-        hoverImage: 'meta/new meta section/scene0_glasses.png',
-        images: [
-          'meta/new meta section/scene0_glasses.png',
-          'meta/new meta section/scene0_bg.jpg'
-        ],
-        category: 'Smart AI Glasses',
-        modelCode: 'RB-META-AVIATOR',
-        description: 'The legendary pilot teardrop silhouette reimagined with Meta spatial intelligence. Hand-polished translucent brown crystal acetate frame with dual ultra-wide 12MP cameras, open-ear spatial audio speakers, and capacitive touch controls.',
-        specs: {
-          modelCode: 'RB-META-AVIATOR',
-          material: 'Translucent Amber Crystal Cellulose Acetate',
-          lensTech: 'HD Polarized Anti-Reflective Amber Solar Shield',
-          sizing: '58-14-145 mm (Standard Teardrop Pilot Fit)',
-          weight: '49 grams (Ultra-Lightweight Spatial Rig)',
-          shape: 'Teardrop Pilot / Aviator',
-          uvProtection: '100% UVA/UVB Protection (UV400)',
-          origin: 'Handcrafted in Italy & Engineered in Menlo Park',
-          warranty: '2-Year Official Meta & Ray-Ban Guarantee'
-        }
-      },
-      {
-        id: 'meta-wayfarer',
-        slugId: 'meta-wayfarer',
-        altId: 1,
-        title: 'Ray-Ban Meta Wayfarer',
-        brand: 'RAY-BAN | META',
-        brandSlug: 'rayban',
-        price: 82490,
-        formattedPrice: '₹82,490',
-        mainImage: 'meta/new meta section/329269-removebg-preview (1).png',
-        hoverImage: 'meta/new meta section/329269-removebg-preview (1).png',
-        images: [
-          'meta/new meta section/329269-removebg-preview (1).png',
-          'meta/new meta section/scene1_top_bg.png'
-        ],
-        category: 'Smart AI Glasses',
-        modelCode: 'RB-META-WAYFARER',
-        description: 'The timeless Wayfarer silhouette infused with Meta spatial AI tech. Transparent crystal acetate frame with dual 12MP ultra-wide cameras, open-ear spatial speakers, and capacitive touch controls.',
-        specs: {
-          modelCode: 'RB-META-WAYFARER',
-          material: 'High-Gloss Crystal Acetate',
-          lensTech: 'Transitions® GEN S™ Intelligent Optics',
-          sizing: '50-22-150 mm (Standard Fit)',
-          weight: '48.6 grams',
-          shape: 'Square / Iconic Wayfarer',
-          uvProtection: '100% UVA/UVB Protection (UV400)',
-          origin: 'Handcrafted in Italy',
-          warranty: '2-Year Official Guarantee'
-        }
-      },
-      {
-        id: 'meta-skyler',
-        slugId: 'meta-skyler',
-        altId: 2,
-        title: 'Ray-Ban Meta Skyler',
-        brand: 'RAY-BAN | META',
-        brandSlug: 'rayban',
-        price: 82490,
-        formattedPrice: '₹82,490',
-        mainImage: 'meta/new meta section/329281-removebg-preview (1).png',
-        hoverImage: 'meta/new meta section/329281-removebg-preview (1).png',
-        images: [
-          'meta/new meta section/329281-removebg-preview (1).png',
-          'meta/new meta section/scene2_top_bg.png'
-        ],
-        category: 'Smart AI Glasses',
-        modelCode: 'RB-META-SKYLER',
-        description: 'Cat-eye curvature inspired by vintage 1960s jet-set glamour with contemporary Meta AI integration. Champagne crystal tones with customized open-ear speakers.',
-        specs: {
-          modelCode: 'RB-META-SKYLER',
-          material: 'Champagne Crystal Cellulose Acetate',
-          lensTech: 'Rose-Gold Polarized Gradient Mirror Optics',
-          sizing: '52-20-145 mm (Slim Fit)',
-          weight: '47.2 grams',
-          shape: 'Cat-Eye / Butterfly',
-          uvProtection: '100% UVA/UVB Protection',
-          origin: 'Handcrafted in Italy',
-          warranty: '2-Year Official Guarantee'
-        }
-      },
-      {
-        id: 'meta-hstn',
-        slugId: 'meta-hstn',
-        altId: 3,
-        title: 'Oakley Meta HSTN',
-        brand: 'Oakley | Meta',
-        brandSlug: 'oakley',
-        price: 79990,
-        formattedPrice: '₹79,990',
-        mainImage: 'meta/new meta section/scene3_glasses.png',
-        hoverImage: 'meta/new meta section/scene3_glasses.png',
-        images: [
-          'meta/new meta section/scene3_glasses.png',
-          'meta/new meta section/scene3_top_bg.png'
-        ],
-        category: 'Smart AI Sport Performance',
-        modelCode: 'OO-META-HSTN',
-        description: 'Modern circular architecture engineered with Oakley O-Matter™ and Meta spatial sensors. Dynamic audio capture with wind-noise cancellation microphones.',
-        specs: {
-          modelCode: 'OO-META-HSTN',
-          material: 'Oakley O-Matter™ Lightweight Synthetic',
-          lensTech: 'PRIZM™ Tungsten Polarized Lens Technology',
-          sizing: '52-21-140 mm (Sport Fit)',
-          weight: '44.8 grams',
-          shape: 'Round / Circular Geometry',
-          uvProtection: '100% UVA/UVB & Harmful Blue Light up to 400nm',
-          origin: 'Engineered in Foothill Ranch, California',
-          warranty: '2-Year Global Performance Warranty'
-        }
-      },
-      {
-        id: 'meta-vanguard',
-        slugId: 'meta-vanguard',
-        altId: 4,
-        title: 'Oakley Meta Vanguard',
-        brand: 'Oakley | Meta',
-        brandSlug: 'oakley',
-        price: 89990,
-        formattedPrice: '₹89,990',
-        mainImage: 'meta/new meta section/scene4_glasses.png',
-        hoverImage: 'meta/new meta section/scene4_glasses.png',
-        images: [
-          'meta/new meta section/scene4_glasses.png',
-          'meta/new meta section/scene4_bg.jpg'
-        ],
-        category: 'Smart AI Sport Performance',
-        modelCode: 'OO-META-VANGUARD',
-        description: 'Futuristic full-wrap high-velocity aerodynamic shield frame with integrated heads-up audio matrix and dual ultra-fast telemetry sensors.',
-        specs: {
-          modelCode: 'OO-META-VANGUARD',
-          material: 'Aerodynamic BiO-Matter® Composite',
-          lensTech: 'PRIZM™ Ruby High-Contrast Shield Optics',
-          sizing: '138 mm Full-Coverage Shield',
-          weight: '52.1 grams',
-          shape: 'Wraparound Shield',
-          uvProtection: '100% High-Velocity Impact & UV Protection',
-          origin: 'Engineered in Foothill Ranch, California',
-          warranty: '2-Year Global Performance Warranty'
-        }
-      }
-    ];
+    const META_SHOWCASE_PRODUCTS = [];
 
     function getAllProducts() {
       const meta = META_SHOWCASE_PRODUCTS;
@@ -1024,7 +873,7 @@
       if (relatedLink) {
         if (isMeta) {
           relatedLink.href = 'category.html?cat=ai-glasses';
-          relatedLink.textContent = 'View All 21 AI Glasses →';
+          relatedLink.textContent = 'View All AI Glasses →';
         } else if (isPolice) {
           relatedLink.href = 'police.html';
           relatedLink.textContent = 'View All 41 Pieces →';
