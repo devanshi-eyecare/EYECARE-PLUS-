@@ -428,6 +428,9 @@
             <span class="text-xs text-slate-400 font-medium">Inclusive of all luxury taxes & customs</span>
           </div>
 
+          <!-- Attribute & Generation Badges (badge-1, badge-2, Sub-Category) -->
+          <div id="productBadgesRow" class="hidden flex flex-wrap items-center gap-2 mb-5"></div>
+
           <!-- Color Variant Options Selector (under each frame model) -->
           <div id="variantSection" class="hidden mb-6 p-4 rounded-2xl bg-slate-50 border border-slate-100">
             <div class="flex items-center justify-between mb-2.5">
@@ -525,7 +528,7 @@
                       <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                     </div>
                     <div class="text-left min-w-0">
-                      <span class="text-[11px] font-bold block leading-tight text-slate-900">Direct Call</span>
+                      <span class="text-[11px] font-bold block leading-tight text-slate-900">Call Now</span>
                       <span class="text-[10px] text-slate-500 block leading-snug">Call +91 81609 78349</span>
                     </div>
                   </div>
@@ -739,7 +742,7 @@
   </footer>
 
   <!-- Scripts with cache-busting -->
-  <script src="ai-glasses-data.js?v=1.1"></script>
+  <script src="ai-glasses-data.js?v=1.2"></script>
   <script src="balmain-data.js?v=2.3"></script>
   <script src="rayban-data.js?v=2.3"></script>
   <script src="tomford-data.js?v=3.2"></script>
@@ -747,7 +750,7 @@
   <script src="arnette-data.js?v=2.3"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
-  <script src="shopify-storefront.js?v=1.1"></script>
+  <script src="shopify-storefront.js?v=1.2"></script>
   <script>
     let currentProduct = null;
     let activeView = 'quarter';
@@ -926,7 +929,9 @@
       }
 
       if (prodCategoryBadge) {
-        prodCategoryBadge.textContent = (currentProduct.category || 'Sunglasses').toUpperCase();
+        prodCategoryBadge.textContent = currentProduct.subCategory
+          ? `${currentProduct.category || 'AI Glasses'} • ${currentProduct.subCategory}`.toUpperCase()
+          : (currentProduct.category || 'Sunglasses').toUpperCase();
       }
 
       if (headerBadge) {
@@ -1070,10 +1075,46 @@
       // Set Text Elements
       document.getElementById('productTitle').textContent = currentProduct.title;
       const catBadge = document.getElementById('productCategoryBadge');
-      if (catBadge) catBadge.textContent = (currentProduct.category || 'Sunglasses').toUpperCase();
+      if (catBadge) {
+        catBadge.textContent = currentProduct.subCategory
+          ? `${currentProduct.category || 'AI Glasses'} • ${currentProduct.subCategory}`.toUpperCase()
+          : (currentProduct.category || 'Sunglasses').toUpperCase();
+      }
       document.getElementById('productPrice').textContent = currentProduct.formattedPrice;
       document.getElementById('productDescription').textContent = currentProduct.description;
       document.getElementById('modelCodeLabel').textContent = currentProduct.modelCode || (isPolice ? 'POLICE' : isPhilippPlein ? 'PP-LUXURY' : isMontblanc ? 'MB-LUXURY' : isTomFord ? 'TF-LUXURY' : 'RB-LUXURY');
+
+      // Render CSV Badges (badge-1, badge-2, Sub-Category)
+      const badgesRow = document.getElementById('productBadgesRow');
+      if (badgesRow) {
+        const badgeList = [];
+        if (currentProduct.subCategory) badgeList.push(currentProduct.subCategory);
+        if (Array.isArray(currentProduct.badges)) badgeList.push(...currentProduct.badges);
+        else {
+          if (currentProduct.badge1) badgeList.push(currentProduct.badge1);
+          if (currentProduct.badge2) badgeList.push(currentProduct.badge2);
+        }
+        const uniqueBadges = [...new Set(badgeList.filter(Boolean))];
+        if (uniqueBadges.length > 0) {
+          badgesRow.innerHTML = uniqueBadges.map(b => {
+            const bl = String(b).toLowerCase();
+            const cls = bl.includes('gen') || bl.includes('ray-ban meta')
+              ? 'bg-slate-950 text-white border border-slate-950'
+              : bl.includes('photochromatic')
+                ? 'bg-purple-600 text-white border border-purple-600'
+                : bl.includes('polarized')
+                  ? 'bg-sky-600 text-white border border-sky-600'
+                  : bl.includes('blue light')
+                    ? 'bg-cyan-700 text-white border border-cyan-700'
+                    : 'bg-slate-100 text-slate-800 border border-slate-200';
+            return `<span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full ${cls}">${b}</span>`;
+          }).join('');
+          badgesRow.classList.remove('hidden');
+        } else {
+          badgesRow.innerHTML = '';
+          badgesRow.classList.add('hidden');
+        }
+      }
 
       // Excel Sheet Columns & Tags
       const tagBadge = document.getElementById('productTagBadge');
@@ -1582,7 +1623,7 @@
         return `
           <button 
             type="button" 
-            onclick="switchColorVariant(${v.id})" 
+            onclick="switchColorVariant(${JSON.stringify(v.id)})" 
             class="variant-option-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border flex items-center gap-2 ${
               isSelected 
                 ? 'active-variant bg-slate-900 text-white border-slate-900 shadow-sm' 
@@ -1601,15 +1642,16 @@
       const c = (colorName || '').toLowerCase();
       if (c.includes('black')) return '#111111';
       if (c.includes('havana') || c.includes('tor')) return '#5a3825';
-      if (c.includes('blue')) return '#1d4ed8';
-      if (c.includes('grey') || c.includes('smoke')) return '#64748b';
-      if (c.includes('green')) return '#15803d';
-      if (c.includes('brown') || c.includes('horn')) return '#78350f';
+      if (c.includes('pink') || c.includes('rose')) return '#ec4899';
+      if (c.includes('blue') || c.includes('sapphire') || c.includes('aquamarine')) return '#1d4ed8';
+      if (c.includes('grey') || c.includes('gray') || c.includes('smoke')) return '#64748b';
+      if (c.includes('green') || c.includes('jade') || c.includes('graphite')) return '#15803d';
+      if (c.includes('brown') || c.includes('horn') || c.includes('copper')) return '#78350f';
       if (c.includes('yellow') || c.includes('gold')) return '#eab308';
       if (c.includes('silver') || c.includes('palladium')) return '#cbd5e1';
       if (c.includes('white')) return '#f8fafc';
       if (c.includes('red') || c.includes('burgundy')) return '#b91c1c';
-      if (c.includes('purple') || c.includes('violet')) return '#7e22ce';
+      if (c.includes('purple') || c.includes('violet') || c.includes('amethyst')) return '#7e22ce';
       return '#334155';
     }
 

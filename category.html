@@ -446,7 +446,7 @@
               <button onclick="selectCategory('ai-glasses')"
                 class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors text-xs font-bold tracking-wider uppercase mt-1 text-left">
                 <span>AI GLASSES</span>
-                <span class="text-[10px] font-mono text-slate-400" id="headerBrandCount_META">21</span>
+                <span class="text-[10px] font-mono text-slate-400" id="headerBrandCount_META">44</span>
               </button>
               <a href="tomford.html"
                 class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors text-xs font-bold tracking-wider uppercase mt-1">
@@ -540,12 +540,12 @@
               <button onclick="selectCategory('ai-glasses')"
                 class="w-full flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-slate-100 text-slate-900 text-left text-xs font-bold tracking-wider uppercase transition-all mb-1">
                 <span>AI GLASSES (META)</span>
-                <span class="text-[10px] font-mono text-slate-400" id="ddCount_ai-glasses">0</span>
+                <span class="text-[10px] font-mono text-slate-400" id="ddCount_ai-glasses">44</span>
               </button>
               <button onclick="selectCategory('all')"
                 class="w-full flex items-center justify-between px-3.5 py-2 rounded-xl bg-slate-900 text-white text-left text-xs font-bold tracking-wider uppercase hover:bg-slate-800 transition-all">
                 <span>View All Pieces</span>
-                <span class="text-[10px] font-mono text-slate-300" id="ddCount_all">1308</span>
+                <span class="text-[10px] font-mono text-slate-300" id="ddCount_all">1352</span>
               </button>
             </div>
           </div>
@@ -634,10 +634,10 @@
       <div class="mt-6 -mx-4 sm:mx-0 px-4 sm:px-0 flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 pt-1"
         id="categoryPillsList">
         <button class="filter-chip" data-cat="all" onclick="selectCategory('all')">
-          View All <span class="opacity-60 text-[10px] font-mono ml-1" id="pillCount_all">(1308)</span>
+          View All <span class="opacity-60 text-[10px] font-mono ml-1" id="pillCount_all">(1352)</span>
         </button>
         <button class="filter-chip" data-cat="ai-glasses" onclick="selectCategory('ai-glasses')">
-          AI Glasses <span class="opacity-60 text-[10px] font-mono ml-1" id="pillCount_ai-glasses">(0)</span>
+          AI Glasses <span class="opacity-60 text-[10px] font-mono ml-1" id="pillCount_ai-glasses">(44)</span>
         </button>
         <button class="filter-chip" data-cat="mens-sunglasses" onclick="selectCategory('mens-sunglasses')">
           Men's Sunglasses <span class="opacity-60 text-[10px] font-mono ml-1"
@@ -676,8 +676,9 @@
       <!-- Secondary Sub-Filter Toolbar: Brand Selection, Search, and Sorting -->
       <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
         <!-- Brand Filter Pills (Alphabetical A-Z: Armani Exchange, Arnette, Balmain, Philipp Plein, Police, Ray-Ban, Tom Ford) -->
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
-          <span class="text-[10px] font-mono uppercase tracking-widest text-slate-400 mr-1">Brand:</span>
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1" id="brandSubFilterBar">
+          <span class="text-[10px] font-mono uppercase tracking-widest text-slate-400 mr-1" id="subFilterLabel">Brand:</span>
+          <button class="brand-chip hidden" data-subcat="Ray-Ban Meta" id="subCatPill_RayBanMeta" onclick="selectCategory('ai-glasses')">Ray-Ban Meta (<span id="subCatCount_RBM">44</span>)</button>
           <button class="brand-chip active" data-brand="all" onclick="selectBrand('all')">All Brands</button>
           <button class="brand-chip" data-brand="Armani Exchange" onclick="selectBrand('Armani Exchange')">Armani
             Exchange (<span id="brandCount_AX">70</span>)</button>
@@ -900,7 +901,7 @@
             <button onclick="selectCategory('ai-glasses'); toggleMobileNav();"
               class="w-full text-left p-2.5 text-xs font-bold text-slate-950 bg-slate-100 hover:bg-slate-200 rounded-xl flex items-center justify-between mt-1 transition-all">
               <span>AI Glasses (Ray-Ban | Meta)</span>
-              <span class="text-[9px] font-mono text-slate-500" id="mobileCount_ai-glasses">0</span>
+              <span class="text-[9px] font-mono text-slate-500" id="mobileCount_ai-glasses">44</span>
             </button>
             <button onclick="selectCategory('all'); toggleMobileNav();"
               class="w-full text-left p-2.5 text-xs font-bold text-slate-950 bg-slate-100 hover:bg-slate-200 rounded-xl flex items-center justify-between mt-1 transition-all">
@@ -960,13 +961,13 @@
   </footer>
 
   <!-- Load Comprehensive Product Database -->
-  <script src="ai-glasses-data.js?v=1.1"></script>
+  <script src="ai-glasses-data.js?v=1.2"></script>
   <script src="armani-exchange-data.js?v=2.5"></script>
   <script src="arnette-data.js?v=2.5"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
-  <script src="store-data.js?v=4.3"></script>
-  <script src="shopify-storefront.js?v=1.1"></script>
+  <script src="store-data.js?v=4.4"></script>
+  <script src="shopify-storefront.js?v=1.2"></script>
 
   <script>
     /* Category Catalog Controller & Architecture */
@@ -1035,9 +1036,9 @@
         description: "Purity of form and ergonomic perfection. Clean square, pantos, and geometric optical frames designed for everyone."
       },
       'ai-glasses': {
-        title: "AI Smart Glasses",
-        subtitle: "RAY-BAN | META SMART EYEWEAR COLLECTION",
-        description: "Next-generation smart eyewear combining iconic Ray-Ban silhouettes with ultra-wide 12MP cameras, open-ear spatial audio, and voice intelligence."
+        title: "AI Glasses",
+        subtitle: "SUB-CATEGORY: RAY-BAN META • GEN 2 & GEN 3 SMART EYEWEAR",
+        description: "Next-generation Ray-Ban Meta AI smart eyewear featuring Transitions photochromic lenses, polarized optics, ultra-wide 12MP cameras, and open-ear spatial audio curated by EYE CARE."
       },
       'all': {
         title: "Complete Eyewear Archive",
@@ -1049,7 +1050,7 @@
     function isMetaProduct(p) {
       if (!p) return false;
       if (p.brandSlug === 'ai-glasses' || (p.brand && /\bmeta\b/i.test(p.brand))) return true;
-      return /\bmeta\b/i.test(p.category || '') || /\bmeta\b/i.test(p.title || '') || /^rw\d/i.test(p.modelCode || '');
+      return /\bmeta\b/i.test(p.category || '') || /\bmeta\b/i.test(p.subCategory || '') || /\bmeta\b/i.test(p.title || '') || /^0?rw\d/i.test(p.modelCode || '');
     }
 
     // Categorization logic separating AI Smart Glasses exclusively into 'ai-glasses'
@@ -1120,6 +1121,8 @@
         if (isMetaProduct(p)) {
           p.brand = 'Ray-Ban | Meta';
           p.brandSlug = 'ai-glasses';
+          p.category = 'AI Glasses';
+          p.subCategory = p.subCategory || 'Ray-Ban Meta';
         } else if (p.id >= 8000 && p.id < 9000) {
           p.brand = 'PHILIP PLEIN';
         } else if (p.id >= 7000 && p.id < 8000) {
@@ -1436,9 +1439,24 @@
         if (descEl) descEl.textContent = config.description;
       }
 
-      // 2. Update Active Tab Pill
+      // 2. Update Active Tab Pill & AI Glasses Sub-Category Bar
       document.querySelectorAll('.filter-chip').forEach(btn => {
         btn.classList.toggle('active', btn.getAttribute('data-cat') === currentCategory);
+      });
+      const subCatPill = document.getElementById('subCatPill_RayBanMeta');
+      const subCatCountEl = document.getElementById('subCatCount_RBM');
+      const subFilterLabel = document.getElementById('subFilterLabel');
+      const isAiCat = currentCategory === 'ai-glasses';
+      if (subCatCountEl) subCatCountEl.textContent = allProducts.filter(isMetaProduct).length;
+      if (subCatPill) {
+        subCatPill.classList.toggle('hidden', !isAiCat);
+        subCatPill.classList.toggle('active', isAiCat);
+      }
+      if (subFilterLabel) {
+        subFilterLabel.textContent = isAiCat ? 'Sub-Category:' : 'Brand:';
+      }
+      document.querySelectorAll('#brandSubFilterBar .brand-chip[data-brand]').forEach(btn => {
+        btn.classList.toggle('hidden', isAiCat);
       });
 
       // 3. Filter products
@@ -1464,7 +1482,8 @@
 
         // Search check
         if (currentSearch) {
-          const matchStr = `${p.title} ${p.modelCode || ''} ${p.category || ''} ${p.brand || ''}`.toLowerCase();
+          const badgeStr = Array.isArray(p.badges) ? p.badges.join(' ') : '';
+          const matchStr = `${p.title} ${p.modelCode || ''} ${p.category || ''} ${p.subCategory || ''} ${p.brand || ''} ${p.primaryColor || p.color || ''} ${badgeStr}`.toLowerCase();
           if (!matchStr.includes(currentSearch)) return false;
         }
 
@@ -1545,6 +1564,25 @@
         const cleanTitle = (p.title || 'Haute Luxury Frame').replace(/https?:\/\/\S+/g, '').trim();
         const modelLabel = p.modelCode || (brandName.includes('BALMAIN') ? 'BALMAIN-PARIS' : brandName.includes('TOM') ? 'TF-LUXURY' : 'RB-CLASSIC');
         const priceLabel = p.formattedPrice || ('₹' + (p.price || 0).toLocaleString('en-IN'));
+        const catDisplay = p.subCategory ? p.subCategory : (p.category || 'Atelier');
+        const badgesList = Array.isArray(p.badges) && p.badges.length
+          ? p.badges
+          : [p.badge1, p.badge2].filter(Boolean);
+        const badgesHtml = badgesList.length
+          ? `<div class="absolute bottom-2.5 left-2.5 z-10 flex flex-wrap gap-1 pointer-events-none max-w-[85%]">${badgesList.slice(0, 2).map(b => {
+              const bl = String(b).toLowerCase();
+              const cls = bl.includes('gen')
+                ? 'bg-slate-950/90 text-white'
+                : bl.includes('photochromatic')
+                  ? 'bg-purple-600/90 text-white'
+                  : bl.includes('polarized')
+                    ? 'bg-sky-600/90 text-white'
+                    : bl.includes('blue light')
+                      ? 'bg-cyan-700/90 text-white'
+                      : 'bg-slate-100/95 text-slate-800 border border-slate-200';
+              return `<span class="text-[8px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded ${cls}">${b}</span>`;
+            }).join('')}</div>`
+          : '';
 
         return `
           <div class="balmain-card product-card group" id="p-card-${p.id}">
@@ -1577,6 +1615,8 @@
               </div>
               ` : ''}
 
+              ${badgesHtml}
+
               <!-- Top Left Brand Name -->
               <div class="absolute top-3 left-3 z-10 pointer-events-none">
                 <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-[0.22em] text-slate-900/85">${brandName}</span>
@@ -1593,14 +1633,14 @@
               <div>
                 <div class="flex items-center justify-between gap-2 mb-1.5">
                   <span class="text-[10px] font-mono tracking-widest text-slate-400 uppercase truncate">${modelLabel}</span>
-                  <span class="text-[10px] font-semibold text-slate-500 uppercase">${p.category || 'Atelier'}</span>
+                  <span class="text-[10px] font-semibold text-slate-500 uppercase truncate">${catDisplay}</span>
                 </div>
                 <h3 class="balmain-title line-clamp-1 hover:text-slate-600 transition-colors">
                   <a href="product.html?id=${p.id}">${cleanTitle}</a>
                 </h3>
               </div>
 
-              <div class="mt-3.5 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 flex-nowrap overflow-hidden mt-auto">
+              <div class="mt-3.5 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 flex-nowrap overflow-visible mt-auto">
                 <span class="balmain-price whitespace-nowrap shrink-0">${priceLabel}</span>
                 <div class="card-stock-badge shrink-0" data-product-id="${p.id}">
                   ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(p, { compact: true }) : ''}

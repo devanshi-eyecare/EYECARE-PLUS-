@@ -48,12 +48,33 @@
     const tags = Array.isArray(p.tags) ? p.tags.map(t => String(t).toLowerCase()) : [];
     const title = String(p.title || '').toLowerCase();
     const cat = String(p.category || '').toLowerCase();
-    if (vendor.includes('ray-ban') && vendor.includes('meta')) return true;
+    if (/ray-?ban/i.test(vendor) && vendor.includes('meta')) return true;
     if (p.brandSlug === 'ai-glasses') return true;
-    if (tags.includes('ai glasses') && vendor.includes('ray-ban')) return true;
-    if (/\bmeta\b/i.test(title) && (vendor.includes('ray-ban') || title.includes('ray-ban') || /^rw\d/i.test(p.modelCode || ''))) return true;
+    if (tags.includes('ai glasses') && (/ray-?ban/i.test(vendor) || /ray-?ban/i.test(title))) return true;
+    if (/\bmeta\b/i.test(title) && (/ray-?ban/i.test(vendor) || /ray-?ban/i.test(title) || /^0?rw\d/i.test(p.modelCode || ''))) return true;
     if (/\bmeta\b/i.test(cat) && !vendor.includes('oakley')) return true;
     return false;
+  }
+
+  function stripImageLimiters(url) {
+    if (!url || typeof url !== 'string') return '';
+    let u = url.trim();
+    if (!u) return '';
+    if (u.startsWith('//')) u = 'https:' + u;
+    try {
+      const parsed = new URL(u);
+      parsed.searchParams.delete('width');
+      parsed.searchParams.delete('w');
+      parsed.searchParams.delete('height');
+      parsed.searchParams.delete('h');
+      parsed.searchParams.delete('format');
+      parsed.pathname = parsed.pathname
+        .replace(/_[0-9]+x[0-9]*(\.[a-z0-9]+)$/i, '$1')
+        .replace(/_(small|medium|compact|large|grande|pico|thumb)(\.[a-z0-9]+)$/i, '$2');
+      return parsed.toString();
+    } catch (_) {
+      return u;
+    }
   }
 
   function formatInr(amount) {
@@ -79,7 +100,7 @@
       ? Number(primaryVariant.price.amount)
       : Number(node.priceRange && node.priceRange.minVariantPrice ? node.priceRange.minVariantPrice.amount : 0);
 
-    const images = ((node.images && node.images.edges) || []).map(e => e.node.url).filter(Boolean);
+    const images = ((node.images && node.images.edges) || []).map(e => stripImageLimiters(e.node.url)).filter(Boolean);
     const sumVariantQty = variants.some(v => typeof v.quantityAvailable === 'number')
       ? variants.reduce((s, v) => s + (Number(v.quantityAvailable) || 0), 0)
       : null;
@@ -99,6 +120,7 @@
       brand: isMeta ? 'Ray-Ban | Meta' : (node.vendor || 'EYE CARE'),
       brandSlug: isMeta ? 'ai-glasses' : String(node.vendor || 'eyewear').toLowerCase().replace(/[^a-z0-9]+/g, '-'),
       category: isMeta ? 'AI Glasses' : (node.productType || 'Eyewear'),
+      subCategory: isMeta ? 'Ray-Ban Meta' : undefined,
       description: node.description || '',
       price: Math.round(priceAmt),
       formattedPrice: formatInr(priceAmt),
@@ -405,9 +427,37 @@
 
   function buildWhatsAppUrl(title, sku) {
     const cleanTitle = String(title || 'Luxury Frame').replace(/\s+/g, ' ').trim();
-    const cleanSku = String(sku || 'N/A').trim();
-    const message = `Hi, I would like to inquire about ${cleanTitle} (${cleanSku})`;
+    const message = `Hi, I would like to inquire about the availability of ${cleanTitle}`;
     return `https://wa.me/${SHOPIFY_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  }
+
+  function closeAllCardInquiryMenus(exceptId) {
+    document.querySelectorAll('.card-inquire-options').forEach(el => {
+      if (!exceptId || el.getAttribute('data-product-id') !== String(exceptId)) {
+        el.classList.add('hidden');
+      }
+    });
+  }
+
+  function toggleCardInquiryMenu(event, productId) {
+    if (event) {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+    const idStr = String(productId);
+    closeAllCardInquiryMenus(idStr);
+    const target = document.querySelector(`.card-inquire-options[data-product-id="${idStr}"]`);
+    if (target) {
+      target.classList.toggle('hidden');
+    }
+  }
+
+  if (typeof document !== 'undefined') {
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.card-inquire-wrap')) {
+        closeAllCardInquiryMenus();
+      }
+    });
   }
 
   /**
@@ -417,15 +467,16 @@
   function renderCardActionHtml(product, opts) {
     const state = getAvailabilityState(product);
     const idArg = JSON.stringify(product.id);
+    const idStr = String(product.id);
     const compact = opts && opts.compact;
     const baseCls = compact
       ? 'text-[9px] font-black uppercase px-2 py-0.5 rounded-full transition-colors whitespace-nowrap inline-flex items-center justify-center'
       : 'text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full transition-colors whitespace-nowrap inline-flex items-center justify-center';
 
     if (state.isInquire) {
-      return `<a href="${state.whatsappUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" data-action="inquire-now" data-product-id="${String(product.id)}" class="${baseCls} bg-amber-50 text-amber-900 border border-amber-300 shadow-xs hover:bg-amber-100">Inquire Now</a>`;
+      return `<div class="relative inline-flex items-center card-inquire-wrap" data-product-id="${idStr}"><button type="button" onclick="ShopifyStorefront.toggleCardInquiryMenu(event, ${idArg})" data-action="inquire-now" data-product-id="${idStr}" class="${baseCls} bg-amber-50 text-amber-900 border border-amber-300 shadow-xs hover:bg-amber-100 cursor-pointer">Inquire Now</button><div class="card-inquire-options hidden absolute right-0 bottom-full mb-1.5 z-40 flex items-center gap-1 bg-white border border-slate-200 rounded-xl shadow-xl p-1.5 whitespace-nowrap" data-product-id="${idStr}"><a href="tel:+918160978349" onclick="event.stopPropagation();" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 text-[9px] font-black uppercase tracking-wider">Call Now</a><a href="${state.whatsappUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border border-emerald-200 text-[9px] font-black uppercase tracking-wider">WhatsApp</a></div></div>`;
     }
-    return `<button type="button" onclick="ShopifyStorefront.handleCardAddToCart(event, ${idArg})" data-action="add-to-cart" data-product-id="${String(product.id)}" class="${baseCls} bg-slate-950 text-white border border-slate-950 hover:bg-slate-800 cursor-pointer shadow-xs">Add to Cart</button>`;
+    return `<button type="button" onclick="ShopifyStorefront.handleCardAddToCart(event, ${idArg})" data-action="add-to-cart" data-product-id="${idStr}" class="${baseCls} bg-slate-950 text-white border border-slate-950 hover:bg-slate-800 cursor-pointer shadow-xs">Add to Cart</button>`;
   }
 
   function findProductByIdAnywhere(pid) {
@@ -826,6 +877,7 @@
     getAvailabilityState,
     sortAvailableFirst,
     buildWhatsAppUrl,
+    toggleCardInquiryMenu,
     renderCardActionHtml,
     syncVisibleCards,
     enableAutoResync,
