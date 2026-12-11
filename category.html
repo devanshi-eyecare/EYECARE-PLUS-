@@ -627,6 +627,8 @@
             <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
             <span id="categorySubtitleTag">HAUTE LUXURY SELECTION</span>
           </div>
+          <img id="categoryBrandLogoImg" src="meta/rayban-meta-logo.png" alt="Ray-Ban | Meta"
+            class="hidden h-10 sm:h-12 w-auto object-contain mb-2" />
           <h1 id="activeCategoryHeading"
             class="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-slate-950">
             Men's Sunglasses
@@ -1504,7 +1506,11 @@
       const subCatPill = document.getElementById('subCatPill_RayBanMeta');
       const subCatCountEl = document.getElementById('subCatCount_RBM');
       const subFilterLabel = document.getElementById('subFilterLabel');
+      const categoryBrandLogoImg = document.getElementById('categoryBrandLogoImg');
       const isAiCat = currentCategory === 'ai-glasses';
+      if (categoryBrandLogoImg) {
+        categoryBrandLogoImg.classList.toggle('hidden', !isAiCat);
+      }
       if (subCatCountEl) subCatCountEl.textContent = allProducts.filter(isMetaProduct).length;
       if (subCatPill) {
         subCatPill.classList.toggle('hidden', !isAiCat);

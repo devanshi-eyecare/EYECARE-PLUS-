@@ -300,8 +300,9 @@
         </a>
       </div>
 
-      <!-- Center: Dedicated, Prominent Brand Name & Subtle Store Logo -->
+      <!-- Center: Dedicated, Prominent Brand Name / Official Logo & Store Logo -->
       <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 text-center flex-grow min-w-0">
+        <img id="headerBrandLogoImg" src="meta/rayban-meta-logo.png" alt="Ray-Ban | Meta" class="hidden h-8 sm:h-10 md:h-11 w-auto object-contain flex-shrink-0" />
         <h1 id="headerBrandTitle" class="text-base sm:text-lg md:text-xl font-black uppercase tracking-[0.24em] text-slate-950 font-serif-luxury truncate">
           LUXURY ATELIER
         </h1>
@@ -471,6 +472,10 @@
         <!-- Luxury Purchase & Inquiry Actions -->
         <div class="space-y-3 pt-2">
           
+          <p id="aiNonReturnableNote" class="hidden text-[11px] font-bold tracking-wide text-rose-700 bg-rose-50/90 border border-rose-200 rounded-xl px-3.5 py-2 text-center">
+            NOTE: This item is non-returnable and non-exchangeable.
+          </p>
+
           <button id="addToBagBtn" onclick="addToBagCurrent()" class="w-full bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-slate-950/15 flex items-center justify-center gap-2 group cursor-pointer">
             <svg id="addBtnIcon" class="w-4 h-4 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
@@ -904,7 +909,25 @@
         }
       }
       const headerBrandTitle = document.getElementById('headerBrandTitle');
+      const headerBrandLogoImg = document.getElementById('headerBrandLogoImg');
       const prodCategoryBadge = document.getElementById('productCategoryBadge');
+      const aiNonReturnableNote = document.getElementById('aiNonReturnableNote');
+
+      if (aiNonReturnableNote) {
+        aiNonReturnableNote.classList.toggle('hidden', !isMeta);
+      }
+
+      if (headerBrandLogoImg && headerBrandTitle) {
+        if (isMeta) {
+          headerBrandLogoImg.src = isOakley ? 'meta/oakley-meta-logo.png' : 'meta/rayban-meta-logo.png';
+          headerBrandLogoImg.alt = isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta';
+          headerBrandLogoImg.classList.remove('hidden');
+          headerBrandTitle.classList.add('hidden');
+        } else {
+          headerBrandLogoImg.classList.add('hidden');
+          headerBrandTitle.classList.remove('hidden');
+        }
+      }
 
       if (headerBrandTitle) {
         if (isMeta) {
