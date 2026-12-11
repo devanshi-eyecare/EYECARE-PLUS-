@@ -2152,7 +2152,9 @@ body.nav-blur-active #mobileMenuBtn {
 }
 
 /* Dropdown Clicked Open State */
-#brandsDropdownMenu.is-clicked-open {
+#brandsDropdownMenu.is-clicked-open,
+#categoriesDropdownMenu.is-clicked-open,
+#aiGlassesDropdownMenu.is-clicked-open {
   opacity: 1 !important;
   transform: translateY(0) !important;
   pointer-events: auto !important;
@@ -2499,8 +2501,6 @@ body.nav-blur-active #mobileMenuBtn {
 #luxuryCartModal,
 #cartDrawer,
 #mobileNavDrawer > div,
-#brandsDropdownMenu,
-#categoriesDropdownMenu,
 #luxurySearchModal > div {
   background-color: #ffffff !important;
   color: #0b0c0e !important;
@@ -2509,17 +2509,48 @@ body.nav-blur-active #mobileMenuBtn {
 
 #mobileDrawerPanel a,
 #luxuryProfileModal a,
-#luxuryCartModal a,
-#brandsDropdownMenu a,
-#categoriesDropdownMenu a {
+#luxuryCartModal a {
   color: #0f172a !important;
 }
 
-#mobileDrawerPanel a:hover,
-#brandsDropdownMenu a:hover,
-#categoriesDropdownMenu a:hover {
+#mobileDrawerPanel a:hover {
   background-color: #f1f5f9 !important;
   color: #020409 !important;
+}
+
+/* Uniform Frosted Translucent Glass for All Header Dropdowns */
+#brandsDropdownMenu,
+#categoriesDropdownMenu,
+#aiGlassesDropdownMenu {
+  background: rgba(255, 255, 255, 0.28) !important;
+  backdrop-filter: blur(28px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(160%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.58) !important;
+  box-shadow: 0 24px 60px -12px rgba(15, 23, 42, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+  color: #0b0c0e !important;
+}
+
+#brandsDropdownMenu a,
+#categoriesDropdownMenu a,
+#aiGlassesDropdownMenu a {
+  color: #0f172a !important;
+}
+
+#brandsDropdownMenu a:hover,
+#categoriesDropdownMenu a:hover,
+#aiGlassesDropdownMenu a:hover {
+  background-color: rgba(255, 255, 255, 0.42) !important;
+  color: #020409 !important;
+}
+
+#categoriesDropdownMenu a.bg-slate-900 {
+  background-color: rgba(15, 23, 42, 0.82) !important;
+  color: #ffffff !important;
+}
+
+#categoriesDropdownMenu a.bg-slate-900:hover {
+  background-color: rgba(15, 23, 42, 0.96) !important;
+  color: #ffffff !important;
 }
 
 /* ========================================================
