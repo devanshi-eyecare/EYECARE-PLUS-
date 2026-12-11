@@ -45,12 +45,14 @@
     if (!p) return false;
     const vendor = String(p.vendor || p.brand || '').toLowerCase();
     if (vendor.includes('oakley')) return false;
-    const tags = Array.isArray(p.tags) ? p.tags.map(t => String(t).toLowerCase()) : [];
+    const tags = Array.isArray(p.tags) ? p.tags.map(t => String(t).trim().toLowerCase()) : [];
     const title = String(p.title || '').toLowerCase();
     const cat = String(p.category || '').toLowerCase();
+    const pType = String(p.productType || '').toLowerCase();
     if (/ray-?ban/i.test(vendor) && vendor.includes('meta')) return true;
     if (p.brandSlug === 'ai-glasses') return true;
-    if (tags.includes('ai glasses') && (/ray-?ban/i.test(vendor) || /ray-?ban/i.test(title))) return true;
+    if (tags.includes('ai glasses') || tags.includes('ray-ban meta') || tags.includes('rayban meta')) return true;
+    if (pType === 'smart glasses' || cat === 'ai glasses') return true;
     if (/\bmeta\b/i.test(title) && (/ray-?ban/i.test(vendor) || /ray-?ban/i.test(title) || /^0?rw\d/i.test(p.modelCode || ''))) return true;
     if (/\bmeta\b/i.test(cat) && !vendor.includes('oakley')) return true;
     return false;
@@ -199,6 +201,65 @@
       }
     }
   }`;
+
+  const AI_GLASSES_QUERY = `query LiveAiGlasses($cursor: String) {
+    products(first: 100, after: $cursor, query: "tag:'AI Glasses' OR tag:'Ray-Ban Meta' OR product_type:'Smart Glasses'") {
+      pageInfo { hasNextPage endCursor }
+      edges {
+        node {
+          id
+          title
+          handle
+          description
+          vendor
+          productType
+          tags
+          availableForSale
+          totalInventory
+          priceRange { minVariantPrice { amount currencyCode } }
+          images(first: 6) { edges { node { url } } }
+          collections(first: 6) { edges { node { id title handle } } }
+          variants(first: 10) {
+            edges {
+              node {
+                id
+                title
+                sku
+                availableForSale
+                quantityAvailable
+                price { amount currencyCode }
+                image { url }
+              }
+            }
+          }
+        }
+      }
+    }
+  }`;
+
+  /**
+   * Fetches all active Ray-Ban Meta AI Glasses directly from Shopify using tag/product_type query (paginated at first: 100).
+   */
+  async function fetchLiveAiGlasses(forceFresh = true) {
+    const items = [];
+    let cursor = null;
+    do {
+      const data = await gqlFetch(AI_GLASSES_QUERY, { cursor });
+      const conn = data && data.products;
+      if (!conn) break;
+      for (const edge of conn.edges || []) {
+        const normalized = normalizeShopifyNode(edge.node);
+        normalized.brand = 'Ray-Ban | Meta';
+        normalized.brandSlug = 'ai-glasses';
+        normalized.category = 'AI Glasses';
+        normalized.subCategory = 'Ray-Ban Meta';
+        normalized._shopifySynced = true;
+        items.push(normalized);
+      }
+      cursor = conn.pageInfo && conn.pageInfo.hasNextPage ? conn.pageInfo.endCursor : null;
+    } while (cursor);
+    return items;
+  }
 
   /**
    * Always fetches live inventory & availability directly from Shopify without stale caching.
@@ -384,12 +445,14 @@
     const title = String(product.title || 'Luxury Eyewear Frame').trim();
     const sku = getProductSku(product);
     const tags = Array.isArray(product.tags) ? product.tags.map(t => String(t).trim().toLowerCase()) : [];
+    const isMeta = isRayBanMetaProduct(product);
+    const isSynced = Boolean(product._shopifySynced);
     const hasInquireTag = Boolean(product.hasInquireTag) || tags.includes('inquire-now') || isBalmainProduct(product);
 
     let availableForSale;
     let quantityAvailable;
 
-    if (typeof product.availableForSale === 'boolean' || typeof product.quantityAvailable === 'number' || product._shopifySynced) {
+    if (typeof product.availableForSale === 'boolean' || typeof product.quantityAvailable === 'number' || isSynced) {
       availableForSale = typeof product.availableForSale === 'boolean' ? product.availableForSale : true;
       quantityAvailable = typeof product.quantityAvailable === 'number' ? product.quantityAvailable : (availableForSale ? 1 : 0);
     } else {
@@ -401,7 +464,9 @@
       quantityAvailable = localInquire ? 0 : 10;
     }
 
-    const canAddToCart = availableForSale === true && quantityAvailable >= 1 && !hasInquireTag;
+    // For synced AI Glasses from Shopify, live stock count (availableForSale & quantityAvailable > 0) drives CTA directly
+    const blockForInquireTag = isMeta && isSynced ? false : hasInquireTag;
+    const canAddToCart = availableForSale === true && quantityAvailable >= 1 && !blockForInquireTag && !isBalmainProduct(product);
     return {
       canAddToCart,
       isInquire: !canAddToCart,
@@ -873,7 +938,9 @@
     config: SHOPIFY_CONFIG,
     gqlFetch,
     fetchLiveCatalog,
+    fetchLiveAiGlasses,
     fetchLiveProductStatus,
+    isRayBanMetaProduct,
     getAvailabilityState,
     sortAvailableFirst,
     buildWhatsAppUrl,

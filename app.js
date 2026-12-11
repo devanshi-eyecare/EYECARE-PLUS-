@@ -1061,6 +1061,12 @@
       categoriesMenu.classList.remove('is-clicked-open', '!opacity-100', '!translate-y-0', '!pointer-events-auto');
     }
 
+    // AI Glasses Dropdown
+    const aiGlassesMenu = document.getElementById('aiGlassesDropdownMenu');
+    if (aiGlassesMenu) {
+      aiGlassesMenu.classList.remove('is-clicked-open', '!opacity-100', '!translate-y-0', '!pointer-events-auto');
+    }
+
     // Search Modal
     const searchModal = document.getElementById('luxurySearchModal');
     if (searchModal) {
@@ -1161,6 +1167,24 @@
     }
   };
 
+  // Toggle AI GLASSES Dropdown with Instant Background Blur
+  window.toggleAiGlassesDropdown = function(e) {
+    if (e) {
+      e.stopPropagation();
+      e.preventDefault();
+    }
+    const menu = document.getElementById('aiGlassesDropdownMenu');
+    if (!menu) return;
+    const isCurrentlyOpen = menu.classList.contains('is-clicked-open');
+    if (isCurrentlyOpen) {
+      window.closeAllNavOverlays();
+    } else {
+      window.closeAllNavOverlays();
+      menu.classList.add('is-clicked-open', '!opacity-100', '!translate-y-0', '!pointer-events-auto');
+      window.setNavBlur(true);
+    }
+  };
+
   // Interactive Header Buttons (BRANDS, CATEGORIES, Search, Profile, Shopping Bag Cart, Mobile Menu)
   function initHeaderButtons() {
     const searchBtn = document.getElementById('searchBtn');
@@ -1170,6 +1194,8 @@
     const brandsNavBtn = document.getElementById('brandsNavBtn');
     const categoriesContainer = document.getElementById('categoriesDropdownContainer');
     const categoriesNavBtn = document.getElementById('categoriesNavBtn');
+    const aiGlassesContainer = document.getElementById('aiGlassesDropdownContainer');
+    const aiGlassesNavBtn = document.getElementById('aiGlassesNavBtn');
 
     // BRANDS hover and click blur triggers
     if (brandsContainer) {
@@ -1206,6 +1232,25 @@
     if (categoriesNavBtn) {
       categoriesNavBtn.addEventListener('click', (e) => {
         window.toggleCategoriesDropdown(e);
+      });
+    }
+
+    // AI GLASSES hover and click blur triggers
+    if (aiGlassesContainer) {
+      aiGlassesContainer.addEventListener('mouseenter', () => {
+        window.setNavBlur(true);
+      });
+      aiGlassesContainer.addEventListener('mouseleave', () => {
+        const menu = document.getElementById('aiGlassesDropdownMenu');
+        if (!menu || !menu.classList.contains('is-clicked-open')) {
+          window.setNavBlur(false);
+        }
+      });
+    }
+
+    if (aiGlassesNavBtn) {
+      aiGlassesNavBtn.addEventListener('click', (e) => {
+        window.toggleAiGlassesDropdown(e);
       });
     }
 

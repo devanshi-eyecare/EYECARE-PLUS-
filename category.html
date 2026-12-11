@@ -550,11 +550,27 @@
             </div>
           </div>
 
-          <!-- Meta Smart Glasses Direct Link -->
-          <a href="category.html?cat=ai-glasses" onclick="selectCategory('ai-glasses'); return false;"
-            class="text-slate-600 hover:text-slate-950 transition-colors py-2">
-            AI GLASSES
-          </a>
+          <!-- AI GLASSES Frosted Dropdown -->
+          <div class="relative group" id="headerAiGlassesDropdown">
+            <button type="button"
+              onclick="const m=this.nextElementSibling; const open=m.classList.contains('!opacity-100'); m.classList.toggle('!opacity-100', !open); m.classList.toggle('!translate-y-0', !open); m.classList.toggle('!pointer-events-auto', !open);"
+              class="flex items-center gap-1.5 text-slate-700 hover:text-slate-950 transition-colors py-2 cursor-pointer">
+              <span>AI GLASSES</span>
+              <svg class="w-3.5 h-3.5 opacity-60 group-hover:rotate-180 transition-transform duration-200" fill="none"
+                stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="absolute top-full left-0 mt-1 w-56 p-2 bg-white/98 backdrop-blur-xl border border-slate-200 rounded-2xl shadow-xl opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+              <a href="category.html?cat=ai-glasses"
+                onclick="selectCategory('ai-glasses'); return false;"
+                class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors text-xs font-bold tracking-wider uppercase">
+                <span>Ray-Ban Meta</span>
+                <span class="text-[10px] font-mono text-slate-400" id="headerDropdownCount_RBM">44</span>
+              </a>
+            </div>
+          </div>
         </nav>
       </div>
 
@@ -917,7 +933,7 @@
           </div>
           <a href="category.html?cat=ai-glasses"
             onclick="selectCategory('ai-glasses'); toggleMobileNav(); return false;"
-            class="block px-3 py-2 rounded-lg bg-slate-950 text-white text-xs font-bold">AI GLASSES | META</a>
+            class="block px-3 py-2 rounded-lg bg-slate-950 text-white text-xs font-bold">AI GLASSES — RAY-BAN META</a>
           <a href="armani-exchange.html"
             class="block px-3 py-2 rounded-lg bg-slate-900 text-white text-xs font-bold">ARMANI EXCHANGE ATELIER
             (70)</a>
@@ -967,7 +983,7 @@
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
   <script src="store-data.js?v=4.4"></script>
-  <script src="shopify-storefront.js?v=1.2"></script>
+  <script src="shopify-storefront.js?v=1.3"></script>
 
   <script>
     /* Category Catalog Controller & Architecture */
@@ -1049,6 +1065,11 @@
 
     function isMetaProduct(p) {
       if (!p) return false;
+      const vendor = String(p.vendor || p.brand || '').toLowerCase();
+      if (vendor.includes('oakley')) return false;
+      const tags = Array.isArray(p.tags) ? p.tags.map(t => String(t).trim().toLowerCase()) : [];
+      if (tags.includes('ai glasses') || tags.includes('ray-ban meta') || tags.includes('rayban meta')) return true;
+      if (String(p.productType || '').toLowerCase() === 'smart glasses') return true;
       if (p.brandSlug === 'ai-glasses' || (p.brand && /\bmeta\b/i.test(p.brand))) return true;
       return /\bmeta\b/i.test(p.category || '') || /\bmeta\b/i.test(p.subCategory || '') || /\bmeta\b/i.test(p.title || '') || /^0?rw\d/i.test(p.modelCode || '');
     }
@@ -1195,6 +1216,43 @@
       setGridLayout(currentGridMode);
       applyFilters();
       updateCartBadge();
+
+      // Hydrate live Ray-Ban Meta AI Glasses (first: 100 paginated) from Shopify Storefront API
+      if (window.ShopifyStorefront && typeof window.ShopifyStorefront.fetchLiveAiGlasses === 'function') {
+        window.ShopifyStorefront.fetchLiveAiGlasses(true).then(liveAi => {
+          if (!Array.isArray(liveAi) || liveAi.length === 0) return;
+          let updated = false;
+          const byHandle = new Map(allProducts.filter(isMetaProduct).map(p => [String(p.shopifyHandle || '').toLowerCase(), p]));
+          const byTitle = new Map(allProducts.filter(isMetaProduct).map(p => [String(p.title || '').trim().toLowerCase(), p]));
+
+          liveAi.forEach((sp, idx) => {
+            const match = byHandle.get(String(sp.shopifyHandle || '').toLowerCase()) || byTitle.get(String(sp.title || '').trim().toLowerCase());
+            if (match) {
+              window.ShopifyStorefront.mergeLiveIntoProduct(match, sp);
+              match.brand = 'Ray-Ban | Meta';
+              match.brandSlug = 'ai-glasses';
+              match.category = 'AI Glasses';
+              match.subCategory = 'Ray-Ban Meta';
+              match.inStock = sp.availableForSale && (typeof sp.quantityAvailable !== 'number' || sp.quantityAvailable > 0);
+              match.isInquire = !match.inStock;
+              match._categories = ['ai-glasses'];
+              updated = true;
+            } else {
+              sp.id = 9100 + idx;
+              sp.inStock = sp.availableForSale && (typeof sp.quantityAvailable !== 'number' || sp.quantityAvailable > 0);
+              sp.isInquire = !sp.inStock;
+              sp._categories = ['ai-glasses'];
+              allProducts.push(sp);
+              updated = true;
+            }
+          });
+          if (updated) {
+            updateCategoryCounts();
+            updateBrandCounts();
+            applyFilters();
+          }
+        }).catch(() => {});
+      }
     }
 
     function updateBrandCounts() {
@@ -1469,12 +1527,15 @@
           const isTfFilter = /tom\s*ford|tomford/i.test(currentBrand);
           const isPpFilter = /philipp|plein/i.test(currentBrand);
           const isPlFilter = /police/i.test(currentBrand);
+          const isRbFilter = /^ray-?ban$/i.test(currentBrand.trim());
           if (isTfFilter) {
             if (!/tom\s*ford|tomford/i.test(p.brand || '')) return false;
           } else if (isPpFilter) {
             if (!/philipp|plein/i.test(p.brand || '')) return false;
           } else if (isPlFilter) {
             if (!/police/i.test(p.brand || '') && !(p.id >= 7000 && p.id < 8000)) return false;
+          } else if (isRbFilter) {
+            if (isMetaProduct(p) || (p.brand || '').trim().toLowerCase() !== 'ray-ban') return false;
           } else {
             if ((p.brand || '').trim().toLowerCase() !== currentBrand.trim().toLowerCase()) return false;
           }

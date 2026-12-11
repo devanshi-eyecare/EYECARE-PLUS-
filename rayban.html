@@ -440,9 +440,22 @@
             <span>POLICE (41)</span>
           </a>
           <span class="px-3 py-1 rounded-full bg-red-600 text-white font-bold shadow-xs">RAY-BAN (785)</span>
-          <a href="category.html?cat=ai-glasses" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 font-medium">
-            <span>AI GLASSES</span>
-          </a>
+          <div class="relative group inline-block">
+            <button type="button"
+              onclick="const m=this.nextElementSibling; const open=m.classList.contains('!opacity-100'); m.classList.toggle('!opacity-100', !open); m.classList.toggle('!translate-y-0', !open); m.classList.toggle('!pointer-events-auto', !open);"
+              class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 font-medium cursor-pointer">
+              <span>AI GLASSES</span>
+              <svg class="w-3 h-3 opacity-60 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="absolute top-full right-0 mt-1.5 w-48 p-1.5 bg-white/98 backdrop-blur-xl border border-slate-200 rounded-xl shadow-xl opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+              <a href="category.html?cat=ai-glasses" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-900 font-bold text-[11px] uppercase tracking-wider">
+                <span>Ray-Ban Meta</span>
+                <span class="text-[10px] font-mono text-slate-400">44</span>
+              </a>
+            </div>
+          </div>
           <a href="tomford.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1.5 font-medium">
             <span>TOM FORD (231)</span>
           </a>
@@ -651,7 +664,7 @@
 
   <!-- Scripts -->
   <script src="rayban-data.js?v=2.2"></script>
-  <script src="shopify-storefront.js?v=1.1"></script>
+  <script src="shopify-storefront.js?v=1.3"></script>
   <script>
     const PAGE_SIZE = 28;
     let visibleCount = PAGE_SIZE;
@@ -677,7 +690,12 @@
     const fallbackImage = 'eyewear-product.jpg';
 
     function isMetaEntry(item) {
-      return /\bmeta\b/i.test(item.category || '') || /\bmeta\b/i.test(item.title || '') || /^rw\d/i.test(item.modelCode || '');
+      if (!item) return false;
+      const tags = Array.isArray(item.tags) ? item.tags.map(t => String(t).trim().toLowerCase()) : [];
+      if (tags.includes('ai glasses') || tags.includes('ray-ban meta') || tags.includes('rayban meta')) return true;
+      if (String(item.productType || '').toLowerCase() === 'smart glasses') return true;
+      if (item.brandSlug === 'ai-glasses') return true;
+      return /\bmeta\b/i.test(item.brand || '') || /\bmeta\b/i.test(item.category || '') || /\bmeta\b/i.test(item.subCategory || '') || /\bmeta\b/i.test(item.title || '') || /^0?rw\d/i.test(item.modelCode || '');
     }
 
     function getFilteredProducts() {

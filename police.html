@@ -449,7 +449,22 @@
             <span>POLICE (41)</span>
           </span>
           <a href="rayban.html" class="px-2.5 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">RAY-BAN (785)</a>
-          <a href="category.html?cat=ai-glasses" class="px-2.5 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">AI GLASSES</a>
+          <div class="relative group inline-block">
+            <button type="button"
+              onclick="const m=this.nextElementSibling; const open=m.classList.contains('!opacity-100'); m.classList.toggle('!opacity-100', !open); m.classList.toggle('!translate-y-0', !open); m.classList.toggle('!pointer-events-auto', !open);"
+              class="px-2.5 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 cursor-pointer">
+              <span>AI GLASSES</span>
+              <svg class="w-3 h-3 opacity-60 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="absolute top-full right-0 mt-1.5 w-48 p-1.5 bg-white/98 backdrop-blur-xl border border-slate-200 rounded-xl shadow-xl opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+              <a href="category.html?cat=ai-glasses" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-900 font-bold text-[11px] uppercase tracking-wider">
+                <span>Ray-Ban Meta</span>
+                <span class="text-[10px] font-mono text-slate-400">44</span>
+              </a>
+            </div>
+          </div>
           <a href="tomford.html" class="px-2.5 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">TOM FORD (231)</a>
         </div>
       </div>
@@ -659,7 +674,7 @@
 
   <!-- Load Police Inventory Database -->
   <script src="police-data.js?v=2.0"></script>
-  <script src="shopify-storefront.js?v=1.1"></script>
+  <script src="shopify-storefront.js?v=1.3"></script>
 
   <script>
     let products = [];
