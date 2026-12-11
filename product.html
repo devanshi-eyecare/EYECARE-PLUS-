@@ -799,8 +799,10 @@
 
       isProductPageInitialized = true;
       const paramId = getQueryParam('id');
-      // Match exact string/numeric ID or slugId first so altId never shadows real catalog IDs (e.g. 1..4)
+      const paramHandle = getQueryParam('handle');
+      // Match exact handle or numeric/slug ID first so altId never shadows real catalog IDs (e.g. 1..4)
       currentProduct =
+        (paramHandle && allProducts.find(p => String(p.shopifyHandle || '').toLowerCase() === String(paramHandle).toLowerCase())) ||
         allProducts.find(p => String(p.id) === String(paramId) || (p.slugId && String(p.slugId) === String(paramId))) ||
         allProducts.find(p => p.altId !== undefined && String(p.altId) === String(paramId)) ||
         allProducts.find(p => p.id === 1001) ||

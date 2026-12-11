@@ -38,9 +38,9 @@
       { id: 'irus', brand: 'IRUS EYEWEAR', hasCatalogue: false, url: 'irus.html', src: 'assets/circular-grid/opt_images.webp', w: 250, h: 250, alt: 'Irus Eyewear' }
     ],
     aiGlasses: [
-      { id: 'meta-aviator', brand: 'RAY-BAN | META — AVIATOR', hasCatalogue: true, url: 'category.html?cat=ai-glasses' },
-      { id: 'meta-wayfarer', brand: 'RAY-BAN | META — WAYFARER', hasCatalogue: true, url: 'category.html?cat=ai-glasses' },
-      { id: 'meta-skyler', brand: 'RAY-BAN | META — SKYLER', hasCatalogue: true, url: 'category.html?cat=ai-glasses' },
+      { id: 'meta-aviator', brand: 'RAY-BAN | META — AVIATOR', hasCatalogue: true, url: 'product.html?id=9001&handle=rayban-meta-rw4016-gen-3-aviator-6905m4-54-sunglasses' },
+      { id: 'meta-wayfarer', brand: 'RAY-BAN | META — WAYFARER', hasCatalogue: true, url: 'product.html?id=9012&handle=rayban-meta-rw4011-gen-3-wayfarer-690571-53-sunglasses' },
+      { id: 'meta-skyler', brand: 'RAY-BAN | META — SKYLER', hasCatalogue: true, url: 'product.html?id=9020&handle=rayban-meta-0rw4014-gen-2-6701ch-52-sunglasses' },
       { id: 'meta-hstn', brand: 'OAKLEY | META — HSTN', hasCatalogue: false, url: 'product.html?id=meta-hstn' },
       { id: 'meta-vanguard', brand: 'OAKLEY | META — VANGUARD', hasCatalogue: false, url: 'product.html?id=meta-vanguard' }
     ]
