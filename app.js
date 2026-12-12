@@ -2096,36 +2096,71 @@
     const specLens = document.getElementById('modalSpecLens');
     const specFrame = document.getElementById('modalSpecFrame');
     const specSmart = document.getElementById('modalSpecSmart');
-    const addToCartBtn = document.getElementById('modalAddToCartBtn');
-    const inquireBtn = document.getElementById('modalInquireNowBtn');
-    const inquiryChannels = document.getElementById('modalInquiryChannels');
-    const modalWhatsappLink = document.getElementById('modalWhatsappLink');
+    const modalActionsSlot = document.getElementById('modalActionsSlot');
     const cartBadge = document.getElementById('cartCountBadge');
 
     let cartCount = 0;
     let activeModalProduct = null;
 
-    if (inquireBtn && inquiryChannels) {
-      inquireBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        inquiryChannels.classList.toggle('hidden');
-      });
-    }
-
     function syncModalAvailability(prod) {
-      if (!window.ShopifyStorefront || !prod) return;
+      if (!window.ShopifyStorefront || !prod || !modalActionsSlot) return;
       const applyModalState = p => {
         const st = window.ShopifyStorefront.getAvailabilityState(p);
-        if (modalWhatsappLink) modalWhatsappLink.href = st.whatsappUrl;
-        if (addToCartBtn && inquireBtn) {
-          if (st.canAddToCart) {
-            addToCartBtn.classList.remove('hidden');
-            inquireBtn.classList.add('hidden');
-            if (inquiryChannels) inquiryChannels.classList.add('hidden');
-          } else {
-            addToCartBtn.classList.add('hidden');
-            inquireBtn.classList.remove('hidden');
-            if (inquiryChannels) inquiryChannels.classList.add('hidden');
+        if (st.canAddToCart) {
+          modalActionsSlot.innerHTML = `
+            <button id="modalAddToCartBtn" type="button"
+              class="w-full py-3.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold text-sm tracking-wider uppercase rounded-xl transition-all shadow-lg hover:shadow-amber-400/20 flex items-center justify-center gap-2 cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+              </svg>
+              <span>ADD TO CART</span>
+            </button>`;
+          const dynAddBtn = document.getElementById('modalAddToCartBtn');
+          if (dynAddBtn) {
+            dynAddBtn.addEventListener('click', async () => {
+              if (window.ShopifyStorefront && activeModalProduct) {
+                const res = await window.ShopifyStorefront.addToCart(activeModalProduct);
+                if (res && res.redirectedToWhatsApp) {
+                  syncModalAvailability(activeModalProduct);
+                  return;
+                }
+              }
+              cartCount++;
+              if (cartBadge) cartBadge.textContent = cartCount;
+              dynAddBtn.textContent = 'ADDED TO CART!';
+              dynAddBtn.classList.remove('bg-amber-400', 'text-slate-950');
+              dynAddBtn.classList.add('bg-emerald-500', 'text-white');
+              setTimeout(() => {
+                dynAddBtn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg><span>ADD TO CART</span>`;
+                dynAddBtn.classList.remove('bg-emerald-500', 'text-white');
+                dynAddBtn.classList.add('bg-amber-400', 'text-slate-950');
+              }, 1800);
+            });
+          }
+        } else {
+          modalActionsSlot.innerHTML = `
+            <button type="button" id="modalInquireNowBtn"
+              class="w-full py-3.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm tracking-wider uppercase rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+              <span>INQUIRE NOW</span>
+            </button>
+            <div id="modalInquiryChannels" class="hidden grid grid-cols-2 gap-2">
+              <a id="modalCallLink" href="tel:+918160978349"
+                class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 font-bold text-xs uppercase tracking-wider transition-colors">
+                <span>Call Now</span>
+              </a>
+              <a id="modalWhatsappLink" href="${st.whatsappUrl}" target="_blank" rel="noopener noreferrer"
+                class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border border-emerald-200 font-bold text-xs uppercase tracking-wider transition-colors">
+                <span>WhatsApp</span>
+              </a>
+            </div>`;
+          const dynInqBtn = document.getElementById('modalInquireNowBtn');
+          const dynChannels = document.getElementById('modalInquiryChannels');
+          if (dynInqBtn && dynChannels) {
+            dynInqBtn.addEventListener('click', (e) => {
+              e.preventDefault();
+              dynChannels.classList.toggle('hidden');
+            });
           }
         }
       };
@@ -2179,28 +2214,6 @@
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeModal();
     });
-
-    if (addToCartBtn) {
-      addToCartBtn.addEventListener('click', async () => {
-        if (window.ShopifyStorefront && activeModalProduct) {
-          const res = await window.ShopifyStorefront.addToCart(activeModalProduct);
-          if (res && res.redirectedToWhatsApp) {
-            syncModalAvailability(activeModalProduct);
-            return;
-          }
-        }
-        cartCount++;
-        if (cartBadge) cartBadge.textContent = cartCount;
-        addToCartBtn.textContent = 'ADDED TO CART!';
-        addToCartBtn.classList.remove('bg-amber-400', 'text-slate-950');
-        addToCartBtn.classList.add('bg-emerald-500', 'text-white');
-        setTimeout(() => {
-          addToCartBtn.innerHTML = `<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg><span>ADD TO CART</span>`;
-          addToCartBtn.classList.remove('bg-emerald-500', 'text-white');
-          addToCartBtn.classList.add('bg-amber-400', 'text-slate-950');
-        }, 1800);
-      });
-    }
   }
 
   window.addEventListener('resize', () => {

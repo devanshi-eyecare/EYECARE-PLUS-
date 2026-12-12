@@ -265,6 +265,10 @@
    * Always fetches live inventory & availability directly from Shopify without stale caching.
    */
   async function fetchLiveCatalog(forceFresh = true) {
+    if (forceFresh) {
+      liveCatalogPromise = null;
+      lastLiveIndex = null;
+    }
     if (!forceFresh && liveCatalogPromise) return liveCatalogPromise;
     liveCatalogPromise = (async () => {
       const all = [];
@@ -290,13 +294,26 @@
     }
   }
 
+  function deriveCandidateHandle(product) {
+    if (!product) return '';
+    const explicit = product.shopifyHandle || extractHandleSlug(product.handle);
+    if (explicit) return explicit;
+    const brand = String(product.brand || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    const title = String(product.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    const model = String(product.modelCode || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    return [brand, title, model].filter(Boolean).join('-');
+  }
+
   /**
-   * Uncached single-product availability check by Shopify handle, SKU, or title.
+   * Uncached single-product availability check by Shopify handle, SKU, or verified title.
    */
   async function fetchLiveProductStatus(product) {
     if (!product) return null;
-    const handle = product.shopifyHandle || extractHandleSlug(product.handle);
+    const explicitHandle = product.shopifyHandle || extractHandleSlug(product.handle);
+    const derivedHandle = deriveCandidateHandle(product);
+    const handleCandidates = [...new Set([explicitHandle, derivedHandle].filter(Boolean))];
     const sku = getProductSku(product);
+    const modelUpper = String(product.modelCode || '').trim().toUpperCase();
 
     const SINGLE_BY_HANDLE = `query ProductStatusByHandle($handle: String!) {
       product(handle: $handle) {
@@ -312,7 +329,7 @@
     }`;
 
     const SEARCH_BY_QUERY = `query ProductStatusBySearch($q: String!) {
-      products(first: 5, query: $q) {
+      products(first: 10, query: $q) {
         edges {
           node {
             id title handle vendor productType tags availableForSale totalInventory
@@ -329,30 +346,53 @@
     }`;
 
     let normalized = null;
-    if (handle) {
+    for (const h of handleCandidates) {
       try {
-        const res = await gqlFetch(SINGLE_BY_HANDLE, { handle });
-        if (res && res.product) normalized = normalizeShopifyNode(res.product);
+        const res = await gqlFetch(SINGLE_BY_HANDLE, { handle: h });
+        if (res && res.product) {
+          normalized = normalizeShopifyNode(res.product);
+          break;
+        }
       } catch (_) {}
     }
 
     if (!normalized) {
       const searchQueries = [];
-      if (sku) searchQueries.push(`sku:${sku}`);
-      if (product.title) searchQueries.push(`title:"${String(product.title).replace(/"/g, '')}"`);
+      if (sku) {
+        searchQueries.push(`sku:"${sku}"`);
+        searchQueries.push(`sku:${sku}`);
+      }
+      if (modelUpper) {
+        searchQueries.push(modelUpper);
+      }
+      if (product.title) {
+        searchQueries.push(`title:"${String(product.title).replace(/"/g, '')}"`);
+      }
 
       for (const q of searchQueries) {
         try {
           const res = await gqlFetch(SEARCH_BY_QUERY, { q });
           const edges = res && res.products && res.products.edges ? res.products.edges : [];
           if (edges.length > 0) {
+            const skuUpper = String(sku || '').trim().toUpperCase();
             const exactSkuEdge = edges.find(e =>
               ((e.node.variants && e.node.variants.edges) || []).some(
-                v => v.node.sku && String(v.node.sku).trim().toUpperCase() === sku.toUpperCase()
+                v => v.node.sku && String(v.node.sku).trim().toUpperCase() === skuUpper
               )
             );
-            normalized = normalizeShopifyNode((exactSkuEdge || edges[0]).node);
-            break;
+            const exactModelEdge = modelUpper
+              ? edges.find(e =>
+                  String(e.node.handle || '').toUpperCase().includes(modelUpper) ||
+                  ((e.node.variants && e.node.variants.edges) || []).some(
+                    v => String(v.node.sku || '').toUpperCase().includes(modelUpper)
+                  )
+                )
+              : null;
+            const matchedEdge = exactSkuEdge || exactModelEdge || (!skuUpper && edges.length === 1 ? edges[0] : null);
+            if (matchedEdge) {
+              normalized = normalizeShopifyNode(matchedEdge.node);
+              break;
+            }
           }
         } catch (_) {}
       }
@@ -526,9 +566,10 @@
       quantityAvailable,
       hasInquireTag,
       sku,
+      modelCode: product.modelCode || '',
       title,
       variantColor,
-      whatsappUrl: buildWhatsAppUrl(title, variantColor)
+      whatsappUrl: buildWhatsAppUrl(title, product.modelCode || '', variantColor)
     };
   }
 
@@ -543,11 +584,17 @@
       .map(entry => entry.item);
   }
 
-  function buildWhatsAppUrl(title, variantColor) {
+  function buildWhatsAppUrl(title, modelCode, variantColor) {
     const cleanTitle = String(title || 'Luxury Frame').replace(/\s+/g, ' ').trim();
+    const cleanModel = String(modelCode || '').replace(/\s+/g, ' ').trim();
     const cleanColor = String(variantColor || '').replace(/\s+/g, ' ').trim();
-    const hasVariant = cleanColor && !/^(default title|n\/a|standard|classic)$/i.test(cleanColor) && !cleanTitle.toLowerCase().includes(cleanColor.toLowerCase());
-    const detail = hasVariant ? `${cleanTitle} (${cleanColor})` : cleanTitle;
+    let detail = cleanTitle;
+    if (cleanModel && !cleanTitle.toLowerCase().includes(cleanModel.toLowerCase())) {
+      detail += ` (${cleanModel})`;
+    }
+    if (cleanColor && !/^(default title|n\/a|standard|classic)$/i.test(cleanColor) && !cleanTitle.toLowerCase().includes(cleanColor.toLowerCase())) {
+      detail += ` - ${cleanColor}`;
+    }
     const message = `Hi EYE CARE, I would like to inquire about ${detail}`;
     return `https://wa.me/${SHOPIFY_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
   }
@@ -694,13 +741,8 @@
 
   function applyDetailButtonsState(product) {
     const state = getAvailabilityState(product);
-    const addBtn = document.getElementById('addToBagBtn');
-    const addLabel = document.getElementById('addBtnLabel');
-    const inquireBtn = document.getElementById('inquireNowBtn');
+    const slot = document.getElementById('pdpPurchaseActionSlot');
     const stockEl = document.getElementById('stockStatusBadge');
-    const inquirySlotsContainer = document.getElementById('inquirySlotsContainer');
-    const waSlot = document.getElementById('inquiryWhatsappSlot');
-    const callSlot = document.getElementById('inquiryCallSlot');
     const consultationBtn = document.getElementById('privateConsultationBtn');
     const modalWaSlot = document.getElementById('modalWhatsappSlot');
     const modalCallSlot = document.getElementById('modalCallSlot');
@@ -708,64 +750,67 @@
 
     if (stockEl) {
       if (state.isInquire) {
-        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300">Inquire Now</span>`;
-      } else if (typeof state.quantityAvailable === 'number' && state.quantityAvailable <= 3) {
-        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">Only ${state.quantityAvailable} Left</span>`;
+        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-300">OUT OF STOCK</span>`;
       } else {
-        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">In Stock</span>`;
+        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">IN STOCK</span>`;
       }
     }
 
-    if (addBtn && inquireBtn) {
+    if (slot) {
       if (state.canAddToCart) {
-        addBtn.classList.remove('hidden');
-        if (addLabel) addLabel.textContent = 'Add to Cart';
-        inquireBtn.classList.add('hidden');
-        inquireBtn.setAttribute('aria-expanded', 'false');
-        if (inquirySlotsContainer) inquirySlotsContainer.classList.add('hidden');
+        slot.innerHTML = `
+          <button id="addToBagBtn" onclick="addToBagCurrent()" class="w-full bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-slate-950/15 flex items-center justify-center gap-2 group cursor-pointer">
+            <svg id="addBtnIcon" class="w-4 h-4 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span id="addBtnLabel">Add to Cart</span>
+          </button>`;
       } else {
-        addBtn.classList.add('hidden');
-        if (inquireBtn.tagName === 'A') inquireBtn.href = state.whatsappUrl;
-        inquireBtn.classList.remove('hidden');
-        inquireBtn.setAttribute('aria-expanded', 'false');
-        if (inquirySlotsContainer) {
-          const isParamOpen = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('inquire') === '1';
-          if (isParamOpen) {
-            inquirySlotsContainer.classList.remove('hidden');
-            inquireBtn.setAttribute('aria-expanded', 'true');
-          } else {
-            inquirySlotsContainer.classList.add('hidden');
-          }
-        }
-      }
-    } else if (addBtn) {
-      // Compatibility fallback if dedicated #inquireNowBtn isn't present
-      if (state.canAddToCart) {
-        addBtn.classList.remove('hidden');
-        if (addLabel) addLabel.textContent = 'Add to Cart';
-      } else {
-        addBtn.classList.add('hidden');
+        const isParamOpen = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('inquire') === '1';
+        slot.innerHTML = `
+          <button type="button" id="inquireNowBtn" onclick="window.ShopifyStorefront && window.ShopifyStorefront.togglePdpInquiryChannels()" aria-expanded="${isParamOpen ? 'true' : 'false'}" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2 cursor-pointer">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            <span>Inquire Now</span>
+          </button>
+          <div id="inquirySlotsContainer" class="${isParamOpen ? '' : 'hidden '}space-y-2 pt-1">
+            <div class="p-3.5 bg-amber-50/80 rounded-2xl border border-amber-200/90 space-y-2.5">
+              <div class="flex items-center justify-between px-1">
+                <span class="text-[10px] font-black uppercase tracking-wider text-amber-950 flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+                  Direct Atelier Inquiry Channels
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <a id="inquiryWhatsappSlot" href="${state.whatsappUrl}" target="_blank" rel="noopener noreferrer" data-contact-slot="whatsapp" class="flex items-center p-2.5 rounded-xl bg-white hover:bg-emerald-50/60 border border-slate-200 hover:border-emerald-400 shadow-xs transition-all text-slate-800 hover:text-slate-950 cursor-pointer" title="Chat with our concierge on WhatsApp">
+                  <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-7 h-7 rounded-lg bg-emerald-500/10 text-emerald-600 flex items-center justify-center shrink-0">
+                      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                    </div>
+                    <div class="text-left min-w-0">
+                      <span class="text-[11px] font-bold block leading-tight text-slate-900">WhatsApp</span>
+                      <span class="text-[10px] text-slate-500 block leading-snug">Chat with our concierge (+91 81609 78349)</span>
+                    </div>
+                  </div>
+                </a>
+                <a id="inquiryCallSlot" href="tel:+918160978349" data-contact-slot="call" class="flex items-center p-2.5 rounded-xl bg-white hover:bg-sky-50/60 border border-slate-200 hover:border-sky-400 shadow-xs transition-all text-slate-800 hover:text-slate-950 cursor-pointer" title="Call +91 81609 78349">
+                  <div class="flex items-center gap-2.5 min-w-0">
+                    <div class="w-7 h-7 rounded-lg bg-sky-500/10 text-sky-600 flex items-center justify-center shrink-0">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    </div>
+                    <div class="text-left min-w-0">
+                      <span class="text-[11px] font-bold block leading-tight text-slate-900">Call Now</span>
+                      <span class="text-[10px] text-slate-500 block leading-snug">Call +91 81609 78349</span>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>`;
       }
     }
 
     if (dispatchNote) {
-      if (state.canAddToCart) {
-        dispatchNote.classList.remove('hidden');
-      } else {
-        dispatchNote.classList.add('hidden');
-      }
-    }
-
-    if (waSlot) {
-      waSlot.href = state.whatsappUrl;
-      waSlot.target = '_blank';
-      waSlot.rel = 'noopener noreferrer';
-      waSlot.removeAttribute('onclick');
-    }
-
-    if (callSlot) {
-      callSlot.href = 'tel:+918160978349';
-      callSlot.removeAttribute('onclick');
+      dispatchNote.classList.toggle('hidden', !state.canAddToCart);
     }
 
     if (consultationBtn) {
