@@ -985,7 +985,7 @@
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
   <script src="store-data.js?v=4.4"></script>
-  <script src="shopify-storefront.js?v=1.5"></script>
+  <script src="shopify-storefront.js?v=1.6"></script>
 
   <script>
     /* Category Catalog Controller & Architecture */
@@ -1228,15 +1228,15 @@
           const byTitle = new Map(allProducts.filter(isMetaProduct).map(p => [String(p.title || '').trim().toLowerCase(), p]));
 
           liveAi.forEach((sp, idx) => {
-            const match = byHandle.get(String(sp.shopifyHandle || '').toLowerCase()) || byTitle.get(String(sp.title || '').trim().toLowerCase());
+            const hLower = String(sp.shopifyHandle || '').toLowerCase();
+            if (/^ray-ban-meta-ray-ban-meta-/i.test(hLower)) return; // Skip legacy deleted Gen1/Gen2 Shopify entries
+            const match = byHandle.get(hLower) || byTitle.get(String(sp.title || '').trim().toLowerCase());
             if (match) {
               window.ShopifyStorefront.mergeLiveIntoProduct(match, sp);
               match.brand = 'Ray-Ban | Meta';
               match.brandSlug = 'ai-glasses';
               match.category = 'AI Glasses';
               match.subCategory = 'Ray-Ban Meta';
-              match.inStock = sp.availableForSale && (typeof sp.quantityAvailable !== 'number' || sp.quantityAvailable > 0);
-              match.isInquire = !match.inStock;
               match._categories = ['ai-glasses'];
               updated = true;
             } else {

@@ -7,10 +7,10 @@
    * inventory caching so Shopify quantityAvailable/availableForSale updates reflect immediately.
    */
   const SHOPIFY_CONFIG = {
-    domain: 'uf9zeu-a6.myshopify.com',
-    storefrontAccessToken: '9a2972aa70df3d04b6bfdb7825f7ccf5d',
+    domain: 'ut9zeu-a6.myshopify.com',
+    storefrontAccessToken: '9e2072aa70d3a04b587db4029f7c3f5d',
     apiVersion: '2026-10',
-    endpoint: 'https://uf9zeu-a6.myshopify.com/api/2026-10/graphql.json',
+    endpoint: 'https://ut9zeu-a6.myshopify.com/api/2026-10/graphql.json',
     whatsappNumber: '918160978349'
   };
 
@@ -154,13 +154,20 @@
     const bySku = new Map();
     const byHandle = new Map();
     const byTitle = new Map();
+    const addSkuKey = (raw, val) => {
+      if (!raw) return;
+      const u = String(raw).trim().toUpperCase();
+      if (!u) return;
+      bySku.set(u, val);
+      bySku.set(u.replace(/\s+/g, '-'), val);
+    };
     shopifyProducts.forEach(sp => {
-      if (sp.sku) bySku.set(String(sp.sku).trim().toUpperCase(), sp);
+      addSkuKey(sp.sku, sp);
       if (sp.shopifyHandle) byHandle.set(String(sp.shopifyHandle).trim().toLowerCase(), sp);
       if (sp.title) byTitle.set(String(sp.title).trim().toLowerCase(), sp);
       if (Array.isArray(sp.variants)) {
         sp.variants.forEach(v => {
-          if (v.sku) bySku.set(String(v.sku).trim().toUpperCase(), { ...sp, variantId: v.shopifyVariantId, sku: v.sku, availableForSale: v.availableForSale, quantityAvailable: v.quantityAvailable, price: v.price, formattedPrice: v.formattedPrice });
+          addSkuKey(v.sku, { ...sp, variantId: v.shopifyVariantId, sku: v.sku, availableForSale: v.availableForSale, quantityAvailable: v.quantityAvailable, price: v.price, formattedPrice: v.formattedPrice });
         });
       }
     });
@@ -440,13 +447,20 @@
   function matchLiveShopifyProduct(localProd, index) {
     if (!localProd || !index) return null;
     const sku = getProductSku(localProd).toUpperCase();
+    const skuHyphen = sku.replace(/\s+/g, '-');
     if (sku && index.bySku.has(sku)) return index.bySku.get(sku);
+    if (skuHyphen && index.bySku.has(skuHyphen)) return index.bySku.get(skuHyphen);
+
+    const explicitHandle = extractHandleSlug(localProd.shopifyHandle || localProd.handle);
+    if (explicitHandle && index.byHandle.has(explicitHandle)) return index.byHandle.get(explicitHandle);
+    const derivedHandle = deriveCandidateHandle(localProd);
+    if (derivedHandle && index.byHandle.has(derivedHandle)) return index.byHandle.get(derivedHandle);
+
     const modelSku = localProd.modelCode ? String(localProd.modelCode).trim().toUpperCase() : '';
-    if (modelSku && index.bySku.has(modelSku)) return index.bySku.get(modelSku);
-    const handle = extractHandleSlug(localProd.shopifyHandle || localProd.handle);
-    if (handle && index.byHandle.has(handle)) return index.byHandle.get(handle);
-    const titleKey = String(localProd.title || '').trim().toLowerCase();
-    if (titleKey && index.byTitle.has(titleKey)) return index.byTitle.get(titleKey);
+    if (modelSku && index.bySku.has(modelSku)) {
+      const m = index.bySku.get(modelSku);
+      if (!sku || String(m.sku || '').toUpperCase().includes(modelSku)) return m;
+    }
     return null;
   }
 
