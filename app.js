@@ -2098,23 +2098,34 @@
     const specSmart = document.getElementById('modalSpecSmart');
     const addToCartBtn = document.getElementById('modalAddToCartBtn');
     const inquireBtn = document.getElementById('modalInquireNowBtn');
+    const inquiryChannels = document.getElementById('modalInquiryChannels');
+    const modalWhatsappLink = document.getElementById('modalWhatsappLink');
     const cartBadge = document.getElementById('cartCountBadge');
 
     let cartCount = 0;
     let activeModalProduct = null;
 
+    if (inquireBtn && inquiryChannels) {
+      inquireBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        inquiryChannels.classList.toggle('hidden');
+      });
+    }
+
     function syncModalAvailability(prod) {
       if (!window.ShopifyStorefront || !prod) return;
       const applyModalState = p => {
         const st = window.ShopifyStorefront.getAvailabilityState(p);
+        if (modalWhatsappLink) modalWhatsappLink.href = st.whatsappUrl;
         if (addToCartBtn && inquireBtn) {
           if (st.canAddToCart) {
             addToCartBtn.classList.remove('hidden');
             inquireBtn.classList.add('hidden');
+            if (inquiryChannels) inquiryChannels.classList.add('hidden');
           } else {
             addToCartBtn.classList.add('hidden');
-            inquireBtn.href = st.whatsappUrl;
             inquireBtn.classList.remove('hidden');
+            if (inquiryChannels) inquiryChannels.classList.add('hidden');
           }
         }
       };

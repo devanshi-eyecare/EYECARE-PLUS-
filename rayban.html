@@ -664,7 +664,7 @@
 
   <!-- Scripts -->
   <script src="rayban-data.js?v=2.2"></script>
-  <script src="shopify-storefront.js?v=1.3"></script>
+  <script src="shopify-storefront.js?v=1.4"></script>
   <script>
     const PAGE_SIZE = 28;
     let visibleCount = PAGE_SIZE;
@@ -830,7 +830,7 @@
               </div>
 
               <!-- Price Pinned to Bottom Baseline -->
-              <div class="flex items-center justify-between pt-2 border-t border-slate-100 gap-2 overflow-hidden flex-nowrap mt-auto">
+              <div class="flex items-center justify-between pt-2 border-t border-slate-100 gap-2 overflow-visible flex-nowrap mt-auto">
                 <span class="balmain-price whitespace-nowrap flex-shrink-0">${item.formattedPrice}</span>
                 <div class="card-stock-badge whitespace-nowrap flex-shrink-0" data-product-id="${item.id}">
                   ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(item) : ''}

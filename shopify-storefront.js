@@ -328,32 +328,56 @@
       }
     }`;
 
+    let normalized = null;
     if (handle) {
       try {
-        const data = await gqlFetch(SINGLE_BY_HANDLE, { handle });
-        if (data && data.product) return normalizeShopifyNode(data.product);
+        const res = await gqlFetch(SINGLE_BY_HANDLE, { handle });
+        if (res && res.product) normalized = normalizeShopifyNode(res.product);
       } catch (_) {}
     }
 
-    const searchQueries = [];
-    if (sku) searchQueries.push(`sku:${sku}`);
-    if (product.title) searchQueries.push(`title:"${String(product.title).replace(/"/g, '')}"`);
+    if (!normalized) {
+      const searchQueries = [];
+      if (sku) searchQueries.push(`sku:${sku}`);
+      if (product.title) searchQueries.push(`title:"${String(product.title).replace(/"/g, '')}"`);
 
-    for (const q of searchQueries) {
-      try {
-        const data = await gqlFetch(SEARCH_BY_QUERY, { q });
-        const edges = data && data.products && data.products.edges ? data.products.edges : [];
-        if (edges.length > 0) {
-          const exactSkuEdge = edges.find(e =>
-            ((e.node.variants && e.node.variants.edges) || []).some(
-              v => v.node.sku && String(v.node.sku).trim().toUpperCase() === sku.toUpperCase()
-            )
-          );
-          return normalizeShopifyNode((exactSkuEdge || edges[0]).node);
+      for (const q of searchQueries) {
+        try {
+          const res = await gqlFetch(SEARCH_BY_QUERY, { q });
+          const edges = res && res.products && res.products.edges ? res.products.edges : [];
+          if (edges.length > 0) {
+            const exactSkuEdge = edges.find(e =>
+              ((e.node.variants && e.node.variants.edges) || []).some(
+                v => v.node.sku && String(v.node.sku).trim().toUpperCase() === sku.toUpperCase()
+              )
+            );
+            normalized = normalizeShopifyNode((exactSkuEdge || edges[0]).node);
+            break;
+          }
+        } catch (_) {}
+      }
+    }
+
+    if (normalized && Array.isArray(normalized.variants) && normalized.variants.length > 1) {
+      const targetSku = String(sku || '').trim().toUpperCase();
+      const targetVid = String(product.shopifyVariantId || product.variantId || '').trim();
+      const targetColor = String(product.primaryColor || product.color || product.colorVariant || '').trim().toLowerCase();
+      const matchedVar =
+        normalized.variants.find(v => targetVid && v.shopifyVariantId === targetVid) ||
+        normalized.variants.find(v => targetSku && String(v.sku || '').trim().toUpperCase() === targetSku) ||
+        normalized.variants.find(v => targetColor && String(v.title || '').trim().toLowerCase() === targetColor);
+      if (matchedVar) {
+        normalized.variantId = matchedVar.shopifyVariantId;
+        normalized.sku = matchedVar.sku || normalized.sku;
+        normalized.availableForSale = matchedVar.availableForSale;
+        normalized.quantityAvailable = matchedVar.quantityAvailable;
+        if (Number.isFinite(matchedVar.price) && matchedVar.price > 0) {
+          normalized.price = matchedVar.price;
+          normalized.formattedPrice = matchedVar.formattedPrice;
         }
-      } catch (_) {}
+      }
     }
-    return null;
+    return normalized;
   }
 
   function extractHandleSlug(rawHandle) {
@@ -403,7 +427,33 @@
       target.price = live.price;
       target.formattedPrice = live.formattedPrice;
     }
+    if (Array.isArray(live.variants) && live.variants.length) {
+      target._shopifyVariants = live.variants;
+      if (Array.isArray(target.variants)) {
+        target.variants.forEach(sv => {
+          const svSku = String(sv.sku || '').trim().toUpperCase();
+          const svColor = String(sv.color || '').trim().toLowerCase();
+          const hit = live.variants.find(lv =>
+            (svSku && String(lv.sku || '').trim().toUpperCase() === svSku) ||
+            (svColor && String(lv.title || '').trim().toLowerCase() === svColor)
+          ) || (lastLiveIndex && svSku && lastLiveIndex.bySku.get(svSku));
+          if (hit) {
+            sv.shopifyVariantId = hit.shopifyVariantId || hit.variantId || sv.shopifyVariantId;
+            sv.availableForSale = hit.availableForSale;
+            sv.quantityAvailable = hit.quantityAvailable;
+            const ok = hit.availableForSale === true && (typeof hit.quantityAvailable !== 'number' || hit.quantityAvailable >= 1);
+            sv.inStock = ok;
+            sv.isInquire = !ok;
+          }
+        });
+      }
+    }
     target._shopifySynced = true;
+    const syncedState = getAvailabilityState(target);
+    target.inStock = syncedState.canAddToCart;
+    target.isInquire = syncedState.isInquire;
+    target.stockStatus = syncedState.canAddToCart ? 'In stock' : 'Inquire Now';
+    target.stock = target.stockStatus;
     return target;
   }
 
@@ -440,19 +490,19 @@
    */
   function getAvailabilityState(product) {
     if (!product) {
-      return { canAddToCart: false, isInquire: true, availableForSale: false, quantityAvailable: 0, whatsappUrl: buildWhatsAppUrl('Eyewear Frame', 'N/A') };
+      return { canAddToCart: false, isInquire: true, availableForSale: false, quantityAvailable: 0, whatsappUrl: buildWhatsAppUrl('Eyewear Frame', '') };
     }
     const title = String(product.title || 'Luxury Eyewear Frame').trim();
     const sku = getProductSku(product);
+    const variantColor = String(product.selectedVariantColor || product.primaryColor || product.color || product.colorVariant || '').trim();
     const tags = Array.isArray(product.tags) ? product.tags.map(t => String(t).trim().toLowerCase()) : [];
-    const isMeta = isRayBanMetaProduct(product);
     const isSynced = Boolean(product._shopifySynced);
     const hasInquireTag = Boolean(product.hasInquireTag) || tags.includes('inquire-now') || isBalmainProduct(product);
 
     let availableForSale;
     let quantityAvailable;
 
-    if (typeof product.availableForSale === 'boolean' || typeof product.quantityAvailable === 'number' || isSynced) {
+    if (isSynced || typeof product.availableForSale === 'boolean' || typeof product.quantityAvailable === 'number') {
       availableForSale = typeof product.availableForSale === 'boolean' ? product.availableForSale : true;
       quantityAvailable = typeof product.quantityAvailable === 'number' ? product.quantityAvailable : (availableForSale ? 1 : 0);
     } else {
@@ -464,9 +514,11 @@
       quantityAvailable = localInquire ? 0 : 10;
     }
 
-    // For synced AI Glasses from Shopify, live stock count (availableForSale & quantityAvailable > 0) drives CTA directly
-    const blockForInquireTag = isMeta && isSynced ? false : hasInquireTag;
-    const canAddToCart = availableForSale === true && quantityAvailable >= 1 && !blockForInquireTag && !isBalmainProduct(product);
+    // When live Shopify Storefront responds (_shopifySynced), Shopify availableForSale & quantityAvailable > 0 strictly override local fallback status
+    const canAddToCart = isSynced
+      ? (availableForSale === true && quantityAvailable >= 1)
+      : (availableForSale === true && quantityAvailable >= 1 && !hasInquireTag && !isBalmainProduct(product));
+
     return {
       canAddToCart,
       isInquire: !canAddToCart,
@@ -475,7 +527,8 @@
       hasInquireTag,
       sku,
       title,
-      whatsappUrl: buildWhatsAppUrl(title, sku)
+      variantColor,
+      whatsappUrl: buildWhatsAppUrl(title, variantColor)
     };
   }
 
@@ -490,9 +543,12 @@
       .map(entry => entry.item);
   }
 
-  function buildWhatsAppUrl(title, sku) {
+  function buildWhatsAppUrl(title, variantColor) {
     const cleanTitle = String(title || 'Luxury Frame').replace(/\s+/g, ' ').trim();
-    const message = `Hi, I would like to inquire about the availability of ${cleanTitle}`;
+    const cleanColor = String(variantColor || '').replace(/\s+/g, ' ').trim();
+    const hasVariant = cleanColor && !/^(default title|n\/a|standard|classic)$/i.test(cleanColor) && !cleanTitle.toLowerCase().includes(cleanColor.toLowerCase());
+    const detail = hasVariant ? `${cleanTitle} (${cleanColor})` : cleanTitle;
+    const message = `Hi EYE CARE, I would like to inquire about ${detail}`;
     return `https://wa.me/${SHOPIFY_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
   }
 
@@ -665,12 +721,22 @@
         addBtn.classList.remove('hidden');
         if (addLabel) addLabel.textContent = 'Add to Cart';
         inquireBtn.classList.add('hidden');
+        inquireBtn.setAttribute('aria-expanded', 'false');
         if (inquirySlotsContainer) inquirySlotsContainer.classList.add('hidden');
       } else {
         addBtn.classList.add('hidden');
-        inquireBtn.href = state.whatsappUrl;
+        if (inquireBtn.tagName === 'A') inquireBtn.href = state.whatsappUrl;
         inquireBtn.classList.remove('hidden');
-        if (inquirySlotsContainer) inquirySlotsContainer.classList.remove('hidden');
+        inquireBtn.setAttribute('aria-expanded', 'false');
+        if (inquirySlotsContainer) {
+          const isParamOpen = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('inquire') === '1';
+          if (isParamOpen) {
+            inquirySlotsContainer.classList.remove('hidden');
+            inquireBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            inquirySlotsContainer.classList.add('hidden');
+          }
+        }
       }
     } else if (addBtn) {
       // Compatibility fallback if dedicated #inquireNowBtn isn't present
@@ -930,7 +996,17 @@
     }
 
     const first = bag[0];
-    root.open(buildWhatsAppUrl(first.title, first.sku || first.id), '_blank', 'noopener,noreferrer');
+    root.open(buildWhatsAppUrl(first.title, first.color || first.variantColor || ''), '_blank', 'noopener,noreferrer');
+  }
+
+  function togglePdpInquiryChannels(forceOpen) {
+    const slots = document.getElementById('inquirySlotsContainer');
+    const inquireBtn = document.getElementById('inquireNowBtn');
+    if (!slots) return;
+    const isHidden = slots.classList.contains('hidden');
+    const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : isHidden;
+    slots.classList.toggle('hidden', !shouldOpen);
+    if (inquireBtn) inquireBtn.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
   }
 
   root.SHOPIFY_CONFIG = SHOPIFY_CONFIG;
@@ -945,6 +1021,7 @@
     sortAvailableFirst,
     buildWhatsAppUrl,
     toggleCardInquiryMenu,
+    togglePdpInquiryChannels,
     renderCardActionHtml,
     syncVisibleCards,
     enableAutoResync,

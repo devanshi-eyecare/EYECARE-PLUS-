@@ -483,10 +483,10 @@
             <span id="addBtnLabel">Add to Cart</span>
           </button>
 
-          <a id="inquireNowBtn" href="#" target="_blank" rel="noopener noreferrer" class="hidden w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2 cursor-pointer">
+          <button type="button" id="inquireNowBtn" onclick="window.ShopifyStorefront && window.ShopifyStorefront.togglePdpInquiryChannels()" aria-expanded="false" class="hidden w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2 cursor-pointer">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
             <span>Inquire Now</span>
-          </a>
+          </button>
 
           <!-- Direct Atelier Inquiry Channels -->
           <div id="inquirySlotsContainer" class="hidden space-y-2 pt-1">
@@ -755,7 +755,7 @@
   <script src="arnette-data.js?v=2.3"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
-  <script src="shopify-storefront.js?v=1.3"></script>
+  <script src="shopify-storefront.js?v=1.4"></script>
   <script>
     let currentProduct = null;
     let activeView = 'quarter';
@@ -1069,27 +1069,11 @@
         }
       }
 
-      // Stock Status Badge & Dynamic INQUIRE NOW Button Replacement
-      const rawColStock = (currentProduct.rawColumns && (currentProduct.rawColumns['product-stock'] || currentProduct.rawColumns.stock)) || '';
-      const s = ((currentProduct.stockStatus || '') + ' ' + (currentProduct.stock || '') + ' ' + rawColStock).toLowerCase();
+      // Live Shopify availability & Add to Cart vs Inquire Now (Call + WhatsApp) state
       const urlParams = new URLSearchParams(window.location.search);
       const isInquireParam = urlParams.get('inquire') === '1';
-      const isInquire = Boolean(isBalmain || isInquireParam || (currentProduct.isInquire && !currentProduct.inStock) || s.includes('inquire') || s.includes('inquires') || s.includes('inqurire'));
+      if (isInquireParam) currentProduct.hasInquireTag = true;
 
-      const stockEl = document.getElementById('stockStatusBadge');
-      if (stockEl) {
-        if (isInquire) {
-          stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-950 border border-amber-300">Inquire Now</span>`;
-        } else if (s.includes('fast') || s.includes('few') || s.includes('low')) {
-          stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">Selling Fast</span>`;
-        } else if (s.includes('sold')) {
-          stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-300">Sold Out</span>`;
-        } else {
-          stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">In Stock</span>`;
-        }
-      }
-
-      // Live Shopify availability & Add to Cart vs WhatsApp Inquire Now state
       if (window.ShopifyStorefront) {
         window.ShopifyStorefront.syncProductDetailActions(currentProduct, (updatedProd) => {
           const priceEl = document.getElementById('productPrice');
@@ -1682,9 +1666,18 @@
 
     function switchColorVariant(variantId) {
       const allProducts = getAllProducts();
-      let variant = allProducts.find(p => p.id === variantId);
+      let variant = allProducts.find(p => String(p.id) === String(variantId));
       if (!variant && currentProduct && currentProduct.variants) {
-        variant = currentProduct.variants.find(v => v.id === variantId);
+        const sub = currentProduct.variants.find(v => String(v.id) === String(variantId));
+        if (sub) {
+          variant = {
+            ...currentProduct,
+            ...sub,
+            primaryColor: sub.color || currentProduct.primaryColor,
+            color: sub.color || currentProduct.color,
+            variants: currentProduct.variants
+          };
+        }
       }
       if (!variant) return;
 
@@ -1694,14 +1687,20 @@
       }
 
       currentProduct = variant;
+      window.currentProduct = currentProduct;
       currentGalleryIndex = 0;
       if (isGalleryZoomed) {
         toggleZoomMode(false);
       }
 
+      const slots = document.getElementById('inquirySlotsContainer');
+      if (slots) slots.classList.add('hidden');
+
       // Update URL query without page reload
       const newUrl = new URL(window.location);
       newUrl.searchParams.set('id', variant.id);
+      if (variant.shopifyHandle) newUrl.searchParams.set('handle', variant.shopifyHandle);
+      else newUrl.searchParams.delete('handle');
       window.history.replaceState({}, '', newUrl);
 
       renderProductDetails();
