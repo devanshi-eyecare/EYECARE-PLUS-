@@ -20,7 +20,7 @@
     { id: 'david-jones', brand: 'DAVID JONES', hasCatalogue: false, url: 'david-jones.html', src: 'assets/circular-grid/opt_Banner_WMGM.webp', w: 208, h: 260, alt: 'David Jones Optical Architecture' },
     { id: 'vogue', brand: 'VOGUE EYEWEAR', hasCatalogue: false, url: 'vogue.html', src: 'assets/circular-grid/opt_IMG_67ca403a-edbc-44f3-9279-8f54acce6df1.jpg.webp', w: 280, h: 198, alt: 'Vogue Eyewear' },
     { id: 'pepe-jeans', brand: 'PEPE JEANS', hasCatalogue: false, url: 'pepe-jeans.html', src: 'assets/circular-grid/opt_IMG_f169cfa9-ee62-4a95-9f9d-cb5fbee468a9.jpg.webp', w: 195, h: 260, alt: 'Pepe Jeans London Eyewear' },
-    { id: 'rosvin-bugs', brand: 'ROSVIN BUGS', hasCatalogue: false, url: 'rosvin-bugs.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-48-31-056.jpg.webp', w: 250, h: 250, alt: 'Rosvin Bugs' },
+    { id: 'rosvin-bugs', brand: 'ROSVIN BUGS', hasCatalogue: true, url: 'rosvin-bugs.html', src: 'assets/brands/rosvin-bugs-logo.png', isLogo: true, w: 260, h: 170, alt: 'Rosvin Bugs' },
     { id: 'opium', brand: 'OPIUM', hasCatalogue: false, url: 'opium.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-42-19-318.webp', w: 280, h: 224, alt: 'Opium Eyewear' },
     { id: 'scott', brand: 'SCOTT EYEWEAR', hasCatalogue: false, url: 'scott.html', src: 'assets/circular-grid/opt_images (1).webp', w: 208, h: 260, alt: 'Scott Eyewear' },
     { id: 'if-eyewear', brand: 'iF EYEWEAR', hasCatalogue: false, url: 'if-eyewear.html', src: 'assets/circular-grid/opt_IMG_fa6819e9-4741-43ea-8400-8583afa480ce.jpg.webp', w: 250, h: 250, alt: 'iF Essential Series' },
@@ -62,7 +62,7 @@
 
     GRID_ITEMS.forEach((item, index) => {
       const card = document.createElement('div');
-      card.className = 'circular-card-item';
+      card.className = item.isLogo ? 'circular-card-item is-logo-card' : 'circular-card-item';
       card.dataset.index = index;
       card.dataset.brandId = item.id || '';
       card.dataset.brandName = item.brand || '';

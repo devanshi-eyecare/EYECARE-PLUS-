@@ -673,6 +673,8 @@
       root.PHILIPP_PLEIN_PRODUCTS,
       root.ARMANI_EXCHANGE_PRODUCTS,
       root.ARNETTE_PRODUCTS,
+      root.ROSVIN_BUGS_VARIANTS,
+      root.ROSVIN_BUGS_PRODUCTS,
       lastLiveIndex && lastLiveIndex.items
     ].filter(Array.isArray);
     for (const arr of collections) {
@@ -705,7 +707,7 @@
         mergeLiveIntoProduct(prod, live);
       }
       el.innerHTML = renderCardActionHtml(prod);
-      const cardEl = el.closest('.balmain-card, .police-card, .plein-card, .ax-card, .arnette-card');
+      const cardEl = el.closest('.balmain-card, .police-card, .plein-card, .ax-card, .arnette-card, .rosvin-card');
       if (cardEl && cardEl.parentElement) {
         cardEntries.push({ cardEl, parent: cardEl.parentElement, rank: getAvailabilityState(prod).canAddToCart ? 0 : 1 });
       }

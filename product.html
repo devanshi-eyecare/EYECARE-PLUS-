@@ -691,7 +691,8 @@
   <script src="arnette-data.js?v=2.3"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
-  <script src="shopify-storefront.js?v=1.6"></script>
+  <script src="rosvin-bugs-data.js?v=1.0"></script>
+  <script src="shopify-storefront.js?v=1.8"></script>
   <script>
     let currentProduct = null;
     let activeView = 'quarter';
@@ -713,8 +714,9 @@
       const arnette = window.ARNETTE_PRODUCTS || [];
       const pp = window.PHILIPP_PLEIN_PRODUCTS || window.PLEIN_PRODUCTS || [];
       const police = window.POLICE_PRODUCTS || [];
-      if (ai.length || rb.length || tf.length || bm.length || ax.length || arnette.length || pp.length || police.length) {
-        return meta.concat(ai).concat(rb).concat(tf).concat(bm).concat(ax).concat(arnette).concat(pp).concat(police);
+      const rbugs = window.ROSVIN_BUGS_VARIANTS || window.ROSVIN_BUGS_PRODUCTS || [];
+      if (ai.length || rb.length || tf.length || bm.length || ax.length || arnette.length || pp.length || police.length || rbugs.length) {
+        return meta.concat(ai).concat(rb).concat(tf).concat(bm).concat(ax).concat(arnette).concat(pp).concat(police).concat(rbugs);
       }
       if (window.STORE_PRODUCTS && window.STORE_PRODUCTS.length) return meta.concat(window.STORE_PRODUCTS);
       if (window.ALL_PRODUCTS && window.ALL_PRODUCTS.length) return meta.concat(window.ALL_PRODUCTS);
@@ -761,17 +763,18 @@
       const pid = currentProduct.id || 0;
       const isMeta = bLower.includes('meta') || String(pid).startsWith('meta');
       const isOakley = isMeta && bLower.includes('oakley');
-      const isPolice = !isMeta && (((typeof pid === 'number' && pid >= 7000 && pid < 8000)) || bLower.includes('police'));
-      const isPhilippPlein = !isMeta && !isPolice && (((typeof pid === 'number' && pid >= 8000 && pid < 9000)) || bLower.includes('philipp') || bLower.includes('plein'));
-      const isMontblanc = !isMeta && !isPolice && !isPhilippPlein && (((typeof pid === 'number' && pid >= 6000 && pid < 7000)) || bLower.includes('montblanc') || bLower.includes('mont blanc'));
-      const isArnette = !isMeta && !isPolice && !isPhilippPlein && !isMontblanc && (((typeof pid === 'number' && pid >= 5000 && pid < 6000)) || bLower.includes('arnette'));
-      const isAX = !isMeta && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && (((typeof pid === 'number' && pid >= 4000 && pid < 5000)) || bLower.includes('armani') || bLower.includes('exchange'));
-      const isBalmain = !isMeta && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && (((typeof pid === 'number' && pid >= 2000 && pid < 3000)) || bLower.includes('balmain'));
-      const isTomFord = !isMeta && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && (((typeof pid === 'number' && pid >= 1000 && pid < 2000)) || bLower.includes('tom ford') || bLower.includes('tomford'));
-      const isRayBan = !isMeta && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && !isTomFord;
+      const isRosvinBugs = !isMeta && (((typeof pid === 'number' && pid >= 10000 && pid < 20000)) || bLower.includes('rosvin'));
+      const isPolice = !isMeta && !isRosvinBugs && (((typeof pid === 'number' && pid >= 7000 && pid < 8000)) || bLower.includes('police'));
+      const isPhilippPlein = !isMeta && !isRosvinBugs && !isPolice && (((typeof pid === 'number' && pid >= 8000 && pid < 9000)) || bLower.includes('philipp') || bLower.includes('plein'));
+      const isMontblanc = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && (((typeof pid === 'number' && pid >= 6000 && pid < 7000)) || bLower.includes('montblanc') || bLower.includes('mont blanc'));
+      const isArnette = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && (((typeof pid === 'number' && pid >= 5000 && pid < 6000)) || bLower.includes('arnette'));
+      const isAX = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && (((typeof pid === 'number' && pid >= 4000 && pid < 5000)) || bLower.includes('armani') || bLower.includes('exchange'));
+      const isBalmain = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && (((typeof pid === 'number' && pid >= 2000 && pid < 3000)) || bLower.includes('balmain'));
+      const isTomFord = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && (((typeof pid === 'number' && pid >= 1000 && pid < 2000)) || bLower.includes('tom ford') || bLower.includes('tomford'));
+      const isRayBan = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && !isTomFord;
 
       // Update Meta & Title
-      const brandDisplay = isMeta ? (isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta') : isPolice ? 'POLICE' : isPhilippPlein ? 'PHILIP PLEIN' : isMontblanc ? 'Montblanc' : isArnette ? 'Arnette' : isAX ? 'Armani Exchange' : isBalmain ? 'Balmain Paris' : isTomFord ? (currentProduct.brand === 'TOMFORD' ? 'TOMFORD' : 'Tom Ford') : 'Ray-Ban';
+      const brandDisplay = isMeta ? (isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta') : isRosvinBugs ? 'Rosvin Bugs' : isPolice ? 'POLICE' : isPhilippPlein ? 'PHILIP PLEIN' : isMontblanc ? 'Montblanc' : isArnette ? 'Arnette' : isAX ? 'Armani Exchange' : isBalmain ? 'Balmain Paris' : isTomFord ? (currentProduct.brand === 'TOMFORD' ? 'TOMFORD' : 'Tom Ford') : 'Ray-Ban';
       document.title = `${currentProduct.title} | ${brandDisplay} — EYE CARE`;
 
       // Brand tag & header badges
@@ -785,6 +788,9 @@
         if (isMeta) {
           backLink.href = String(pid).startsWith('meta-') ? 'index.html#showcase-skyler' : 'category.html?cat=ai-glasses';
           backText.textContent = 'Back to AI Smart Glasses';
+        } else if (isRosvinBugs) {
+          backLink.href = `rosvin-bugs.html#card-${currentProduct.parentModelId || currentProduct.id}`;
+          backText.textContent = 'Back to Rosvin Bugs';
         } else if (isPolice) {
           backLink.href = `police.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
           backText.textContent = 'Back to POLICE';
@@ -820,6 +826,9 @@
         if (isMeta) {
           relatedLink.href = 'category.html?cat=ai-glasses';
           relatedLink.textContent = 'View All AI Glasses →';
+        } else if (isRosvinBugs) {
+          relatedLink.href = 'rosvin-bugs.html';
+          relatedLink.textContent = 'View All 75 Pieces →';
         } else if (isPolice) {
           relatedLink.href = 'police.html';
           relatedLink.textContent = 'View All 41 Pieces →';
@@ -861,6 +870,11 @@
           headerBrandLogoImg.alt = isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta';
           headerBrandLogoImg.classList.remove('hidden');
           headerBrandTitle.classList.add('hidden');
+        } else if (isRosvinBugs) {
+          headerBrandLogoImg.src = 'assets/brands/rosvin-bugs-logo.png';
+          headerBrandLogoImg.alt = 'Rosvin Bugs';
+          headerBrandLogoImg.classList.remove('hidden');
+          headerBrandTitle.classList.add('hidden');
         } else {
           headerBrandLogoImg.classList.add('hidden');
           headerBrandTitle.classList.remove('hidden');
@@ -870,6 +884,8 @@
       if (headerBrandTitle) {
         if (isMeta) {
           headerBrandTitle.textContent = isOakley ? 'OAKLEY | META' : 'RAY-BAN | META';
+        } else if (isRosvinBugs) {
+          headerBrandTitle.textContent = 'ROSVIN BUGS';
         } else if (isPolice) {
           headerBrandTitle.textContent = 'POLICE';
         } else if (isPhilippPlein) {
@@ -899,6 +915,9 @@
         if (isMeta) {
           headerBadge.textContent = isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta';
           headerBadge.className = 'bg-slate-900 text-amber-400 font-black text-[11px] px-2.5 py-0.5 rounded tracking-wider uppercase border border-amber-400/30';
+        } else if (isRosvinBugs) {
+          headerBadge.textContent = 'ROSVIN BUGS';
+          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
         } else if (isPolice) {
           headerBadge.textContent = 'POLICE';
           headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
@@ -929,6 +948,9 @@
       if (brandTag) {
         if (isMeta) {
           brandTag.textContent = isOakley ? 'GENUINE OAKLEY | META AI GLASSES' : 'GENUINE RAY-BAN | META AI GLASSES';
+          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
+        } else if (isRosvinBugs) {
+          brandTag.textContent = 'GENUINE ROSVIN BUGS • ESSENTIALS';
           brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
         } else if (isPolice) {
           brandTag.textContent = 'GENUINE POLICE';
@@ -962,7 +984,12 @@
       const footerText = document.getElementById('footerCatalogText');
       const footerLink = document.getElementById('footerCatalogLink');
       if (footerBadge && footerText && footerLink) {
-        if (isPolice) {
+        if (isRosvinBugs) {
+          footerBadge.textContent = 'ROSVIN BUGS';
+          footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
+          footerText.textContent = '© 2026 EYE CARE. Official Rosvin Bugs contemporary eyewear collection.';
+          footerLink.href = 'rosvin-bugs.html';
+        } else if (isPolice) {
           footerBadge.textContent = 'POLICE';
           footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
           footerText.textContent = '© 2026 EYE CARE. Official POLICE luxury Italian eyewear collection.';

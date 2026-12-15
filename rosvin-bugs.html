@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="description" content="Explore the official Rosvin Bugs Sunglasses Collection at EYE CARE Essentials. Contemporary architectural eyewear in crystal acetate and ultralight alloy." />
+  <title>ROSVIN BUGS | EYE CARE Essentials Collection — 75 Pieces</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Gucci Sans"', '"GucciSans"', '"Plus Jakarta Sans"', 'Satoshi', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --font-gucci: 'Gucci Sans', 'GucciSans', 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-sans: var(--font-gucci);
+    }
+    body {
+      font-family: var(--font-gucci);
+      background-color: #ffffff;
+      color: #0b0c0e;
+      letter-spacing: -0.01em;
+      overflow-x: hidden;
+    }
+
+    .rosvin-grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      border-top: 1px solid #e5e7eb;
+      border-left: 1px solid #e5e7eb;
+    }
+    @media (min-width: 640px) {
+      .rosvin-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (min-width: 1024px) {
+      .rosvin-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .rosvin-grid.grid-view-1 {
+      grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+      border-right: 1px solid #e5e7eb;
+    }
+    .rosvin-grid.grid-view-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+    .rosvin-grid.grid-view-4 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    @media (min-width: 1024px) {
+      .rosvin-grid.grid-view-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+      }
+    }
+    .rosvin-grid.grid-view-6 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    @media (min-width: 768px) {
+      .rosvin-grid.grid-view-6 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    @media (min-width: 1280px) {
+      .rosvin-grid.grid-view-6 {
+        grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+      }
+    }
+
+    .grid-layout-btn {
+      color: #64748b;
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .grid-layout-btn:hover { color: #0f172a; }
+    .grid-layout-btn.active {
+      background: #0f172a !important;
+      color: #ffffff !important;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    }
+
+    .rosvin-grid.grid-view-4 .rosvin-photo-stage img { padding: 1.05rem !important; }
+    .rosvin-grid.grid-view-4 .rosvin-card-bottom { padding: 0.75rem 0.85rem !important; }
+    .rosvin-grid.grid-view-4 .rosvin-title { font-size: 0.70rem !important; }
+
+    .rosvin-grid.grid-view-6 .rosvin-photo-stage img { padding: 0.55rem !important; }
+    .rosvin-grid.grid-view-6 .rosvin-card-bottom { padding: 0.45rem 0.55rem !important; }
+    .rosvin-grid.grid-view-6 .rosvin-title { font-size: 0.58rem !important; line-height: 1.25 !important; }
+    .rosvin-grid.grid-view-6 .photo-flow-dots { display: none !important; }
+
+    .rosvin-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      width: 100%;
+      border-right: 1px solid #e5e7eb;
+      border-bottom: 1px solid #e5e7eb;
+      background: #ffffff;
+      transition: background-color 0.2s ease, box-shadow 0.2s ease;
+      box-sizing: border-box;
+    }
+    .rosvin-card:hover { background: #fafafa; }
+
+    .rosvin-photo-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #ffffff;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .rosvin-photo-stage::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url('eyecare-nav-logo.png?v=10');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: clamp(90px, 40%, 180px) auto;
+      opacity: 0.05;
+      filter: grayscale(100%);
+      pointer-events: none;
+      z-index: 0;
+      user-select: none;
+    }
+
+    .rosvin-photo-stage img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      padding: 1rem;
+      transition: opacity 0.35s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      image-rendering: auto;
+      image-rendering: high-quality;
+    }
+    .rosvin-photo-stage .img-main { opacity: 1; transform: scale(1); z-index: 1; }
+    .rosvin-photo-stage .img-alt { opacity: 0; transform: scale(1); z-index: 2; }
+
+    .rosvin-card:hover .rosvin-photo-stage .img-main.has-alt { opacity: 0; transform: scale(1.02); }
+    .rosvin-card:hover .rosvin-photo-stage .img-alt { opacity: 1; transform: scale(1.02); }
+    .rosvin-card:hover .rosvin-photo-stage .img-main:not(.has-alt),
+    .rosvin-card:hover .rosvin-photo-stage .img-main.no-alt { opacity: 1; transform: scale(1.03); }
+
+    .photo-flow-dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-radius: 9999px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      opacity: 0;
+      transition: opacity 0.2s ease;
+      z-index: 10;
+    }
+    .rosvin-card:hover .photo-flow-dots { opacity: 1; }
+    .photo-flow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 9999px;
+      background: #cbd5e1;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .photo-flow-dot.active { background: #0f172a; width: 14px; }
+
+    .rosvin-title {
+      font-size: 0.72rem;
+      line-height: 1.35;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #0b0c0e;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 1.95rem;
+    }
+    .rosvin-price {
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #0b0c0e;
+    }
+
+    .color-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 9999px;
+      border: 1px solid rgba(0,0,0,0.22);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      flex-shrink: 0;
+    }
+    .color-dot:hover { transform: scale(1.2); }
+    .color-dot.active {
+      box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px #0f172a;
+      transform: scale(1.1);
+    }
+
+    .filter-chip {
+      padding: 0.375rem 0.875rem;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 9999px;
+      border: 1px solid #e2e8f0;
+      color: #475569;
+      background: #ffffff;
+      cursor: pointer;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .filter-chip:hover { border-color: #0b0c0e; color: #0b0c0e; }
+    .filter-chip.active { background: #0b0c0e; color: #ffffff; border-color: #0b0c0e; }
+
+    #rosvinPhysicsCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.28;
+      z-index: 0;
+    }
+
+    .font-serif-luxury { font-family: var(--font-gucci); font-weight: 700; letter-spacing: 0.02em; }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f8fafc; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+    @media (max-width: 639px) {
+      .rosvin-grid:not(.grid-view-1):not(.grid-view-6) {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+      .rosvin-card .rosvin-photo-stage img { padding: 0.5rem !important; }
+      .rosvin-card-bottom { padding: 0.65rem 0.65rem !important; }
+      .rosvin-title { font-size: 0.65rem !important; line-height: 1.3 !important; }
+      .rosvin-price { font-size: 0.7rem !important; }
+      .rosvin-card .card-stock-badge button { font-size: 8px !important; padding: 2px 6px !important; }
+      .rosvin-grid.grid-view-6 .rosvin-card-bottom { padding: 0.3rem 0.35rem !important; }
+      .rosvin-grid.grid-view-6 .rosvin-title { font-size: 0.52rem !important; line-height: 1.2 !important; }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-slate-900 selection:text-white">
+
+  <aside class="bg-slate-950 text-white text-[10px] sm:text-xs font-medium tracking-[0.2em] uppercase py-2 px-4 text-center">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+      <span>EYE CARE Essentials • Rosvin Bugs Contemporary Eyewear Collection</span>
+    </div>
+  </aside>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+
+      <div class="flex items-center gap-4 sm:gap-6">
+        <a href="index.html" class="flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-slate-800 hover:text-slate-950 transition-colors" title="Return to Home Atelier">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+          <span class="hidden sm:inline">Home Atelier</span>
+        </a>
+        <div class="h-4 w-px bg-slate-200 hidden sm:block"></div>
+        <a href="category.html?cat=all" class="text-xs font-bold tracking-widest uppercase text-slate-500 hover:text-slate-950 transition-colors">
+          Categories
+        </a>
+      </div>
+
+      <a href="rosvin-bugs.html" class="flex items-center py-1 group" aria-label="Rosvin Bugs">
+        <img
+          src="assets/brands/rosvin-bugs-logo.png"
+          alt="Rosvin Bugs"
+          class="h-6 sm:h-7 w-auto object-contain transition-transform group-hover:scale-105"
+        />
+      </a>
+
+      <div class="flex items-center gap-3">
+        <button onclick="toggleCart()" class="relative p-2 text-slate-900 hover:text-slate-600 transition-colors" title="View Shopping Bag">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span id="headerCartCount" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center shadow-xs">0</span>
+        </button>
+
+        <div class="hidden xl:flex items-center p-1 bg-slate-100 rounded-full text-[11px] font-medium tracking-wider">
+          <a href="armani-exchange.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">A|X (70)</a>
+          <a href="arnette.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">ARNETTE (81)</a>
+          <a href="balmain.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">BALMAIN (31)</a>
+          <a href="philipp-plein.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">PHILIP PLEIN (69)</a>
+          <a href="police.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">POLICE (41)</a>
+          <a href="rayban.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">RAY-BAN (785)</a>
+          <span class="px-3 py-1 rounded-full bg-slate-950 text-white font-bold shadow-xs flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+            <span>ROSVIN BUGS (75)</span>
+          </span>
+          <div class="relative group inline-block">
+            <button type="button"
+              onclick="const m=this.nextElementSibling; const open=m.classList.contains('!opacity-100'); m.classList.toggle('!opacity-100', !open); m.classList.toggle('!translate-y-0', !open); m.classList.toggle('!pointer-events-auto', !open);"
+              class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 cursor-pointer">
+              <span>AI GLASSES</span>
+              <svg class="w-3 h-3 opacity-60 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="absolute top-full right-0 mt-1.5 w-48 p-1.5 bg-white/45 backdrop-blur-2xl border border-white/60 ring-1 ring-slate-200/60 rounded-xl shadow-2xl opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
+              <a href="category.html?cat=ai-glasses" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/65 text-slate-900 font-bold text-[11px] uppercase tracking-wider">
+                <span>Ray-Ban Meta</span>
+                <span class="text-[10px] font-mono text-slate-500">44</span>
+              </a>
+            </div>
+          </div>
+          <a href="tomford.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">TOM FORD (231)</a>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="mainContent">
+
+    <section class="relative bg-gradient-to-b from-white via-slate-50/70 to-white py-12 md:py-16 px-6 border-b border-slate-200 overflow-hidden">
+      <canvas id="rosvinPhysicsCanvas"></canvas>
+
+      <div class="max-w-4xl mx-auto text-center relative z-10 pointer-events-none">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-slate-200 text-slate-800 text-[10px] font-mono font-bold uppercase tracking-widest mb-6 shadow-xs pointer-events-auto">
+          <span class="w-2 h-2 rounded-full bg-slate-900 animate-pulse"></span>
+          <span>EYE CARE ESSENTIALS • 75 MODELS / 427 COLORWAYS</span>
+        </div>
+
+        <div class="flex items-center justify-center pb-2 pointer-events-auto">
+          <h1 class="sr-only">Rosvin Bugs Sunglasses Collection — EYE CARE Essentials</h1>
+          <img
+            src="assets/brands/rosvin-bugs-logo.png"
+            alt="Rosvin Bugs Eyewear"
+            class="h-10 sm:h-12 md:h-14 w-auto object-contain mx-auto transition-transform hover:scale-105 duration-300"
+          />
+        </div>
+
+        <p class="max-w-2xl mx-auto text-xs sm:text-sm text-slate-600 font-light leading-relaxed tracking-wide mt-4 mb-8 pointer-events-auto">
+          Sculptural contemporary eyewear curated under EYE CARE Essentials. Engineered in lightweight bio-acetate and minimalist surgical alloy with UV400 protection. Switch any frame's color dot below to preview live availability.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-2 pointer-events-auto">
+          <button class="filter-chip active" data-filter="all" onclick="setFilter('all')">
+            All Models (<span id="catCount_all">75</span>)
+          </button>
+          <button class="filter-chip" data-filter="in-stock" onclick="setFilter('in-stock')">
+            In Stock Variants (<span id="catCount_instock">11</span>)
+          </button>
+          <button class="filter-chip" data-filter="inquire-now" onclick="setFilter('inquire-now')">
+            Order on Inquiry (<span id="catCount_inquire">64</span>)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4 border-b border-slate-100">
+      <div class="flex items-center gap-2 px-3.5 py-1.5 bg-slate-50 rounded-full border border-slate-200 w-full sm:w-80 transition-all focus-within:border-slate-950 focus-within:bg-white focus-within:ring-1 focus-within:ring-slate-950">
+        <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <input
+          type="text"
+          id="rosvinSearchInput"
+          placeholder="Search Rosvin Bugs (e.g. Casablanca, Geneva, Tortoise)..."
+          oninput="handleSearch(this.value)"
+          class="bg-transparent text-xs text-slate-900 placeholder-slate-400 focus:outline-none w-full"
+        />
+      </div>
+
+      <div class="flex items-center gap-3 sm:gap-4 text-xs w-full sm:w-auto justify-between sm:justify-end flex-wrap">
+        <div class="flex items-center gap-0.5 sm:gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200" id="rosvinGridSwitcher">
+          <button onclick="setGridLayout(1)" id="gridBtn1" class="grid-layout-btn px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="1 Photo Grid"><span>1 GRID</span></button>
+          <button onclick="setGridLayout(2)" id="gridBtn2" class="grid-layout-btn px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="2 Photo Grid"><span>2 GRID</span></button>
+          <button onclick="setGridLayout(4)" id="gridBtn4" class="grid-layout-btn active px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="4 Photo Grid"><span>4 GRID</span></button>
+          <button onclick="setGridLayout(6)" id="gridBtn6" class="grid-layout-btn px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="6 Photo Grid"><span>6 GRID</span></button>
+        </div>
+
+        <span id="rosvinCounter" class="text-slate-400 font-mono text-[11px] hidden sm:inline">Showing 75 of 75 models</span>
+        <select id="rosvinSort" onchange="handleSort(this.value)" class="bg-white border border-slate-200 rounded-lg px-2.5 py-1.5 text-xs text-slate-900 focus:outline-none font-medium">
+          <option value="featured">Featured (In Stock First)</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="title-asc">Model: A to Z</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-0 sm:px-6 py-6 sm:py-12">
+      <div id="rosvinGrid" class="rosvin-grid grid-view-4">
+        <!-- Injected via JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shopping Bag Drawer -->
+  <div id="cartBackdrop" onclick="toggleCart()" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-sm bg-white z-50 shadow-2xl p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <div class="flex items-center gap-2">
+          <span class="font-bold text-sm tracking-widest uppercase text-slate-950">Shopping Bag</span>
+          <span id="drawerBagCount" class="text-xs font-mono text-slate-400">(0)</span>
+        </div>
+        <button onclick="toggleCart()" class="p-1 text-slate-400 hover:text-slate-950">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="drawerBagList" class="mt-6 space-y-4 max-h-[60vh] overflow-y-auto pr-1">
+        <p class="text-xs text-slate-400 text-center py-16">Your shopping bag is currently empty.</p>
+      </div>
+    </div>
+    <div class="pt-5 border-t border-slate-100 space-y-3">
+      <div class="flex justify-between text-xs font-bold">
+        <span class="text-slate-500">Estimated Total</span>
+        <span id="drawerBagTotal" class="text-slate-950 font-mono text-sm">₹0</span>
+      </div>
+      <button onclick="window.ShopifyStorefront ? window.ShopifyStorefront.proceedToCheckout() : null" class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg cursor-pointer">
+        Proceed to Checkout →
+      </button>
+    </div>
+  </div>
+
+  <footer class="mt-20 border-t border-slate-200 bg-white py-12 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="font-serif-luxury text-sm font-bold tracking-[0.2em] text-slate-950">EYE CARE</span>
+        <p class="text-xs text-slate-400 mt-1">Curated Rosvin Bugs, Police, Philipp Plein, Balmain, Tom Ford &amp; Ray-Ban Collection.</p>
+      </div>
+      <div class="flex items-center gap-6 text-xs font-bold tracking-widest uppercase text-slate-600 flex-wrap">
+        <a href="index.html" class="hover:text-slate-950">Home</a>
+        <a href="rosvin-bugs.html" class="text-slate-950 font-black">Rosvin Bugs</a>
+        <a href="police.html" class="hover:text-slate-950">Police</a>
+        <a href="philipp-plein.html" class="hover:text-slate-950">Philipp Plein</a>
+        <a href="balmain.html" class="hover:text-slate-950">Balmain</a>
+        <a href="tomford.html" class="hover:text-slate-950">Tom Ford</a>
+        <a href="rayban.html" class="hover:text-slate-950">Ray-Ban</a>
+        <a href="category.html?cat=all" class="hover:text-slate-950">Categories</a>
+        <a href="return-policy.html" class="hover:text-slate-950">Return Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="rosvin-bugs-data.js?v=1.0"></script>
+  <script src="shopify-storefront.js?v=1.8"></script>
+
+  <script>
+    let models = [];
+    let variantById = new Map();
+    const activeVariantByModelId = new Map();
+
+    let activeFilter = 'all';
+    let searchQuery = '';
+    let sortOption = 'featured';
+    let currentGridMode = parseInt(localStorage.getItem('preferredGridCols') || '4', 10);
+
+    function setGridLayout(mode) {
+      currentGridMode = mode;
+      localStorage.setItem('preferredGridCols', mode);
+      const grid = document.getElementById('rosvinGrid');
+      if (grid) {
+        grid.classList.remove('grid-view-1', 'grid-view-2', 'grid-view-4', 'grid-view-6');
+        grid.classList.add(`grid-view-${mode}`);
+      }
+      document.querySelectorAll('#rosvinGridSwitcher .grid-layout-btn').forEach(btn => btn.classList.remove('active'));
+      const activeBtn = document.getElementById(`gridBtn${mode}`);
+      if (activeBtn) activeBtn.classList.add('active');
+    }
+
+    function getColorSwatchHex(colorName) {
+      const c = String(colorName || '').toLowerCase();
+      if (c.includes('tortoise') || c.includes('havana') || c.includes('honey') || c.includes('caramel')) return '#6f4222';
+      if (c.includes('olive') || c.includes('forest') || c.includes('green') || c.includes('moss')) return '#2d5a3b';
+      if (c.includes('navy') || c.includes('blue') || c.includes('teal') || c.includes('indigo')) return '#1d4ed8';
+      if (c.includes('rose gold') || c.includes('blush') || c.includes('pink')) return '#e11d48';
+      if (c.includes('gold') || c.includes('amber') || c.includes('yellow')) return '#d97706';
+      if (c.includes('burgundy') || c.includes('wine') || c.includes('red') || c.includes('berry')) return '#991b1b';
+      if (c.includes('silver') || c.includes('pastel')) return '#cbd5e1';
+      if (c.includes('crystal') || c.includes('ivory') || c.includes('white') || c.includes('transparent')) return '#f1f5f9';
+      if (c.includes('grey') || c.includes('gray')) return '#64748b';
+      if (c.includes('brown') || c.includes('matte brown')) return '#78350f';
+      if (c.includes('black')) return '#111827';
+      return '#475569';
+    }
+
+    function getActiveProductState(model) {
+      const chosenId = activeVariantByModelId.get(model.id);
+      if (chosenId !== undefined) {
+        const found = variantById.get(String(chosenId));
+        if (found) return found;
+      }
+      return model;
+    }
+
+    function init() {
+      models = window.ROSVIN_BUGS_PRODUCTS || [];
+      const allVars = window.ROSVIN_BUGS_VARIANTS || models;
+      variantById = new Map(allVars.map(v => [String(v.id), v]));
+
+      const inStockModels = models.filter(p => p.inStockVariantCount > 0 || p.inStock).length;
+      const inqModels = models.length - inStockModels;
+      const elAll = document.getElementById('catCount_all');
+      const elIn = document.getElementById('catCount_instock');
+      const elIq = document.getElementById('catCount_inquire');
+      if (elAll) elAll.textContent = models.length;
+      if (elIn) elIn.textContent = inStockModels;
+      if (elIq) elIq.textContent = inqModels;
+
+      setGridLayout(currentGridMode);
+      renderGrid();
+      updateCartUI();
+      initPhysicsCanvas();
+    }
+
+    function setFilter(filterKey) {
+      activeFilter = filterKey;
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.filter === filterKey);
+      });
+      renderGrid();
+    }
+
+    function handleSearch(val) {
+      searchQuery = val.trim().toLowerCase();
+      renderGrid();
+    }
+
+    function handleSort(val) {
+      sortOption = val;
+      renderGrid();
+    }
+
+    function getFilteredSortedList() {
+      let list = models.slice();
+
+      if (activeFilter === 'in-stock') {
+        list = list.filter(p => p.inStockVariantCount > 0 || (variantById.get(String(getActiveProductState(p).id)) || p).inStock);
+      } else if (activeFilter === 'inquire-now') {
+        list = list.filter(p => p.inStockVariantCount === 0);
+      }
+
+      if (searchQuery) {
+        list = list.filter(p => {
+          const variantsText = (p.variants || []).map(v => `${v.color} ${v.sku}`).join(' ').toLowerCase();
+          const hay = `${p.title} ${p.modelCode} ${p.color} ${p.shape || ''} ${variantsText}`.toLowerCase();
+          return hay.includes(searchQuery);
+        });
+      }
+
+      if (sortOption === 'price-asc') {
+        list.sort((a, b) => a.price - b.price);
+      } else if (sortOption === 'price-desc') {
+        list.sort((a, b) => b.price - a.price);
+      } else if (sortOption === 'title-asc') {
+        list.sort((a, b) => a.title.localeCompare(b.title));
+      } else if (window.ShopifyStorefront && typeof window.ShopifyStorefront.sortAvailableFirst === 'function') {
+        list = window.ShopifyStorefront.sortAvailableFirst(list);
+      } else {
+        list.sort((a, b) => (b.inStock ? 1 : 0) - (a.inStock ? 1 : 0));
+      }
+      return list;
+    }
+
+    function renderGrid() {
+      const container = document.getElementById('rosvinGrid');
+      const counter = document.getElementById('rosvinCounter');
+      const list = getFilteredSortedList();
+
+      if (counter) {
+        counter.textContent = `Showing ${list.length} of ${models.length} models`;
+      }
+
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="col-span-full py-20 text-center">
+            <p class="text-slate-400 text-sm">No Rosvin Bugs eyewear models found matching your selection.</p>
+            <button onclick="activeFilter='all'; searchQuery=''; document.getElementById('rosvinSearchInput').value=''; setFilter('all');" class="mt-4 px-5 py-2 bg-slate-950 text-white text-xs font-bold uppercase tracking-wider rounded-full">
+              Reset Filter
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      const activeStates = list.map(m => getActiveProductState(m));
+
+      container.innerHTML = list.map((model, idx) => {
+        const activeVar = activeStates[idx];
+        const imgList = (activeVar.images && activeVar.images.length) ? activeVar.images : [activeVar.mainImage];
+        const primaryImg = imgList[0] || '';
+        const hoverImg = activeVar.hoverImage || imgList[1] || '';
+        const hasAlt = Boolean(hoverImg && hoverImg !== primaryImg);
+        const allVariants = model.variants || [];
+
+        return `
+          <article class="rosvin-card group" id="card-${model.id}" data-model-id="${model.id}">
+            <a href="product.html?id=${activeVar.id}" id="link-stage-${model.id}" class="rosvin-photo-stage cursor-pointer">
+              <img
+                src="${primaryImg}"
+                alt="${model.title} — ${activeVar.color}"
+                class="img-main ${hasAlt ? 'has-alt' : 'no-alt'}"
+                loading="${idx < 8 ? 'eager' : 'lazy'}"
+                decoding="async"
+              />
+              ${hasAlt ? `
+                <img
+                  src="${hoverImg}"
+                  alt="${model.title} angle view"
+                  class="img-alt"
+                  loading="${idx < 8 ? 'eager' : 'lazy'}"
+                  decoding="async"
+                  onerror="this.style.display='none';"
+                />
+              ` : ''}
+
+              <div class="absolute top-3 left-3 z-10 pointer-events-none">
+                <span class="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.22em] text-slate-900/85">ROSVIN BUGS</span>
+              </div>
+
+              <span id="badge-sku-${model.id}" class="absolute top-3 right-3 text-[9px] font-mono tracking-wider text-slate-400 font-medium z-10">
+                ${activeVar.modelCode || ''}
+              </span>
+
+              ${imgList.length > 1 ? `
+                <div class="photo-flow-dots" onclick="event.preventDefault(); event.stopPropagation();">
+                  ${imgList.slice(0, 5).map((u, i) => `
+                    <span
+                      class="photo-flow-dot ${i === 0 ? 'active' : ''}"
+                      onclick="switchCardAngle(${model.id}, '${u.replace(/'/g, "\\'")}', this)"
+                      title="Angle ${i + 1}"
+                    ></span>
+                  `).join('')}
+                </div>
+              ` : ''}
+            </a>
+
+            <div class="p-4 bg-white flex flex-col justify-between flex-grow border-t border-slate-100 rosvin-card-bottom">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span id="label-color-${model.id}" class="text-[10px] font-semibold text-slate-500 uppercase truncate flex-1">${activeVar.color}</span>
+                  ${allVariants.length > 1 ? `
+                    <div class="flex items-center gap-1 flex-shrink-0" title="${allVariants.length} colorways">
+                      ${allVariants.slice(0, 6).map(v => `
+                        <button
+                          type="button"
+                          class="color-dot ${String(v.id) === String(activeVar.id) ? 'active' : ''}"
+                          data-variant-id="${v.id}"
+                          style="background-color: ${getColorSwatchHex(v.color)};"
+                          title="${v.color} (${v.inStock ? 'In Stock' : 'Inquire Now'})"
+                          onclick="selectCardVariant(event, ${model.id}, ${v.id})"
+                        ></button>
+                      `).join('')}
+                      ${allVariants.length > 6 ? `<a href="product.html?id=${activeVar.id}" class="text-[9px] font-mono text-slate-400 hover:text-slate-900">+${allVariants.length - 6}</a>` : ''}
+                    </div>
+                  ` : ''}
+                </div>
+
+                <h3 class="rosvin-title hover:text-slate-600 transition-colors">
+                  <a id="link-title-${model.id}" href="product.html?id=${activeVar.id}">${model.title}</a>
+                </h3>
+              </div>
+
+              <div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2 overflow-visible flex-nowrap mt-auto card-bottom-action-row">
+                <span id="price-${model.id}" class="rosvin-price whitespace-nowrap flex-shrink-0">${activeVar.formattedPrice}</span>
+                <div id="action-slot-${model.id}" class="card-stock-badge whitespace-nowrap flex-shrink-0" data-product-id="${activeVar.id}">
+                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(activeVar) : ''}
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      if (window.ShopifyStorefront) {
+        window.ShopifyStorefront.syncVisibleCards(activeStates);
+        window.ShopifyStorefront.enableAutoResync(() => getFilteredSortedList().map(m => getActiveProductState(m)));
+      }
+    }
+
+    function selectCardVariant(event, modelId, variantId) {
+      if (event) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      const nextVar = variantById.get(String(variantId));
+      if (!nextVar) return;
+
+      activeVariantByModelId.set(modelId, nextVar.id);
+      const card = document.getElementById(`card-${modelId}`);
+      if (!card) return;
+
+      // Update images
+      const mainImg = card.querySelector('.img-main');
+      const altImg = card.querySelector('.img-alt');
+      const primaryImg = (nextVar.images && nextVar.images[0]) || nextVar.mainImage || '';
+      const hoverImg = nextVar.hoverImage || (nextVar.images && nextVar.images[1]) || '';
+      if (mainImg) {
+        mainImg.src = primaryImg;
+        mainImg.alt = `${nextVar.title} — ${nextVar.color}`;
+        mainImg.classList.toggle('has-alt', Boolean(hoverImg && hoverImg !== primaryImg));
+        mainImg.classList.toggle('no-alt', !Boolean(hoverImg && hoverImg !== primaryImg));
+      }
+      if (altImg) {
+        if (hoverImg && hoverImg !== primaryImg) {
+          altImg.src = hoverImg;
+          altImg.style.display = '';
+        } else {
+          altImg.style.display = 'none';
+        }
+      }
+
+      // Update links, color label, price, and active dot state
+      const linkStage = document.getElementById(`link-stage-${modelId}`);
+      const linkTitle = document.getElementById(`link-title-${modelId}`);
+      const colorLbl = document.getElementById(`label-color-${modelId}`);
+      const priceEl = document.getElementById(`price-${modelId}`);
+      const actionSlot = document.getElementById(`action-slot-${modelId}`);
+
+      if (linkStage) linkStage.href = `product.html?id=${nextVar.id}`;
+      if (linkTitle) linkTitle.href = `product.html?id=${nextVar.id}`;
+      if (colorLbl) colorLbl.textContent = nextVar.color;
+      if (priceEl) priceEl.textContent = nextVar.formattedPrice;
+
+      card.querySelectorAll('.color-dot').forEach(dot => {
+        dot.classList.toggle('active', dot.dataset.variantId === String(nextVar.id));
+      });
+
+      if (actionSlot && window.ShopifyStorefront) {
+        actionSlot.setAttribute('data-product-id', String(nextVar.id));
+        actionSlot.innerHTML = window.ShopifyStorefront.renderCardActionHtml(nextVar);
+        window.ShopifyStorefront.syncVisibleCards([nextVar]);
+      }
+    }
+
+    function switchCardAngle(modelId, imgUrl, clickedDot) {
+      const card = document.getElementById(`card-${modelId}`);
+      if (!card) return;
+      const mainImg = card.querySelector('.img-main');
+      const altImg = card.querySelector('.img-alt');
+      if (mainImg) mainImg.src = imgUrl;
+      if (altImg) altImg.style.display = 'none';
+      card.querySelectorAll('.photo-flow-dot').forEach(d => d.classList.remove('active'));
+      if (clickedDot) clickedDot.classList.add('active');
+    }
+
+    function updateCartUI() {
+      let bag = [];
+      try { bag = JSON.parse(localStorage.getItem('luxury_cart') || '[]'); } catch (_) {}
+      const totalQty = bag.reduce((sum, item) => sum + (item.qty || item.quantity || 1), 0);
+      const totalAmount = bag.reduce((sum, item) => sum + ((item.price || 0) * (item.qty || item.quantity || 1)), 0);
+
+      const headerCount = document.getElementById('headerCartCount');
+      const drawerCount = document.getElementById('drawerBagCount');
+      const drawerTotal = document.getElementById('drawerBagTotal');
+      const drawerList = document.getElementById('drawerBagList');
+
+      if (headerCount) headerCount.textContent = totalQty;
+      if (drawerCount) drawerCount.textContent = `(${totalQty})`;
+      if (drawerTotal) drawerTotal.textContent = '₹' + totalAmount.toLocaleString('en-IN');
+
+      if (drawerList) {
+        if (!bag.length) {
+          drawerList.innerHTML = `<p class="text-xs text-slate-400 text-center py-16">Your shopping bag is currently empty.</p>`;
+        } else {
+          drawerList.innerHTML = bag.map(item => `
+            <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-xl border border-slate-200/80">
+              <img src="${item.image || item.mainImage || ''}" alt="" class="w-12 h-12 object-contain bg-white rounded-lg p-1 border border-slate-100" />
+              <div class="flex-grow min-w-0">
+                <h5 class="text-xs font-bold text-slate-900 truncate">${item.title}</h5>
+                <span class="text-[10px] text-slate-500 font-mono">${item.formattedPrice} × ${item.qty || item.quantity || 1}</span>
+              </div>
+              <button onclick="removeFromBag(${JSON.stringify(item.id)})" class="text-slate-400 hover:text-red-500 p-1">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+              </button>
+            </div>
+          `).join('');
+        }
+      }
+    }
+    window.updateCartUI = updateCartUI;
+
+    function removeFromBag(productId) {
+      let bag = [];
+      try { bag = JSON.parse(localStorage.getItem('luxury_cart') || '[]'); } catch (_) {}
+      bag = bag.filter(item => String(item.id) !== String(productId));
+      localStorage.setItem('luxury_cart', JSON.stringify(bag));
+      updateCartUI();
+    }
+
+    function toggleCart(forceOpen) {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('cartBackdrop');
+      if (!drawer || !backdrop) return;
+      const shouldOpen = typeof forceOpen === 'boolean' ? forceOpen : drawer.classList.contains('translate-x-full');
+      drawer.classList.toggle('translate-x-full', !shouldOpen);
+      backdrop.classList.toggle('hidden', !shouldOpen);
+    }
+    window.toggleCart = toggleCart;
+
+    function initPhysicsCanvas() {
+      const canvas = document.getElementById('rosvinPhysicsCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w, h;
+      function resize() {
+        w = canvas.width = canvas.offsetWidth;
+        h = canvas.height = canvas.offsetHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+      const particles = Array.from({ length: 24 }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vx: (Math.random() - 0.5) * 0.35,
+        vy: (Math.random() - 0.5) * 0.35,
+        size: Math.random() * 2 + 1
+      }));
+      function anim() {
+        ctx.clearRect(0, 0, w, h);
+        ctx.fillStyle = '#94a3b8';
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0) p.x = w;
+          if (p.x > w) p.x = 0;
+          if (p.y < 0) p.y = h;
+          if (p.y > h) p.y = 0;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fill();
+        });
+        requestAnimationFrame(anim);
+      }
+      anim();
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>

@@ -189,6 +189,16 @@ body.mode-mobile .circular-center-text {
   transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.circular-card-item.is-logo-card {
+  background-color: #ffffff;
+  padding: 20px 24px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.09);
+}
+.circular-card-item.is-logo-card img {
+  object-fit: contain;
+}
+
 .circular-card-item:hover img {
   transform: scale(1.045);
 }

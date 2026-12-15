@@ -443,6 +443,11 @@
                 <span>RAY-BAN</span>
                 <span class="text-[10px] font-mono text-slate-400" id="headerBrandCount_RB">785</span>
               </a>
+              <a href="rosvin-bugs.html"
+                class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors text-xs font-bold tracking-wider uppercase mt-1">
+                <span>ROSVIN BUGS</span>
+                <span class="text-[10px] font-mono text-slate-400" id="headerBrandCount_RBUG">75</span>
+              </a>
               <button onclick="selectCategory('ai-glasses')"
                 class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors text-xs font-bold tracking-wider uppercase mt-1 text-left">
                 <span>AI GLASSES</span>
@@ -710,6 +715,8 @@
               id="brandCount_PL">41</span>)</button>
           <button class="brand-chip" data-brand="Ray-Ban" onclick="selectBrand('Ray-Ban')">Ray-Ban (<span
               id="brandCount_RB">785</span>)</button>
+          <button class="brand-chip" data-brand="Rosvin Bugs" onclick="selectBrand('Rosvin Bugs')">Rosvin Bugs (<span
+              id="brandCount_RBUG">75</span>)</button>
           <button class="brand-chip" data-brand="Tom Ford" onclick="selectBrand('Tom Ford')">Tom Ford (<span
               id="brandCount_TF">231</span>)</button>
         </div>
@@ -984,8 +991,9 @@
   <script src="arnette-data.js?v=2.5"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
-  <script src="store-data.js?v=4.4"></script>
-  <script src="shopify-storefront.js?v=1.6"></script>
+  <script src="rosvin-bugs-data.js?v=1.0"></script>
+  <script src="store-data.js?v=4.5"></script>
+  <script src="shopify-storefront.js?v=1.8"></script>
 
   <script>
     /* Category Catalog Controller & Architecture */
@@ -1089,7 +1097,8 @@
       const full = `${t} ${m} ${c} ${desc}`;
 
       const isJunior = m.startsWith('RJ') || m.startsWith('RY') || full.includes('JUNIOR') || full.includes('KID') || full.includes('YOUTH');
-      const isOptical = c === 'OPTICAL FRAMES' || p.productType === 'Optical Frames' || m.startsWith('RX') || m.startsWith('RY') || m.startsWith('TF5') || m.startsWith('VPP') || full.includes('OPTICAL') || full.includes('EYEGLASS') || full.includes('FRAME') || full.includes('CLEAR LENS');
+      const isRosvin = p.brand === 'Rosvin Bugs' || (p.id >= 10000 && p.id < 20000);
+      const isOptical = c === 'OPTICAL FRAMES' || p.productType === 'Optical Frames' || (!isRosvin && (m.startsWith('RX') || m.startsWith('RY') || m.startsWith('TF5') || m.startsWith('VPP') || full.includes('OPTICAL') || full.includes('EYEGLASS') || full.includes('FRAME') || full.includes('CLEAR LENS')));
       const isSunglasses = !isOptical;
 
       const cats = ['all'];
@@ -1136,7 +1145,8 @@
         const an = window.ARNETTE_PRODUCTS || [];
         const pp = window.PHILIPP_PLEIN_PRODUCTS || [];
         const pl = window.POLICE_PRODUCTS || [];
-        allProducts = rb.concat(ai).concat(tf).concat(bm).concat(ax).concat(an).concat(pp).concat(pl);
+        const rbugs = window.ROSVIN_BUGS_PRODUCTS || [];
+        allProducts = rb.concat(ai).concat(tf).concat(bm).concat(ax).concat(an).concat(pp).concat(pl).concat(rbugs);
       }
 
       // Assign brands and category sets with Meta check before p.id < 1000
@@ -1146,6 +1156,8 @@
           p.brandSlug = 'ai-glasses';
           p.category = 'AI Glasses';
           p.subCategory = p.subCategory || 'Ray-Ban Meta';
+        } else if (p.id >= 10000 && p.id < 20000) {
+          p.brand = 'Rosvin Bugs';
         } else if (p.id >= 8000 && p.id < 9000) {
           p.brand = 'PHILIP PLEIN';
         } else if (p.id >= 7000 && p.id < 8000) {
@@ -1205,6 +1217,7 @@
         else if (bpClean.includes('balmain')) currentBrand = 'Balmain';
         else if (bpClean.includes('tomford') || bpClean.includes('tom')) currentBrand = 'Tom Ford';
         else if (bpClean.includes('rayban')) currentBrand = 'Ray-Ban';
+        else if (bpClean.includes('rosvin')) currentBrand = 'Rosvin Bugs';
         else currentBrand = brandParam;
 
         document.querySelectorAll('.brand-chip').forEach(btn => {
@@ -1268,12 +1281,15 @@
         'POLICE': 0,
         'Philipp Plein': 0,
         'Tom Ford': 0,
-        'Ray-Ban': 0
+        'Ray-Ban': 0,
+        'Rosvin Bugs': 0
       };
 
       allProducts.forEach(p => {
         if (/tom\s*ford|tomford/i.test(p.brand || '')) {
           bCounts['Tom Ford'] = (bCounts['Tom Ford'] || 0) + 1;
+        } else if ((p.id >= 10000 && p.id < 20000) || /rosvin/i.test(p.brand || '')) {
+          bCounts['Rosvin Bugs'] = (bCounts['Rosvin Bugs'] || 0) + 1;
         } else if (p.id >= 7000 && p.id < 8000 || /police/i.test(p.brand || '')) {
           bCounts['POLICE'] = (bCounts['POLICE'] || 0) + 1;
         } else if (bCounts[p.brand] !== undefined) {
@@ -1311,6 +1327,10 @@
       if (elNavRB) elNavRB.textContent = bCounts['Ray-Ban'];
       const elNavMeta = document.getElementById('headerBrandCount_META');
       if (elNavMeta) elNavMeta.textContent = allProducts.filter(isMetaProduct).length;
+      const elRbug = document.getElementById('brandCount_RBUG');
+      if (elRbug) elRbug.textContent = bCounts['Rosvin Bugs'];
+      const elNavRbug = document.getElementById('headerBrandCount_RBUG');
+      if (elNavRbug) elNavRbug.textContent = bCounts['Rosvin Bugs'];
     }
 
     function updateCategoryCounts() {
@@ -1481,6 +1501,11 @@
             title: 'Ray-Ban Eyewear',
             subtitle: 'TIMELESS ICONS & OPTICAL HERITAGE',
             desc: 'Classic Aviators, Wayfarers, Clubmasters, Titanium frames, and Scuderia Ferrari editions across 785 authenticated pieces.'
+          },
+          'Rosvin Bugs': {
+            title: 'Rosvin Bugs Eyewear',
+            subtitle: 'EYE CARE ESSENTIALS • CONTEMPORARY ARCHITECTURE',
+            desc: 'Sculptural contemporary sunglasses crafted in lightweight bio-acetate and surgical alloy across 75 curated models and 427 colorways.'
           }
         };
         const bInfo = brandHeaders[currentBrand];
