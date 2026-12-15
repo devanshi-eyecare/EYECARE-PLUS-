@@ -74,9 +74,8 @@ function toMaxResUrl(url) {
   try {
     const parsed = new URL(u);
     // Strip Shopify CDN size limiters like width, height, crop
-    ['width', 'height', 'crop', 'w', 'h'].forEach(k => parsed.searchParams.delete(k));
-    // Remove _small, _medium, _large, _grande, _pico, _icon, _compact, _1024x1024, _400x400 etc before file extension
-    parsed.pathname = parsed.pathname.replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|\d+x\d*)(?=\.(jpe?g|png|webp|gif))/i, '');
+    ['width', 'height', 'crop', 'w', 'h', 'sz', 'size', 'format'].forEach(k => parsed.searchParams.delete(k));
+    parsed.pathname = parsed.pathname.replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.(jpe?g|png|webp|gif)$)/gi, '');
     return parsed.toString();
   } catch (_) {
     return u.replace(/([?&])(width|height|crop|w|h)=[^&]*/gi, '').replace(/[?&]$/, '');
@@ -275,25 +274,24 @@ function build() {
       const featSrc = v.featured_image && v.featured_image.src ? toMaxResUrl(v.featured_image.src) : '';
       const primaryImg = featSrc || row.img1 || dbProductImages[0] || '';
 
-      // Gather gallery for this variant: featured image first, then paired angle / product images
+      // Strictly gather ONLY same-variant images matching this exact colorway/code (never cross-color photos)
       const gallery = [];
       if (primaryImg) gallery.push(primaryImg);
-      // Try finding matching variant code pair in dbProductImages (e.g. "002_..." alongside "002-...")
-      const skuNumMatch = String(v.sku || '').match(/(\d{3}[A-Z]?)\s*$/i);
-      const skuNum = skuNumMatch ? skuNumMatch[1] : '';
+      const skuNumMatch = String(v.sku || '').match(/(\d{3}[A-Z]?|C\d+[A-Z]?)\s*$/i);
+      const skuNum = skuNumMatch ? skuNumMatch[1].toUpperCase() : '';
+      const colorJoined = String(colorName || '').toUpperCase().replace(/[^A-Z0-9]+/g, '');
       if (skuNum) {
         dbProductImages.forEach(imgUrl => {
-          const fname = imgUrl.split('/').pop() || '';
-          if (fname.startsWith(skuNum) && !gallery.includes(imgUrl)) {
+          const fname = decodeURIComponent((imgUrl.split('/').pop() || '').split('?')[0]).toUpperCase();
+          if (/^RB\d+/i.test(fname)) return;
+          const slugMatch = fname.match(/(?:^|_)(?:\d{3}[A-Z]?|C\d+[A-Z]?)[-_]+([A-Z][A-Z_-]+?)(?:_[0-9a-f]{8}-|\.(?:jpe?g|png|webp|gif)$)/i);
+          const slugClean = slugMatch ? slugMatch[1].replace(/custom|copy/gi, '').replace(/[^A-Z0-9]/gi, '').toUpperCase() : '';
+          if (slugClean && colorJoined && slugClean !== colorJoined) return;
+          if ((fname.startsWith(skuNum) || (slugClean && slugClean === colorJoined)) && !gallery.includes(imgUrl)) {
             gallery.push(imgUrl);
           }
         });
       }
-      if (row.img1 && !gallery.includes(row.img1) && vIdx === 0) gallery.push(row.img1);
-      if (row.img2 && !gallery.includes(row.img2) && (vIdx === 0 || gallery.length < 2)) gallery.push(row.img2);
-      dbProductImages.forEach(imgUrl => {
-        if (!gallery.includes(imgUrl) && gallery.length < 4) gallery.push(imgUrl);
-      });
 
       const vPrice = parsePrice(v.price) || row.price;
       return {
@@ -302,9 +300,9 @@ function build() {
         sku: String(v.sku || `${row.title}-${String(vIdx + 1).padStart(3, '0')}`).replace(/\s+/g, ' ').trim(),
         price: vPrice,
         formattedPrice: formatInr(vPrice),
-        mainImage: gallery[0] || row.img1 || '',
-        hoverImage: gallery[1] || row.img2 || gallery[0] || row.img1 || '',
-        images: gallery.length ? gallery : [row.img1, row.img2].filter(Boolean)
+        mainImage: gallery[0] || primaryImg || row.img1 || '',
+        hoverImage: gallery[1] || gallery[0] || primaryImg || row.img1 || '',
+        images: gallery.length ? gallery : [primaryImg || row.img1].filter(Boolean)
       };
     });
 

@@ -98442,15 +98442,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_cf5cde75-ef2c-41b3-b79e-5faf896006d0.jpg?v=1793274352",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_945c6e38-13d5-4127-a285-8f41455796f6.jpg?v=1793274331",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_cf5cde75-ef2c-41b3-b79e-5faf896006d0.jpg?v=1793274352",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_945c6e38-13d5-4127-a285-8f41455796f6.jpg?v=1793274331",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352"
     ],
     "inStock": true,
     "isInquire": false,
@@ -98497,9 +98493,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_cf5cde75-ef2c-41b3-b79e-5faf896006d0.jpg?v=1793274352",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_945c6e38-13d5-4127-a285-8f41455796f6.jpg?v=1793274331",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352"
         ],
         "inStock": true,
         "isInquire": false,
@@ -98529,9 +98523,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_945c6e38-13d5-4127-a285-8f41455796f6.jpg?v=1793274331",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_cf5cde75-ef2c-41b3-b79e-5faf896006d0.jpg?v=1793274352",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1032a5f5-1b3d-4e7f-8d07-78f39217f405.jpg?v=1793274352"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331"
         ],
         "inStock": true,
         "isInquire": false,
@@ -98561,9 +98553,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_25461688-b3cb-49b5-a90e-824c669e41db.jpg?v=1793274374",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_STRIPED_TORTOISE-LIGHT_BROWN_bb94e051-a375-405c-a5c6-1a6b13b4371f.jpg?v=1793274373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_25461688-b3cb-49b5-a90e-824c669e41db.jpg?v=1793274374",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_945c6e38-13d5-4127-a285-8f41455796f6.jpg?v=1793274331",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_25461688-b3cb-49b5-a90e-824c669e41db.jpg?v=1793274374"
         ],
         "inStock": false,
         "isInquire": true,
@@ -98593,9 +98583,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_96181cad-618a-4f8c-b9e1-512f067666a9.jpg?v=1793274399",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_OLIVE_GREEN-GREEN_GRADIENT_1007f4f8-98bc-4ff9-a13a-6620fc33406b.jpg?v=1793274399",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_96181cad-618a-4f8c-b9e1-512f067666a9.jpg?v=1793274399",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_945c6e38-13d5-4127-a285-8f41455796f6.jpg?v=1793274331",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_96181cad-618a-4f8c-b9e1-512f067666a9.jpg?v=1793274399"
         ],
         "inStock": true,
         "isInquire": false,
@@ -98625,9 +98613,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d9f0e3b5-4d99-49eb-b8d3-eeb1b0fb66b3.jpg?v=1793274422",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_NAVY_BLUE-AMBER_b5ddea42-0b9a-4431-90e0-ab70509bdab1.jpg?v=1793274421",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d9f0e3b5-4d99-49eb-b8d3-eeb1b0fb66b3.jpg?v=1793274422",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_945c6e38-13d5-4127-a285-8f41455796f6.jpg?v=1793274331",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ca0e5571-6477-4fdc-a840-1440f0b19c44.jpg?v=1793274331"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d9f0e3b5-4d99-49eb-b8d3-eeb1b0fb66b3.jpg?v=1793274422"
         ],
         "inStock": false,
         "isInquire": true,
@@ -98674,19 +98660,15 @@
       "Sunglasses",
       "Rectangle"
     ],
-    "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
+    "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-IVORY-YELLOW_9c575cf4-e11e-4f24-b98d-7b88d0dbfa3c.jpg?v=1791359622"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-IVORY-YELLOW_9c575cf4-e11e-4f24-b98d-7b88d0dbfa3c.jpg?v=1791359622"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621"
     ],
     "inStock": true,
     "isInquire": false,
@@ -98733,9 +98715,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_Custom.jpg?v=1791359621",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-IVORY-YELLOW_9c575cf4-e11e-4f24-b98d-7b88d0dbfa3c.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_Custom.jpg?v=1791359621",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3404_003_Custom_5490adf0-3ba4-45e2-93e0-e20c7f6771c2.jpg?v=1791359621"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_Custom.jpg?v=1791359621"
         ],
         "inStock": false,
         "isInquire": true,
@@ -98761,13 +98741,11 @@
         "size": "54mm",
         "price": 6890,
         "formattedPrice": "₹6,890",
-        "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
+        "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-IVORY-YELLOW_9c575cf4-e11e-4f24-b98d-7b88d0dbfa3c.jpg?v=1791359622"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_Custom_4827fda6-1ade-4e1e-89d3-9e2d83e365b8.jpg?v=1791359621"
         ],
         "inStock": true,
         "isInquire": false,
@@ -98797,9 +98775,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_Custom.jpg?v=1791359621",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_cf49236f-72d0-493f-9a08-ab1030f7e87e.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_Custom.jpg?v=1791359621",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-IVORY-YELLOW_9c575cf4-e11e-4f24-b98d-7b88d0dbfa3c.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_Custom.jpg?v=1791359621"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_Custom.jpg?v=1791359621"
         ],
         "inStock": true,
         "isInquire": false,
@@ -98825,13 +98801,11 @@
         "size": "54mm",
         "price": 6890,
         "formattedPrice": "₹6,890",
-        "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_Custom.jpg?v=1791359621",
+        "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3404_003_Custom_5490adf0-3ba4-45e2-93e0-e20c7f6771c2.jpg?v=1791359621",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8ce4b813-788e-4281-84ef-d8b6aafd6db4.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_Custom.jpg?v=1791359621",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-IVORY-YELLOW_9c575cf4-e11e-4f24-b98d-7b88d0dbfa3c.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1147_003-FORESTGREEN-EMERALDGREEN_a93a8565-de59-43dd-a6c4-1c654d6cb75f.jpg?v=1791359622",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3404_003_Custom_5490adf0-3ba4-45e2-93e0-e20c7f6771c2.jpg?v=1791359621"
         ],
         "inStock": false,
         "isInquire": true,
@@ -98861,9 +98835,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_Custom_19ac655c-ece5-4cc8-8915-17394219e8aa.jpg?v=1791359622",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-BURGUNDY-LIGHTBROWN_0d87b6d1-0f49-41cd-9f6a-458cf359fc89.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_Custom_19ac655c-ece5-4cc8-8915-17394219e8aa.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-IVORY-YELLOW_9c575cf4-e11e-4f24-b98d-7b88d0dbfa3c.jpg?v=1791359622",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_Custom.jpg?v=1791359621"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_Custom_19ac655c-ece5-4cc8-8915-17394219e8aa.jpg?v=1791359622"
         ],
         "inStock": false,
         "isInquire": true,
@@ -98914,15 +98886,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9d593f87-523f-40c3-a273-6c703c7c9556.jpg?v=1793274628",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RAVELLO_SUN_6.png?v=1793875031",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-EMERALD_GREEN_bb055f22-7d26-4e4a-a4a2-1ca958f179b8.jpg?v=1793274655"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9d593f87-523f-40c3-a273-6c703c7c9556.jpg?v=1793274628",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RAVELLO_SUN_6.png?v=1793875031",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-EMERALD_GREEN_bb055f22-7d26-4e4a-a4a2-1ca958f179b8.jpg?v=1793274655"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628"
     ],
     "inStock": true,
     "isInquire": false,
@@ -98969,9 +98937,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9d593f87-523f-40c3-a273-6c703c7c9556.jpg?v=1793274628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAVELLO_SUN_6.png?v=1793875031",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-EMERALD_GREEN_bb055f22-7d26-4e4a-a4a2-1ca958f179b8.jpg?v=1793274655"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628"
         ],
         "inStock": true,
         "isInquire": false,
@@ -98998,12 +98964,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-EMERALD_GREEN_bb055f22-7d26-4e4a-a4a2-1ca958f179b8.jpg?v=1793274655",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-EMERALD_GREEN_bb055f22-7d26-4e4a-a4a2-1ca958f179b8.jpg?v=1793274655",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-EMERALD_GREEN_bb055f22-7d26-4e4a-a4a2-1ca958f179b8.jpg?v=1793274655",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9d593f87-523f-40c3-a273-6c703c7c9556.jpg?v=1793274628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAVELLO_SUN_6.png?v=1793875031"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-EMERALD_GREEN_bb055f22-7d26-4e4a-a4a2-1ca958f179b8.jpg?v=1793274655"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99033,9 +98996,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_Custom_8a615a07-8ae6-4bbc-8331-6d7a774d9f5c.jpg?v=1793274756",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_STRIPED_TORTOISE-LIGHT_BROWN_8e93f2ae-5741-45b4-9259-da625542cc5c.jpg?v=1793274706",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_Custom_8a615a07-8ae6-4bbc-8331-6d7a774d9f5c.jpg?v=1793274756",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9d593f87-523f-40c3-a273-6c703c7c9556.jpg?v=1793274628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_Custom_8a615a07-8ae6-4bbc-8331-6d7a774d9f5c.jpg?v=1793274756"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99065,9 +99026,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b8cd4279-4b17-4dcb-911b-d78a484b62d4.jpg?v=1793274794",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_OLIVE_GREEN-GREEN_GRADIENT_f6ef5cc1-66d3-4eee-86a8-328ce163e94f.jpg?v=1793274794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b8cd4279-4b17-4dcb-911b-d78a484b62d4.jpg?v=1793274794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9d593f87-523f-40c3-a273-6c703c7c9556.jpg?v=1793274628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b8cd4279-4b17-4dcb-911b-d78a484b62d4.jpg?v=1793274794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99097,9 +99056,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_5aa3ceb2-110d-4cab-8673-20c7c818d7cf.jpg?v=1793274831",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_NAVY_BLUE-AMBER_8d367c14-a837-4c20-a11e-f4a0c2e6d940.jpg?v=1793274830",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_5aa3ceb2-110d-4cab-8673-20c7c818d7cf.jpg?v=1793274831",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9d593f87-523f-40c3-a273-6c703c7c9556.jpg?v=1793274628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_755d47df-9bc4-49cf-baea-24de01aea349.jpg?v=1793274628"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_5aa3ceb2-110d-4cab-8673-20c7c818d7cf.jpg?v=1793274831"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99150,15 +99107,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN.jpg?v=1793269811",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_c6cb949f-6a5b-413a-a8d0-5eb34ac5d1cb.jpg?v=1793269749",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN.jpg?v=1793269811",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_c6cb949f-6a5b-413a-a8d0-5eb34ac5d1cb.jpg?v=1793269749",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811"
     ],
     "inStock": true,
     "isInquire": false,
@@ -99205,9 +99158,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_c6cb949f-6a5b-413a-a8d0-5eb34ac5d1cb.jpg?v=1793269749",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RIZON_2_cf2bf46f-1755-45ce-91a2-d488f8364646.png?v=1793792504",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-GREY.jpg?v=1793269770"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99237,9 +99188,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_c4feb147-c1c5-4d1a-a593-04cc638cc1c4.jpg?v=1793269771",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-GREY.jpg?v=1793269770",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_c4feb147-c1c5-4d1a-a593-04cc638cc1c4.jpg?v=1793269771",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_c6cb949f-6a5b-413a-a8d0-5eb34ac5d1cb.jpg?v=1793269749",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_c4feb147-c1c5-4d1a-a593-04cc638cc1c4.jpg?v=1793269771"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99269,9 +99218,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN.jpg?v=1793269811",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_c6cb949f-6a5b-413a-a8d0-5eb34ac5d1cb.jpg?v=1793269749",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8fe850b8-e92b-46d3-bc98-825087582281.jpg?v=1793269811"
         ],
         "inStock": true,
         "isInquire": false,
@@ -99301,9 +99248,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_4d752c6f-08a5-4cbc-9bf2-fc71a6ceb0d0.jpg?v=1793269842",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_HONEY-LIGHT_PINK.jpg?v=1793269841",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_4d752c6f-08a5-4cbc-9bf2-fc71a6ceb0d0.jpg?v=1793269842",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_c6cb949f-6a5b-413a-a8d0-5eb34ac5d1cb.jpg?v=1793269749",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_4d752c6f-08a5-4cbc-9bf2-fc71a6ceb0d0.jpg?v=1793269842"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99333,9 +99278,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_65690059-60e8-49ff-a4a3-250491013cae.jpg?v=1793269871",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_BURGUNDY-GREEN.jpg?v=1793269870",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_65690059-60e8-49ff-a4a3-250491013cae.jpg?v=1793269871",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_c6cb949f-6a5b-413a-a8d0-5eb34ac5d1cb.jpg?v=1793269749",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_83429acf-440f-4571-8aeb-13111757c55b.jpg?v=1793269749"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_65690059-60e8-49ff-a4a3-250491013cae.jpg?v=1793269871"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99383,18 +99326,12 @@
       "Square"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1122_copy_07a0fc39-a728-41dd-aaee-5a0f5a40e546.jpg?v=1790754889"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1122_copy_07a0fc39-a728-41dd-aaee-5a0f5a40e546.jpg?v=1790754889"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365"
     ],
     "inStock": true,
     "isInquire": false,
@@ -99438,12 +99375,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1122_copy_07a0fc39-a728-41dd-aaee-5a0f5a40e546.jpg?v=1790754889"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365"
         ],
         "inStock": true,
         "isInquire": false,
@@ -99470,12 +99404,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1122_copy_07a0fc39-a728-41dd-aaee-5a0f5a40e546.jpg?v=1790754889",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1122_copy_07a0fc39-a728-41dd-aaee-5a0f5a40e546.jpg?v=1790754889",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1122_copy_07a0fc39-a728-41dd-aaee-5a0f5a40e546.jpg?v=1790754889",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1122_copy_07a0fc39-a728-41dd-aaee-5a0f5a40e546.jpg?v=1790754889"
         ],
         "inStock": true,
         "isInquire": false,
@@ -99502,12 +99433,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1126_copy_d94ff81b-0f16-47b0-a26a-da4cf066ea02.jpg?v=1790318263",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1126_copy_d94ff81b-0f16-47b0-a26a-da4cf066ea02.jpg?v=1790318263",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1126_copy_d94ff81b-0f16-47b0-a26a-da4cf066ea02.jpg?v=1790318263",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1126_copy_d94ff81b-0f16-47b0-a26a-da4cf066ea02.jpg?v=1790318263"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99534,12 +99462,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1123_copy_3f11f169-79a0-499e-81ee-d0e990af16d8.jpg?v=1790663694",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1123_copy_3f11f169-79a0-499e-81ee-d0e990af16d8.jpg?v=1790663694",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1123_copy_3f11f169-79a0-499e-81ee-d0e990af16d8.jpg?v=1790663694",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1123_copy_3f11f169-79a0-499e-81ee-d0e990af16d8.jpg?v=1790663694"
         ],
         "inStock": true,
         "isInquire": false,
@@ -99566,12 +99491,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1121_copy_77ddc3b6-5f53-4788-853b-970a18bac065.jpg?v=1790318287",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1121_copy_77ddc3b6-5f53-4788-853b-970a18bac065.jpg?v=1790318287",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1121_copy_77ddc3b6-5f53-4788-853b-970a18bac065.jpg?v=1790318287",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1121_copy_77ddc3b6-5f53-4788-853b-970a18bac065.jpg?v=1790318287"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99598,12 +99520,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1119_copy_0fcd236d-7e13-461a-80d3-00e47d1fec7f.jpg?v=1790663752",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1119_copy_0fcd236d-7e13-461a-80d3-00e47d1fec7f.jpg?v=1790663752",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1119_copy_0fcd236d-7e13-461a-80d3-00e47d1fec7f.jpg?v=1790663752",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1119_copy_0fcd236d-7e13-461a-80d3-00e47d1fec7f.jpg?v=1790663752"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99630,12 +99549,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1112_copy_9f156266-e978-40f7-adf9-a57fbc71052c.jpg?v=1790663794",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1112_copy_9f156266-e978-40f7-adf9-a57fbc71052c.jpg?v=1790663794",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1112_copy_9f156266-e978-40f7-adf9-a57fbc71052c.jpg?v=1790663794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1112_copy_9f156266-e978-40f7-adf9-a57fbc71052c.jpg?v=1790663794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99662,12 +99578,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1116_copy.jpg?v=1790318339",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1116_copy.jpg?v=1790318339",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1116_copy.jpg?v=1790318339",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1116_copy.jpg?v=1790318339"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99694,12 +99607,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1114_copy_ce83f3a4-cdf2-463a-ba83-a5894168b52d.jpg?v=1790758339",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1114_copy_ce83f3a4-cdf2-463a-ba83-a5894168b52d.jpg?v=1790758339",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1114_copy_ce83f3a4-cdf2-463a-ba83-a5894168b52d.jpg?v=1790758339",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1114_copy_ce83f3a4-cdf2-463a-ba83-a5894168b52d.jpg?v=1790758339"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99726,12 +99636,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1109_copy_89878960-f0d4-4c69-b3f3-8987f428fc90.jpg?v=1790757798",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1109_copy_89878960-f0d4-4c69-b3f3-8987f428fc90.jpg?v=1790757798",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1109_copy_89878960-f0d4-4c69-b3f3-8987f428fc90.jpg?v=1790757798",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3366_copy.jpg?v=1790318364",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1118_copy_609be92c-8c89-4030-9e4a-627f604ab770.jpg?v=1790318365",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9572-min_12c22a88-4f7c-4a77-81e0-f457ccd68d6c.jpg?v=1751273834"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_1109_copy_89878960-f0d4-4c69-b3f3-8987f428fc90.jpg?v=1790757798"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99779,18 +99686,12 @@
       "Oval"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871"
     ],
     "inStock": true,
     "isInquire": false,
@@ -99834,12 +99735,9 @@
         "price": 8490,
         "formattedPrice": "₹8,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/kerrysun_61cccd16-f93b-4d08-9127-5cec3892058f.jpg?v=1764052325"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99866,12 +99764,9 @@
         "price": 8490,
         "formattedPrice": "₹8,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3499_copy.jpg?v=1791372830",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3499_copy.jpg?v=1791372830",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3499_copy.jpg?v=1791372830",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3499_copy.jpg?v=1791372830"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99898,12 +99793,9 @@
         "price": 8490,
         "formattedPrice": "₹8,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3500_copy.jpg?v=1791372871"
         ],
         "inStock": true,
         "isInquire": false,
@@ -99930,12 +99822,9 @@
         "price": 8490,
         "formattedPrice": "₹8,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3492_copy.jpg?v=1791372909",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3492_copy.jpg?v=1791372909",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3492_copy.jpg?v=1791372909",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3492_copy.jpg?v=1791372909"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99962,12 +99851,9 @@
         "price": 8490,
         "formattedPrice": "₹8,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2476_copy_1eb345d0-1593-48ae-9807-e4afd82c1343.jpg?v=1791372954",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2476_copy_1eb345d0-1593-48ae-9807-e4afd82c1343.jpg?v=1791372954",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2476_copy_1eb345d0-1593-48ae-9807-e4afd82c1343.jpg?v=1791372954",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2476_copy_1eb345d0-1593-48ae-9807-e4afd82c1343.jpg?v=1791372954"
         ],
         "inStock": false,
         "isInquire": true,
@@ -99994,12 +99880,9 @@
         "price": 8490,
         "formattedPrice": "₹8,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3497_copy.jpg?v=1791373122",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3497_copy.jpg?v=1791373122",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3497_copy.jpg?v=1791373122",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3619_copy_1.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3495_copy.jpg?v=1791373043",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1233_Large_113dcc7d-d8b9-44ae-885c-9589a22dbcef.jpg?v=1764052325"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3497_copy.jpg?v=1791373122"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100047,18 +99930,12 @@
       "Square"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1090_Large_5492968b-7a92-4209-9130-04c99f18c832.jpg?v=1773465433",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3452_copy.jpg?v=1791371355"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1090_Large_5492968b-7a92-4209-9130-04c99f18c832.jpg?v=1773465433",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3452_copy.jpg?v=1791371355"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307"
     ],
     "inStock": true,
     "isInquire": false,
@@ -100102,12 +99979,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1090_Large_5492968b-7a92-4209-9130-04c99f18c832.jpg?v=1773465433",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3452_copy.jpg?v=1791371355"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307"
         ],
         "inStock": true,
         "isInquire": false,
@@ -100134,12 +100008,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3452_copy.jpg?v=1791371355",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3452_copy.jpg?v=1791371355",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3452_copy.jpg?v=1791371355",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1090_Large_5492968b-7a92-4209-9130-04c99f18c832.jpg?v=1773465433"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3452_copy.jpg?v=1791371355"
         ],
         "inStock": true,
         "isInquire": false,
@@ -100166,12 +100037,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3456_copy.jpg?v=1791371399",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3456_copy.jpg?v=1791371399",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3456_copy.jpg?v=1791371399",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1090_Large_5492968b-7a92-4209-9130-04c99f18c832.jpg?v=1773465433"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3456_copy.jpg?v=1791371399"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100198,12 +100066,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3462_copy.jpg?v=1791371467",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3462_copy.jpg?v=1791371467",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3462_copy.jpg?v=1791371467",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1090_Large_5492968b-7a92-4209-9130-04c99f18c832.jpg?v=1773465433"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3462_copy.jpg?v=1791371467"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100230,12 +100095,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3459_copy.jpg?v=1791371646",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3459_copy.jpg?v=1791371646",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3459_copy.jpg?v=1791371646",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3604_copy_2.jpg?v=1791371308",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3460_copy.jpg?v=1791371307",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1090_Large_5492968b-7a92-4209-9130-04c99f18c832.jpg?v=1773465433"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_3459_copy.jpg?v=1791371646"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100283,18 +100145,16 @@
       "Hexagon"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-LIGHT_BLUE.jpg?v=1764047703",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_888a718c-cd90-4635-879c-a5894b70474a.jpg?v=1764047703",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-LIGHT_BLUE.jpg?v=1764047703",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0930-1_Large_d494477d-5c22-4cb2-9945-84268cdc69cd.jpg?v=1764047043"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_888a718c-cd90-4635-879c-a5894b70474a.jpg?v=1764047703",
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_74321b5d-8613-4626-861e-5bcc75c237cb.jpg?v=1764047703"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-LIGHT_BLUE.jpg?v=1764047703",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0930-1_Large_d494477d-5c22-4cb2-9945-84268cdc69cd.jpg?v=1764047043"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_888a718c-cd90-4635-879c-a5894b70474a.jpg?v=1764047703",
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_74321b5d-8613-4626-861e-5bcc75c237cb.jpg?v=1764047703"
     ],
     "inStock": true,
     "isInquire": false,
@@ -100338,12 +100198,11 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-AMBER.jpg?v=1764047703",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_33a57a0d-5a36-44c5-8f4d-6e17c5ce0730.jpg?v=1764047703",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-AMBER.jpg?v=1764047703",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0930-1_Large_d494477d-5c22-4cb2-9945-84268cdc69cd.jpg?v=1764047043"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_33a57a0d-5a36-44c5-8f4d-6e17c5ce0730.jpg?v=1764047703",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_b1a0324c-0896-4915-8235-69cc1ee570c5.jpg?v=1764047703"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100374,7 +100233,6 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-BLUE_GRADIENT_26a46d51-02a3-4162-8ab9-e7626041028c.jpg?v=1764046975",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1cb76c7d-3933-4464-ae2b-8cb87b878dc9.jpg?v=1764046975"
         ],
         "inStock": false,
@@ -100406,8 +100264,7 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-BLUE_GRADIENT_26a46d51-02a3-4162-8ab9-e7626041028c.jpg?v=1764046975",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0930-1_Large_d494477d-5c22-4cb2-9945-84268cdc69cd.jpg?v=1764047043"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1cb76c7d-3933-4464-ae2b-8cb87b878dc9.jpg?v=1764046975"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100438,7 +100295,6 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-BROWN.jpg?v=1764046975",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e89dbd09-169d-4a64-ab79-972ce447f48a.jpg?v=1764046975",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-PINK_GRADIENT.jpg?v=1764047703",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002_51ed1317-e8f0-4a07-a197-49028eb6685b.jpg?v=1764047703"
         ],
         "inStock": false,
@@ -100466,12 +100322,11 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-PINK_GRADIENT.jpg?v=1764047703",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e89dbd09-169d-4a64-ab79-972ce447f48a.jpg?v=1764046975",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-PINK_GRADIENT.jpg?v=1764047703",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0930-1_Large_d494477d-5c22-4cb2-9945-84268cdc69cd.jpg?v=1764047043"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e89dbd09-169d-4a64-ab79-972ce447f48a.jpg?v=1764046975",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_51ed1317-e8f0-4a07-a197-49028eb6685b.jpg?v=1764047703"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100502,7 +100357,6 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT.jpg?v=1764047703",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003_888a718c-cd90-4635-879c-a5894b70474a.jpg?v=1764047703",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-LIGHT_BLUE.jpg?v=1764047703",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003_74321b5d-8613-4626-861e-5bcc75c237cb.jpg?v=1764047703"
         ],
         "inStock": false,
@@ -100530,12 +100384,11 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-LIGHT_BLUE.jpg?v=1764047703",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_888a718c-cd90-4635-879c-a5894b70474a.jpg?v=1764047703",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-LIGHT_BLUE.jpg?v=1764047703",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0930-1_Large_d494477d-5c22-4cb2-9945-84268cdc69cd.jpg?v=1764047043"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_888a718c-cd90-4635-879c-a5894b70474a.jpg?v=1764047703",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_74321b5d-8613-4626-861e-5bcc75c237cb.jpg?v=1764047703"
         ],
         "inStock": true,
         "isInquire": false,
@@ -100566,7 +100419,6 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-BERRY.jpg?v=1764047703",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004_92a8d82b-f59e-4d01-adac-5106a12a3099.jpg?v=1764047703",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MOSS_GREEN.jpg?v=1764047703",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004_e23e2b56-56ff-4bef-b9eb-6d8457985906.jpg?v=1764047703"
         ],
         "inStock": false,
@@ -100594,12 +100446,11 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MOSS_GREEN.jpg?v=1764047703",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_92a8d82b-f59e-4d01-adac-5106a12a3099.jpg?v=1764047703",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MOSS_GREEN.jpg?v=1764047703",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_036b04ac-1eaa-4de1-bb71-054f93046d5c.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-GREY.jpg?v=1763048717",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0930-1_Large_d494477d-5c22-4cb2-9945-84268cdc69cd.jpg?v=1764047043"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_92a8d82b-f59e-4d01-adac-5106a12a3099.jpg?v=1764047703",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_e23e2b56-56ff-4bef-b9eb-6d8457985906.jpg?v=1764047703"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100630,7 +100481,6 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-GREEN.jpg?v=1764047703",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005_33a57a0d-5a36-44c5-8f4d-6e17c5ce0730.jpg?v=1764047703",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-AMBER.jpg?v=1764047703",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005_b1a0324c-0896-4915-8235-69cc1ee570c5.jpg?v=1764047703"
         ],
         "inStock": false,
@@ -100679,18 +100529,16 @@
       "Hexagon"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT_e6da80df-8fa8-4dd8-b879-bfd73a6d3093.jpg?v=1773464514",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_69452951-5cb2-4a53-998f-881a410af16f.jpg?v=1773464514",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT_e6da80df-8fa8-4dd8-b879-bfd73a6d3093.jpg?v=1773464514",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_69452951-5cb2-4a53-998f-881a410af16f.jpg?v=1773464514",
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7c8b58d2-72fa-4409-b577-a5ed4268aab5.jpg?v=1773464514"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT_e6da80df-8fa8-4dd8-b879-bfd73a6d3093.jpg?v=1773464514",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_69452951-5cb2-4a53-998f-881a410af16f.jpg?v=1773464514",
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7c8b58d2-72fa-4409-b577-a5ed4268aab5.jpg?v=1773464514"
     ],
     "inStock": true,
     "isInquire": false,
@@ -100734,12 +100582,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-LIGHT_BROWN.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-LIGHT_BROWN.jpg?v=1773464514",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-LIGHT_BROWN.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-LIGHT_BROWN.jpg?v=1773464514"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100766,10 +100611,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-BLUEGRADIENT.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-BLUEGRADIENT.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8bc75ad6-5849-4d1d-8870-50fcdf8d8610.jpg?v=1773464514"
         ],
@@ -100802,8 +100646,7 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-GOLD-BLUEGRADIENT.jpg?v=1773464514"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8bc75ad6-5849-4d1d-8870-50fcdf8d8610.jpg?v=1773464514"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100830,12 +100673,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-PINK_GRADIENT_acc3e0b2-a381-4bfc-8b78-b05aaacdf264.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-PINK_GRADIENT_acc3e0b2-a381-4bfc-8b78-b05aaacdf264.jpg?v=1773464514",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-PINK_GRADIENT_acc3e0b2-a381-4bfc-8b78-b05aaacdf264.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_ROSE_GOLD-PINK_GRADIENT_acc3e0b2-a381-4bfc-8b78-b05aaacdf264.jpg?v=1773464514"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100862,10 +100702,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-BLUE.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT_e6da80df-8fa8-4dd8-b879-bfd73a6d3093.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_69452951-5cb2-4a53-998f-881a410af16f.jpg?v=1773464514",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-BLUE.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT_e6da80df-8fa8-4dd8-b879-bfd73a6d3093.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003_69452951-5cb2-4a53-998f-881a410af16f.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7c8b58d2-72fa-4409-b577-a5ed4268aab5.jpg?v=1773464514"
         ],
@@ -100894,12 +100733,11 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT_e6da80df-8fa8-4dd8-b879-bfd73a6d3093.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_69452951-5cb2-4a53-998f-881a410af16f.jpg?v=1773464514",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_SILVER-GREY_GRADIENT_e6da80df-8fa8-4dd8-b879-bfd73a6d3093.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_69452951-5cb2-4a53-998f-881a410af16f.jpg?v=1773464514",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7c8b58d2-72fa-4409-b577-a5ed4268aab5.jpg?v=1773464514"
         ],
         "inStock": true,
         "isInquire": false,
@@ -100926,10 +100764,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-BERRY_c6066bd3-94a6-42d5-96ae-4e48fd25ba12.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MOSS_GREEN_65cf94bc-134e-47f6-8295-89c6720ebf5b.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_faa987aa-33b3-4f54-97c2-d0b5187b0025.jpg?v=1773464514",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-BERRY_c6066bd3-94a6-42d5-96ae-4e48fd25ba12.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MOSS_GREEN_65cf94bc-134e-47f6-8295-89c6720ebf5b.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004_faa987aa-33b3-4f54-97c2-d0b5187b0025.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b42763a8-6a6f-4599-90b5-73ab7916a6b7.jpg?v=1773464514"
         ],
@@ -100958,12 +100795,11 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MOSS_GREEN_65cf94bc-134e-47f6-8295-89c6720ebf5b.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_faa987aa-33b3-4f54-97c2-d0b5187b0025.jpg?v=1773464514",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MOSS_GREEN_65cf94bc-134e-47f6-8295-89c6720ebf5b.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_faa987aa-33b3-4f54-97c2-d0b5187b0025.jpg?v=1773464514",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b42763a8-6a6f-4599-90b5-73ab7916a6b7.jpg?v=1773464514"
         ],
         "inStock": false,
         "isInquire": true,
@@ -100994,7 +100830,6 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-AMBER_31d6e31c-140d-4e3c-a8b7-17fb18471cac.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005_bbb78589-2918-4036-ac5d-f948c74d1879.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-GREEN_edf348fe-ad1a-4260-a5bb-e4c52fffa394.jpg?v=1773464514",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005_a7e951af-ce82-42ef-acef-90bc63e6f9ff.jpg?v=1773464514"
         ],
         "inStock": false,
@@ -101022,12 +100857,11 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-GREEN_edf348fe-ad1a-4260-a5bb-e4c52fffa394.jpg?v=1773464514",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_bbb78589-2918-4036-ac5d-f948c74d1879.jpg?v=1773464514",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_ANTIQUE_GOLD-GREEN_edf348fe-ad1a-4260-a5bb-e4c52fffa394.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a9b19159-20ba-479d-ba31-890ac29efa19.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_GOLD-GREY.jpg?v=1773464514",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1740_Large_7f4ac471-0e4f-4a91-b70a-f6ee5f6cccb3.jpg?v=1773464514"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_bbb78589-2918-4036-ac5d-f948c74d1879.jpg?v=1773464514",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_a7e951af-ce82-42ef-acef-90bc63e6f9ff.jpg?v=1773464514"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101078,15 +100912,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_CRYSTAL_GREY-BLUE.jpg?v=1763717894",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_10894395-9ca2-49f3-8824-6d584f79e1d4.jpg?v=1763544176",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_CRYSTAL_GREY-BLUE.jpg?v=1763717894",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_10894395-9ca2-49f3-8824-6d584f79e1d4.jpg?v=1763544176",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894"
     ],
     "inStock": true,
     "isInquire": false,
@@ -101133,9 +100963,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_10894395-9ca2-49f3-8824-6d584f79e1d4.jpg?v=1763544176",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0816-1_Large_457888bf-e068-4896-8604-9d7cf3731e5f.jpg?v=1764074178",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-AMBER.jpg?v=1763717894"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101165,9 +100993,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_c73858a9-0b0d-437e-8e44-031843734115.jpg?v=1763717894",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-AMBER.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_c73858a9-0b0d-437e-8e44-031843734115.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_10894395-9ca2-49f3-8824-6d584f79e1d4.jpg?v=1763544176",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_c73858a9-0b0d-437e-8e44-031843734115.jpg?v=1763717894"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101197,9 +101023,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_CRYSTAL_GREY-BLUE.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_10894395-9ca2-49f3-8824-6d584f79e1d4.jpg?v=1763544176",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_4f5c0b5a-8ecf-4799-b7f5-0d6f26317e23.jpg?v=1763717894"
         ],
         "inStock": true,
         "isInquire": false,
@@ -101229,9 +101053,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9aa167d8-d017-4751-abbe-cac70a4c8391.jpg?v=1763717894",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_OLIVE_GREEN-OLIVE_GREEN.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9aa167d8-d017-4751-abbe-cac70a4c8391.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_10894395-9ca2-49f3-8824-6d584f79e1d4.jpg?v=1763544176",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9aa167d8-d017-4751-abbe-cac70a4c8391.jpg?v=1763717894"
         ],
         "inStock": true,
         "isInquire": false,
@@ -101261,9 +101083,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_07eb7a20-b833-4e96-b826-6fbccb3e006d.jpg?v=1763717894",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_CRYSTAL-LIGHT_PINK.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_07eb7a20-b833-4e96-b826-6fbccb3e006d.jpg?v=1763717894",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_10894395-9ca2-49f3-8824-6d584f79e1d4.jpg?v=1763544176",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8de3f669-4333-4dff-a0a0-f7c02b10c604.jpg?v=1763544176"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_07eb7a20-b833-4e96-b826-6fbccb3e006d.jpg?v=1763717894"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101314,15 +101134,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-MATTEBLUE-BROWN.jpg?v=1770983185",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-MATTEBLUE-BROWN.jpg?v=1770983185",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185"
     ],
     "inStock": true,
     "isInquire": false,
@@ -101369,9 +101185,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01285.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs8688_-_Copy_3.jpg?v=1770983185"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101401,9 +101215,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_c0b81e9a-5c18-40e3-8be8-7415088ebd4b.jpg?v=1770983185",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTEBLACK-GREEN.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_c0b81e9a-5c18-40e3-8be8-7415088ebd4b.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_c0b81e9a-5c18-40e3-8be8-7415088ebd4b.jpg?v=1770983185"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101433,9 +101245,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_71235971-65a3-49b4-92d5-291d6fb0de8f.jpg?v=1770983185",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-MATTETORTOISE-AMBER.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_71235971-65a3-49b4-92d5-291d6fb0de8f.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_71235971-65a3-49b4-92d5-291d6fb0de8f.jpg?v=1770983185"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101465,9 +101275,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-MATTEBLUE-BROWN.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_07b3bbf2-737a-45d7-b5b1-476ee8d33833.jpg?v=1770983185"
         ],
         "inStock": true,
         "isInquire": false,
@@ -101497,9 +101305,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ce5a3706-4f87-46b9-b875-cd4005ae70f8.jpg?v=1770983185",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-MATTEGREEN-GREY.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ce5a3706-4f87-46b9-b875-cd4005ae70f8.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ce5a3706-4f87-46b9-b875-cd4005ae70f8.jpg?v=1770983185"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101529,9 +101335,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_a66a1370-21b4-4a12-99d2-6ed2fa3eebbc.jpg?v=1770983185",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-MATTEGREY-LIGHTBLUE.jpg?v=1770983737",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_a66a1370-21b4-4a12-99d2-6ed2fa3eebbc.jpg?v=1770983185",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MATTEHONEY-GREEN.jpg?v=1749213767",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5d15f20d-aa0f-4109-9375-24885ff96511.jpg?v=1749213767"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_a66a1370-21b4-4a12-99d2-6ed2fa3eebbc.jpg?v=1770983185"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101584,13 +101388,11 @@
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREENGRADIENT.jpg?v=1749220994",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002_637098e5-7bca-46b8-9402-36c53dbcf6da.jpg?v=1749220994"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREENGRADIENT.jpg?v=1749220994",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002_637098e5-7bca-46b8-9402-36c53dbcf6da.jpg?v=1749220994"
     ],
     "inStock": false,
@@ -101639,7 +101441,6 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREENGRADIENT.jpg?v=1749220994",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002_637098e5-7bca-46b8-9402-36c53dbcf6da.jpg?v=1749220994"
         ],
         "inStock": false,
@@ -101671,9 +101472,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_475c60c6-537e-4e86-96ae-82437a48729e.jpg?v=1749220994",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-CARAMEL-BROWNGRADIENT.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_475c60c6-537e-4e86-96ae-82437a48729e.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_475c60c6-537e-4e86-96ae-82437a48729e.jpg?v=1749220994"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101704,9 +101503,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8c2bca4a-f962-4d7e-bca0-55061e1aeca9.jpg?v=1749220994",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8c2bca4a-f962-4d7e-bca0-55061e1aeca9.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_8c2bca4a-f962-4d7e-bca0-55061e1aeca9.jpg?v=1749220994"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101738,8 +101535,7 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREENGRADIENT.jpg?v=1749220994",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240306_07f9545f-c212-4994-90f5-162d397c4514.jpg?v=1749220994"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_637098e5-7bca-46b8-9402-36c53dbcf6da.jpg?v=1749220994"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101770,9 +101566,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_0f23a5f8-baf9-4ff0-955e-215e05f6576a.jpg?v=1749220994",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTAL-BLUE.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_0f23a5f8-baf9-4ff0-955e-215e05f6576a.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_0f23a5f8-baf9-4ff0-955e-215e05f6576a.jpg?v=1749220994"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101803,9 +101597,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_344a702f-1686-424a-8b53-c74fa6bcde6f.jpg?v=1749220994",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-OLIVEGREEN-LIGHTGREEN.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_344a702f-1686-424a-8b53-c74fa6bcde6f.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-BROWN.jpg?v=1749220994",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_d71be078-33ec-4e1f-81b1-d0c35e47bbc0.jpg?v=1749220994"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_344a702f-1686-424a-8b53-c74fa6bcde6f.jpg?v=1749220994"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101858,15 +101650,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-MUSTARD-GREYPOLARIZED.jpg?v=1729794804",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240469.jpg?v=1732726540",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240476.jpg?v=1732726540"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-MUSTARD-GREYPOLARIZED.jpg?v=1729794804",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240469.jpg?v=1732726540",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240476.jpg?v=1732726540"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804"
     ],
     "inStock": false,
     "isInquire": true,
@@ -101913,9 +101701,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-MUSTARD-GREYPOLARIZED.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240469.jpg?v=1732726540",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240476.jpg?v=1732726540"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101943,12 +101729,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLUE-GREYPOLARIZED.jpg?v=1729794804",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLUE-GREYPOLARIZED.jpg?v=1729794804",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLUE-GREYPOLARIZED.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-MUSTARD-GREYPOLARIZED.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240469.jpg?v=1732726540"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLUE-GREYPOLARIZED.jpg?v=1729794804"
         ],
         "inStock": false,
         "isInquire": true,
@@ -101976,12 +101759,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-FORESTGREEN-GREYPOLARIZED.jpg?v=1729794804",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-FORESTGREEN-GREYPOLARIZED.jpg?v=1729794804",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-FORESTGREEN-GREYPOLARIZED.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-MUSTARD-GREYPOLARIZED.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240469.jpg?v=1732726540"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-FORESTGREEN-GREYPOLARIZED.jpg?v=1729794804"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102009,12 +101789,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-NEONPINK-BROWNPOLARIZED.jpg?v=1729794804",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-NEONPINK-BROWNPOLARIZED.jpg?v=1729794804",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-NEONPINK-BROWNPOLARIZED.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_f854fb9e-bedd-4a19-8550-cd6674a7b6d9.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-MUSTARD-GREYPOLARIZED.jpg?v=1729794804",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240469.jpg?v=1732726540"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-NEONPINK-BROWNPOLARIZED.jpg?v=1729794804"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102067,15 +101844,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-NAVYBLUE-BROWNPOLARIZED.jpg?v=1729794378",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241186_e7d5e224-c23e-442b-b87b-c36fad0cf1cf.jpg?v=1732727321",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241200_a040561c-3061-47cb-a2c4-3b52d5392c73.jpg?v=1732727321"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-NAVYBLUE-BROWNPOLARIZED.jpg?v=1729794378",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241186_e7d5e224-c23e-442b-b87b-c36fad0cf1cf.jpg?v=1732727321",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241200_a040561c-3061-47cb-a2c4-3b52d5392c73.jpg?v=1732727321"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391"
     ],
     "inStock": false,
     "isInquire": true,
@@ -102122,9 +101895,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-NAVYBLUE-BROWNPOLARIZED.jpg?v=1729794378",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241186_e7d5e224-c23e-442b-b87b-c36fad0cf1cf.jpg?v=1732727321",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241200_a040561c-3061-47cb-a2c4-3b52d5392c73.jpg?v=1732727321"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102152,12 +101923,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-_BLACK-GREY_POLARIZED.jpg?v=1729794391",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-_BLACK-GREY_POLARIZED.jpg?v=1729794391",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-_BLACK-GREY_POLARIZED.jpg?v=1729794391",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-NAVYBLUE-BROWNPOLARIZED.jpg?v=1729794378",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241186_e7d5e224-c23e-442b-b87b-c36fad0cf1cf.jpg?v=1732727321"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-_BLACK-GREY_POLARIZED.jpg?v=1729794391"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102185,12 +101953,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-TORTOISE-GREYPOLARIZED.jpg?v=1729794378",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-TORTOISE-GREYPOLARIZED.jpg?v=1729794378",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-TORTOISE-GREYPOLARIZED.jpg?v=1729794378",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-NAVYBLUE-BROWNPOLARIZED.jpg?v=1729794378",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241186_e7d5e224-c23e-442b-b87b-c36fad0cf1cf.jpg?v=1732727321"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-TORTOISE-GREYPOLARIZED.jpg?v=1729794378"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102218,12 +101983,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-_TORTOISE-BROWN_POLARIZED.jpg?v=1729794391",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-_TORTOISE-BROWN_POLARIZED.jpg?v=1729794391",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-_TORTOISE-BROWN_POLARIZED.jpg?v=1729794391",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_93ed0961-0854-4d5c-8260-995c1b4474fe.jpg?v=1729794391",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-NAVYBLUE-BROWNPOLARIZED.jpg?v=1729794378",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241186_e7d5e224-c23e-442b-b87b-c36fad0cf1cf.jpg?v=1732727321"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-_TORTOISE-BROWN_POLARIZED.jpg?v=1729794391"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102276,15 +102038,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREYPOLARIZED.jpg?v=1729794955",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241314.jpg?v=1732724124",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241326.jpg?v=1732724124"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREYPOLARIZED.jpg?v=1729794955",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241314.jpg?v=1732724124",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241326.jpg?v=1732724124"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955"
     ],
     "inStock": false,
     "isInquire": true,
@@ -102331,9 +102089,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREYPOLARIZED.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241314.jpg?v=1732724124",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241326.jpg?v=1732724124"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102361,12 +102117,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-NAVYBLUE-GREYPOLARIZED.jpg?v=1729794955",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-NAVYBLUE-GREYPOLARIZED.jpg?v=1729794955",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-NAVYBLUE-GREYPOLARIZED.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREYPOLARIZED.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241314.jpg?v=1732724124"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-NAVYBLUE-GREYPOLARIZED.jpg?v=1729794955"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102394,12 +102147,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNPOLARIZED_797cfe40-e149-4116-9515-598f0be7be60.jpg?v=1729794955",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNPOLARIZED_797cfe40-e149-4116-9515-598f0be7be60.jpg?v=1729794955",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNPOLARIZED_797cfe40-e149-4116-9515-598f0be7be60.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREYPOLARIZED.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241314.jpg?v=1732724124"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNPOLARIZED_797cfe40-e149-4116-9515-598f0be7be60.jpg?v=1729794955"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102427,12 +102177,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-BLACK-TORTOISE-BROWNPOLARIZED.jpg?v=1729794955",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-BLACK-TORTOISE-BROWNPOLARIZED.jpg?v=1729794955",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-BLACK-TORTOISE-BROWNPOLARIZED.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_1bad27f2-0e51-4837-8e46-9cb16e44bbc3.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREYPOLARIZED.jpg?v=1729794955",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241314.jpg?v=1732724124"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-BLACK-TORTOISE-BROWNPOLARIZED.jpg?v=1729794955"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102485,15 +102232,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-GREENHAVANA-GREENPOLARIZED.jpg?v=1729795173",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240489_53746098-cf25-4703-8444-c0f42da4a8e3.jpg?v=1732723596",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240859_83635b03-38bc-4499-a8d8-38e20e99d0fe.jpg?v=1732723596"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-GREENHAVANA-GREENPOLARIZED.jpg?v=1729795173",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240489_53746098-cf25-4703-8444-c0f42da4a8e3.jpg?v=1732723596",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240859_83635b03-38bc-4499-a8d8-38e20e99d0fe.jpg?v=1732723596"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173"
     ],
     "inStock": false,
     "isInquire": true,
@@ -102540,9 +102283,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-GREENHAVANA-GREENPOLARIZED.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240489_53746098-cf25-4703-8444-c0f42da4a8e3.jpg?v=1732723596",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240859_83635b03-38bc-4499-a8d8-38e20e99d0fe.jpg?v=1732723596"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102570,12 +102311,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-PINKHAVANA-PINKPOLARIZED.jpg?v=1729795173",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-PINKHAVANA-PINKPOLARIZED.jpg?v=1729795173",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-PINKHAVANA-PINKPOLARIZED.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-GREENHAVANA-GREENPOLARIZED.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240489_53746098-cf25-4703-8444-c0f42da4a8e3.jpg?v=1732723596"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-PINKHAVANA-PINKPOLARIZED.jpg?v=1729795173"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102603,12 +102341,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-GREYPOLARIZED.jpg?v=1729795173",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-GREYPOLARIZED.jpg?v=1729795173",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-GREYPOLARIZED.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-GREENHAVANA-GREENPOLARIZED.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240489_53746098-cf25-4703-8444-c0f42da4a8e3.jpg?v=1732723596"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-GREYPOLARIZED.jpg?v=1729795173"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102636,12 +102371,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-BROWNPOLARIZED.jpg?v=1729795173",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-BROWNPOLARIZED.jpg?v=1729795173",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-BROWNPOLARIZED.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_d309a398-0f69-4563-b0b4-78bb9b686f07.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-GREENHAVANA-GREENPOLARIZED.jpg?v=1729795173",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240489_53746098-cf25-4703-8444-c0f42da4a8e3.jpg?v=1732723596"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-BROWNPOLARIZED.jpg?v=1729795173"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102694,15 +102426,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-HONEYGREY-GRADIENT.jpg?v=1729793332",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_910ccdf0-0d40-48df-9f54-74fc7fb6d91f.jpg?v=1729793332"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-HONEYGREY-GRADIENT.jpg?v=1729793332",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_910ccdf0-0d40-48df-9f54-74fc7fb6d91f.jpg?v=1729793332"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
     ],
     "inStock": false,
     "isInquire": true,
@@ -102749,9 +102477,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-HONEYGREY-GRADIENT.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_910ccdf0-0d40-48df-9f54-74fc7fb6d91f.jpg?v=1729793332"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102782,9 +102508,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_910ccdf0-0d40-48df-9f54-74fc7fb6d91f.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-HONEYGREY-GRADIENT.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_910ccdf0-0d40-48df-9f54-74fc7fb6d91f.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_910ccdf0-0d40-48df-9f54-74fc7fb6d91f.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102815,9 +102539,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_29e49cba-70b1-4c6f-a82b-24664a8d0b34.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-BROWN.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_29e49cba-70b1-4c6f-a82b-24664a8d0b34.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_29e49cba-70b1-4c6f-a82b-24664a8d0b34.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102848,9 +102570,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_938b5ed6-2c9d-483a-909a-420bcf99e557.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREY.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_938b5ed6-2c9d-483a-909a-420bcf99e557.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_938b5ed6-2c9d-483a-909a-420bcf99e557.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102881,9 +102601,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_639d2d3f-8a9c-4c05-bf00-0a3e3ae1b14f.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREY-GREY.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_639d2d3f-8a9c-4c05-bf00-0a3e3ae1b14f.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003A-CRYSTAL-BROWN.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003A_ec548984-76f5-4d44-82e0-3fe3c890319e.jpg?v=1729793332"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_639d2d3f-8a9c-4c05-bf00-0a3e3ae1b14f.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102914,9 +102632,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003A_ec548984-76f5-4d44-82e0-3fe3c890319e.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003A-CRYSTAL-BROWN.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003A_ec548984-76f5-4d44-82e0-3fe3c890319e.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003A_ec548984-76f5-4d44-82e0-3fe3c890319e.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102947,9 +102663,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_2f6ba479-5758-4665-8cf9-6c1240e39b48.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-ORANGE.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_2f6ba479-5758-4665-8cf9-6c1240e39b48.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_2f6ba479-5758-4665-8cf9-6c1240e39b48.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -102980,9 +102694,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_8f611e34-482e-45f2-b52b-d27f884129b6.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-OLIVEGREEN-LIGHTGREEN.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_8f611e34-482e-45f2-b52b-d27f884129b6.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_8f611e34-482e-45f2-b52b-d27f884129b6.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103013,9 +102725,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/007_a7a67770-b678-482f-877a-15f3df806a1a.jpg?v=1729793332",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/007-MINTGREEN-GREY.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_a7a67770-b678-482f-877a-15f3df806a1a.jpg?v=1729793332",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008-_IVORY-LIGHT_PINK.jpg?v=1729793347",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_ffd60671-a70a-406b-8009-e1dbb9b95b4c.jpg?v=1729793348"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_a7a67770-b678-482f-877a-15f3df806a1a.jpg?v=1729793332"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103065,18 +102775,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240726_5e3190f3-8c4f-49b3-833b-6fa5c0019d6c.jpg?v=1732715542",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241175_87e13d22-cf37-4a41-ac3b-227c0d121e6c.jpg?v=1732715542"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240726_5e3190f3-8c4f-49b3-833b-6fa5c0019d6c.jpg?v=1732715542",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241175_87e13d22-cf37-4a41-ac3b-227c0d121e6c.jpg?v=1732715542"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856"
     ],
     "inStock": false,
     "isInquire": true,
@@ -103120,12 +102824,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-240726_5e3190f3-8c4f-49b3-833b-6fa5c0019d6c.jpg?v=1732715542",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB_14-11-241175_87e13d22-cf37-4a41-ac3b-227c0d121e6c.jpg?v=1732715542"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103156,9 +102857,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_04cfd3a7-37da-4733-8617-be6ea1c9a0f7.jpg?v=1708805467",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-CRYSTAL-GREYGRADIENT.jpg?v=1708805469",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_04cfd3a7-37da-4733-8617-be6ea1c9a0f7.jpg?v=1708805467",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_04cfd3a7-37da-4733-8617-be6ea1c9a0f7.jpg?v=1708805467"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103189,9 +102888,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a1ca9dc4-088f-4a0c-915c-5d7f1b7ce5cf.jpg?v=1709116522",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_ca514d2f-c332-4fad-9780-577ff0d0f993.jpg?v=1709116522",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a1ca9dc4-088f-4a0c-915c-5d7f1b7ce5cf.jpg?v=1709116522",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a1ca9dc4-088f-4a0c-915c-5d7f1b7ce5cf.jpg?v=1709116522"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103222,9 +102919,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b58ba28b-da75-4aa9-b116-6b7eee6689fb.jpg?v=1709116522",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREY_785b3ff8-876c-4da1-ba09-03f643036e86.jpg?v=1709116522",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b58ba28b-da75-4aa9-b116-6b7eee6689fb.jpg?v=1709116522",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b58ba28b-da75-4aa9-b116-6b7eee6689fb.jpg?v=1709116522"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103255,9 +102950,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_43998aa4-b1ce-486d-ac9a-2d81931d6462.jpg?v=1709116522",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-STRIPEDTORTOISE-GREYGRADIENT_53fa655f-ebbe-48d7-b31c-6fd4ae389151.jpg?v=1709116522",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_43998aa4-b1ce-486d-ac9a-2d81931d6462.jpg?v=1709116522",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_43998aa4-b1ce-486d-ac9a-2d81931d6462.jpg?v=1709116522"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103288,9 +102981,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_f80c90a6-68c3-44dc-a89c-4263527ab4d2.jpg?v=1708805466",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-BLACK-TORTOISE-LIGHTGREEN.jpg?v=1708805468",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_f80c90a6-68c3-44dc-a89c-4263527ab4d2.jpg?v=1708805466",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8493_1.jpg?v=1733385856",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_8495_1.jpg?v=1733385856"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_f80c90a6-68c3-44dc-a89c-4263527ab4d2.jpg?v=1708805466"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103343,15 +103034,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT.jpg?v=1729792552",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN.jpg?v=1729792552",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_af4e82fe-9625-4fbf-8869-9ca6189c7c89.jpg?v=1729792552"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT.jpg?v=1729792552",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN.jpg?v=1729792552",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_af4e82fe-9625-4fbf-8869-9ca6189c7c89.jpg?v=1729792552"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552"
     ],
     "inStock": false,
     "isInquire": true,
@@ -103398,9 +103085,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_af4e82fe-9625-4fbf-8869-9ca6189c7c89.jpg?v=1729792552"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103431,9 +103116,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b605b2eb-66eb-4bdf-b938-cbfa2219b615.jpg?v=1729792552",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_9054c976-4749-47c1-8636-5d7aca344ba5.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b605b2eb-66eb-4bdf-b938-cbfa2219b615.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b605b2eb-66eb-4bdf-b938-cbfa2219b615.jpg?v=1729792552"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103464,9 +103147,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_af4e82fe-9625-4fbf-8869-9ca6189c7c89.jpg?v=1729792552",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_af4e82fe-9625-4fbf-8869-9ca6189c7c89.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_af4e82fe-9625-4fbf-8869-9ca6189c7c89.jpg?v=1729792552"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103497,9 +103178,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5bfcd6ac-b429-4cf0-9e7f-ed6fec67091c.jpg?v=1729792552",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREY-GREEN.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5bfcd6ac-b429-4cf0-9e7f-ed6fec67091c.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_5bfcd6ac-b429-4cf0-9e7f-ed6fec67091c.jpg?v=1729792552"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103530,9 +103209,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fb48dab1-62f6-4e1f-87d4-6e56c356a5a9.jpg?v=1729792552",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-OLIVEGREEN-GREEN.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fb48dab1-62f6-4e1f-87d4-6e56c356a5a9.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT.jpg?v=1729792552",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d3997b6c-e28f-4116-b37d-7ab5ecb8ba46.jpg?v=1729792552"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fb48dab1-62f6-4e1f-87d4-6e56c356a5a9.jpg?v=1729792552"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103582,17 +103259,13 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
     ],
     "inStock": false,
@@ -103637,11 +103310,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
         ],
         "inStock": false,
@@ -103670,12 +103341,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY.jpg?v=1713291533",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY.jpg?v=1713291533",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY.jpg?v=1713291533"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103703,12 +103371,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-GREYGRADIENT.jpg?v=1713291533"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103736,12 +103401,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALPINK-BROWN.jpg?v=1713291533",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALPINK-BROWN.jpg?v=1713291533",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALPINK-BROWN.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALPINK-BROWN.jpg?v=1713291533"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103769,12 +103431,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTAL-LIGHTBROWN.jpg?v=1713291533",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTAL-LIGHTBROWN.jpg?v=1713291533",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTAL-LIGHTBROWN.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTAL-LIGHTBROWN.jpg?v=1713291533"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103802,12 +103461,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-TORTOISE-BROWN.jpg?v=1713291533",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-TORTOISE-BROWN.jpg?v=1713291533",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-TORTOISE-BROWN.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT.jpg?v=1713291533",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_a9e64533-1bea-450a-bac7-b30960a6df8c.jpg?v=1713291533"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-TORTOISE-BROWN.jpg?v=1713291533"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103857,17 +103513,13 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713266565",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713266565",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713266565",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
     ],
     "inStock": false,
@@ -103912,11 +103564,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713266565",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
         ],
         "inStock": false,
@@ -103945,12 +103595,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-LIGHTGREEN.jpg?v=1713266565",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-LIGHTGREEN.jpg?v=1713266565",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-LIGHTGREEN.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-LIGHTGREEN.jpg?v=1713266565"
         ],
         "inStock": false,
         "isInquire": true,
@@ -103978,12 +103625,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNGRADIENT.jpg?v=1713266567",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNGRADIENT.jpg?v=1713266567",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNGRADIENT.jpg?v=1713266567",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-TORTOISE-BROWNGRADIENT.jpg?v=1713266567"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104014,9 +103658,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104044,12 +103686,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-OLIVEGREEN-BROWN.jpg?v=1713266567",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-OLIVEGREEN-BROWN.jpg?v=1713266567",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-OLIVEGREEN-BROWN.jpg?v=1713266567",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-OLIVEGREEN-BROWN.jpg?v=1713266567"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104077,12 +103716,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTAL-GREY.jpg?v=1713266566",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTAL-GREY.jpg?v=1713266566",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTAL-GREY.jpg?v=1713266566",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_2b7ad9c7-078e-4c8d-9abd-f7e14beb1df4.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-AMBER.jpg?v=1713266565",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_a5b2bfda-fcba-4b69-a1b8-602e2bb1ea86.jpg?v=1713266565"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTAL-GREY.jpg?v=1713266566"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104135,15 +103771,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_57d77ce1-3abf-4e6e-8f7f-5fedb03506e8.jpg?v=1713291474"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_57d77ce1-3abf-4e6e-8f7f-5fedb03506e8.jpg?v=1713291474"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474"
     ],
     "inStock": false,
     "isInquire": true,
@@ -104190,9 +103822,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_57d77ce1-3abf-4e6e-8f7f-5fedb03506e8.jpg?v=1713291474"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104220,11 +103850,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_57d77ce1-3abf-4e6e-8f7f-5fedb03506e8.jpg?v=1713291474",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_57d77ce1-3abf-4e6e-8f7f-5fedb03506e8.jpg?v=1713291474"
         ],
         "inStock": false,
@@ -104253,12 +103881,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-BROWN.jpg?v=1713291474",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-BROWN.jpg?v=1713291474",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-BROWN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TEALBLUE-BROWN.jpg?v=1713291474"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104286,12 +103911,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-GREENGRADIENT.jpg?v=1713291474",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-GREENGRADIENT.jpg?v=1713291474",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-GREENGRADIENT.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-GREENGRADIENT.jpg?v=1713291474"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104319,12 +103941,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-AMBER.jpg?v=1713291474",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-AMBER.jpg?v=1713291474",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-AMBER.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-AMBER.jpg?v=1713291474"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104352,12 +103971,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT_a7a95bc8-755b-4c64-b32b-67a6da264fe2.jpg?v=1713266957",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT_a7a95bc8-755b-4c64-b32b-67a6da264fe2.jpg?v=1713266957",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT_a7a95bc8-755b-4c64-b32b-67a6da264fe2.jpg?v=1713266957",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5_9a975556-a717-4697-a94c-32ae4e115636.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CHAMPAGNE-LIGHTBROWN.jpg?v=1713291474",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-LIGHTGREEN.jpg?v=1713291474"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-BROWNGRADIENT_a7a95bc8-755b-4c64-b32b-67a6da264fe2.jpg?v=1713266957"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104407,17 +104023,13 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713291424",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713291424",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713291424",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
     ],
     "inStock": false,
@@ -104462,11 +104074,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713291424",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
         ],
         "inStock": false,
@@ -104495,12 +104105,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREENGRADIENT.jpg?v=1713291424",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREENGRADIENT.jpg?v=1713291424",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREENGRADIENT.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREENGRADIENT.jpg?v=1713291424"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104531,9 +104138,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-GREYGRADIENT.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104561,12 +104166,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-BROWN.jpg?v=1713291424",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-BROWN.jpg?v=1713291424",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-BROWN.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREY-BROWN.jpg?v=1713291424"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104594,12 +104196,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1713267379",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1713267379",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1713267379",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1713267379"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104627,12 +104226,9 @@
         "price": 5890,
         "formattedPrice": "₹5,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-GREY.jpg?v=1713267399",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-GREY.jpg?v=1713267399",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-GREY.jpg?v=1713267399",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_3e05ecb9-8a68-43a0-83e4-ddaa9b5b921a.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-TORTOISE-LIGHTGREEN.jpg?v=1713291424",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_17b10375-4f10-4d22-85c4-5e6faa90c1d3.jpg?v=1713291424"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-OLIVEGREEN-GREY.jpg?v=1713267399"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104685,15 +104281,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN_f215af15-03ac-4086-a653-457cece5d561.jpg?v=1709115976",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN1.jpg?v=1709115976"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN_f215af15-03ac-4086-a653-457cece5d561.jpg?v=1709115976",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN1.jpg?v=1709115976"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
     ],
     "inStock": false,
     "isInquire": true,
@@ -104740,9 +104332,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN_f215af15-03ac-4086-a653-457cece5d561.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN1.jpg?v=1709115976"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104773,9 +104363,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN1.jpg?v=1709115976",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN_f215af15-03ac-4086-a653-457cece5d561.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN1.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN1.jpg?v=1709115976"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104806,9 +104394,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-STRIPEDTORTOISE-GREYGRADIENT1.jpg?v=1708798806",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-STRIPEDTORTOISE-GREYGRADIENT.jpg?v=1708798806",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-STRIPEDTORTOISE-GREYGRADIENT1.jpg?v=1708798806",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-STRIPEDTORTOISE-GREYGRADIENT1.jpg?v=1708798806"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104839,9 +104425,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_37225d92-3b08-44cc-89bc-5f3c3eba1937.jpg?v=1708798781",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREEN-LIGHTBROWN.jpg?v=1708798783",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_37225d92-3b08-44cc-89bc-5f3c3eba1937.jpg?v=1708798781",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_37225d92-3b08-44cc-89bc-5f3c3eba1937.jpg?v=1708798781"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104872,9 +104456,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4c2d5513-c7f8-42e0-b564-62d479da313e.jpg?v=1708798781",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TURQUOISE-BLUE.jpg?v=1708798784",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4c2d5513-c7f8-42e0-b564-62d479da313e.jpg?v=1708798781",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4c2d5513-c7f8-42e0-b564-62d479da313e.jpg?v=1708798781"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104905,9 +104487,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_49348f76-fc86-46ba-a2a9-684ec2df10df.jpg?v=1708798784",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-DUSTYPINK-GREEN.jpg?v=1708798784",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_49348f76-fc86-46ba-a2a9-684ec2df10df.jpg?v=1708798784",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_49348f76-fc86-46ba-a2a9-684ec2df10df.jpg?v=1708798784"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104938,9 +104518,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/007_6db2c0f6-f38e-4a63-8dbf-1eaab7c20f19.jpg?v=1708798783",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/007-MAROONWOOD-ORANGE.jpg?v=1708798783",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_6db2c0f6-f38e-4a63-8dbf-1eaab7c20f19.jpg?v=1708798783",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN.jpg?v=1709115976",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-HONEY-LIGHTGREEN1.jpg?v=1709115976"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_6db2c0f6-f38e-4a63-8dbf-1eaab7c20f19.jpg?v=1708798783"
         ],
         "inStock": false,
         "isInquire": true,
@@ -104993,15 +104571,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREY-LIGHTBROWN.jpg?v=1708800048",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ede273ed-e079-477e-9a13-aa71262ce231.jpg?v=1708800046"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREY-LIGHTBROWN.jpg?v=1708800048",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ede273ed-e079-477e-9a13-aa71262ce231.jpg?v=1708800046"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
     ],
     "inStock": false,
     "isInquire": true,
@@ -105048,9 +104622,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREY-LIGHTBROWN.jpg?v=1708800048",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ede273ed-e079-477e-9a13-aa71262ce231.jpg?v=1708800046"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105081,9 +104653,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_d674b8e4-13ef-40e4-9550-d0db33f62f5b.jpg?v=1709117021",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREEN_44e35853-d272-4f5b-8f6a-a60f43c9d4a3.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_d674b8e4-13ef-40e4-9550-d0db33f62f5b.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_d674b8e4-13ef-40e4-9550-d0db33f62f5b.jpg?v=1709117021"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105114,9 +104684,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f09536d4-b7d4-4e94-9673-1f85acaeb21e.jpg?v=1708800047",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALBROWN-BLUEGRADIENT.jpg?v=1708800046",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f09536d4-b7d4-4e94-9673-1f85acaeb21e.jpg?v=1708800047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f09536d4-b7d4-4e94-9673-1f85acaeb21e.jpg?v=1708800047"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105147,9 +104715,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ede273ed-e079-477e-9a13-aa71262ce231.jpg?v=1708800046",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREY-LIGHTBROWN.jpg?v=1708800048",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ede273ed-e079-477e-9a13-aa71262ce231.jpg?v=1708800046",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ede273ed-e079-477e-9a13-aa71262ce231.jpg?v=1708800046"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105180,9 +104746,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_862ae690-0479-43d3-82ec-220d90f61704.jpg?v=1708800044",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALGREEN-GREY.jpg?v=1708800045",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_862ae690-0479-43d3-82ec-220d90f61704.jpg?v=1708800044",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_862ae690-0479-43d3-82ec-220d90f61704.jpg?v=1708800044"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105213,9 +104777,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_b6f6f495-ae70-4f38-a928-fd456860a6e6.jpg?v=1708800045",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-STRIPEDTORTOISE-GREEN.jpg?v=1708800044",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_b6f6f495-ae70-4f38-a928-fd456860a6e6.jpg?v=1708800045",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_b6f6f495-ae70-4f38-a928-fd456860a6e6.jpg?v=1708800045"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105246,9 +104808,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/007_6bced3b3-381c-455f-8ace-549a1fe5a35d.jpg?v=1708800045",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/007-CRYSTALGREY-BROWNFADE-GREENGRADIENT.jpg?v=1708800048",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_6bced3b3-381c-455f-8ace-549a1fe5a35d.jpg?v=1708800045",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-BUTTERSCOTCH-GREEN.jpg?v=1709117021",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_e5f966d9-3522-420a-83af-2fa52c8f2e10.jpg?v=1709117021"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_6bced3b3-381c-455f-8ace-549a1fe5a35d.jpg?v=1708800045"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105301,15 +104861,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TURQUOISE-GREEN.jpg?v=1708799368",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_31b61b8c-6b23-4fa1-b3d8-8dbceb68b086.jpg?v=1708799368"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TURQUOISE-GREEN.jpg?v=1708799368",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_31b61b8c-6b23-4fa1-b3d8-8dbceb68b086.jpg?v=1708799368"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
     ],
     "inStock": false,
     "isInquire": true,
@@ -105356,9 +104912,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TURQUOISE-GREEN.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_31b61b8c-6b23-4fa1-b3d8-8dbceb68b086.jpg?v=1708799368"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105389,9 +104943,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9ad72c7f-d085-40bd-b130-6760bd7b6c1f.jpg?v=1709118868",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_22524790-ec60-4cb7-a136-696a155bdb55.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9ad72c7f-d085-40bd-b130-6760bd7b6c1f.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9ad72c7f-d085-40bd-b130-6760bd7b6c1f.jpg?v=1709118868"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105422,9 +104974,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_8a88e1b6-91f8-4fe4-867e-dfdc67746f7c.jpg?v=1708799368",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-STRIPEDTORTOISE-GREEN.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_8a88e1b6-91f8-4fe4-867e-dfdc67746f7c.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_8a88e1b6-91f8-4fe4-867e-dfdc67746f7c.jpg?v=1708799368"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105455,9 +105005,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_0ec1abba-255c-4a1d-9737-b47dcc882fc7.jpg?v=1708799368",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-OLIVEGREEN-LIGHTGREEN_b41b5c65-704e-458f-a4d4-4bf4488f628b.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_0ec1abba-255c-4a1d-9737-b47dcc882fc7.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_0ec1abba-255c-4a1d-9737-b47dcc882fc7.jpg?v=1708799368"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105488,9 +105036,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_31b61b8c-6b23-4fa1-b3d8-8dbceb68b086.jpg?v=1708799368",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TURQUOISE-GREEN.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_31b61b8c-6b23-4fa1-b3d8-8dbceb68b086.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_31b61b8c-6b23-4fa1-b3d8-8dbceb68b086.jpg?v=1708799368"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105521,9 +105067,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_34098a54-c3a6-4a91-9eb7-6a833cbd7700.jpg?v=1708799368",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-BLACK-TORTOISE-LIGHTGREEN.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_34098a54-c3a6-4a91-9eb7-6a833cbd7700.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_34098a54-c3a6-4a91-9eb7-6a833cbd7700.jpg?v=1708799368"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105554,9 +105098,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/007_9499aa5f-f3f0-4ac6-9a86-02350334b558.jpg?v=1708799368",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/007-CRYSTAL-GREYGRADIENT_6a751c60-57b2-435e-95c4-f59d7cb5fd7c.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_9499aa5f-f3f0-4ac6-9a86-02350334b558.jpg?v=1708799368",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALBROWN-BLUE.jpg?v=1709118868",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6d215826-221b-4195-8249-a04aa7cd1e3f.jpg?v=1709118868"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_9499aa5f-f3f0-4ac6-9a86-02350334b558.jpg?v=1708799368"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105609,15 +105151,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREEN-GREYGRADIENT.jpg?v=1709119541",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_ee43ae72-29bb-4902-927d-5cbb01852ffa.jpg?v=1709119541",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b0876fa0-e3a8-4aa7-b01d-f141ee860ba5.jpg?v=1709119541"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREEN-GREYGRADIENT.jpg?v=1709119541",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_ee43ae72-29bb-4902-927d-5cbb01852ffa.jpg?v=1709119541",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b0876fa0-e3a8-4aa7-b01d-f141ee860ba5.jpg?v=1709119541"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541"
     ],
     "inStock": false,
     "isInquire": true,
@@ -105664,9 +105202,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREEN-GREYGRADIENT.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_ee43ae72-29bb-4902-927d-5cbb01852ffa.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b0876fa0-e3a8-4aa7-b01d-f141ee860ba5.jpg?v=1709119541"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105697,9 +105233,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b0876fa0-e3a8-4aa7-b01d-f141ee860ba5.jpg?v=1709119541",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_ee43ae72-29bb-4902-927d-5cbb01852ffa.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b0876fa0-e3a8-4aa7-b01d-f141ee860ba5.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREEN-GREYGRADIENT.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b0876fa0-e3a8-4aa7-b01d-f141ee860ba5.jpg?v=1709119541"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105727,12 +105261,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE.jpg?v=1709119541",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE1.jpg?v=1709119541",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE.jpg?v=1709119541",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE1.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREEN.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREEN1.jpg?v=1709119541"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE.jpg?v=1709119541"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105760,12 +105291,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREEN.jpg?v=1709119541",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE.jpg?v=1709119541",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREEN.jpg?v=1709119541",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREEN.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-BLUE1.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREEN1.jpg?v=1709119541"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTALGREY-GREEN.jpg?v=1709119541"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105796,9 +105324,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_2c1ff0a2-a4b0-4b3b-b9d4-7c636ab569a1.jpg?v=1709119541",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-STRIPEDTORTOISE-GREY.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_2c1ff0a2-a4b0-4b3b-b9d4-7c636ab569a1.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREEN-GREYGRADIENT.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_2c1ff0a2-a4b0-4b3b-b9d4-7c636ab569a1.jpg?v=1709119541"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105829,9 +105355,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_9d0cc9d2-118c-4fcf-a89c-d1526c220b07.jpg?v=1708805898",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-GREEN.jpg?v=1708805898",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_9d0cc9d2-118c-4fcf-a89c-d1526c220b07.jpg?v=1708805898",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREEN-GREYGRADIENT.jpg?v=1709119541",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8f8456c1-2ad1-4bd4-953c-467875d98720.jpg?v=1709119541"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_9d0cc9d2-118c-4fcf-a89c-d1526c220b07.jpg?v=1708805898"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105884,15 +105408,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALYELLOW-YELLOWPOLARIZED.jpg?v=1709119657",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_6601c6fc-e609-4ee2-9208-958dcd08b921.jpg?v=1709119657"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALYELLOW-YELLOWPOLARIZED.jpg?v=1709119657",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_6601c6fc-e609-4ee2-9208-958dcd08b921.jpg?v=1709119657"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657"
     ],
     "inStock": false,
     "isInquire": true,
@@ -105939,9 +105459,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALYELLOW-YELLOWPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_6601c6fc-e609-4ee2-9208-958dcd08b921.jpg?v=1709119657"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657"
         ],
         "inStock": false,
         "isInquire": true,
@@ -105969,11 +105487,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_6601c6fc-e609-4ee2-9208-958dcd08b921.jpg?v=1709119657",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALYELLOW-YELLOWPOLARIZED.jpg?v=1709119657",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_6601c6fc-e609-4ee2-9208-958dcd08b921.jpg?v=1709119657"
         ],
         "inStock": false,
@@ -106002,12 +105518,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-BLUEPOLARIZED.jpg?v=1709119657",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-BLUEPOLARIZED.jpg?v=1709119657",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-BLUEPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALYELLOW-YELLOWPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-CRYSTALBLUE-BLUEPOLARIZED.jpg?v=1709119657"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106035,12 +105548,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREEN-GREENPOLARIZED.jpg?v=1709119657",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREEN-GREENPOLARIZED.jpg?v=1709119657",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREEN-GREENPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALYELLOW-YELLOWPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-CRYSTALGREEN-GREENPOLARIZED.jpg?v=1709119657"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106068,12 +105578,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALPINK-PINKPOLARIZED.jpg?v=1708802792",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALPINK-PINKPOLARIZED.jpg?v=1708802792",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALPINK-PINKPOLARIZED.jpg?v=1708802792",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4_b02664e3-4327-4b1d-a422-72335c6fe840.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALYELLOW-YELLOWPOLARIZED.jpg?v=1709119657",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALRED-REDPOLARIZED.jpg?v=1709119657"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALPINK-PINKPOLARIZED.jpg?v=1708802792"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106126,15 +105633,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_2ea7ce2a-e420-4cfe-b481-8bbf2d902a25.jpg?v=1700327760",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33aaf024-4015-4a8a-bcd0-f15a5bbdf6a7.jpg?v=1700327760"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_2ea7ce2a-e420-4cfe-b481-8bbf2d902a25.jpg?v=1700327760",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33aaf024-4015-4a8a-bcd0-f15a5bbdf6a7.jpg?v=1700327760"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
     ],
     "inStock": false,
     "isInquire": true,
@@ -106181,9 +105684,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_2ea7ce2a-e420-4cfe-b481-8bbf2d902a25.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33aaf024-4015-4a8a-bcd0-f15a5bbdf6a7.jpg?v=1700327760"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106214,9 +105715,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33aaf024-4015-4a8a-bcd0-f15a5bbdf6a7.jpg?v=1700327760",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_2ea7ce2a-e420-4cfe-b481-8bbf2d902a25.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33aaf024-4015-4a8a-bcd0-f15a5bbdf6a7.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33aaf024-4015-4a8a-bcd0-f15a5bbdf6a7.jpg?v=1700327760"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106247,9 +105746,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_872a7b95-d7b4-421a-9969-82cbb43cc5c6.jpg?v=1700327760",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_141af67c-fa92-4c98-bb88-c55f3b540f1a.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_872a7b95-d7b4-421a-9969-82cbb43cc5c6.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_872a7b95-d7b4-421a-9969-82cbb43cc5c6.jpg?v=1700327760"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106280,9 +105777,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_843c8e56-f094-4d3b-9611-85c27a62d827.jpg?v=1700327760",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREY-BROWN_71d57d8e-4e8a-4be7-998a-aae17e0a25b8.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_843c8e56-f094-4d3b-9611-85c27a62d827.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_843c8e56-f094-4d3b-9611-85c27a62d827.jpg?v=1700327760"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106309,13 +105804,11 @@
         "size": "48(SMALL)mm",
         "price": 6490,
         "formattedPrice": "₹6,490",
-        "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_eacafe2f-ad2a-40ff-b59e-3da736ee16ab.jpg?v=1700327760",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTAL-BLUE_12f4e55e-efb1-46a2-8859-40436e72d724.jpg?v=1700327760",
+        "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTAL-BLUE_12f4e55e-efb1-46a2-8859-40436e72d724.jpg?v=1700327760",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_eacafe2f-ad2a-40ff-b59e-3da736ee16ab.jpg?v=1700327760",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_eacafe2f-ad2a-40ff-b59e-3da736ee16ab.jpg?v=1700327760",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTAL-BLUE_12f4e55e-efb1-46a2-8859-40436e72d724.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_eacafe2f-ad2a-40ff-b59e-3da736ee16ab.jpg?v=1700327760"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106346,9 +105839,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_84561c83-1ce6-48bf-9ece-250a1d51c574.jpg?v=1700327773",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-CRYSTALPINK-BROWN_20b35430-c767-42c8-a6a5-6c7771a20b44.jpg?v=1700327773",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_84561c83-1ce6-48bf-9ece-250a1d51c574.jpg?v=1700327773",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_d7cb7197-114d-4027-95a6-16952d0572fa.jpg?v=1700327760",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cee42bf1-4bb7-4dc7-ae63-ef2b4ee81280.jpg?v=1700327760"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_84561c83-1ce6-48bf-9ece-250a1d51c574.jpg?v=1700327773"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106401,15 +105892,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-WHISKEY-GREY.jpg?v=1697194161",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_e3159343-d593-48b6-8f45-d426effb995f.jpg?v=1700732039",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1adff107-db90-4c52-a58e-a06a515cdb6e.jpg?v=1700732039"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-WHISKEY-GREY.jpg?v=1697194161",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_e3159343-d593-48b6-8f45-d426effb995f.jpg?v=1700732039",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1adff107-db90-4c52-a58e-a06a515cdb6e.jpg?v=1700732039"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161"
     ],
     "inStock": false,
     "isInquire": true,
@@ -106456,9 +105943,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-WHISKEY-GREY.jpg?v=1697194161",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_e3159343-d593-48b6-8f45-d426effb995f.jpg?v=1700732039",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1adff107-db90-4c52-a58e-a06a515cdb6e.jpg?v=1700732039"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106489,9 +105974,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_d324fca0-22cd-41e3-b114-4e0cc4db59e0.jpg?v=1700732039",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_b3c97c9f-4996-4d23-9cc3-6c9bef923132.jpg?v=1700732039",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_d324fca0-22cd-41e3-b114-4e0cc4db59e0.jpg?v=1700732039",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-WHISKEY-GREY.jpg?v=1697194161",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_d324fca0-22cd-41e3-b114-4e0cc4db59e0.jpg?v=1700732039"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106522,9 +106005,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_67359c12-0487-4611-bfe0-28ac56fccc9c.jpg?v=1700732039",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_a80bbf6a-301a-45ef-bf42-051403204cd6.jpg?v=1700732039",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_67359c12-0487-4611-bfe0-28ac56fccc9c.jpg?v=1700732039",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-WHISKEY-GREY.jpg?v=1697194161",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_c40c4797-c770-4461-a710-6beb89c27ed2.jpg?v=1697194161"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_67359c12-0487-4611-bfe0-28ac56fccc9c.jpg?v=1700732039"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106552,13 +106033,13 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_e3159343-d593-48b6-8f45-d426effb995f.jpg?v=1700732039",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_a9953d7e-a388-42ba-b5aa-ef8d175c85c0.jpg?v=1697194161",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1adff107-db90-4c52-a58e-a06a515cdb6e.jpg?v=1700732039",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_e3159343-d593-48b6-8f45-d426effb995f.jpg?v=1700732039",
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1adff107-db90-4c52-a58e-a06a515cdb6e.jpg?v=1700732039",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_a9953d7e-a388-42ba-b5aa-ef8d175c85c0.jpg?v=1697194161",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT.jpg?v=1700732039",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_ef0f447f-8a4f-4f82-8794-bc938c30e0c1.jpg?v=1700732039",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1adff107-db90-4c52-a58e-a06a515cdb6e.jpg?v=1700732039",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_ae10aaa0-7fa7-454f-b50e-2f037fbf4c73.jpg?v=1700732039",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CHAMPAGNE-GREYGRADIENT_b1ffb9c3-4129-4a94-a267-8a1ab54fdd0d.jpg?v=1700732039"
         ],
@@ -106654,9 +106135,7 @@
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_6b54faa8-b9ec-43ec-a36b-aaf71bc2cfbd.jpg?v=1700907242",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_4336ee55-0650-4a07-a925-fd6d0ff93b9e.jpg?v=1700907242",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_3d105a96-d9e7-4a78-934e-499d8089f709.jpg?v=1700907242",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_529458d5-3185-4a48-a961-1366e705ea1e.jpg?v=1700907242",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREY_e3aa46f5-5a47-4929-8c4e-2f5e8b68f68f.jpg?v=1700907242",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fe841759-d0a7-441b-a5a8-35cc235670f5.jpg?v=1700907242"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_529458d5-3185-4a48-a961-1366e705ea1e.jpg?v=1700907242"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_c4dc0d2d-7783-452a-beef-c5520c64f70a.jpg?v=1697193733",
@@ -106665,9 +106144,7 @@
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_6b54faa8-b9ec-43ec-a36b-aaf71bc2cfbd.jpg?v=1700907242",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_4336ee55-0650-4a07-a925-fd6d0ff93b9e.jpg?v=1700907242",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_3d105a96-d9e7-4a78-934e-499d8089f709.jpg?v=1700907242",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_529458d5-3185-4a48-a961-1366e705ea1e.jpg?v=1700907242",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREY_e3aa46f5-5a47-4929-8c4e-2f5e8b68f68f.jpg?v=1700907242",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fe841759-d0a7-441b-a5a8-35cc235670f5.jpg?v=1700907242"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_529458d5-3185-4a48-a961-1366e705ea1e.jpg?v=1700907242"
     ],
     "inStock": false,
     "isInquire": true,
@@ -106719,9 +106196,7 @@
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_6b54faa8-b9ec-43ec-a36b-aaf71bc2cfbd.jpg?v=1700907242",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_4336ee55-0650-4a07-a925-fd6d0ff93b9e.jpg?v=1700907242",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_3d105a96-d9e7-4a78-934e-499d8089f709.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_529458d5-3185-4a48-a961-1366e705ea1e.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREY_e3aa46f5-5a47-4929-8c4e-2f5e8b68f68f.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fe841759-d0a7-441b-a5a8-35cc235670f5.jpg?v=1700907242"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_529458d5-3185-4a48-a961-1366e705ea1e.jpg?v=1700907242"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106752,9 +106227,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f57c9fd3-475d-4a91-a14e-cd723c59a572.jpg?v=1700907242",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8b63edcd-de08-4154-803a-e35ca18fbfb9.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f57c9fd3-475d-4a91-a14e-cd723c59a572.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_c4dc0d2d-7783-452a-beef-c5520c64f70a.jpg?v=1697193733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_42da727d-1f80-4e6c-a486-465dbf9212f0.jpg?v=1697193733"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f57c9fd3-475d-4a91-a14e-cd723c59a572.jpg?v=1700907242"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106785,9 +106258,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_2f5d5054-7787-40e5-b997-707b57e9b20e.jpg?v=1700907242",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_f6d886a9-b95b-4fe5-9a70-075a405ad09d.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_2f5d5054-7787-40e5-b997-707b57e9b20e.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_c4dc0d2d-7783-452a-beef-c5520c64f70a.jpg?v=1697193733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_42da727d-1f80-4e6c-a486-465dbf9212f0.jpg?v=1697193733"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_2f5d5054-7787-40e5-b997-707b57e9b20e.jpg?v=1700907242"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106818,9 +106289,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fe841759-d0a7-441b-a5a8-35cc235670f5.jpg?v=1700907242",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREY_e3aa46f5-5a47-4929-8c4e-2f5e8b68f68f.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fe841759-d0a7-441b-a5a8-35cc235670f5.jpg?v=1700907242",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_c4dc0d2d-7783-452a-beef-c5520c64f70a.jpg?v=1697193733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_42da727d-1f80-4e6c-a486-465dbf9212f0.jpg?v=1697193733"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_fe841759-d0a7-441b-a5a8-35cc235670f5.jpg?v=1700907242"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106909,15 +106378,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-PINK.jpg?v=1697194291",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-MAROON-LIGHTMAROON_fb7bf78d-4d59-4813-8efe-dad62b1c5d02.jpg?v=1697194291",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/ROSVIN03-10-235703.jpg?v=1700726139"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-PINK.jpg?v=1697194291",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-MAROON-LIGHTMAROON_fb7bf78d-4d59-4813-8efe-dad62b1c5d02.jpg?v=1697194291",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/ROSVIN03-10-235703.jpg?v=1700726139"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291"
     ],
     "inStock": false,
     "isInquire": true,
@@ -106964,9 +106429,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-PINK.jpg?v=1697194291",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-MAROON-LIGHTMAROON_fb7bf78d-4d59-4813-8efe-dad62b1c5d02.jpg?v=1697194291",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/ROSVIN03-10-235703.jpg?v=1700726139"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291"
         ],
         "inStock": false,
         "isInquire": true,
@@ -106997,9 +106460,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_fda268d6-6148-462b-9936-80438e016639.jpg?v=1700726139",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f276f1cf-0b36-478c-b4c1-b2a5c2c1a8a8.jpg?v=1700726139",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_fda268d6-6148-462b-9936-80438e016639.jpg?v=1700726139",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-PINK.jpg?v=1697194291",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_fda268d6-6148-462b-9936-80438e016639.jpg?v=1700726139"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107030,9 +106491,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_38a1421d-9d2b-4d73-9b1b-2b41e1e3a236.jpg?v=1700726139",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_0f79629c-f985-4b9c-8db6-eab88a7cb9bd.jpg?v=1700726139",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_38a1421d-9d2b-4d73-9b1b-2b41e1e3a236.jpg?v=1700726139",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-PINK.jpg?v=1697194291",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_38a1421d-9d2b-4d73-9b1b-2b41e1e3a236.jpg?v=1700726139"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107063,9 +106522,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b38f6765-039a-4880-9622-837bf873510e.jpg?v=1700726139",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-GREY_b9e6a4de-4099-4fc6-89f0-c89093268e2c.jpg?v=1700726139",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b38f6765-039a-4880-9622-837bf873510e.jpg?v=1700726139",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-PINK.jpg?v=1697194291",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_e87cf496-da75-4500-8426-8c696fc6c5dc.jpg?v=1697194291"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b38f6765-039a-4880-9622-837bf873510e.jpg?v=1700726139"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107254,9 +106711,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a54f8ddb-b0eb-464f-a3fa-f38c45913233.jpg?v=1700728649",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a54f8ddb-b0eb-464f-a3fa-f38c45913233.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-DUSTYPINK-BROWN_6fdc09cd-67af-4822-9b55-c105cf1579bb.jpg?v=1697193873",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_fa85d5b2-8a1b-407b-ae88-d2f7b6ff3ea8.jpg?v=1697193873"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a54f8ddb-b0eb-464f-a3fa-f38c45913233.jpg?v=1700728649"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107287,9 +106742,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_0c6b9393-a089-4168-a890-9d65519447e5.jpg?v=1700728649",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_53831b21-8b44-4424-9f67-849096ac874f.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_0c6b9393-a089-4168-a890-9d65519447e5.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-DUSTYPINK-BROWN_6fdc09cd-67af-4822-9b55-c105cf1579bb.jpg?v=1697193873",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_fa85d5b2-8a1b-407b-ae88-d2f7b6ff3ea8.jpg?v=1697193873"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_0c6b9393-a089-4168-a890-9d65519447e5.jpg?v=1700728649"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107320,9 +106773,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_41a4b4d2-eb18-4fc2-a690-fe4f19dcddc1.jpg?v=1700728649",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-FORESTGREEN-GREY_79805c8f-23cf-4620-b2be-f54c10ac99e8.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_41a4b4d2-eb18-4fc2-a690-fe4f19dcddc1.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-DUSTYPINK-BROWN_6fdc09cd-67af-4822-9b55-c105cf1579bb.jpg?v=1697193873",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_fa85d5b2-8a1b-407b-ae88-d2f7b6ff3ea8.jpg?v=1697193873"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_41a4b4d2-eb18-4fc2-a690-fe4f19dcddc1.jpg?v=1700728649"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107353,9 +106804,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8c190e2d-1ada-4740-84a8-0aafdeb3e4b4.jpg?v=1700728649",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREY.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8c190e2d-1ada-4740-84a8-0aafdeb3e4b4.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-DUSTYPINK-BROWN_6fdc09cd-67af-4822-9b55-c105cf1579bb.jpg?v=1697193873",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_fa85d5b2-8a1b-407b-ae88-d2f7b6ff3ea8.jpg?v=1697193873"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8c190e2d-1ada-4740-84a8-0aafdeb3e4b4.jpg?v=1700728649"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107386,9 +106835,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_7ccb050d-3143-43f4-85f4-d8a26362054f.jpg?v=1700728649",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-MAROON-LIGHTMAROON.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_7ccb050d-3143-43f4-85f4-d8a26362054f.jpg?v=1700728649",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-DUSTYPINK-BROWN_6fdc09cd-67af-4822-9b55-c105cf1579bb.jpg?v=1697193873",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_fa85d5b2-8a1b-407b-ae88-d2f7b6ff3ea8.jpg?v=1697193873"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_7ccb050d-3143-43f4-85f4-d8a26362054f.jpg?v=1700728649"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107441,15 +106888,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-TURQUOISE-LIGHTBROWN.jpg?v=1697136626",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RosvinBugs-14-2-2319500_92e7e3ab-471b-4e3a-bf81-5279ba877d3e.jpg?v=1700725794",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RosvinBugs-14-2-2318979_2.jpg?v=1700725794"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-TURQUOISE-LIGHTBROWN.jpg?v=1697136626",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RosvinBugs-14-2-2319500_92e7e3ab-471b-4e3a-bf81-5279ba877d3e.jpg?v=1700725794",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RosvinBugs-14-2-2318979_2.jpg?v=1700725794"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629"
     ],
     "inStock": false,
     "isInquire": true,
@@ -107496,9 +106939,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-TURQUOISE-LIGHTBROWN.jpg?v=1697136626",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RosvinBugs-14-2-2319500_92e7e3ab-471b-4e3a-bf81-5279ba877d3e.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RosvinBugs-14-2-2318979_2.jpg?v=1700725794"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107526,12 +106967,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_69be8eca-a0e4-4e59-aba7-edd620dcb6c3.jpg?v=1700725794",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_abdc4191-25c8-4c8f-b4c3-969750995b6f.jpg?v=1700725794",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_69be8eca-a0e4-4e59-aba7-edd620dcb6c3.jpg?v=1700725794",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_69be8eca-a0e4-4e59-aba7-edd620dcb6c3.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_abdc4191-25c8-4c8f-b4c3-969750995b6f.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTAL-LIGHTBLUE.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_cef61c13-7e20-4a6b-aea1-351cd132139a.jpg?v=1700725794"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_69be8eca-a0e4-4e59-aba7-edd620dcb6c3.jpg?v=1700725794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107559,12 +106997,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTAL-LIGHTBLUE.jpg?v=1700725794",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_69be8eca-a0e4-4e59-aba7-edd620dcb6c3.jpg?v=1700725794",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTAL-LIGHTBLUE.jpg?v=1700725794",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTAL-LIGHTBLUE.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_69be8eca-a0e4-4e59-aba7-edd620dcb6c3.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_abdc4191-25c8-4c8f-b4c3-969750995b6f.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_cef61c13-7e20-4a6b-aea1-351cd132139a.jpg?v=1700725794"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-CRYSTAL-LIGHTBLUE.jpg?v=1700725794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107595,9 +107030,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_22558e42-f520-4c01-bc25-52568120e00f.jpg?v=1700725794",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREEN-GREY.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_22558e42-f520-4c01-bc25-52568120e00f.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-TURQUOISE-LIGHTBROWN.jpg?v=1697136626",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_22558e42-f520-4c01-bc25-52568120e00f.jpg?v=1700725794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107628,9 +107061,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d079a1cf-12a9-4f38-81cd-40a3abf4fef9.jpg?v=1700725794",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-RED-LIGHTRED.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d079a1cf-12a9-4f38-81cd-40a3abf4fef9.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-TURQUOISE-LIGHTBROWN.jpg?v=1697136626",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d079a1cf-12a9-4f38-81cd-40a3abf4fef9.jpg?v=1700725794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107661,9 +107092,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_439eab05-c061-4d7f-bed4-f98bb699c515.jpg?v=1700725794",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-WINE-BROWN.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_439eab05-c061-4d7f-bed4-f98bb699c515.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-TURQUOISE-LIGHTBROWN.jpg?v=1697136626",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_439eab05-c061-4d7f-bed4-f98bb699c515.jpg?v=1700725794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107694,9 +107123,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_39f9a439-03b7-48c1-a1db-322c95cfd45d.jpg?v=1700725794",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-IVORY-GREY.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_39f9a439-03b7-48c1-a1db-322c95cfd45d.jpg?v=1700725794",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-TURQUOISE-LIGHTBROWN.jpg?v=1697136626",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_ac5b9bb8-09c9-4259-9413-c1def6f5865f.jpg?v=1697136629"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_39f9a439-03b7-48c1-a1db-322c95cfd45d.jpg?v=1700725794"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107749,15 +107176,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4941_1.jpg?v=1700906587",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/ROSVIN03-10-235140.jpg?v=1700906587"
+      "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4941_1.jpg?v=1700906587",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/ROSVIN03-10-235140.jpg?v=1700906587"
+      "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
     ],
     "inStock": false,
     "isInquire": true,
@@ -107804,9 +107227,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4941_1.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/ROSVIN03-10-235140.jpg?v=1700906587"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107837,9 +107258,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/001_a8f997db-bab3-4945-8212-152b1abe9ac1.jpg?v=1700906587",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/001-BLACK-BROWN.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/001_a8f997db-bab3-4945-8212-152b1abe9ac1.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/001_a8f997db-bab3-4945-8212-152b1abe9ac1.jpg?v=1700906587"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107870,9 +107289,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/002_199af58f-9e4e-485c-aaa3-6cbd68807d52.jpg?v=1700906587",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/002-TORTOISE-GREY.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_199af58f-9e4e-485c-aaa3-6cbd68807d52.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_199af58f-9e4e-485c-aaa3-6cbd68807d52.jpg?v=1700906587"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107903,9 +107320,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/003_6d95af35-8541-40b2-b673-8810344e1cbe.jpg?v=1700906587",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/003-OLIVEGREEN-GREY.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/003_6d95af35-8541-40b2-b673-8810344e1cbe.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/003_6d95af35-8541-40b2-b673-8810344e1cbe.jpg?v=1700906587"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107936,9 +107351,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/004_1bfd3b10-9e4d-41e3-b882-e04b05854b0c.jpg?v=1700906587",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/004-CRYSTAL-BROWN.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/004_1bfd3b10-9e4d-41e3-b882-e04b05854b0c.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/004_1bfd3b10-9e4d-41e3-b882-e04b05854b0c.jpg?v=1700906587"
         ],
         "inStock": false,
         "isInquire": true,
@@ -107969,9 +107382,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/005_af76cd6c-6e63-46aa-8e13-9f0daef241b4.jpg?v=1700906587",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/005-CRYSTALGREY-BROWN_a2db7582-a664-4749-a17b-aa30fb8c7d2f.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_af76cd6c-6e63-46aa-8e13-9f0daef241b4.jpg?v=1700906587",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006-CRYSTALBLUE-GREEN.jpg?v=1686993451",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_67488f2a-2848-4c65-8a1e-b70d4c79d670.jpg?v=1686993451"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_af76cd6c-6e63-46aa-8e13-9f0daef241b4.jpg?v=1700906587"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108024,15 +107435,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319804.jpg?v=1678431628",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319682.jpg?v=1678522764"
+      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319804.jpg?v=1678431628",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319682.jpg?v=1678522764"
+      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
     ],
     "inStock": false,
     "isInquire": true,
@@ -108079,9 +107486,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319804.jpg?v=1678431628",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319682.jpg?v=1678522764"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108112,9 +107517,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/001_b441eeab-a475-4b66-85be-3dc91ae35de3.jpg?v=1678882582",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/001-BLACK-GREY_a1df5d93-aaf4-4878-a3cc-42096412a298.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/001_b441eeab-a475-4b66-85be-3dc91ae35de3.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/001_b441eeab-a475-4b66-85be-3dc91ae35de3.jpg?v=1678882582"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108145,9 +107548,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/002_b7f1a579-5591-4802-a6fa-470851220a6c.jpg?v=1678882582",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/002-TORTOISE-BROWN_f437e663-783b-4fe5-af74-8e96bcd21521.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_b7f1a579-5591-4802-a6fa-470851220a6c.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_b7f1a579-5591-4802-a6fa-470851220a6c.jpg?v=1678882582"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108178,9 +107579,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/003_e292ba70-1241-43be-bf5c-1e78e92d12ca.jpg?v=1678882582",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/003-CARAMEL-BROWN.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/003_e292ba70-1241-43be-bf5c-1e78e92d12ca.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/003_e292ba70-1241-43be-bf5c-1e78e92d12ca.jpg?v=1678882582"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108211,9 +107610,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/004_6c25285c-29e0-4da3-ab55-abe05b5851ce.jpg?v=1678882582",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/004-WHITE-GREY.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/004_6c25285c-29e0-4da3-ab55-abe05b5851ce.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/004_6c25285c-29e0-4da3-ab55-abe05b5851ce.jpg?v=1678882582"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108244,9 +107641,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/006_0c7f5370-a806-4933-9895-81e4b3bd4783.jpg?v=1678882582",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/006-RED-BROWN.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_0c7f5370-a806-4933-9895-81e4b3bd4783.jpg?v=1678882582",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-OLIVEGREEN-GREY.jpg?v=1669476024",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_1f4299b4-7812-42d8-9c34-9342383d6488.jpg?v=1669476024"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_0c7f5370-a806-4933-9895-81e4b3bd4783.jpg?v=1678882582"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108299,15 +107694,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319413.jpg?v=1678522197",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319049.jpg?v=1678522197"
+      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319413.jpg?v=1678522197",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319049.jpg?v=1678522197"
+      "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
     ],
     "inStock": false,
     "isInquire": true,
@@ -108354,9 +107745,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319413.jpg?v=1678522197",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/RosvinBugs-14-2-2319049.jpg?v=1678522197"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108387,9 +107776,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/001_3704fe16-b19c-4791-ba66-ed19d2b12c24.jpg?v=1678881268",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/001-BLACK-GREY_b04ba00b-cf39-4b02-b2e8-2a296ba5d588.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/001_3704fe16-b19c-4791-ba66-ed19d2b12c24.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/001_3704fe16-b19c-4791-ba66-ed19d2b12c24.jpg?v=1678881268"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108420,9 +107807,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/002_be234ca1-9d37-40d7-b395-f14f838d64f6.jpg?v=1678881268",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/002-STRIPEDTORTOISE-BROWN.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_be234ca1-9d37-40d7-b395-f14f838d64f6.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_be234ca1-9d37-40d7-b395-f14f838d64f6.jpg?v=1678881268"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108453,9 +107838,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/003_277242e2-ab89-49f3-acf2-ede92d0e811e.jpg?v=1678881268",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/003-WHITE-GREY.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/003_277242e2-ab89-49f3-acf2-ede92d0e811e.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/003_277242e2-ab89-49f3-acf2-ede92d0e811e.jpg?v=1678881268"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108486,9 +107869,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/004_330a7ded-0569-4095-84ca-402f032cb673.jpg?v=1678881268",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/004-TORTOISE-GREY.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/004_330a7ded-0569-4095-84ca-402f032cb673.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/004_330a7ded-0569-4095-84ca-402f032cb673.jpg?v=1678881268"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108519,9 +107900,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/006_5da6d542-b5c3-4784-b8e5-cba0d8de8582.jpg?v=1678881268",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/006-OLIVEGREEN-GREY.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_5da6d542-b5c3-4784-b8e5-cba0d8de8582.jpg?v=1678881268",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005-DUSTYPINK-GREY.jpg?v=1669476067",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/005_7aca59b4-51ba-4911-bd82-5d48ab3d4949.jpg?v=1669476067"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/006_5da6d542-b5c3-4784-b8e5-cba0d8de8582.jpg?v=1678881268"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108571,18 +107950,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289"
     ],
     "inStock": false,
     "isInquire": true,
@@ -108626,12 +107999,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108659,12 +108029,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108692,12 +108059,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108725,12 +108089,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108758,12 +108119,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108816,15 +108174,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_GOLD-MATTE_BLACK-EMERALD_GREEN_972c9b63-c612-4658-9737-6270189f25e0.jpg?v=1793265225",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTESILVER-BLACK-GREY_67f94b0d-bb67-481b-af47-b49e9c9ad707.jpg?v=1793265117",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_GOLD-MATTE_BLACK-EMERALD_GREEN_972c9b63-c612-4658-9737-6270189f25e0.jpg?v=1793265225",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTESILVER-BLACK-GREY_67f94b0d-bb67-481b-af47-b49e9c9ad707.jpg?v=1793265117",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225"
     ],
     "inStock": false,
     "isInquire": true,
@@ -108871,9 +108225,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_GOLD-MATTE_BLACK-EMERALD_GREEN_972c9b63-c612-4658-9737-6270189f25e0.jpg?v=1793265225",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTESILVER-BLACK-GREY_67f94b0d-bb67-481b-af47-b49e9c9ad707.jpg?v=1793265117",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_4e39f77e-3526-404f-a1f0-555a93202294.jpg?v=1793265225"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108904,9 +108256,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTESILVER-BLACK-GREY_67f94b0d-bb67-481b-af47-b49e9c9ad707.jpg?v=1793265117",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_MATTE_BLACK-SILVER-GREEN_GRADIENT_c1249289-0da3-4bc3-a53b-29923c0fb43e.jpg?v=1793265133",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_89ad8761-d18f-452d-ac92-38ba5123b6bb.jpg?v=1793265134"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108937,9 +108287,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_89ad8761-d18f-452d-ac92-38ba5123b6bb.jpg?v=1793265134",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_MATTE_BLACK-SILVER-GREEN_GRADIENT_c1249289-0da3-4bc3-a53b-29923c0fb43e.jpg?v=1793265133",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_89ad8761-d18f-452d-ac92-38ba5123b6bb.jpg?v=1793265134",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTESILVER-BLACK-GREY_67f94b0d-bb67-481b-af47-b49e9c9ad707.jpg?v=1793265117",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_89ad8761-d18f-452d-ac92-38ba5123b6bb.jpg?v=1793265134"
         ],
         "inStock": false,
         "isInquire": true,
@@ -108970,9 +108318,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f5667565-32eb-4a36-8fef-6dbd62b81684.jpg?v=1793265158",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_MATTE_BLACK-GOLD-BROWN_19d04b01-d03f-4528-a5ce-3d722082a133.jpg?v=1793265157",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f5667565-32eb-4a36-8fef-6dbd62b81684.jpg?v=1793265158",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTESILVER-BLACK-GREY_67f94b0d-bb67-481b-af47-b49e9c9ad707.jpg?v=1793265117",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f5667565-32eb-4a36-8fef-6dbd62b81684.jpg?v=1793265158"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109003,9 +108349,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_f85ce1da-7234-4262-8cfb-997b6c48a35f.jpg?v=1793265183",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_GREY-MATTE_BLACK-LIGHT_BLUE_e61aa4fb-5a70-4e4f-ba3d-39c76f3c7029.jpg?v=1793265182",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_f85ce1da-7234-4262-8cfb-997b6c48a35f.jpg?v=1793265183",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-MATTESILVER-BLACK-GREY_67f94b0d-bb67-481b-af47-b49e9c9ad707.jpg?v=1793265117",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9b5b7215-f53d-411e-91f0-585ca5d9b650.jpg?v=1793265117"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_f85ce1da-7234-4262-8cfb-997b6c48a35f.jpg?v=1793265183"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109058,15 +108402,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-AMBER_1d516e09-f1ab-4e30-8c81-d97541c356a0.jpg?v=1793267503",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_f82bc131-bb9b-400e-9caa-556080e75778.jpg?v=1793267502",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b73d8020-daa6-4d7d-a31b-9a2f174a8b65.jpg?v=1793267503"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-AMBER_1d516e09-f1ab-4e30-8c81-d97541c356a0.jpg?v=1793267503",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_f82bc131-bb9b-400e-9caa-556080e75778.jpg?v=1793267502",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b73d8020-daa6-4d7d-a31b-9a2f174a8b65.jpg?v=1793267503"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503"
     ],
     "inStock": false,
     "isInquire": true,
@@ -109113,9 +108453,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-AMBER_1d516e09-f1ab-4e30-8c81-d97541c356a0.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_f82bc131-bb9b-400e-9caa-556080e75778.jpg?v=1793267502",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b73d8020-daa6-4d7d-a31b-9a2f174a8b65.jpg?v=1793267503"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109146,9 +108484,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b73d8020-daa6-4d7d-a31b-9a2f174a8b65.jpg?v=1793267503",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_f82bc131-bb9b-400e-9caa-556080e75778.jpg?v=1793267502",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b73d8020-daa6-4d7d-a31b-9a2f174a8b65.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-AMBER_1d516e09-f1ab-4e30-8c81-d97541c356a0.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_b73d8020-daa6-4d7d-a31b-9a2f174a8b65.jpg?v=1793267503"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109179,9 +108515,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_de73cf64-6a31-4155-b667-44ee3673921f.jpg?v=1793267502",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-NAVYBLUE-LIGHTBROWN_120b9d8e-b227-44e0-ae41-d4779a198a16.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_de73cf64-6a31-4155-b667-44ee3673921f.jpg?v=1793267502",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-AMBER_1d516e09-f1ab-4e30-8c81-d97541c356a0.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_de73cf64-6a31-4155-b667-44ee3673921f.jpg?v=1793267502"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109212,9 +108546,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c4ab3f5d-7f2d-443e-bff2-3b121591c147.jpg?v=1793267503",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTGREY_6d5d686e-2f06-40a5-9b84-63c728732b8f.jpg?v=1793267502",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c4ab3f5d-7f2d-443e-bff2-3b121591c147.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-AMBER_1d516e09-f1ab-4e30-8c81-d97541c356a0.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c4ab3f5d-7f2d-443e-bff2-3b121591c147.jpg?v=1793267503"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109245,9 +108577,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_7f623f79-51d4-4fb1-9853-4edd85e46106.jpg?v=1793267503",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-OLIVEGREEN-LIGHTGREEN_6621652c-054f-4295-8f24-928247b6d38c.jpg?v=1793267502",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_7f623f79-51d4-4fb1-9853-4edd85e46106.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-AMBER_1d516e09-f1ab-4e30-8c81-d97541c356a0.jpg?v=1793267503",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1e6b7ec4-b112-4604-8883-ed4ef041a114.jpg?v=1793267503"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_7f623f79-51d4-4fb1-9853-4edd85e46106.jpg?v=1793267503"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109300,15 +108630,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_BLACK-AMBER_b49fdd30-768f-4560-8f18-01466323b516.jpg?v=1793265936",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-CRYSTAL-GOLD-EMERALDGREEN_d7da9aa0-bbfe-497b-82cb-976072863fb3.jpg?v=1793265909",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_BLACK-AMBER_b49fdd30-768f-4560-8f18-01466323b516.jpg?v=1793265936",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-CRYSTAL-GOLD-EMERALDGREEN_d7da9aa0-bbfe-497b-82cb-976072863fb3.jpg?v=1793265909",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937"
     ],
     "inStock": false,
     "isInquire": true,
@@ -109355,9 +108681,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_BLACK-AMBER_b49fdd30-768f-4560-8f18-01466323b516.jpg?v=1793265936",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-CRYSTAL-GOLD-EMERALDGREEN_d7da9aa0-bbfe-497b-82cb-976072863fb3.jpg?v=1793265909",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_df845bc9-20b3-4adf-b49f-e7c6082d856b.jpg?v=1793265937"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109388,9 +108712,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-CRYSTAL-GOLD-EMERALDGREEN_d7da9aa0-bbfe-497b-82cb-976072863fb3.jpg?v=1793265909",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/BRIGETTE.png?v=1793874586",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_BLACK-AMBER_b49fdd30-768f-4560-8f18-01466323b516.jpg?v=1793265936"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109421,9 +108743,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_2d92a83b-8ca3-487e-94c6-7ffdcbe274ad.jpg?v=1793265960",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_CRYSTAL_GREY-GREEN_GRADIENT_0e0b971b-afa1-41ae-9ace-3b80e7d51ac6.jpg?v=1793265959",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_2d92a83b-8ca3-487e-94c6-7ffdcbe274ad.jpg?v=1793265960",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-CRYSTAL-GOLD-EMERALDGREEN_d7da9aa0-bbfe-497b-82cb-976072863fb3.jpg?v=1793265909",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_2d92a83b-8ca3-487e-94c6-7ffdcbe274ad.jpg?v=1793265960"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109454,9 +108774,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ed0ebaa1-1e48-44a4-9dfd-f6e5b4d565dc.jpg?v=1793265986",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_BLACK-GOLD-GREY_98dcf30b-da69-47f5-aa71-09f9dcc58c4c.jpg?v=1793265985",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ed0ebaa1-1e48-44a4-9dfd-f6e5b4d565dc.jpg?v=1793265986",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-CRYSTAL-GOLD-EMERALDGREEN_d7da9aa0-bbfe-497b-82cb-976072863fb3.jpg?v=1793265909",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_ed0ebaa1-1e48-44a4-9dfd-f6e5b4d565dc.jpg?v=1793265986"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109487,9 +108805,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3f0d57b1-504b-4744-a06e-3057c50db81f.jpg?v=1793266017",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_TORTOISE-GOLD-BROWN.jpg?v=1793266016",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3f0d57b1-504b-4744-a06e-3057c50db81f.jpg?v=1793266017",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-CRYSTAL-GOLD-EMERALDGREEN_d7da9aa0-bbfe-497b-82cb-976072863fb3.jpg?v=1793265909",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_cb4ae5b4-2e51-4f73-bbd7-d53dc47b56d4.jpg?v=1793265910"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3f0d57b1-504b-4744-a06e-3057c50db81f.jpg?v=1793266017"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109542,15 +108858,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-FORESTGREEN-LIGHTGREEN_86e32b77-0923-46c4-a928-79d036375e72.jpg?v=1793268615",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/BERRY_SUN_1.png?v=1793875531",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_75f75730-62ec-4fb6-8f20-e4257c586e7e.jpg?v=1793268616"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-FORESTGREEN-LIGHTGREEN_86e32b77-0923-46c4-a928-79d036375e72.jpg?v=1793268615",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/BERRY_SUN_1.png?v=1793875531",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_75f75730-62ec-4fb6-8f20-e4257c586e7e.jpg?v=1793268616"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615"
     ],
     "inStock": false,
     "isInquire": true,
@@ -109597,9 +108909,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-FORESTGREEN-LIGHTGREEN_86e32b77-0923-46c4-a928-79d036375e72.jpg?v=1793268615",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/BERRY_SUN_1.png?v=1793875531",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_75f75730-62ec-4fb6-8f20-e4257c586e7e.jpg?v=1793268616"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109630,9 +108940,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_19efe89b-3f13-4bd1-8d0a-8ea785365c94.jpg?v=1793268615",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_75f75730-62ec-4fb6-8f20-e4257c586e7e.jpg?v=1793268616",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_19efe89b-3f13-4bd1-8d0a-8ea785365c94.jpg?v=1793268615",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-FORESTGREEN-LIGHTGREEN_86e32b77-0923-46c4-a928-79d036375e72.jpg?v=1793268615",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_19efe89b-3f13-4bd1-8d0a-8ea785365c94.jpg?v=1793268615"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109663,9 +108971,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_61b92771-ca64-4350-8a84-729a6159891c.jpg?v=1793268689",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_BROWN.jpg?v=1793268689",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_61b92771-ca64-4350-8a84-729a6159891c.jpg?v=1793268689",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-FORESTGREEN-LIGHTGREEN_86e32b77-0923-46c4-a928-79d036375e72.jpg?v=1793268615",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_61b92771-ca64-4350-8a84-729a6159891c.jpg?v=1793268689"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109696,9 +109002,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f786bf56-bfa1-4e1f-9871-49779ddb5c04.jpg?v=1793268780",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_NAVY_BLUE-LIGHT_BLUE.jpg?v=1793268780",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f786bf56-bfa1-4e1f-9871-49779ddb5c04.jpg?v=1793268780",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-FORESTGREEN-LIGHTGREEN_86e32b77-0923-46c4-a928-79d036375e72.jpg?v=1793268615",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f786bf56-bfa1-4e1f-9871-49779ddb5c04.jpg?v=1793268780"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109729,9 +109033,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_b0c90c32-9321-42c2-a1c7-11ac83d10619.jpg?v=1793268803",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_BURGUNDY-LIGHT_PINK.jpg?v=1793268802",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_b0c90c32-9321-42c2-a1c7-11ac83d10619.jpg?v=1793268803",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-FORESTGREEN-LIGHTGREEN_86e32b77-0923-46c4-a928-79d036375e72.jpg?v=1793268615",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_aa9e7521-bfab-40f8-8af9-2fd0e8cc05b6.jpg?v=1793268615"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_b0c90c32-9321-42c2-a1c7-11ac83d10619.jpg?v=1793268803"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109784,15 +109086,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTPINK_523f3bda-874d-4527-ac3e-145d1a288096.jpg?v=1793270018",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/GIA_SUN.png?v=1793874791",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-GREY_4fce2dd1-4c09-4611-8e7e-e4f64230e6b7.jpg?v=1793270056"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTPINK_523f3bda-874d-4527-ac3e-145d1a288096.jpg?v=1793270018",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/GIA_SUN.png?v=1793874791",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-GREY_4fce2dd1-4c09-4611-8e7e-e4f64230e6b7.jpg?v=1793270056"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018"
     ],
     "inStock": false,
     "isInquire": true,
@@ -109839,9 +109137,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTPINK_523f3bda-874d-4527-ac3e-145d1a288096.jpg?v=1793270018",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/GIA_SUN.png?v=1793874791",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-GREY_4fce2dd1-4c09-4611-8e7e-e4f64230e6b7.jpg?v=1793270056"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109872,9 +109168,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9678652f-5550-4ad1-8faf-a99cd5497ffa.jpg?v=1793270056",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-GREY_4fce2dd1-4c09-4611-8e7e-e4f64230e6b7.jpg?v=1793270056",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9678652f-5550-4ad1-8faf-a99cd5497ffa.jpg?v=1793270056",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTPINK_523f3bda-874d-4527-ac3e-145d1a288096.jpg?v=1793270018",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_9678652f-5550-4ad1-8faf-a99cd5497ffa.jpg?v=1793270056"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109905,9 +109199,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_SIDE.jpg?v=1793270080",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_7353a5bb-b3f2-4d54-8439-b96da400e91d.jpg?v=1793270081",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_SIDE.jpg?v=1793270080",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTPINK_523f3bda-874d-4527-ac3e-145d1a288096.jpg?v=1793270018",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-LIGHT_GREEN_SIDE.jpg?v=1793270080"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109938,9 +109230,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1a669807-5cf6-41d4-bb60-ddb7af726e44.jpg?v=1793270112",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_NAVY_BLUE-LIGHT_BROWN.jpg?v=1793270111",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1a669807-5cf6-41d4-bb60-ddb7af726e44.jpg?v=1793270112",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTPINK_523f3bda-874d-4527-ac3e-145d1a288096.jpg?v=1793270018",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1a669807-5cf6-41d4-bb60-ddb7af726e44.jpg?v=1793270112"
         ],
         "inStock": false,
         "isInquire": true,
@@ -109971,9 +109261,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ba8e590d-238b-49ec-8e00-e9cddad5bd5d.jpg?v=1793270136",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_BURGUNDY-GREEN_e9904ec0-7941-4f5c-aca6-e1ec19d093a0.jpg?v=1793270136",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ba8e590d-238b-49ec-8e00-e9cddad5bd5d.jpg?v=1793270136",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-LIGHTPINK_523f3bda-874d-4527-ac3e-145d1a288096.jpg?v=1793270018",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c168c40e-bb48-4d34-bc7e-acf1a17f4473.jpg?v=1793270018"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ba8e590d-238b-49ec-8e00-e9cddad5bd5d.jpg?v=1793270136"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110026,15 +109314,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_a0caf170-cd2d-40ae-b1bf-02272a99be2d.jpg?v=1793267872",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-AMBER.jpg?v=1793268023",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a4c5a248-d1eb-4577-8756-51d5bdff88b0.jpg?v=1793268026"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_a0caf170-cd2d-40ae-b1bf-02272a99be2d.jpg?v=1793267872",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-AMBER.jpg?v=1793268023",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a4c5a248-d1eb-4577-8756-51d5bdff88b0.jpg?v=1793268026"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872"
     ],
     "inStock": false,
     "isInquire": true,
@@ -110081,9 +109365,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_a0caf170-cd2d-40ae-b1bf-02272a99be2d.jpg?v=1793267872",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-AMBER.jpg?v=1793268023",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a4c5a248-d1eb-4577-8756-51d5bdff88b0.jpg?v=1793268026"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110114,9 +109396,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a4c5a248-d1eb-4577-8756-51d5bdff88b0.jpg?v=1793268026",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-AMBER.jpg?v=1793268023",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a4c5a248-d1eb-4577-8756-51d5bdff88b0.jpg?v=1793268026",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_a0caf170-cd2d-40ae-b1bf-02272a99be2d.jpg?v=1793267872",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_a4c5a248-d1eb-4577-8756-51d5bdff88b0.jpg?v=1793268026"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110147,9 +109427,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_32779b9e-8100-4d80-8867-1f7d7a98000e.jpg?v=1793268091",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-GREEN.jpg?v=1793268090",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_32779b9e-8100-4d80-8867-1f7d7a98000e.jpg?v=1793268091",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_a0caf170-cd2d-40ae-b1bf-02272a99be2d.jpg?v=1793267872",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_32779b9e-8100-4d80-8867-1f7d7a98000e.jpg?v=1793268091"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110180,9 +109458,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c09d7406-261f-431c-8afc-2fa8605ed601.jpg?v=1793268150",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_CRYSTAL_GREY-LIGHT_BROWN.jpg?v=1793268150",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c09d7406-261f-431c-8afc-2fa8605ed601.jpg?v=1793268150",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_a0caf170-cd2d-40ae-b1bf-02272a99be2d.jpg?v=1793267872",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c09d7406-261f-431c-8afc-2fa8605ed601.jpg?v=1793268150"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110213,9 +109489,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_70b3cd7e-5dbd-49a3-961a-750e186e8d7b.jpg?v=1793268265",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_CHAMPAGNE-LIGHT_GREY.jpg?v=1793268266",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_70b3cd7e-5dbd-49a3-961a-750e186e8d7b.jpg?v=1793268265",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-LIGHTGREEN_a0caf170-cd2d-40ae-b1bf-02272a99be2d.jpg?v=1793267872",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a9d8e1aa-fad0-42e5-b438-9883559f0ab2.jpg?v=1793267872"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_70b3cd7e-5dbd-49a3-961a-750e186e8d7b.jpg?v=1793268265"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110265,18 +109539,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289"
     ],
     "inStock": false,
     "isInquire": true,
@@ -110320,12 +109588,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110353,12 +109618,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7768.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110386,12 +109648,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7759_copy.jpg?v=1778837336"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110419,12 +109678,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7751.jpg?v=1778837348"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110452,12 +109708,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7783copy.jpg?v=1778837290",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7756.jpg?v=1778837289",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7758.jpg?v=1778837324"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7760_copy.jpg?v=1778837360"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110507,18 +109760,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7774copy.jpg?v=1778837409"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7774copy.jpg?v=1778837409"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449"
     ],
     "inStock": false,
     "isInquire": true,
@@ -110562,12 +109809,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7774copy.jpg?v=1778837409"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7761_copy.jpg?v=1778837449"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110595,12 +109839,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7774copy.jpg?v=1778837409",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7764_copy.jpg?v=1778837423"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110628,12 +109869,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7764_copy.jpg?v=1778837423",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7764_copy.jpg?v=1778837423",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7764_copy.jpg?v=1778837423",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7774copy.jpg?v=1778837409"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7764_copy.jpg?v=1778837423"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110661,12 +109899,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7762_copy.jpg?v=1778837436",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7762_copy.jpg?v=1778837436",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7762_copy.jpg?v=1778837436",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7774copy.jpg?v=1778837409"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7762_copy.jpg?v=1778837436"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110694,12 +109929,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7757.jpg?v=1778837464",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7757.jpg?v=1778837464",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7757.jpg?v=1778837464",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7772_copy.jpg?v=1778837449",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7763copy.jpg?v=1778837409",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7774copy.jpg?v=1778837409"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7757.jpg?v=1778837464"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110749,18 +109981,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7767copy.jpg?v=1778837501"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7767copy.jpg?v=1778837501"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529"
     ],
     "inStock": false,
     "isInquire": true,
@@ -110804,12 +110030,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7767copy.jpg?v=1778837501"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7753.jpg?v=1778837529"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110837,12 +110060,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7767copy.jpg?v=1778837501",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7754.jpg?v=1778837513"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110870,12 +110090,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7754.jpg?v=1778837513",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7754.jpg?v=1778837513",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7754.jpg?v=1778837513",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7767copy.jpg?v=1778837501"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7754.jpg?v=1778837513"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110903,12 +110120,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7752.jpg?v=1778837544",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7752.jpg?v=1778837544",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7752.jpg?v=1778837544",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7767copy.jpg?v=1778837501"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7752.jpg?v=1778837544"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110936,12 +110150,9 @@
         "price": 5490,
         "formattedPrice": "₹5,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7755.jpg?v=1778837561",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7755.jpg?v=1778837561",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7755.jpg?v=1778837561",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7777_copy.jpg?v=1778837529",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7749.jpg?v=1778837501",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7767copy.jpg?v=1778837501"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_7755.jpg?v=1778837561"
         ],
         "inStock": false,
         "isInquire": true,
@@ -110991,18 +110202,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047"
     ],
     "inStock": false,
     "isInquire": true,
@@ -111046,12 +110251,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2429_copy.jpg?v=1773471047"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111079,12 +110281,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2711copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1579-2_Large_538334b8-9da2-4330-a197-c8e99b59ab73.jpg?v=1773471047"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111112,12 +110311,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2436_copy.jpg?v=1773471047",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2436_copy.jpg?v=1773471047",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2436_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2711copy.jpg?v=1773471047"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2436_copy.jpg?v=1773471047"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111145,12 +110341,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2433_copy.jpg?v=1773471047",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2433_copy.jpg?v=1773471047",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2433_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2711copy.jpg?v=1773471047"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2433_copy.jpg?v=1773471047"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111178,12 +110371,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2711copy.jpg?v=1773471047"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2430_copy.jpg?v=1773471047"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111211,12 +110401,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2431_copy.jpg?v=1773471047",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2431_copy.jpg?v=1773471047",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2431_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2709_copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2434copy.jpg?v=1773471047",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2711copy.jpg?v=1773471047"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2431_copy.jpg?v=1773471047"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111266,18 +110453,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527"
     ],
     "inStock": false,
     "isInquire": true,
@@ -111321,12 +110502,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2507_copy.jpg?v=1773465527"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111354,12 +110532,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2653copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0431_Large_3d4df02f-6c4e-4ba9-9238-13bceef3e2c0.jpg?v=1773465527"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111387,12 +110562,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2653copy.jpg?v=1773465527"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2500_copy.jpg?v=1773481636"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111420,12 +110592,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2508_copy.jpg?v=1773465527",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2508_copy.jpg?v=1773465527",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2508_copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2653copy.jpg?v=1773465527"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2508_copy.jpg?v=1773465527"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111453,12 +110622,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2502_copy.jpg?v=1773465527",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2502_copy.jpg?v=1773465527",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2502_copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2653copy.jpg?v=1773465527"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2502_copy.jpg?v=1773465527"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111486,12 +110652,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2504_copy.jpg?v=1773465527",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2504_copy.jpg?v=1773465527",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2504_copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2647_copy.jpg?v=1773481636",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2506copy.jpg?v=1773465527",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2653copy.jpg?v=1773465527"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2504_copy.jpg?v=1773465527"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111541,18 +110704,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421"
     ],
     "inStock": false,
     "isInquire": true,
@@ -111596,12 +110753,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111629,12 +110783,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2733copy.jpg?v=1763115395",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2426_copy.jpg?v=1763115421"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111662,12 +110813,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2427_copy.jpg?v=1763115442",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2427_copy.jpg?v=1763115442",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2427_copy.jpg?v=1763115442",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2733copy.jpg?v=1763115395"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2427_copy.jpg?v=1763115442"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111695,12 +110843,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2424_copy.jpg?v=1763115462",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2424_copy.jpg?v=1763115462",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2424_copy.jpg?v=1763115462",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2733copy.jpg?v=1763115395"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2424_copy.jpg?v=1763115462"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111728,12 +110873,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2720_copy.jpg?v=1763115471",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2423copy.jpg?v=1763115395",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2733copy.jpg?v=1763115395"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2428_copy.jpg?v=1763115470"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111783,18 +110925,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493"
     ],
     "inStock": false,
     "isInquire": true,
@@ -111838,12 +110974,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2453_copy.jpg?v=1773469493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111871,12 +111004,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2698copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1148_Large_be766694-ccae-4bc3-8c11-9a1cd2c8888e.jpg?v=1773469493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111904,12 +111034,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2698copy.jpg?v=1773469493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2457_copy.jpg?v=1773469493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111937,12 +111064,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2455_copy.jpg?v=1773469493",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2455_copy.jpg?v=1773469493",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2455_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2698copy.jpg?v=1773469493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2455_copy.jpg?v=1773469493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -111970,12 +111094,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2459_copy.jpg?v=1773469493",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2459_copy.jpg?v=1773469493",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2459_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2698copy.jpg?v=1773469493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2459_copy.jpg?v=1773469493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112003,12 +111124,9 @@
         "price": 7890,
         "formattedPrice": "₹7,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2461_copy.jpg?v=1773469493",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2461_copy.jpg?v=1773469493",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2461_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2703_copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2458copy.jpg?v=1773469493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2698copy.jpg?v=1773469493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2461_copy.jpg?v=1773469493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112058,18 +111176,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2693copy.jpg?v=1763114584"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2693copy.jpg?v=1763114584"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911"
     ],
     "inStock": false,
     "isInquire": true,
@@ -112113,12 +111225,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2693copy.jpg?v=1763114584"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2399_copy.jpg?v=1764065911"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112146,12 +111255,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2693copy.jpg?v=1763114584",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB1612-2_Large_f4116895-52af-4caf-aff5-a03ce2383f96.jpg?v=1763719964"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112179,12 +111285,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2403_copy.jpg?v=1764065911",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2403_copy.jpg?v=1764065911",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2403_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2693copy.jpg?v=1763114584"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2403_copy.jpg?v=1764065911"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112212,12 +111315,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2404_copy.jpg?v=1764065911",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2404_copy.jpg?v=1764065911",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2404_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2693copy.jpg?v=1763114584"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2404_copy.jpg?v=1764065911"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112245,12 +111345,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2394_copy.jpg?v=1764065911",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2394_copy.jpg?v=1764065911",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2394_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2696_copy.jpg?v=1764065911",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2400copy.jpg?v=1763114584",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2693copy.jpg?v=1763114584"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2394_copy.jpg?v=1764065911"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112300,18 +111397,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2716copy.jpg?v=1763115846"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2716copy.jpg?v=1763115846"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564"
     ],
     "inStock": false,
     "isInquire": true,
@@ -112355,12 +111446,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2716copy.jpg?v=1763115846"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2479_copy.jpg?v=1764053564"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112388,12 +111476,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2716copy.jpg?v=1763115846",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RB0010_Large_aed48bef-e3e1-4675-ad1f-daca5ec754ef.jpg?v=1764053564"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112421,12 +111506,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2481_copy.jpg?v=1764053564",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2481_copy.jpg?v=1764053564",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2481_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2716copy.jpg?v=1763115846"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2481_copy.jpg?v=1764053564"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112454,12 +111536,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2483_copy.jpg?v=1764053564",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2483_copy.jpg?v=1764053564",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2483_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2716copy.jpg?v=1763115846"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2483_copy.jpg?v=1764053564"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112487,12 +111566,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2484_copy.jpg?v=1764053564",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2484_copy.jpg?v=1764053564",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2484_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2715_copy.jpg?v=1764053564",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2478copy.jpg?v=1763115846",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2716copy.jpg?v=1763115846"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/DSC_2484_copy.jpg?v=1764053564"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112545,15 +111621,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_MAROON-LIGHT_BROWN.jpg?v=1764069212",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/002-_FOREST_GREEN-GREY.jpg?v=1764069212",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/002_2d3e6874-2558-4799-9c94-2ccc0ec9d896.jpg?v=1764069212"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_MAROON-LIGHT_BROWN.jpg?v=1764069212",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/002-_FOREST_GREEN-GREY.jpg?v=1764069212",
-      "https://cdn.shopify.com/s/files/1/2371/4267/products/002_2d3e6874-2558-4799-9c94-2ccc0ec9d896.jpg?v=1764069212"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212"
     ],
     "inStock": false,
     "isInquire": true,
@@ -112600,9 +111672,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-_MAROON-LIGHT_BROWN.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/002-_FOREST_GREEN-GREY.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_2d3e6874-2558-4799-9c94-2ccc0ec9d896.jpg?v=1764069212"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7bfc4c3d-b048-478a-997b-3c429d14ef41.jpg?v=1764069212"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112633,9 +111703,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_93435d1e-8389-49b8-b16d-03e452407f24.jpg?v=1763544066",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_PINK.jpg?v=1763544066",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_93435d1e-8389-49b8-b16d-03e452407f24.jpg?v=1763544066",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/tokiosun1_e91ab9b0-1ecd-4b92-9e7d-05c6682c3b2e.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/tokiosun2_fcab386f-a1c2-4ced-9f81-b9278adeb399.jpg?v=1764069212"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_93435d1e-8389-49b8-b16d-03e452407f24.jpg?v=1763544066"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112666,9 +111734,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/products/002_2d3e6874-2558-4799-9c94-2ccc0ec9d896.jpg?v=1764069212",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/products/002-_FOREST_GREEN-GREY.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_2d3e6874-2558-4799-9c94-2ccc0ec9d896.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_PINK.jpg?v=1763544066",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_93435d1e-8389-49b8-b16d-03e452407f24.jpg?v=1763544066"
+          "https://cdn.shopify.com/s/files/1/2371/4267/products/002_2d3e6874-2558-4799-9c94-2ccc0ec9d896.jpg?v=1764069212"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112699,9 +111765,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_7b25a668-2141-4e0b-834b-bccb9773a45f.jpg?v=1764069212",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-_TEAL_BLUE-AMBER.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_7b25a668-2141-4e0b-834b-bccb9773a45f.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_PINK.jpg?v=1763544066",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_93435d1e-8389-49b8-b16d-03e452407f24.jpg?v=1763544066"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_7b25a668-2141-4e0b-834b-bccb9773a45f.jpg?v=1764069212"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112732,9 +111796,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_6c96aa90-b2ac-4a45-a3ab-d1aae58d03b2.jpg?v=1764069212",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-_CRYSTAL-GREY_GRADIENT.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_6c96aa90-b2ac-4a45-a3ab-d1aae58d03b2.jpg?v=1764069212",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_PINK.jpg?v=1763544066",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_93435d1e-8389-49b8-b16d-03e452407f24.jpg?v=1763544066"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_6c96aa90-b2ac-4a45-a3ab-d1aae58d03b2.jpg?v=1764069212"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112787,15 +111849,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TEALBLUE-ORANGE_b4c4c8a7-e1dd-45f0-8e37-7e279d4dd4f1.jpg?v=1764056543",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_BLUE.jpg?v=1763548805",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TEALBLUE-ORANGE_b4c4c8a7-e1dd-45f0-8e37-7e279d4dd4f1.jpg?v=1764056543",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_BLUE.jpg?v=1763548805",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543"
     ],
     "inStock": false,
     "isInquire": true,
@@ -112842,9 +111900,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TEALBLUE-ORANGE_b4c4c8a7-e1dd-45f0-8e37-7e279d4dd4f1.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_BLUE.jpg?v=1763548805",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_75605bac-a8cd-479e-a2ee-8b2c4f63ea89.jpg?v=1764056543"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112875,9 +111931,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_BLUE.jpg?v=1763548805",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/perrysun1.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/perrysun2.jpg?v=1764056543"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112908,9 +111962,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_fbdce973-9fcc-4500-a9ce-1fda093db7d8.jpg?v=1764056543",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-AMBER_20a39e9c-6724-440b-a99b-e8ffac8fc3ff.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_fbdce973-9fcc-4500-a9ce-1fda093db7d8.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_BLUE.jpg?v=1763548805",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_fbdce973-9fcc-4500-a9ce-1fda093db7d8.jpg?v=1764056543"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112941,9 +111993,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_3e25da21-e3d2-4f9e-80e6-0d0dff14bd1e.jpg?v=1764056543",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREEN-LIGHTGREEN_de73d86c-d97d-4d2a-8105-c9777a1e9895.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_3e25da21-e3d2-4f9e-80e6-0d0dff14bd1e.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_BLUE.jpg?v=1763548805",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_3e25da21-e3d2-4f9e-80e6-0d0dff14bd1e.jpg?v=1764056543"
         ],
         "inStock": false,
         "isInquire": true,
@@ -112974,9 +112024,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8ba3caa4-4c9b-4e57-b144-4de79fb9371b.jpg?v=1764056543",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREY-GREY_1429a144-ddf0-4e03-be3a-dcdd6ede73ea.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8ba3caa4-4c9b-4e57-b144-4de79fb9371b.jpg?v=1764056543",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-LIGHT_BLUE.jpg?v=1763548805",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_5e45f754-bfe2-4859-abf0-8c4cc19d356e.jpg?v=1763548805"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_8ba3caa4-4c9b-4e57-b144-4de79fb9371b.jpg?v=1764056543"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113030,18 +112078,12 @@
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-BERRY.jpg?v=1763546086",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001_6f4bd544-a9de-430b-a838-4a02ac81e388.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f443d21e-a59e-4f98-87b7-b9c5c5b5c2ad.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_18828ae4-1f96-4967-88a0-a1ec80f2a315.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREEN-LIGHTGREEN.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1b0b06db-1c0e-4ead-8697-ac5a5d0ddc53.jpg?v=1763546086"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_18828ae4-1f96-4967-88a0-a1ec80f2a315.jpg?v=1763546086"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-BERRY.jpg?v=1763546086",
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001_6f4bd544-a9de-430b-a838-4a02ac81e388.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f443d21e-a59e-4f98-87b7-b9c5c5b5c2ad.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_18828ae4-1f96-4967-88a0-a1ec80f2a315.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREEN-LIGHTGREEN.jpg?v=1763546086",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1b0b06db-1c0e-4ead-8697-ac5a5d0ddc53.jpg?v=1763546086"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_18828ae4-1f96-4967-88a0-a1ec80f2a315.jpg?v=1763546086"
     ],
     "inStock": false,
     "isInquire": true,
@@ -113089,10 +112131,7 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-BERRY.jpg?v=1763546086",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_6f4bd544-a9de-430b-a838-4a02ac81e388.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f443d21e-a59e-4f98-87b7-b9c5c5b5c2ad.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_18828ae4-1f96-4967-88a0-a1ec80f2a315.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREEN-LIGHTGREEN.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1b0b06db-1c0e-4ead-8697-ac5a5d0ddc53.jpg?v=1763546086"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_18828ae4-1f96-4967-88a0-a1ec80f2a315.jpg?v=1763546086"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113123,9 +112162,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_0f7bc9e3-e31e-4db2-85a0-f0da0b0f1f13.jpg?v=1763546086",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-_TORTOISE-_AMBER.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_0f7bc9e3-e31e-4db2-85a0-f0da0b0f1f13.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_5689ad92-7bb6-4304-8104-b8cdd9553085.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-BERRY.jpg?v=1763546086"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_0f7bc9e3-e31e-4db2-85a0-f0da0b0f1f13.jpg?v=1763546086"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113156,9 +112193,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1b0b06db-1c0e-4ead-8697-ac5a5d0ddc53.jpg?v=1763546086",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREEN-LIGHTGREEN.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1b0b06db-1c0e-4ead-8697-ac5a5d0ddc53.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-BERRY.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_6f4bd544-a9de-430b-a838-4a02ac81e388.jpg?v=1763546086"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_1b0b06db-1c0e-4ead-8697-ac5a5d0ddc53.jpg?v=1763546086"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113189,9 +112224,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1e797a74-eb8e-4a96-b604-d25f4063ee94.jpg?v=1763546086",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALGREY-GREY.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1e797a74-eb8e-4a96-b604-d25f4063ee94.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-BERRY.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_6f4bd544-a9de-430b-a838-4a02ac81e388.jpg?v=1763546086"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_1e797a74-eb8e-4a96-b604-d25f4063ee94.jpg?v=1763546086"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113222,9 +112255,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_1c5d4847-42bf-482e-9784-2c5c29575747.jpg?v=1763546086",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-TEALBLUE-ORANGE.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_1c5d4847-42bf-482e-9784-2c5c29575747.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-_BLACK-BERRY.jpg?v=1763546086",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_6f4bd544-a9de-430b-a838-4a02ac81e388.jpg?v=1763546086"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_1c5d4847-42bf-482e-9784-2c5c29575747.jpg?v=1763546086"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113277,15 +112308,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_4.webp?v=1783591123",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_1.webp?v=1783591123",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b4b11bf6-a06d-47a9-9339-3a0eb674c7d7.jpg?v=1749316867"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_4.webp?v=1783591123",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_1.webp?v=1783591123",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b4b11bf6-a06d-47a9-9339-3a0eb674c7d7.jpg?v=1749316867"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696"
     ],
     "inStock": false,
     "isInquire": true,
@@ -113332,9 +112359,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_4.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_1.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b4b11bf6-a06d-47a9-9339-3a0eb674c7d7.jpg?v=1749316867"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113365,9 +112390,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b4b11bf6-a06d-47a9-9339-3a0eb674c7d7.jpg?v=1749316867",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_1.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b4b11bf6-a06d-47a9-9339-3a0eb674c7d7.jpg?v=1749316867",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_4.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b4b11bf6-a06d-47a9-9339-3a0eb674c7d7.jpg?v=1749316867"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113398,9 +112421,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_dbe6e967-dc4f-4f12-8911-a7d8232d3952.jpg?v=1749316867",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_3.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_dbe6e967-dc4f-4f12-8911-a7d8232d3952.jpg?v=1749316867",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_4.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_dbe6e967-dc4f-4f12-8911-a7d8232d3952.jpg?v=1749316867"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113431,9 +112452,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_2478105f-621a-42c5-9cdb-bfc709ec48b0.jpg?v=1749316867",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_2.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_2478105f-621a-42c5-9cdb-bfc709ec48b0.jpg?v=1749316867",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/image1_4.webp?v=1783591123",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_7440467a-2f48-493a-bdac-3f394ed34358.jpg?v=1749213696"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_2478105f-621a-42c5-9cdb-bfc709ec48b0.jpg?v=1749316867"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113486,15 +112505,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-AMBER.jpg?v=1749214496",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_58bba8ae-652f-440a-943d-a1722e4e39e5.jpg?v=1749214496"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-AMBER.jpg?v=1749214496",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_58bba8ae-652f-440a-943d-a1722e4e39e5.jpg?v=1749214496"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496"
     ],
     "inStock": false,
     "isInquire": true,
@@ -113541,9 +112556,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-AMBER.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_58bba8ae-652f-440a-943d-a1722e4e39e5.jpg?v=1749214496"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113571,11 +112584,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_58bba8ae-652f-440a-943d-a1722e4e39e5.jpg?v=1749214496",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-AMBER.jpg?v=1749214496",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C1_58bba8ae-652f-440a-943d-a1722e4e39e5.jpg?v=1749214496"
         ],
         "inStock": false,
@@ -113604,12 +112615,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-GREY.jpg?v=1749214496",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-GREY.jpg?v=1749214496",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-GREY.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-AMBER.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-BLACK-GREY.jpg?v=1749214496"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113637,12 +112645,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-LIGHTGREEN.jpg?v=1749124401",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-LIGHTGREEN.jpg?v=1749124401",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-LIGHTGREEN.jpg?v=1749124401",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-AMBER.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBLUE-LIGHTGREEN.jpg?v=1749124401"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113670,12 +112675,9 @@
         "price": 6890,
         "formattedPrice": "₹6,890",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREENGRADIENT.jpg?v=1749124401",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREENGRADIENT.jpg?v=1749124401",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREENGRADIENT.jpg?v=1749124401",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_7cab6815-076e-4660-a9fd-d75e2dfcac9f.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-AMBER.jpg?v=1749214496",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-CRYSTALBROWN-LIGHTBROWN.jpg?v=1749214496"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREENGRADIENT.jpg?v=1749124401"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113728,15 +112730,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBLUE-GREY.jpg?v=1749317676",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3d41f103-4c94-4e46-93f0-3550717d985d.jpg?v=1749317676"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBLUE-GREY.jpg?v=1749317676",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3d41f103-4c94-4e46-93f0-3550717d985d.jpg?v=1749317676"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
     ],
     "inStock": false,
     "isInquire": true,
@@ -113783,9 +112781,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBLUE-GREY.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3d41f103-4c94-4e46-93f0-3550717d985d.jpg?v=1749317676"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113816,9 +112812,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_79a41c5a-ea2d-4fa0-9baa-24330bc9a903.jpg?v=1749317676",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_0016429b-584a-43b8-891e-5eccb1ca6cb3.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_79a41c5a-ea2d-4fa0-9baa-24330bc9a903.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_79a41c5a-ea2d-4fa0-9baa-24330bc9a903.jpg?v=1749317676"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113849,9 +112843,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a020adbd-da10-41e7-90be-7c5aff75f0ef.jpg?v=1749317676",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALBROWN-BROWN.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a020adbd-da10-41e7-90be-7c5aff75f0ef.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a020adbd-da10-41e7-90be-7c5aff75f0ef.jpg?v=1749317676"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113882,9 +112874,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c1e71bda-56e9-4f20-8e28-e04fdf18240c.jpg?v=1749317676",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTAL-GREEN.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c1e71bda-56e9-4f20-8e28-e04fdf18240c.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_c1e71bda-56e9-4f20-8e28-e04fdf18240c.jpg?v=1749317676"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113915,9 +112905,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3d41f103-4c94-4e46-93f0-3550717d985d.jpg?v=1749317676",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBLUE-GREY.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3d41f103-4c94-4e46-93f0-3550717d985d.jpg?v=1749317676",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_3d41f103-4c94-4e46-93f0-3550717d985d.jpg?v=1749317676"
         ],
         "inStock": false,
         "isInquire": true,
@@ -113948,9 +112936,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_ad47ca89-bf82-4ebb-a216-e9b6357853a2.jpg?v=1749317660",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-CRYSTALGREEN-AMBER.jpg?v=1749317660",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_ad47ca89-bf82-4ebb-a216-e9b6357853a2.jpg?v=1749317660",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTPINK.jpg?v=1764572498",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_42bbf9e1-fdca-4fa6-9e64-f59b34e12252.jpg?v=1764572498"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_ad47ca89-bf82-4ebb-a216-e9b6357853a2.jpg?v=1749317660"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114003,15 +112989,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_cde4e3b7-89f3-4fc5-a5f0-f2248a64b1af.jpg?v=1749317932",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTAL-BROWN.jpg?v=1749317932",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_309cb3e0-a588-492c-89fe-5da9abae4349.jpg?v=1749317932"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_cde4e3b7-89f3-4fc5-a5f0-f2248a64b1af.jpg?v=1749317932",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTAL-BROWN.jpg?v=1749317932",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_309cb3e0-a588-492c-89fe-5da9abae4349.jpg?v=1749317932"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932"
     ],
     "inStock": false,
     "isInquire": true,
@@ -114058,9 +113040,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_cde4e3b7-89f3-4fc5-a5f0-f2248a64b1af.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTAL-BROWN.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_309cb3e0-a588-492c-89fe-5da9abae4349.jpg?v=1749317932"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_2d8afa69-2b72-4e7f-b26b-86ed0b3bdbbb.jpg?v=1749317932"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114091,9 +113071,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8b6cd9a9-e7c8-40d1-b1c2-482825f216bd.jpg?v=1749317932",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_5cee41d5-b7cf-4df6-9311-adeabb58f97b.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8b6cd9a9-e7c8-40d1-b1c2-482825f216bd.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-ORANGE-AMBER.jpg?v=1749218299",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_589b0661-77f7-43f9-a91f-874cfa965515.jpg?v=1749218299"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8b6cd9a9-e7c8-40d1-b1c2-482825f216bd.jpg?v=1749317932"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114124,9 +113102,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_75b1cb53-ff92-4552-803c-d7dc426c879c.jpg?v=1749317932",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-GREEN.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_75b1cb53-ff92-4552-803c-d7dc426c879c.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-ORANGE-AMBER.jpg?v=1749218299",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_589b0661-77f7-43f9-a91f-874cfa965515.jpg?v=1749218299"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_75b1cb53-ff92-4552-803c-d7dc426c879c.jpg?v=1749317932"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114157,9 +113133,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_a88c71a2-18d4-453e-aecf-3109e8fefd94.jpg?v=1749317932",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-BROWN.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_a88c71a2-18d4-453e-aecf-3109e8fefd94.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-ORANGE-AMBER.jpg?v=1749218299",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_589b0661-77f7-43f9-a91f-874cfa965515.jpg?v=1749218299"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_a88c71a2-18d4-453e-aecf-3109e8fefd94.jpg?v=1749317932"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114190,9 +113164,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_309cb3e0-a588-492c-89fe-5da9abae4349.jpg?v=1749317932",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTAL-BROWN.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_309cb3e0-a588-492c-89fe-5da9abae4349.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006-ORANGE-AMBER.jpg?v=1749218299",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_589b0661-77f7-43f9-a91f-874cfa965515.jpg?v=1749218299"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_309cb3e0-a588-492c-89fe-5da9abae4349.jpg?v=1749317932"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114223,9 +113195,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_589b0661-77f7-43f9-a91f-874cfa965515.jpg?v=1749218299",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-ORANGE-AMBER.jpg?v=1749218299",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_589b0661-77f7-43f9-a91f-874cfa965515.jpg?v=1749218299",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01139.jpg?v=1749317932",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_cde4e3b7-89f3-4fc5-a5f0-f2248a64b1af.jpg?v=1749317932"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_589b0661-77f7-43f9-a91f-874cfa965515.jpg?v=1749218299"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114275,22 +113245,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-LIGHTPINK.jpg?v=1749316627",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002GL.jpg?v=1749316627",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_1ab90061-5d2b-42b3-9129-e58f65a8e7f2.jpg?v=1749316627",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-LIGHTPINK.jpg?v=1749316627",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002GL.jpg?v=1749316627",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_1ab90061-5d2b-42b3-9129-e58f65a8e7f2.jpg?v=1749316627",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228"
     ],
     "inStock": false,
     "isInquire": true,
@@ -114334,14 +113294,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-LIGHTPINK.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002GL.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_1ab90061-5d2b-42b3-9129-e58f65a8e7f2.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114369,11 +113324,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_1ab90061-5d2b-42b3-9129-e58f65a8e7f2.jpg?v=1749316627",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_356349d4-4e01-4f1f-86f5-bd3e2c360426.jpg?v=1749316627",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_1ab90061-5d2b-42b3-9129-e58f65a8e7f2.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-PURPLEGRADIENT.jpg?v=1749316627",
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001_356349d4-4e01-4f1f-86f5-bd3e2c360426.jpg?v=1749316627"
         ],
         "inStock": false,
@@ -114402,12 +113355,10 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-PURPLEGRADIENT.jpg?v=1749316627",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_356349d4-4e01-4f1f-86f5-bd3e2c360426.jpg?v=1749316627",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-PURPLEGRADIENT.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_356349d4-4e01-4f1f-86f5-bd3e2c360426.jpg?v=1749316627"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114435,12 +113386,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-LIGHTPINK.jpg?v=1749316627",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-LIGHTPINK.jpg?v=1749316627",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-LIGHTPINK.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-LIGHTPINK.jpg?v=1749316627"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114468,12 +113416,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-BROWN.jpg?v=1749482644",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003SB.jpg?v=1749482644",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-BROWN.jpg?v=1749482644",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-BROWN.jpg?v=1749482644",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003SB.jpg?v=1749482644",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-GREYGRADIENT_fc318e0e-cd2f-4c54-9b00-487acff49f6d.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003SG.jpg?v=1749316627"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-BROWN.jpg?v=1749482644"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114501,12 +113446,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-GREYGRADIENT_fc318e0e-cd2f-4c54-9b00-487acff49f6d.jpg?v=1749316627",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-GREYGRADIENT_fc318e0e-cd2f-4c54-9b00-487acff49f6d.jpg?v=1749316627",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-GREYGRADIENT_fc318e0e-cd2f-4c54-9b00-487acff49f6d.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-GREYGRADIENT_fc318e0e-cd2f-4c54-9b00-487acff49f6d.jpg?v=1749316627"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114534,12 +113476,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREYGRADIENT.jpg?v=1749316627",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004GG_503260dc-618e-45d6-b61d-752887e2a4fb.jpg?v=1749316627",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREYGRADIENT.jpg?v=1749316627",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREYGRADIENT.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004GG_503260dc-618e-45d6-b61d-752887e2a4fb.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_2176ab72-16c1-49bc-8b9b-5b32fb465e3a.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004GL.jpg?v=1749316627"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREYGRADIENT.jpg?v=1749316627"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114567,12 +113506,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_2176ab72-16c1-49bc-8b9b-5b32fb465e3a.jpg?v=1749316627",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_2176ab72-16c1-49bc-8b9b-5b32fb465e3a.jpg?v=1749316627",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_2176ab72-16c1-49bc-8b9b-5b32fb465e3a.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BG_0b7eb8b4-9d53-4617-944b-984c1f50bd60.jpg?v=1749316627",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREEN.jpg?v=1749218228",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002GG.jpg?v=1749218228"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_2176ab72-16c1-49bc-8b9b-5b32fb465e3a.jpg?v=1749316627"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114625,15 +113561,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREEN.jpg?v=1749213739",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_8815c7eb-a538-4da7-8ef4-f712cde02684.jpg?v=1749213739",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_06f1b76e-9370-4724-887d-1b8975032d01.jpg?v=1749213739"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREEN.jpg?v=1749213739",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_8815c7eb-a538-4da7-8ef4-f712cde02684.jpg?v=1749213739",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_06f1b76e-9370-4724-887d-1b8975032d01.jpg?v=1749213739"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739"
     ],
     "inStock": false,
     "isInquire": true,
@@ -114680,9 +113612,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREEN.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_8815c7eb-a538-4da7-8ef4-f712cde02684.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_06f1b76e-9370-4724-887d-1b8975032d01.jpg?v=1749213739"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114713,9 +113643,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_06f1b76e-9370-4724-887d-1b8975032d01.jpg?v=1749213739",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_8815c7eb-a538-4da7-8ef4-f712cde02684.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_06f1b76e-9370-4724-887d-1b8975032d01.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREEN.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_06f1b76e-9370-4724-887d-1b8975032d01.jpg?v=1749213739"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114746,9 +113674,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6e64ddd7-88d5-4d96-8017-309bd37845e6.jpg?v=1749213739",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GREY-LIGHTGREEN.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6e64ddd7-88d5-4d96-8017-309bd37845e6.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREEN.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_6e64ddd7-88d5-4d96-8017-309bd37845e6.jpg?v=1749213739"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114779,9 +113705,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_a766be57-7557-4d7e-a75e-a43d73b35086.jpg?v=1749126059",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-BROWN-BROWNGRADIENT.jpg?v=1749126059",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_a766be57-7557-4d7e-a75e-a43d73b35086.jpg?v=1749126059",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREEN.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_a766be57-7557-4d7e-a75e-a43d73b35086.jpg?v=1749126059"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114812,9 +113736,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_aede25ea-d249-4762-b5b4-33acb910c67f.jpg?v=1749126059",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-SILVER-BROWN.jpg?v=1749126059",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_aede25ea-d249-4762-b5b4-33acb910c67f.jpg?v=1749126059",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREEN.jpg?v=1749213739",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_f9ae452b-17e5-4219-93ac-0c7f3d08ab3a.jpg?v=1749213739"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_aede25ea-d249-4762-b5b4-33acb910c67f.jpg?v=1749126059"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114867,15 +113789,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_5658e19a-4a48-4b08-a871-67689766caf9.jpg?v=1749126799",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10167_-_Copy_3.jpg?v=1749314859",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_117a1bcb-4b23-4c51-9471-2e6233e06018.jpg?v=1749314859"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_5658e19a-4a48-4b08-a871-67689766caf9.jpg?v=1749126799",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10167_-_Copy_3.jpg?v=1749314859",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_117a1bcb-4b23-4c51-9471-2e6233e06018.jpg?v=1749314859"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799"
     ],
     "inStock": false,
     "isInquire": true,
@@ -114922,9 +113840,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_5658e19a-4a48-4b08-a871-67689766caf9.jpg?v=1749126799",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10167_-_Copy_3.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_117a1bcb-4b23-4c51-9471-2e6233e06018.jpg?v=1749314859"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114955,9 +113871,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1ef69d93-01de-40f5-8497-d9d256601f99.jpg?v=1749314859",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_117a1bcb-4b23-4c51-9471-2e6233e06018.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1ef69d93-01de-40f5-8497-d9d256601f99.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_5658e19a-4a48-4b08-a871-67689766caf9.jpg?v=1749126799",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_1ef69d93-01de-40f5-8497-d9d256601f99.jpg?v=1749314859"
         ],
         "inStock": false,
         "isInquire": true,
@@ -114988,9 +113902,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_199f433b-6917-4155-b613-e4009f497b8a.jpg?v=1749314859",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-OLIVEGREEN-GREEN_6a361aac-7c09-49a9-b6e4-d4bcd2726820.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_199f433b-6917-4155-b613-e4009f497b8a.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_5658e19a-4a48-4b08-a871-67689766caf9.jpg?v=1749126799",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_199f433b-6917-4155-b613-e4009f497b8a.jpg?v=1749314859"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115021,9 +113933,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_f346c85a-caa6-442c-8bd4-cd83a133c058.jpg?v=1749314859",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-BROWN_fff14aef-43f5-42bb-88d7-ba33844bf470.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_f346c85a-caa6-442c-8bd4-cd83a133c058.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_5658e19a-4a48-4b08-a871-67689766caf9.jpg?v=1749126799",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_f346c85a-caa6-442c-8bd4-cd83a133c058.jpg?v=1749314859"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115054,9 +113964,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_321cb2c2-7dfa-496f-9116-643319319337.jpg?v=1749314859",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-HONEY-LIGHTGREY.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_321cb2c2-7dfa-496f-9116-643319319337.jpg?v=1749314859",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_5658e19a-4a48-4b08-a871-67689766caf9.jpg?v=1749126799",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_1d057a5b-0f92-4b2b-b72a-373096c7e8b4.jpg?v=1749126799"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_321cb2c2-7dfa-496f-9116-643319319337.jpg?v=1749314859"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115106,18 +114014,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002SB_9552a600-4969-462c-8880-3401d27662b8.jpg?v=1749213551"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002SB_9552a600-4969-462c-8880-3401d27662b8.jpg?v=1749213551"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551"
     ],
     "inStock": false,
     "isInquire": true,
@@ -115161,12 +114063,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002SB_9552a600-4969-462c-8880-3401d27662b8.jpg?v=1749213551"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115194,12 +114093,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002SB_9552a600-4969-462c-8880-3401d27662b8.jpg?v=1749213551"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115227,12 +114123,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTGREEN_8580988c-05ac-44ef-98f5-49ecd156a6b3.jpg?v=1749314453",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BLG.jpg?v=1749314453",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTGREEN_8580988c-05ac-44ef-98f5-49ecd156a6b3.jpg?v=1749314453",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTGREEN_8580988c-05ac-44ef-98f5-49ecd156a6b3.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BLG.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_3fa74a87-53a1-438d-96fa-286b187e60d7.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-LIGHTGREEN_8580988c-05ac-44ef-98f5-49ecd156a6b3.jpg?v=1749314453"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115260,12 +114153,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BROWN_2c00b756-9a77-4b83-a1ec-7ba316a9b011.jpg?v=1749314453",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BROWN_2c00b756-9a77-4b83-a1ec-7ba316a9b011.jpg?v=1749314453",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BROWN_2c00b756-9a77-4b83-a1ec-7ba316a9b011.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002SB_9552a600-4969-462c-8880-3401d27662b8.jpg?v=1749213551",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002SBR_feeea005-c8f6-4ee5-9470-4f7d50d4e018.jpg?v=1749314453"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BROWN_2c00b756-9a77-4b83-a1ec-7ba316a9b011.jpg?v=1749314453"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115293,12 +114183,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREYGRADIENT_3b3dc133-c8ac-454d-9670-373dfbcb8629.jpg?v=1749314453",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003GGG.jpg?v=1749314453",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREYGRADIENT_3b3dc133-c8ac-454d-9670-373dfbcb8629.jpg?v=1749314453",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREYGRADIENT_3b3dc133-c8ac-454d-9670-373dfbcb8629.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003GGG.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-LIGHTPINK_695d42ea-e636-4aeb-a15e-0bc8458cbd3a.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003GLP.jpg?v=1749314453"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-GREYGRADIENT_3b3dc133-c8ac-454d-9670-373dfbcb8629.jpg?v=1749314453"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115326,12 +114213,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-LIGHTPINK_695d42ea-e636-4aeb-a15e-0bc8458cbd3a.jpg?v=1749314453",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-LIGHTPINK_695d42ea-e636-4aeb-a15e-0bc8458cbd3a.jpg?v=1749314453",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-LIGHTPINK_695d42ea-e636-4aeb-a15e-0bc8458cbd3a.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002SB_9552a600-4969-462c-8880-3401d27662b8.jpg?v=1749213551"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-GOLD-LIGHTPINK_695d42ea-e636-4aeb-a15e-0bc8458cbd3a.jpg?v=1749314453"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115359,12 +114243,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREEN_dda3f615-ed2c-4a5b-a2bc-fd4afb7d8fdc.jpg?v=1749314453",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004GG_191b5c2a-7a1a-41ca-8ae9-df80edd45ef0.jpg?v=1749314453",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREEN_dda3f615-ed2c-4a5b-a2bc-fd4afb7d8fdc.jpg?v=1749314453",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREEN_dda3f615-ed2c-4a5b-a2bc-fd4afb7d8fdc.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004GG_191b5c2a-7a1a-41ca-8ae9-df80edd45ef0.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-BLUEGRADIENT_881857c8-8e42-4187-9f1b-fac7493bd2c5.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004GBG.jpg?v=1749314453"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-GREEN_dda3f615-ed2c-4a5b-a2bc-fd4afb7d8fdc.jpg?v=1749314453"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115392,12 +114273,9 @@
         "price": 7490,
         "formattedPrice": "₹7,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-BLUEGRADIENT_881857c8-8e42-4187-9f1b-fac7493bd2c5.jpg?v=1749314453",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-BLUEGRADIENT_881857c8-8e42-4187-9f1b-fac7493bd2c5.jpg?v=1749314453",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-BLUEGRADIENT_881857c8-8e42-4187-9f1b-fac7493bd2c5.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001BGG.jpg?v=1749314453",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-SILVER-BLUE_c0bd5c61-0d7d-452a-ad86-c4e77be27e1d.jpg?v=1749213551",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002SB_9552a600-4969-462c-8880-3401d27662b8.jpg?v=1749213551"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-BLUEGRADIENT_881857c8-8e42-4187-9f1b-fac7493bd2c5.jpg?v=1749314453"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115450,15 +114328,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-GREENGRADIENT.jpg?v=1749531356",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b977aeae-82ca-4a17-95d8-ca690a57ea2a.jpg?v=1749531356"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-GREENGRADIENT.jpg?v=1749531356",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b977aeae-82ca-4a17-95d8-ca690a57ea2a.jpg?v=1749531356"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
     ],
     "inStock": false,
     "isInquire": true,
@@ -115505,9 +114379,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-GREENGRADIENT.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b977aeae-82ca-4a17-95d8-ca690a57ea2a.jpg?v=1749531356"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115538,9 +114410,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_e083323a-bf9f-4509-853a-aea4c423d3c9.jpg?v=1749531356",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_ca950093-c4db-4bea-9dd0-70c339f48dbf.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_e083323a-bf9f-4509-853a-aea4c423d3c9.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_e083323a-bf9f-4509-853a-aea4c423d3c9.jpg?v=1749531356"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115571,9 +114441,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8b7496e2-cea1-4e8b-8584-40074c4ce377.jpg?v=1749531356",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREY_700c92c4-461b-4521-8546-9b64f0adfd3b.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8b7496e2-cea1-4e8b-8584-40074c4ce377.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_8b7496e2-cea1-4e8b-8584-40074c4ce377.jpg?v=1749531356"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115604,9 +114472,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b977aeae-82ca-4a17-95d8-ca690a57ea2a.jpg?v=1749531356",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-HONEY-GREENGRADIENT.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b977aeae-82ca-4a17-95d8-ca690a57ea2a.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b977aeae-82ca-4a17-95d8-ca690a57ea2a.jpg?v=1749531356"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115637,9 +114503,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d8e4559a-53bc-4953-836f-7ba402c27a2e.jpg?v=1749531356",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBLUE-BLUE.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d8e4559a-53bc-4953-836f-7ba402c27a2e.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d8e4559a-53bc-4953-836f-7ba402c27a2e.jpg?v=1749531356"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115670,9 +114534,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_91570def-16d7-463c-a680-b60a5643f0c9.jpg?v=1749531356",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-OLIVEGREEN-GREY.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_91570def-16d7-463c-a680-b60a5643f0c9.jpg?v=1749531356",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTAL-BLUEGRADIENT.jpg?v=1749218114",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_ec1c271e-e815-41ee-ae48-486618f193de.jpg?v=1749218114"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_91570def-16d7-463c-a680-b60a5643f0c9.jpg?v=1749531356"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115725,15 +114587,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9953_-_Copy_2.jpg?v=1749314733",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_9f20b39b-da91-442f-8d98-eae0e119ea44.jpg?v=1749314733"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9953_-_Copy_2.jpg?v=1749314733",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_9f20b39b-da91-442f-8d98-eae0e119ea44.jpg?v=1749314733"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
     ],
     "inStock": false,
     "isInquire": true,
@@ -115780,9 +114638,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9953_-_Copy_2.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_9f20b39b-da91-442f-8d98-eae0e119ea44.jpg?v=1749314733"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115813,9 +114669,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_de33515a-ab1d-45aa-8605-e0f2071173ec.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_9f20b39b-da91-442f-8d98-eae0e119ea44.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_de33515a-ab1d-45aa-8605-e0f2071173ec.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_de33515a-ab1d-45aa-8605-e0f2071173ec.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115846,9 +114700,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33678ac7-8e19-4d0b-89a1-340b6d24b796.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREEN_890fbf57-61e5-4a97-a755-47c4c60f78e8.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33678ac7-8e19-4d0b-89a1-340b6d24b796.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_33678ac7-8e19-4d0b-89a1-340b6d24b796.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115879,9 +114731,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d375e363-c16d-4ffe-8b44-885cb9b9729e.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALRED-BLUEGRADIENT.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d375e363-c16d-4ffe-8b44-885cb9b9729e.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d375e363-c16d-4ffe-8b44-885cb9b9729e.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115912,9 +114762,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_22a92f7a-560b-44f9-a49e-3a29f5b7fca4.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-MARBLEGREY-GREENGRADIENT.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_22a92f7a-560b-44f9-a49e-3a29f5b7fca4.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_22a92f7a-560b-44f9-a49e-3a29f5b7fca4.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115945,9 +114793,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/006_b591ed43-85a3-4ce4-bd34-a2331d149a54.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/006-CRYSTALGREEN-GREYGRADIENT.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_b591ed43-85a3-4ce4-bd34-a2331d149a54.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/006_b591ed43-85a3-4ce4-bd34-a2331d149a54.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -115978,9 +114824,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/007_d2ebba68-7d5d-49fb-8e7e-006acaf4dd15.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/007-CRYSTALPURPLE-BROWN.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_d2ebba68-7d5d-49fb-8e7e-006acaf4dd15.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/007_d2ebba68-7d5d-49fb-8e7e-006acaf4dd15.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116011,9 +114855,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/008_599b2da5-f5b5-4a5e-976e-f05fca33192b.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/008-CRYSTALBLUE-GREYGRADIENT.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_599b2da5-f5b5-4a5e-976e-f05fca33192b.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/008_599b2da5-f5b5-4a5e-976e-f05fca33192b.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116044,9 +114886,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/009_4d815d50-ddae-43ed-b5d7-24f2f71b6ac8.jpg?v=1749314733",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/009-OLIVEGREEN-BROWN.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/009_4d815d50-ddae-43ed-b5d7-24f2f71b6ac8.jpg?v=1749314733",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-MARBLEGREEN-GREY.jpg?v=1749216489",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_b28db140-14d6-4bd5-8f6e-672bc9542c33.jpg?v=1749216489"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/009_4d815d50-ddae-43ed-b5d7-24f2f71b6ac8.jpg?v=1749314733"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116099,15 +114939,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN_53eef771-8c6d-47fc-9ce0-949df48eaac3.jpg?v=1749213808",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9534_-_Copy_4.jpg?v=1749315600",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_7247453e-20d9-460c-92f4-88052bb974a9.jpg?v=1749315600"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN_53eef771-8c6d-47fc-9ce0-949df48eaac3.jpg?v=1749213808",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9534_-_Copy_4.jpg?v=1749315600",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_7247453e-20d9-460c-92f4-88052bb974a9.jpg?v=1749315600"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808"
     ],
     "inStock": false,
     "isInquire": true,
@@ -116154,9 +114990,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN_53eef771-8c6d-47fc-9ce0-949df48eaac3.jpg?v=1749213808",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9534_-_Copy_4.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_7247453e-20d9-460c-92f4-88052bb974a9.jpg?v=1749315600"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116187,9 +115021,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_edd39824-3c71-4912-b5d8-fc04a04721a2.jpg?v=1749315600",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_7247453e-20d9-460c-92f4-88052bb974a9.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_edd39824-3c71-4912-b5d8-fc04a04721a2.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN_53eef771-8c6d-47fc-9ce0-949df48eaac3.jpg?v=1749213808",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_edd39824-3c71-4912-b5d8-fc04a04721a2.jpg?v=1749315600"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116220,9 +115052,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_f0989957-83d9-444d-ad3a-3edcfe9c3fce.jpg?v=1749315600",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-STRIPEDTORTOISE-GREEN.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_f0989957-83d9-444d-ad3a-3edcfe9c3fce.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN_53eef771-8c6d-47fc-9ce0-949df48eaac3.jpg?v=1749213808",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_f0989957-83d9-444d-ad3a-3edcfe9c3fce.jpg?v=1749315600"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116253,9 +115083,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_789513d0-a071-43da-847d-09c71f9a8cf8.jpg?v=1749315600",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-FORESTGREEN-GREEN_ee05323a-278a-4536-9b3f-272333cf1319.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_789513d0-a071-43da-847d-09c71f9a8cf8.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN_53eef771-8c6d-47fc-9ce0-949df48eaac3.jpg?v=1749213808",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_789513d0-a071-43da-847d-09c71f9a8cf8.jpg?v=1749315600"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116286,9 +115114,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9b60ad6d-12b3-4744-b62a-03b5bfb1a052.jpg?v=1749315600",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-BROWN_bd4e7092-eda6-45de-bfd2-03d10b8b2e7e.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9b60ad6d-12b3-4744-b62a-03b5bfb1a052.jpg?v=1749315600",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN_53eef771-8c6d-47fc-9ce0-949df48eaac3.jpg?v=1749213808",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_84d81006-7de7-4a4a-8fea-46a7b8ef068b.jpg?v=1749213808"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9b60ad6d-12b3-4744-b62a-03b5bfb1a052.jpg?v=1749315600"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116341,15 +115167,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-BROWNGRADIENT.jpg?v=1749218473",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10114.jpg?v=1749318146",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_269085dd-bbaa-4a91-a4c5-4899fd3857fd.jpg?v=1749318146"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-BROWNGRADIENT.jpg?v=1749218473",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10114.jpg?v=1749318146",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_269085dd-bbaa-4a91-a4c5-4899fd3857fd.jpg?v=1749318146"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473"
     ],
     "inStock": false,
     "isInquire": true,
@@ -116396,9 +115218,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-BROWNGRADIENT.jpg?v=1749218473",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10114.jpg?v=1749318146",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_269085dd-bbaa-4a91-a4c5-4899fd3857fd.jpg?v=1749318146"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116429,9 +115249,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_157ad536-b1dc-4ec1-8360-cc8ce01dbd94.jpg?v=1749318146",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_269085dd-bbaa-4a91-a4c5-4899fd3857fd.jpg?v=1749318146",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_157ad536-b1dc-4ec1-8360-cc8ce01dbd94.jpg?v=1749318146",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-BROWNGRADIENT.jpg?v=1749218473",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_157ad536-b1dc-4ec1-8360-cc8ce01dbd94.jpg?v=1749318146"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116462,9 +115280,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_cc3b936d-c98b-4598-94a5-3a7944ffe136.jpg?v=1749318146",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-GREYGRADIENT.jpg?v=1749318146",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_cc3b936d-c98b-4598-94a5-3a7944ffe136.jpg?v=1749318146",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-BROWNGRADIENT.jpg?v=1749218473",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_cc3b936d-c98b-4598-94a5-3a7944ffe136.jpg?v=1749318146"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116495,9 +115311,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9a3d598f-87b8-49e2-b7df-9d0fbfd41bb5.jpg?v=1749318146",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN.jpg?v=1749318146",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9a3d598f-87b8-49e2-b7df-9d0fbfd41bb5.jpg?v=1749318146",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-BROWNGRADIENT.jpg?v=1749218473",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_296c54a8-3a90-4ea4-bc3d-fc4e5f8be286.jpg?v=1749218473"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_9a3d598f-87b8-49e2-b7df-9d0fbfd41bb5.jpg?v=1749318146"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116550,15 +115364,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_307f92f4-5a55-4e31-a4db-04a9dcd50286.jpg?v=1749218493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_0231a050-6340-478b-b19e-f7d8562720d8.jpg?v=1749218493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_3ecc5eab-3973-431b-94b6-6a7cdbb2f39c.jpg?v=1749218493"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_307f92f4-5a55-4e31-a4db-04a9dcd50286.jpg?v=1749218493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_0231a050-6340-478b-b19e-f7d8562720d8.jpg?v=1749218493",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_3ecc5eab-3973-431b-94b6-6a7cdbb2f39c.jpg?v=1749218493"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493"
     ],
     "inStock": false,
     "isInquire": true,
@@ -116605,9 +115415,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_307f92f4-5a55-4e31-a4db-04a9dcd50286.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_0231a050-6340-478b-b19e-f7d8562720d8.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_3ecc5eab-3973-431b-94b6-6a7cdbb2f39c.jpg?v=1749218493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116638,9 +115446,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_3ecc5eab-3973-431b-94b6-6a7cdbb2f39c.jpg?v=1749218493",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_0231a050-6340-478b-b19e-f7d8562720d8.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_3ecc5eab-3973-431b-94b6-6a7cdbb2f39c.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_307f92f4-5a55-4e31-a4db-04a9dcd50286.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_3ecc5eab-3973-431b-94b6-6a7cdbb2f39c.jpg?v=1749218493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116671,9 +115477,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_7e4d2f87-a67a-4f0f-b462-8128ed842b67.jpg?v=1749218493",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-GOLD-GREYGRADIENT.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_7e4d2f87-a67a-4f0f-b462-8128ed842b67.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_307f92f4-5a55-4e31-a4db-04a9dcd50286.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_7e4d2f87-a67a-4f0f-b462-8128ed842b67.jpg?v=1749218493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116704,9 +115508,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_cfec4ca1-3be9-4b64-a136-fc8f0dab8312.jpg?v=1749218493",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-SILVER-BROWNGRADIENT.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_cfec4ca1-3be9-4b64-a136-fc8f0dab8312.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREY-LIGHTGREEN_307f92f4-5a55-4e31-a4db-04a9dcd50286.jpg?v=1749218493",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_3f362d4f-d36e-4cf3-9138-153b7fc59e1a.jpg?v=1749218493"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_cfec4ca1-3be9-4b64-a136-fc8f0dab8312.jpg?v=1749218493"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116759,15 +115561,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-MAROON-GREY.jpg?v=1749215019",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4906_-_Copy_3_-_Copy.jpg?v=1749315166",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs8948_-_Copy_3.jpg?v=1749315166"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-MAROON-GREY.jpg?v=1749215019",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4906_-_Copy_3_-_Copy.jpg?v=1749315166",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs8948_-_Copy_3.jpg?v=1749315166"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019"
     ],
     "inStock": false,
     "isInquire": true,
@@ -116814,9 +115612,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-MAROON-GREY.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4906_-_Copy_3_-_Copy.jpg?v=1749315166",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs8948_-_Copy_3.jpg?v=1749315166"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116844,12 +115640,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-DUSTYPINK-BROWN.jpg?v=1749315166",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-DUSTYPINK-BROWN.jpg?v=1749315166",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-DUSTYPINK-BROWN.jpg?v=1749315166",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-MAROON-GREY.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4906_-_Copy_3_-_Copy.jpg?v=1749315166"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-DUSTYPINK-BROWN.jpg?v=1749315166"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116877,12 +115670,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-PINK.jpg?v=1749315166",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-PINK.jpg?v=1749315166",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-PINK.jpg?v=1749315166",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-MAROON-GREY.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4906_-_Copy_3_-_Copy.jpg?v=1749315166"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-BLACK-PINK.jpg?v=1749315166"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116910,12 +115700,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-FORESTGREEN-GREY.jpg?v=1749315166",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-FORESTGREEN-GREY.jpg?v=1749315166",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-FORESTGREEN-GREY.jpg?v=1749315166",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-MAROON-GREY.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4906_-_Copy_3_-_Copy.jpg?v=1749315166"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-FORESTGREEN-GREY.jpg?v=1749315166"
         ],
         "inStock": false,
         "isInquire": true,
@@ -116943,12 +115730,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-LAVENDER-LIGHTGREY.jpg?v=1749315166",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-LAVENDER-LIGHTGREY.jpg?v=1749315166",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-LAVENDER-LIGHTGREY.jpg?v=1749315166",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2_95ccbd75-c346-474c-87c3-72a6dd1d594a.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-MAROON-GREY.jpg?v=1749215019",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/IMG_4906_-_Copy_3_-_Copy.jpg?v=1749315166"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-LAVENDER-LIGHTGREY.jpg?v=1749315166"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117001,15 +115785,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9047_-_Copy_3.jpg?v=1749317143"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9047_-_Copy_3.jpg?v=1749317143"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853"
     ],
     "inStock": false,
     "isInquire": true,
@@ -117056,9 +115836,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs9047_-_Copy_3.jpg?v=1749317143"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117086,12 +115864,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_3d99ccfc-8472-4227-ae5a-a90525f9ffdc.jpg?v=1749317143",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_3d99ccfc-8472-4227-ae5a-a90525f9ffdc.jpg?v=1749317143",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_3d99ccfc-8472-4227-ae5a-a90525f9ffdc.jpg?v=1749317143",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_3d99ccfc-8472-4227-ae5a-a90525f9ffdc.jpg?v=1749317143"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117119,12 +115894,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN_bafd29c4-207c-46df-acd2-6c3451968395.jpg?v=1749317143",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN_bafd29c4-207c-46df-acd2-6c3451968395.jpg?v=1749317143",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN_bafd29c4-207c-46df-acd2-6c3451968395.jpg?v=1749317143",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN_bafd29c4-207c-46df-acd2-6c3451968395.jpg?v=1749317143"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117152,12 +115924,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY_9ef550fe-8147-400e-96d8-7dbd9b5be2f3.jpg?v=1749317143",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY_9ef550fe-8147-400e-96d8-7dbd9b5be2f3.jpg?v=1749317143",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY_9ef550fe-8147-400e-96d8-7dbd9b5be2f3.jpg?v=1749317143",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY_9ef550fe-8147-400e-96d8-7dbd9b5be2f3.jpg?v=1749317143"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117185,12 +115954,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT_03da991d-8763-4e57-a77b-2e07859d9562.jpg?v=1749317143",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT_03da991d-8763-4e57-a77b-2e07859d9562.jpg?v=1749317143",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT_03da991d-8763-4e57-a77b-2e07859d9562.jpg?v=1749317143",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT_03da991d-8763-4e57-a77b-2e07859d9562.jpg?v=1749317143"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117218,12 +115984,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY_f3839cc3-098a-4db4-8449-7458c90870ff.jpg?v=1749317143",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY_f3839cc3-098a-4db4-8449-7458c90870ff.jpg?v=1749317143",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY_f3839cc3-098a-4db4-8449-7458c90870ff.jpg?v=1749317143",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6_1d780d3f-1636-4a12-bc2d-4b975052a34a.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN_688ed9dc-915c-41e7-8c05-e811d5f573d1.jpg?v=1749216853",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/RAJ01244_-_Copy_2.jpg?v=1749317143"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY_f3839cc3-098a-4db4-8449-7458c90870ff.jpg?v=1749317143"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117273,18 +116036,12 @@
       "inquire-now"
     ],
     "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384",
     "images": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384"
     ],
     "allImages": [
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384"
     ],
     "inStock": false,
     "isInquire": true,
@@ -117328,12 +116085,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117361,12 +116115,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN.jpg?v=1749317384",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN.jpg?v=1749317384",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN.jpg?v=1749317384",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C2-TORTOISE-GREEN.jpg?v=1749317384"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117397,9 +116148,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C1-BLACK-GREY_dcfee35e-7920-468c-a6bc-c08f7174438c.jpg?v=1749317384"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117427,12 +116176,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1749317384",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1749317384",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1749317384",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C4-CRYSTALBROWN-BROWNGRADIENT.jpg?v=1749317384"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117460,12 +116206,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY.jpg?v=1749317384",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY.jpg?v=1749317384",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY.jpg?v=1749317384",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C5-CRYSTALGREY-GREY.jpg?v=1749317384"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117493,12 +116236,9 @@
         "price": 6490,
         "formattedPrice": "₹6,490",
         "mainImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN.jpg?v=1749317384",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN.jpg?v=1749317384",
         "images": [
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN.jpg?v=1749317384",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3_8d6a55cd-13f1-43b9-9b45-d5357dc75002.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/C3-OLIVEGREEN-GREY.jpg?v=1749218373",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs10016_-_Copy_2.jpg?v=1749317384"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/C6-CRYSTALPINK-BROWN.jpg?v=1749317384"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117551,15 +116291,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN.jpg?v=1749218155",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8be39b8e-fc47-48c4-971d-cf03994733bb.jpg?v=1749531445",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f2987086-06f4-426f-9d78-05154f6a7289.jpg?v=1749531445"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN.jpg?v=1749218155",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8be39b8e-fc47-48c4-971d-cf03994733bb.jpg?v=1749531445",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f2987086-06f4-426f-9d78-05154f6a7289.jpg?v=1749531445"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155"
     ],
     "inStock": false,
     "isInquire": true,
@@ -117606,9 +116342,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN.jpg?v=1749218155",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8be39b8e-fc47-48c4-971d-cf03994733bb.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f2987086-06f4-426f-9d78-05154f6a7289.jpg?v=1749531445"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117639,9 +116373,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f2987086-06f4-426f-9d78-05154f6a7289.jpg?v=1749531445",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_8be39b8e-fc47-48c4-971d-cf03994733bb.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f2987086-06f4-426f-9d78-05154f6a7289.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN.jpg?v=1749218155",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_f2987086-06f4-426f-9d78-05154f6a7289.jpg?v=1749531445"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117672,9 +116404,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_128a872f-6d88-42e4-ab82-78418d92a14e.jpg?v=1749531445",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-MAROON-LIGHTPINK.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_128a872f-6d88-42e4-ab82-78418d92a14e.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN.jpg?v=1749218155",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_128a872f-6d88-42e4-ab82-78418d92a14e.jpg?v=1749531445"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117705,9 +116435,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a7573242-69d1-4f4f-b813-3cc545b4c1aa.jpg?v=1749531445",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-FORESTGREEN-GREEN.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a7573242-69d1-4f4f-b813-3cc545b4c1aa.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN.jpg?v=1749218155",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_a7573242-69d1-4f4f-b813-3cc545b4c1aa.jpg?v=1749531445"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117738,9 +116466,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_6c9a6e26-72b1-4c61-94ce-66855dca4ad0.jpg?v=1749531445",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-TORTOISE-BROWN.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_6c9a6e26-72b1-4c61-94ce-66855dca4ad0.jpg?v=1749531445",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALBROWN-BROWN.jpg?v=1749218155",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_d11d2de9-ae2e-49eb-9ba4-bb7698ec2f52.jpg?v=1749218155"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_6c9a6e26-72b1-4c61-94ce-66855dca4ad0.jpg?v=1749531445"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117793,15 +116519,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREENGRADIENT.jpg?v=1749216667",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREY_3fc5095b-4f71-4ba8-beac-1ffc66ca76f4.jpg?v=1749216667",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_ac0b3503-2a48-43ed-b960-2b059654b437.jpg?v=1749216667"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREENGRADIENT.jpg?v=1749216667",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREY_3fc5095b-4f71-4ba8-beac-1ffc66ca76f4.jpg?v=1749216667",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/002_ac0b3503-2a48-43ed-b960-2b059654b437.jpg?v=1749216667"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667"
     ],
     "inStock": false,
     "isInquire": true,
@@ -117848,9 +116570,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREENGRADIENT.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREY_3fc5095b-4f71-4ba8-beac-1ffc66ca76f4.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_ac0b3503-2a48-43ed-b960-2b059654b437.jpg?v=1749216667"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117881,9 +116601,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b89d9e69-9e36-4ece-91e6-28922c2fed72.jpg?v=1749216667",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREYGRADIENT_d3e6ac03-a0a6-4fb4-9d09-6a15fe5cc965.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b89d9e69-9e36-4ece-91e6-28922c2fed72.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREENGRADIENT.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_b89d9e69-9e36-4ece-91e6-28922c2fed72.jpg?v=1749216667"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117914,9 +116632,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_ac0b3503-2a48-43ed-b960-2b059654b437.jpg?v=1749216667",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-GREY_3fc5095b-4f71-4ba8-beac-1ffc66ca76f4.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_ac0b3503-2a48-43ed-b960-2b059654b437.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREENGRADIENT.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_ac0b3503-2a48-43ed-b960-2b059654b437.jpg?v=1749216667"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117947,9 +116663,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_d9f14bd4-8f07-494e-b36a-afc5022ba515.jpg?v=1749216667",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-CRYSTALGREEN-BLUEGRADIENT.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_d9f14bd4-8f07-494e-b36a-afc5022ba515.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREENGRADIENT.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_d9f14bd4-8f07-494e-b36a-afc5022ba515.jpg?v=1749216667"
         ],
         "inStock": false,
         "isInquire": true,
@@ -117980,9 +116694,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ae48ce5b-950c-4099-bf20-090a8b6f262f.jpg?v=1749125653",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALRED-LIGHTBLUE.jpg?v=1749125653",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ae48ce5b-950c-4099-bf20-090a8b6f262f.jpg?v=1749125653",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004-CRYSTALBLUE-GREENGRADIENT.jpg?v=1749216667",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_d3e53e7e-9832-4ef9-9f52-e6113e2c6096.jpg?v=1749216667"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_ae48ce5b-950c-4099-bf20-090a8b6f262f.jpg?v=1749125653"
         ],
         "inStock": false,
         "isInquire": true,
@@ -118035,15 +116747,11 @@
     "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188",
     "images": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-PASTELYELLOW-GREEN.jpg?v=1749218188",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs8934_-_Copy.jpg?v=1749482797",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f07f6f77-5f32-4182-8caa-43a42f21458b.jpg?v=1749482797"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188"
     ],
     "allImages": [
       "https://cdn.shopify.com/s/files/1/2371/4267/files/003-PASTELYELLOW-GREEN.jpg?v=1749218188",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs8934_-_Copy.jpg?v=1749482797",
-      "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f07f6f77-5f32-4182-8caa-43a42f21458b.jpg?v=1749482797"
+      "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188"
     ],
     "inStock": false,
     "isInquire": true,
@@ -118090,9 +116798,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/003-PASTELYELLOW-GREEN.jpg?v=1749218188",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/Rosvin_Bugs8934_-_Copy.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f07f6f77-5f32-4182-8caa-43a42f21458b.jpg?v=1749482797"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188"
         ],
         "inStock": false,
         "isInquire": true,
@@ -118123,9 +116829,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/001_e6f7a4ca-37f8-4171-9916-9242c1751362.jpg?v=1749482797",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/001-BLACK-GREY_f07f6f77-5f32-4182-8caa-43a42f21458b.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_e6f7a4ca-37f8-4171-9916-9242c1751362.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-PASTELYELLOW-GREEN.jpg?v=1749218188",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/001_e6f7a4ca-37f8-4171-9916-9242c1751362.jpg?v=1749482797"
         ],
         "inStock": false,
         "isInquire": true,
@@ -118156,9 +116860,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/002_2f63ce0c-4570-44a9-899f-b4bddd015fff.jpg?v=1749482797",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/002-TORTOISE-BROWN_304a827a-a392-4b08-ab3c-eabd769fd618.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_2f63ce0c-4570-44a9-899f-b4bddd015fff.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-PASTELYELLOW-GREEN.jpg?v=1749218188",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/002_2f63ce0c-4570-44a9-899f-b4bddd015fff.jpg?v=1749482797"
         ],
         "inStock": false,
         "isInquire": true,
@@ -118189,9 +116891,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b96bad03-c928-41d3-866a-dac4faf6e4a9.jpg?v=1749482797",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/004-GREEN-AMBER.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b96bad03-c928-41d3-866a-dac4faf6e4a9.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-PASTELYELLOW-GREEN.jpg?v=1749218188",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/004_b96bad03-c928-41d3-866a-dac4faf6e4a9.jpg?v=1749482797"
         ],
         "inStock": false,
         "isInquire": true,
@@ -118222,9 +116922,7 @@
         "hoverImage": "https://cdn.shopify.com/s/files/1/2371/4267/files/005_42ff207b-7d39-47d2-98c9-62f65cc8a0e0.jpg?v=1749482797",
         "images": [
           "https://cdn.shopify.com/s/files/1/2371/4267/files/005-CRYSTALPINK-BROWNGRADIENT_0085140f-8e80-454d-b351-9dcffd8bc4ec.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_42ff207b-7d39-47d2-98c9-62f65cc8a0e0.jpg?v=1749482797",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003-PASTELYELLOW-GREEN.jpg?v=1749218188",
-          "https://cdn.shopify.com/s/files/1/2371/4267/files/003_fe48dc05-de4d-42a9-97ca-1fa75f6557e5.jpg?v=1749218188"
+          "https://cdn.shopify.com/s/files/1/2371/4267/files/005_42ff207b-7d39-47d2-98c9-62f65cc8a0e0.jpg?v=1749482797"
         ],
         "inStock": false,
         "isInquire": true,

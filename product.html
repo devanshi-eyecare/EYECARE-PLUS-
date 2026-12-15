@@ -691,8 +691,8 @@
   <script src="arnette-data.js?v=2.3"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
-  <script src="rosvin-bugs-data.js?v=1.0"></script>
-  <script src="shopify-storefront.js?v=1.8"></script>
+  <script src="rosvin-bugs-data.js?v=1.1"></script>
+  <script src="shopify-storefront.js?v=1.9"></script>
   <script>
     let currentProduct = null;
     let activeView = 'quarter';
@@ -1218,23 +1218,13 @@
 
       try {
         const parsed = new URL(u);
-        parsed.searchParams.delete('height');
-        parsed.searchParams.delete('h');
-        parsed.searchParams.delete('format');
-        // Remove thumbnail downscaling constraints while preserving clean CDN delivery
-        parsed.searchParams.delete('width');
-        parsed.searchParams.delete('w');
+        ['height', 'h', 'format', 'width', 'w', 'crop', 'sz', 'size'].forEach(k => parsed.searchParams.delete(k));
         parsed.pathname = parsed.pathname
-          .replace(/_[0-9]+x[0-9]*(\.[a-z0-9]+)$/i, '$1')
-          .replace(/_(small|medium|compact|large|grande|pico)(\.[a-z0-9]+)$/i, '$2');
-        
+          .replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
         return parsed.toString();
       } catch (e) {
-        u = u.replace(/([?&])(width|w)=[0-9]+/gi, '');
-        u = u.replace(/([?&])(height|h)=[0-9]+/gi, '');
-        u = u.replace(/([?&])format=[a-z0-9]+/gi, '');
-        u = u.replace(/_[0-9]+x[0-9]*(\.[a-z0-9]+)$/i, '$1');
-        u = u.replace(/_(small|medium|compact|large|grande|pico)(\.[a-z0-9]+)$/i, '$2');
+        u = u.replace(/([?&])(width|w|height|h|crop|sz|size|format)=[^&]*/gi, '');
+        u = u.replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
         u = u.replace(/\?&/g, '?').replace(/&&/g, '&').replace(/[?&]$/, '');
         return u;
       }
@@ -1595,6 +1585,7 @@
         return `
           <button 
             type="button" 
+            onmouseenter="switchColorVariant(${JSON.stringify(v.id)})"
             onclick="switchColorVariant(${JSON.stringify(v.id)})" 
             class="variant-option-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border flex items-center gap-2 ${
               isSelected 
@@ -1628,6 +1619,7 @@
     }
 
     function switchColorVariant(variantId) {
+      if (currentProduct && String(currentProduct.id) === String(variantId)) return;
       const allProducts = getAllProducts();
       let variant = allProducts.find(p => String(p.id) === String(variantId));
       if (!variant && currentProduct && currentProduct.variants) {

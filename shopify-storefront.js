@@ -65,14 +65,9 @@
     if (u.startsWith('//')) u = 'https:' + u;
     try {
       const parsed = new URL(u);
-      parsed.searchParams.delete('width');
-      parsed.searchParams.delete('w');
-      parsed.searchParams.delete('height');
-      parsed.searchParams.delete('h');
-      parsed.searchParams.delete('format');
+      ['width', 'w', 'height', 'h', 'crop', 'sz', 'size', 'format'].forEach(k => parsed.searchParams.delete(k));
       parsed.pathname = parsed.pathname
-        .replace(/_[0-9]+x[0-9]*(\.[a-z0-9]+)$/i, '$1')
-        .replace(/_(small|medium|compact|large|grande|pico|thumb)(\.[a-z0-9]+)$/i, '$2');
+        .replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
       return parsed.toString();
     } catch (_) {
       return u;
@@ -145,7 +140,7 @@
         formattedPrice: v.price ? formatInr(v.price.amount) : formatInr(priceAmt),
         availableForSale: Boolean(v.availableForSale),
         quantityAvailable: typeof v.quantityAvailable === 'number' ? v.quantityAvailable : null,
-        image: v.image ? v.image.url : (images[0] || '')
+        image: v.image ? stripImageLimiters(v.image.url) : (images[0] || '')
       }))
     };
   }
@@ -1073,6 +1068,7 @@
   root.SHOPIFY_CONFIG = SHOPIFY_CONFIG;
   root.ShopifyStorefront = {
     config: SHOPIFY_CONFIG,
+    formatHighResImageUrl: stripImageLimiters,
     gqlFetch,
     fetchLiveCatalog,
     fetchLiveAiGlasses,

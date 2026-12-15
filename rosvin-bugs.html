@@ -479,10 +479,29 @@
     </div>
   </footer>
 
-  <script src="rosvin-bugs-data.js?v=1.0"></script>
-  <script src="shopify-storefront.js?v=1.8"></script>
+  <script src="rosvin-bugs-data.js?v=1.1"></script>
+  <script src="shopify-storefront.js?v=1.9"></script>
 
   <script>
+    function formatHighResUrl(url) {
+      if (!url || typeof url !== 'string') return '';
+      if (window.ShopifyStorefront && typeof window.ShopifyStorefront.formatHighResImageUrl === 'function') {
+        return window.ShopifyStorefront.formatHighResImageUrl(url);
+      }
+      let u = url.trim();
+      if (!u) return '';
+      if (u.startsWith('//')) u = 'https:' + u;
+      try {
+        const parsed = new URL(u);
+        ['width', 'w', 'height', 'h', 'crop', 'sz', 'size', 'format'].forEach(k => parsed.searchParams.delete(k));
+        parsed.pathname = parsed.pathname
+          .replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
+        return parsed.toString();
+      } catch (_) {
+        return u;
+      }
+    }
+
     let models = [];
     let variantById = new Map();
     const activeVariantByModelId = new Map();
@@ -624,9 +643,10 @@
 
       container.innerHTML = list.map((model, idx) => {
         const activeVar = activeStates[idx];
-        const imgList = (activeVar.images && activeVar.images.length) ? activeVar.images : [activeVar.mainImage];
+        const rawImgList = (activeVar.images && activeVar.images.length) ? activeVar.images : [activeVar.mainImage];
+        const imgList = rawImgList.map(formatHighResUrl).filter(Boolean);
         const primaryImg = imgList[0] || '';
-        const hoverImg = activeVar.hoverImage || imgList[1] || '';
+        const hoverImg = formatHighResUrl(activeVar.hoverImage) || imgList[1] || '';
         const hasAlt = Boolean(hoverImg && hoverImg !== primaryImg);
         const allVariants = model.variants || [];
 
@@ -640,16 +660,15 @@
                 loading="${idx < 8 ? 'eager' : 'lazy'}"
                 decoding="async"
               />
-              ${hasAlt ? `
-                <img
-                  src="${hoverImg}"
-                  alt="${model.title} angle view"
-                  class="img-alt"
-                  loading="${idx < 8 ? 'eager' : 'lazy'}"
-                  decoding="async"
-                  onerror="this.style.display='none';"
-                />
-              ` : ''}
+              <img
+                src="${hasAlt ? hoverImg : primaryImg}"
+                alt="${model.title} angle view"
+                class="img-alt"
+                style="${hasAlt ? '' : 'display:none;'}"
+                loading="${idx < 8 ? 'eager' : 'lazy'}"
+                decoding="async"
+                onerror="this.style.display='none';"
+              />
 
               <div class="absolute top-3 left-3 z-10 pointer-events-none">
                 <span class="text-[9px] sm:text-[10px] font-black uppercase tracking-[0.22em] text-slate-900/85">ROSVIN BUGS</span>
@@ -659,36 +678,34 @@
                 ${activeVar.modelCode || ''}
               </span>
 
-              ${imgList.length > 1 ? `
-                <div class="photo-flow-dots" onclick="event.preventDefault(); event.stopPropagation();">
-                  ${imgList.slice(0, 5).map((u, i) => `
-                    <span
-                      class="photo-flow-dot ${i === 0 ? 'active' : ''}"
-                      onclick="switchCardAngle(${model.id}, '${u.replace(/'/g, "\\'")}', this)"
-                      title="Angle ${i + 1}"
-                    ></span>
-                  `).join('')}
-                </div>
-              ` : ''}
+              <div id="flow-dots-${model.id}" class="photo-flow-dots ${imgList.length > 1 ? '' : 'hidden'}" onclick="event.preventDefault(); event.stopPropagation();">
+                ${imgList.slice(0, 6).map((u, i) => `
+                  <span
+                    class="photo-flow-dot ${i === 0 ? 'active' : ''}"
+                    onclick="switchCardAngle(${model.id}, '${u.replace(/'/g, "\\'")}', this)"
+                    title="Angle ${i + 1}"
+                  ></span>
+                `).join('')}
+              </div>
             </a>
 
             <div class="p-4 bg-white flex flex-col justify-between flex-grow border-t border-slate-100 rosvin-card-bottom">
               <div>
-                <div class="flex items-center justify-between gap-2 mb-1.5">
+                <div class="flex items-start justify-between gap-2 mb-1.5">
                   <span id="label-color-${model.id}" class="text-[10px] font-semibold text-slate-500 uppercase truncate flex-1">${activeVar.color}</span>
                   ${allVariants.length > 1 ? `
-                    <div class="flex items-center gap-1 flex-shrink-0" title="${allVariants.length} colorways">
-                      ${allVariants.slice(0, 6).map(v => `
+                    <div class="flex flex-wrap items-center justify-end gap-1 max-w-[110px]" title="${allVariants.length} colorways">
+                      ${allVariants.map(v => `
                         <button
                           type="button"
                           class="color-dot ${String(v.id) === String(activeVar.id) ? 'active' : ''}"
                           data-variant-id="${v.id}"
                           style="background-color: ${getColorSwatchHex(v.color)};"
                           title="${v.color} (${v.inStock ? 'In Stock' : 'Inquire Now'})"
+                          onmouseenter="selectCardVariant(event, ${model.id}, ${v.id})"
                           onclick="selectCardVariant(event, ${model.id}, ${v.id})"
                         ></button>
                       `).join('')}
-                      ${allVariants.length > 6 ? `<a href="product.html?id=${activeVar.id}" class="text-[9px] font-mono text-slate-400 hover:text-slate-900">+${allVariants.length - 6}</a>` : ''}
                     </div>
                   ` : ''}
                 </div>
@@ -727,23 +744,43 @@
       const card = document.getElementById(`card-${modelId}`);
       if (!card) return;
 
-      // Update images
+      // Update images strictly to this variant's own high-res photography
       const mainImg = card.querySelector('.img-main');
       const altImg = card.querySelector('.img-alt');
-      const primaryImg = (nextVar.images && nextVar.images[0]) || nextVar.mainImage || '';
-      const hoverImg = nextVar.hoverImage || (nextVar.images && nextVar.images[1]) || '';
+      const flowDots = document.getElementById(`flow-dots-${modelId}`);
+      const rawImgs = (nextVar.images && nextVar.images.length) ? nextVar.images : [nextVar.mainImage];
+      const imgList = rawImgs.map(formatHighResUrl).filter(Boolean);
+      const primaryImg = imgList[0] || '';
+      const hoverImg = formatHighResUrl(nextVar.hoverImage) || imgList[1] || '';
+      const hasAlt = Boolean(hoverImg && hoverImg !== primaryImg);
+
       if (mainImg) {
         mainImg.src = primaryImg;
         mainImg.alt = `${nextVar.title} — ${nextVar.color}`;
-        mainImg.classList.toggle('has-alt', Boolean(hoverImg && hoverImg !== primaryImg));
-        mainImg.classList.toggle('no-alt', !Boolean(hoverImg && hoverImg !== primaryImg));
+        mainImg.classList.toggle('has-alt', hasAlt);
+        mainImg.classList.toggle('no-alt', !hasAlt);
       }
       if (altImg) {
-        if (hoverImg && hoverImg !== primaryImg) {
+        if (hasAlt) {
           altImg.src = hoverImg;
           altImg.style.display = '';
         } else {
           altImg.style.display = 'none';
+        }
+      }
+      if (flowDots) {
+        if (imgList.length > 1) {
+          flowDots.innerHTML = imgList.slice(0, 6).map((u, i) => `
+            <span
+              class="photo-flow-dot ${i === 0 ? 'active' : ''}"
+              onclick="switchCardAngle(${modelId}, '${u.replace(/'/g, "\\'")}', this)"
+              title="Angle ${i + 1}"
+            ></span>
+          `).join('');
+          flowDots.classList.remove('hidden');
+        } else {
+          flowDots.innerHTML = '';
+          flowDots.classList.add('hidden');
         }
       }
 
