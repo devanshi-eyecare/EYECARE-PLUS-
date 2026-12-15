@@ -480,7 +480,7 @@
   </footer>
 
   <script src="rosvin-bugs-data.js?v=1.1"></script>
-  <script src="shopify-storefront.js?v=1.9"></script>
+  <script src="shopify-storefront.js?v=2.0"></script>
 
   <script>
     function formatHighResUrl(url) {
@@ -702,7 +702,6 @@
                           data-variant-id="${v.id}"
                           style="background-color: ${getColorSwatchHex(v.color)};"
                           title="${v.color} (${v.inStock ? 'In Stock' : 'Inquire Now'})"
-                          onmouseenter="selectCardVariant(event, ${model.id}, ${v.id})"
                           onclick="selectCardVariant(event, ${model.id}, ${v.id})"
                         ></button>
                       `).join('')}

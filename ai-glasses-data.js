@@ -1,5 +1,5 @@
 (function(root) {
-  var products = [
+  var aiProducts = [
   {
     "id": 9001,
     "shopifyHandle": "rayban-meta-rw4016-gen-3-aviator-6905m4-54-sunglasses",
@@ -83,7 +83,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983"
       },
       {
         "id": 9003,
@@ -92,7 +94,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714"
       },
       {
         "id": 9004,
@@ -101,7 +105,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992"
       },
       {
         "id": 9008,
@@ -110,7 +116,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141"
       },
       {
         "id": 9010,
@@ -119,7 +127,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820"
       }
     ]
   },
@@ -206,7 +216,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983"
       },
       {
         "id": 9003,
@@ -215,7 +227,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714"
       },
       {
         "id": 9004,
@@ -224,7 +238,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992"
       },
       {
         "id": 9008,
@@ -233,7 +249,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141"
       },
       {
         "id": 9010,
@@ -242,7 +260,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820"
       }
     ]
   },
@@ -329,7 +349,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983"
       },
       {
         "id": 9003,
@@ -338,7 +360,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714"
       },
       {
         "id": 9004,
@@ -347,7 +371,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992"
       },
       {
         "id": 9008,
@@ -356,7 +382,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141"
       },
       {
         "id": 9010,
@@ -365,7 +393,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820"
       }
     ]
   },
@@ -450,7 +480,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290"
       },
       {
         "id": 9005,
@@ -459,7 +491,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696"
       },
       {
         "id": 9007,
@@ -468,7 +502,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332"
       },
       {
         "id": 9009,
@@ -477,7 +513,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276"
       },
       {
         "id": 9011,
@@ -486,7 +524,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047"
       },
       {
         "id": 9026,
@@ -495,7 +535,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433"
       }
     ]
   },
@@ -582,7 +624,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983"
       },
       {
         "id": 9003,
@@ -591,7 +635,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714"
       },
       {
         "id": 9004,
@@ -600,7 +646,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992"
       },
       {
         "id": 9008,
@@ -609,7 +657,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141"
       },
       {
         "id": 9010,
@@ -618,7 +668,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820"
       }
     ]
   },
@@ -702,7 +754,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9022,
@@ -711,7 +765,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395"
       },
       {
         "id": 9027,
@@ -720,7 +776,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9033,
@@ -729,7 +787,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688"
       }
     ]
   },
@@ -815,7 +875,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510"
       },
       {
         "id": 9013,
@@ -824,7 +886,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9014,
@@ -833,7 +897,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9029,
@@ -842,7 +908,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652"
       },
       {
         "id": 9030,
@@ -851,7 +919,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306"
       },
       {
         "id": 9032,
@@ -860,7 +930,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581"
       },
       {
         "id": 9044,
@@ -869,7 +941,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784"
       }
     ]
   },
@@ -955,7 +1029,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538"
       },
       {
         "id": 9041,
@@ -964,7 +1040,9 @@
         "price": 39900,
         "formattedPrice": "₹39,900",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036",
+        "image": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036"
       },
       {
         "id": 9042,
@@ -973,7 +1051,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236"
       },
       {
         "id": 9043,
@@ -982,7 +1062,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880"
       }
     ]
   },
@@ -1068,7 +1150,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9022,
@@ -1077,7 +1161,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395"
       },
       {
         "id": 9027,
@@ -1086,7 +1172,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9033,
@@ -1095,7 +1183,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688"
       }
     ]
   },
@@ -1180,7 +1270,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290"
       },
       {
         "id": 9005,
@@ -1189,7 +1281,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696"
       },
       {
         "id": 9007,
@@ -1198,7 +1292,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332"
       },
       {
         "id": 9009,
@@ -1207,7 +1303,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276"
       },
       {
         "id": 9011,
@@ -1216,7 +1314,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047"
       },
       {
         "id": 9026,
@@ -1225,7 +1325,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433"
       }
     ]
   },
@@ -1309,7 +1411,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9022,
@@ -1318,7 +1422,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395"
       },
       {
         "id": 9027,
@@ -1327,7 +1433,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9033,
@@ -1336,7 +1444,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688"
       }
     ]
   },
@@ -1420,7 +1530,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538"
       },
       {
         "id": 9041,
@@ -1429,7 +1541,9 @@
         "price": 39900,
         "formattedPrice": "₹39,900",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036",
+        "image": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036"
       },
       {
         "id": 9042,
@@ -1438,7 +1552,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236"
       },
       {
         "id": 9043,
@@ -1447,7 +1563,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880"
       }
     ]
   },
@@ -1533,7 +1651,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538"
       },
       {
         "id": 9041,
@@ -1542,7 +1662,9 @@
         "price": 39900,
         "formattedPrice": "₹39,900",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036",
+        "image": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036"
       },
       {
         "id": 9042,
@@ -1551,7 +1673,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236"
       },
       {
         "id": 9043,
@@ -1560,7 +1684,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880"
       }
     ]
   },
@@ -1646,7 +1772,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538"
       },
       {
         "id": 9041,
@@ -1655,7 +1783,9 @@
         "price": 39900,
         "formattedPrice": "₹39,900",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036",
+        "image": "https://www.rkumar.in/cdn/shop/files/8056262721339_2.jpg?v=1772717036"
       },
       {
         "id": 9042,
@@ -1664,7 +1794,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_17.jpg?v=1792843236"
       },
       {
         "id": 9043,
@@ -1673,7 +1805,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_20.jpg?v=1792843880"
       }
     ]
   },
@@ -1760,7 +1894,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510"
       },
       {
         "id": 9013,
@@ -1769,7 +1905,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9014,
@@ -1778,7 +1916,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9029,
@@ -1787,7 +1927,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652"
       },
       {
         "id": 9030,
@@ -1796,7 +1938,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306"
       },
       {
         "id": 9032,
@@ -1805,7 +1949,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581"
       },
       {
         "id": 9044,
@@ -1814,7 +1960,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784"
       }
     ]
   },
@@ -1902,7 +2050,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290"
       },
       {
         "id": 9005,
@@ -1911,7 +2061,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696"
       },
       {
         "id": 9007,
@@ -1920,7 +2072,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332"
       },
       {
         "id": 9009,
@@ -1929,7 +2083,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276"
       },
       {
         "id": 9011,
@@ -1938,7 +2094,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047"
       },
       {
         "id": 9026,
@@ -1947,7 +2105,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433"
       }
     ]
   },
@@ -2035,7 +2195,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290"
       },
       {
         "id": 9005,
@@ -2044,7 +2206,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696"
       },
       {
         "id": 9007,
@@ -2053,7 +2217,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332"
       },
       {
         "id": 9009,
@@ -2062,7 +2228,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276"
       },
       {
         "id": 9011,
@@ -2071,7 +2239,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047"
       },
       {
         "id": 9026,
@@ -2080,7 +2250,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433"
       }
     ]
   },
@@ -2169,7 +2341,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510"
       },
       {
         "id": 9013,
@@ -2178,7 +2352,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9014,
@@ -2187,7 +2363,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9029,
@@ -2196,7 +2374,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652"
       },
       {
         "id": 9030,
@@ -2205,7 +2385,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306"
       },
       {
         "id": 9032,
@@ -2214,7 +2396,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581"
       },
       {
         "id": 9044,
@@ -2223,7 +2407,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784"
       }
     ]
   },
@@ -2311,7 +2497,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_8_2550dc9e-948f-4bce-be59-3e018b2ef979.jpg?v=1792838983"
       },
       {
         "id": 9003,
@@ -2320,7 +2508,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__690573__P21__shad__qt.jpg?v=1794224714"
       },
       {
         "id": 9004,
@@ -2329,7 +2519,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_15_c8e2c23c-a7bd-45bb-9174-bb0513731236.jpg?v=1792841992"
       },
       {
         "id": 9008,
@@ -2338,7 +2530,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016__601_9A__P21__shad__qt.jpg?v=1791624141"
       },
       {
         "id": 9010,
@@ -2347,7 +2541,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_Design_22_fe4e0e76-88ee-46e9-93cf-11dc57709bfa.png?v=1794894820"
       }
     ]
   },
@@ -2435,7 +2631,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290"
       },
       {
         "id": 9005,
@@ -2444,7 +2642,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696"
       },
       {
         "id": 9007,
@@ -2453,7 +2653,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332"
       },
       {
         "id": 9009,
@@ -2462,7 +2664,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276"
       },
       {
         "id": 9011,
@@ -2471,7 +2675,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047"
       },
       {
         "id": 9026,
@@ -2480,7 +2686,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433"
       }
     ]
   },
@@ -2560,7 +2768,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_10_c338c907-6c9c-4006-9409-4ecda42587ce.jpg?v=1792839290"
       },
       {
         "id": 9005,
@@ -2569,7 +2779,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_6_a39fe397-7799-4b81-aee9-4d4e988cd732.jpg?v=1792838696"
       },
       {
         "id": 9007,
@@ -2578,7 +2790,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__690513__P21__shad__qt.jpg?v=1791608332"
       },
       {
         "id": 9009,
@@ -2587,7 +2801,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_22.jpg?v=1792844276"
       },
       {
         "id": 9011,
@@ -2596,7 +2812,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015V__8553__P21__shad__qt.jpg?v=1791625047"
       },
       {
         "id": 9026,
@@ -2605,7 +2823,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4015__601_SB__P21__shad__qt.jpg?v=1791624433"
       }
     ]
   },
@@ -2694,7 +2914,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510"
       },
       {
         "id": 9013,
@@ -2703,7 +2925,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9014,
@@ -2712,7 +2936,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9029,
@@ -2721,7 +2947,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652"
       },
       {
         "id": 9030,
@@ -2730,7 +2958,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306"
       },
       {
         "id": 9032,
@@ -2739,7 +2969,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581"
       },
       {
         "id": 9044,
@@ -2748,7 +2980,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784"
       }
     ]
   },
@@ -2833,7 +3067,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335"
       },
       {
         "id": 9038,
@@ -2842,7 +3078,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280"
       },
       {
         "id": 9039,
@@ -2851,7 +3089,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224"
       },
       {
         "id": 9040,
@@ -2860,7 +3100,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643"
       }
     ]
   },
@@ -2944,7 +3186,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__2077__P21__shad__qt.jpg?v=1782396167",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__2077__P21__shad__qt.jpg?v=1782396167"
       },
       {
         "id": 9019,
@@ -2953,7 +3197,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt.jpg?v=1782396104",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt.jpg?v=1782396104"
       },
       {
         "id": 9021,
@@ -2962,7 +3208,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt.jpg?v=1782396051",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt.jpg?v=1782396051"
       }
     ]
   },
@@ -3046,7 +3294,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__8528__P21__shad__qt.jpg?v=1782915881",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__8528__P21__shad__qt.jpg?v=1782915881"
       },
       {
         "id": 9036,
@@ -3055,7 +3305,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__2000__P21__shad__qt.jpg?v=1782395987",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__2000__P21__shad__qt.jpg?v=1782395987"
       },
       {
         "id": 9037,
@@ -3064,7 +3316,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__8532__P21__shad__qt.jpg?v=1782395934",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__8532__P21__shad__qt.jpg?v=1782395934"
       }
     ]
   },
@@ -3148,7 +3402,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__2077__P21__shad__qt.jpg?v=1782396167",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__2077__P21__shad__qt.jpg?v=1782396167"
       },
       {
         "id": 9019,
@@ -3157,7 +3413,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt.jpg?v=1782396104",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt.jpg?v=1782396104"
       },
       {
         "id": 9021,
@@ -3166,7 +3424,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt.jpg?v=1782396051",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt.jpg?v=1782396051"
       }
     ]
   },
@@ -3250,7 +3510,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_16.jpg?v=1792843048",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_16.jpg?v=1792843048"
       }
     ]
   },
@@ -3334,7 +3596,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__2077__P21__shad__qt.jpg?v=1782396167",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__2077__P21__shad__qt.jpg?v=1782396167"
       },
       {
         "id": 9019,
@@ -3343,7 +3607,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt.jpg?v=1782396104",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt.jpg?v=1782396104"
       },
       {
         "id": 9021,
@@ -3352,7 +3618,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt.jpg?v=1782396051",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt.jpg?v=1782396051"
       }
     ]
   },
@@ -3436,7 +3704,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902"
       },
       {
         "id": 9025,
@@ -3445,7 +3715,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571"
       },
       {
         "id": 9028,
@@ -3454,7 +3726,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803"
       },
       {
         "id": 9031,
@@ -3463,7 +3737,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497"
       }
     ]
   },
@@ -3543,7 +3819,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4016V__2000__P21__shad__qt.jpg?v=1791623723",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4016V__2000__P21__shad__qt.jpg?v=1791623723"
       }
     ]
   },
@@ -3627,7 +3905,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902"
       },
       {
         "id": 9025,
@@ -3636,7 +3916,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571"
       },
       {
         "id": 9028,
@@ -3645,7 +3927,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803"
       },
       {
         "id": 9031,
@@ -3654,7 +3938,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497"
       }
     ]
   },
@@ -3741,7 +4027,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9022,
@@ -3750,7 +4038,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_840bf09f-cd61-42ca-a552-cce2e9992f31.jpg?v=1792839395"
       },
       {
         "id": 9027,
@@ -3759,7 +4049,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9033,
@@ -3768,7 +4060,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601SSB__P21__shad__qt.jpg?v=1791625688"
       }
     ]
   },
@@ -3852,7 +4146,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902"
       },
       {
         "id": 9025,
@@ -3861,7 +4157,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571"
       },
       {
         "id": 9028,
@@ -3870,7 +4168,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803"
       },
       {
         "id": 9031,
@@ -3879,7 +4179,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497"
       }
     ]
   },
@@ -3967,7 +4269,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510"
       },
       {
         "id": 9013,
@@ -3976,7 +4280,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9014,
@@ -3985,7 +4291,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9029,
@@ -3994,7 +4302,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652"
       },
       {
         "id": 9030,
@@ -4003,7 +4313,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306"
       },
       {
         "id": 9032,
@@ -4012,7 +4324,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581"
       },
       {
         "id": 9044,
@@ -4021,7 +4335,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784"
       }
     ]
   },
@@ -4109,7 +4425,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510"
       },
       {
         "id": 9013,
@@ -4118,7 +4436,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9014,
@@ -4127,7 +4447,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9029,
@@ -4136,7 +4458,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652"
       },
       {
         "id": 9030,
@@ -4145,7 +4469,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306"
       },
       {
         "id": 9032,
@@ -4154,7 +4480,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581"
       },
       {
         "id": 9044,
@@ -4163,7 +4491,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784"
       }
     ]
   },
@@ -4247,7 +4577,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt_1d845b59-55fa-4a1f-a1fe-20ccb45e3e16.jpg?v=1791607902"
       },
       {
         "id": 9025,
@@ -4256,7 +4588,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8528__P21__shad__qt.jpg?v=1791624571"
       },
       {
         "id": 9028,
@@ -4265,7 +4599,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__8526__P21__shad__qt.jpg?v=1791624803"
       },
       {
         "id": 9031,
@@ -4274,7 +4610,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2000__P21__shad__qt.jpg?v=1791625497"
       }
     ]
   },
@@ -4360,7 +4698,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_12.jpg?v=1792839510"
       },
       {
         "id": 9013,
@@ -4369,7 +4709,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_21.jpg?v=1792844106"
       },
       {
         "id": 9014,
@@ -4378,7 +4720,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__690571__P21__shad__qt.jpg?v=1790341671"
       },
       {
         "id": 9029,
@@ -4387,7 +4731,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_13_b7877537-cbc6-444b-9e4b-dcccaff16b0b.jpg?v=1792839652"
       },
       {
         "id": 9030,
@@ -4396,7 +4742,9 @@
         "price": 46500,
         "formattedPrice": "₹46,500",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601_9A__P21__shad__qt.jpg?v=1791625306"
       },
       {
         "id": 9032,
@@ -4405,7 +4753,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011__601S87__P21__shad__qt.jpg?v=1791625581"
       },
       {
         "id": 9044,
@@ -4414,7 +4764,9 @@
         "price": 50100,
         "formattedPrice": "₹50,100",
         "inStock": true,
-        "isInquire": false
+        "isInquire": false,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_11_6c63e480-3470-42d0-a6bf-669d6c04228c.jpg?v=1793622784"
       }
     ]
   },
@@ -4494,7 +4846,9 @@
         "price": 44300,
         "formattedPrice": "₹44,300",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt.jpg?v=1790341603",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW4011V__2077__P21__shad__qt.jpg?v=1790341603"
       }
     ]
   },
@@ -4578,7 +4932,9 @@
         "price": 45700,
         "formattedPrice": "₹45,700",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538",
+        "image": "https://www.rkumar.in/cdn/shop/files/Untitled_design_19.jpg?v=1792843538"
       }
     ]
   },
@@ -4662,7 +5018,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__8528__P21__shad__qt.jpg?v=1782915881",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__8528__P21__shad__qt.jpg?v=1782915881"
       },
       {
         "id": 9036,
@@ -4671,7 +5029,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__2000__P21__shad__qt.jpg?v=1782395987",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__2000__P21__shad__qt.jpg?v=1782395987"
       },
       {
         "id": 9037,
@@ -4680,7 +5040,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__8532__P21__shad__qt.jpg?v=1782395934",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__8532__P21__shad__qt.jpg?v=1782395934"
       }
     ]
   },
@@ -4764,7 +5126,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__8528__P21__shad__qt.jpg?v=1782915881",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__8528__P21__shad__qt.jpg?v=1782915881"
       },
       {
         "id": 9036,
@@ -4773,7 +5137,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__2000__P21__shad__qt.jpg?v=1782395987",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__2000__P21__shad__qt.jpg?v=1782395987"
       },
       {
         "id": 9037,
@@ -4782,7 +5148,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7002__8532__P21__shad__qt.jpg?v=1782395934",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7002__8532__P21__shad__qt.jpg?v=1782395934"
       }
     ]
   },
@@ -4867,7 +5235,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335"
       },
       {
         "id": 9038,
@@ -4876,7 +5246,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280"
       },
       {
         "id": 9039,
@@ -4885,7 +5257,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224"
       },
       {
         "id": 9040,
@@ -4894,7 +5268,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643"
       }
     ]
   },
@@ -4979,7 +5355,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335"
       },
       {
         "id": 9038,
@@ -4988,7 +5366,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280"
       },
       {
         "id": 9039,
@@ -4997,7 +5377,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224"
       },
       {
         "id": 9040,
@@ -5006,7 +5388,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643"
       }
     ]
   },
@@ -5091,7 +5475,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8526__P21__shad__qt.jpg?v=1782396335"
       },
       {
         "id": 9038,
@@ -5100,7 +5486,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8529__P21__shad__qt_50effa4e-9d9b-4c2e-86d8-382e3c549cd4.jpg?v=1782396280"
       },
       {
         "id": 9039,
@@ -5109,7 +5497,9 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8530__P21__shad__qt_09a08e30-513f-43d2-9640-abf53238b7f4.jpg?v=1782396224"
       },
       {
         "id": 9040,
@@ -5118,15 +5508,12 @@
         "price": 46200,
         "formattedPrice": "₹46,200",
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "mainImage": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643",
+        "image": "https://www.rkumar.in/cdn/shop/files/0RW7001__8528__P21__shad__qt.jpg?v=1788269643"
       }
     ]
   }
 ];
-  if (typeof window !== 'undefined') {
-    window.AI_GLASSES_PRODUCTS = products;
-  }
-  if (typeof module !== 'undefined' && module.exports) {
-    module.exports = products;
-  }
-})(typeof window !== 'undefined' ? window : global);
+  root.AI_GLASSES_PRODUCTS = aiProducts;
+})(typeof window !== 'undefined' ? window : globalThis);

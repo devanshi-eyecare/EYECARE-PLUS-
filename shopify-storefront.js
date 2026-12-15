@@ -463,18 +463,35 @@
     if (!target || !live) return target;
     target.shopifyId = live.shopifyId;
     target.shopifyHandle = live.shopifyHandle;
-    target.variantId = live.variantId || target.variantId;
-    if (live.sku) target.sku = live.sku;
-    target.availableForSale = live.availableForSale;
-    target.quantityAvailable = live.quantityAvailable;
-    target.tags = live.tags || [];
+
+    // Resolve exact color/SKU variant inside live Shopify product when multi-variant
+    let matchedVar = null;
+    if (Array.isArray(live.variants) && live.variants.length) {
+      const targetSku = String(target.sku || '').trim().toUpperCase();
+      const targetVid = String(target.shopifyVariantId || target.variantId || '').trim();
+      const targetColor = String(target.primaryColor || target.color || target.colorVariant || '').trim().toLowerCase();
+      matchedVar =
+        (targetVid && live.variants.find(lv => lv.shopifyVariantId === targetVid)) ||
+        (targetColor && live.variants.find(lv => String(lv.title || '').trim().toLowerCase() === targetColor)) ||
+        (targetSku && live.variants.find(lv => String(lv.sku || '').trim().toUpperCase() === targetSku)) ||
+        (live.variants.length === 1 ? live.variants[0] : null);
+    }
+
+    target.variantId = (matchedVar && matchedVar.shopifyVariantId) || live.variantId || target.variantId;
+    if (matchedVar && matchedVar.sku) target.sku = matchedVar.sku;
+    else if (live.sku && !target.sku) target.sku = live.sku;
+
+    target.availableForSale = matchedVar ? matchedVar.availableForSale : live.availableForSale;
+    target.quantityAvailable = matchedVar ? matchedVar.quantityAvailable : live.quantityAvailable;
+    target.tags = live.tags || target.tags || [];
     target.hasInquireTag = Boolean(live.hasInquireTag);
     if (Array.isArray(live.collections) && live.collections.length) {
       target.collections = live.collections;
     }
-    if (Number.isFinite(live.price) && live.price > 0) {
-      target.price = live.price;
-      target.formattedPrice = live.formattedPrice;
+    const resolvedPrice = (matchedVar && Number.isFinite(matchedVar.price) && matchedVar.price > 0) ? matchedVar.price : live.price;
+    if (Number.isFinite(resolvedPrice) && resolvedPrice > 0) {
+      target.price = resolvedPrice;
+      target.formattedPrice = (matchedVar && matchedVar.formattedPrice) || live.formattedPrice;
     }
     if (Array.isArray(live.variants) && live.variants.length) {
       target._shopifyVariants = live.variants;
@@ -483,8 +500,8 @@
           const svSku = String(sv.sku || '').trim().toUpperCase();
           const svColor = String(sv.color || '').trim().toLowerCase();
           const hit = live.variants.find(lv =>
-            (svSku && String(lv.sku || '').trim().toUpperCase() === svSku) ||
-            (svColor && String(lv.title || '').trim().toLowerCase() === svColor)
+            (svColor && String(lv.title || '').trim().toLowerCase() === svColor) ||
+            (svSku && String(lv.sku || '').trim().toUpperCase() === svSku)
           ) || (lastLiveIndex && svSku && lastLiveIndex.bySku.get(svSku));
           if (hit) {
             sv.shopifyVariantId = hit.shopifyVariantId || hit.variantId || sv.shopifyVariantId;
@@ -493,6 +510,8 @@
             const ok = hit.availableForSale === true && (typeof hit.quantityAvailable !== 'number' || hit.quantityAvailable >= 1);
             sv.inStock = ok;
             sv.isInquire = !ok;
+            sv.stockStatus = ok ? 'In Stock' : 'Inquire Now';
+            sv.stock = ok ? 'in stock' : 'inquire now';
           }
         });
       }
@@ -501,7 +520,7 @@
     const syncedState = getAvailabilityState(target);
     target.inStock = syncedState.canAddToCart;
     target.isInquire = syncedState.isInquire;
-    target.stockStatus = syncedState.canAddToCart ? 'In stock' : 'Inquire Now';
+    target.stockStatus = syncedState.canAddToCart ? 'In Stock' : 'Inquire Now';
     target.stock = target.stockStatus;
     return target;
   }
@@ -692,8 +711,12 @@
     const list = Array.isArray(productsList) ? productsList : [];
     const byId = new Map(list.map(p => [String(p.id), p]));
 
-    const cardEntries = [];
-    document.querySelectorAll('.card-stock-badge[data-product-id], [data-shopify-card-id]').forEach(el => {
+    // If synchronizing a single swapped swatch card, only update that card's DOM node
+    const selector = list.length === 1 && list[0] && list[0].id !== undefined
+      ? `.card-stock-badge[data-product-id="${list[0].id}"], [data-shopify-card-id="${list[0].id}"]`
+      : '.card-stock-badge[data-product-id], [data-shopify-card-id]';
+
+    document.querySelectorAll(selector).forEach(el => {
       const pid = el.getAttribute('data-product-id') || el.getAttribute('data-shopify-card-id');
       const prod = byId.get(String(pid)) || findProductByIdAnywhere(pid);
       if (!prod) return;
@@ -702,32 +725,7 @@
         mergeLiveIntoProduct(prod, live);
       }
       el.innerHTML = renderCardActionHtml(prod);
-      const cardEl = el.closest('.balmain-card, .police-card, .plein-card, .ax-card, .arnette-card, .rosvin-card');
-      if (cardEl && cardEl.parentElement) {
-        cardEntries.push({ cardEl, parent: cardEl.parentElement, rank: getAvailabilityState(prod).canAddToCart ? 0 : 1 });
-      }
     });
-
-    // Ensure available (Add to Cart) cards stay before Inquire Now cards even after live Shopify updates
-    if (cardEntries.length > 1) {
-      const parent = cardEntries[0].parent;
-      const allSameParent = cardEntries.every(e => e.parent === parent);
-      if (allSameParent) {
-        let seenInq = false;
-        let outOfOrder = false;
-        for (const e of cardEntries) {
-          if (e.rank === 1) seenInq = true;
-          else if (seenInq) { outOfOrder = true; break; }
-        }
-        if (outOfOrder) {
-          const ordered = [
-            ...cardEntries.filter(e => e.rank === 0),
-            ...cardEntries.filter(e => e.rank === 1)
-          ];
-          ordered.forEach(e => parent.appendChild(e.cardEl));
-        }
-      }
-    }
   }
 
   /**
@@ -761,7 +759,7 @@
 
     if (stockEl) {
       if (state.isInquire) {
-        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-300">OUT OF STOCK</span>`;
+        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300">INQUIRE NOW</span>`;
       } else {
         stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">IN STOCK</span>`;
       }
