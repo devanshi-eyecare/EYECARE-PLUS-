@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" content="#ffffff" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -137,557 +138,254 @@
     }
   </script>
 
-  <style>
-    :root {
-      --font-gucci: 'Gucci Sans', 'GucciSans', 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-sans: var(--font-gucci);
-      --font-serif: var(--font-gucci);
-      --font-editorial: var(--font-gucci);
-    }
-    body {
-      font-family: var(--font-gucci);
-      background-color: #fbfbfd;
-      color: #0b0c0e;
-      letter-spacing: -0.01em;
-      overflow-x: hidden;
-    }
-    .font-serif-luxury {
-      font-family: var(--font-gucci);
-      letter-spacing: 0.08em;
-    }
-    .font-editorial {
-      font-family: var(--font-gucci);
-    }
-    .track-loose {
-      letter-spacing: 0.22em;
-    }
-
-    /* Balmain Paris Architectural Grid System */
-    .balmain-grid {
-      display: grid;
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-      border-top: 1px solid #e5e7eb;
-      border-left: 1px solid #e5e7eb;
-      background: #ffffff;
-      transition: all 0.25s ease;
-    }
-    @media (min-width: 640px) {
-      .balmain-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-    @media (min-width: 1024px) {
-      .balmain-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
-    }
-
-    /* Dynamic Grid View Switcher Styles (1 Photo, 4 Photo, 6 Photo) */
-    .grid-layout-btn {
-      color: #64748b;
-      background: transparent;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .grid-layout-btn:hover {
-      color: #0f172a;
-    }
-    .grid-layout-btn.active {
-      background: #0f172a !important;
-      color: #ffffff !important;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-    }
-
-    .balmain-grid {
-      grid-auto-rows: 1fr;
-    }
-    .balmain-grid.grid-view-1 {
-      grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
-    }
-    .balmain-grid.grid-view-4 {
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    }
-    @media (min-width: 1024px) {
-      .balmain-grid.grid-view-4 {
-        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-      }
-    }
-    .balmain-grid.grid-view-6 {
-      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    }
-    @media (min-width: 1024px) {
-      .balmain-grid.grid-view-6 {
-        grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
-      }
-    }
-
-    /* Compact adjustments for 4-photo & 6-photo dense mobile view */
-    .balmain-grid.grid-view-6 .balmain-photo-stage img { padding: 8px !important; }
-    .balmain-grid.grid-view-6 .balmain-card > div:last-child { padding: 0.45rem !important; }
-    .balmain-grid.grid-view-6 .balmain-title { font-size: 0.60rem !important; line-height: 1.25 !important; }
-    .balmain-grid.grid-view-6 .balmain-price { font-size: 0.68rem !important; }
-    .balmain-grid.grid-view-6 .photo-flow-dots,
-    .balmain-grid.grid-view-6 .balmain-hover-action { display: none !important; }
-
-    .balmain-grid.grid-view-4 .balmain-photo-stage img { padding: 14px !important; }
-    .balmain-grid.grid-view-4 .balmain-card > div:last-child { padding: 0.75rem !important; }
-    .balmain-grid.grid-view-4 .balmain-title { font-size: 0.70rem !important; }
-
-    .balmain-card {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      height: 100%;
-      border-right: 1px solid #e5e7eb;
-      border-bottom: 1px solid #e5e7eb;
-      background: #ffffff;
-      transition: background-color 0.2s ease;
-      box-sizing: border-box;
-    }
-    .balmain-card:hover {
-      background: #fbfbfb;
-    }
-
-    /* Balmain Portrait Photo Stage with Steady Luxury "EYE CARE" Watermark */
-    .balmain-photo-stage {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      background: #ffffff;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .balmain-photo-stage::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image: url('eyecare-nav-logo.png?v=10');
-      background-repeat: no-repeat;
-      background-position: center center;
-      background-size: clamp(90px, 40%, 180px) auto;
-      opacity: 0.06;
-      filter: grayscale(100%);
-      pointer-events: none;
-      z-index: 0;
-      user-select: none;
-    }
-
-    .balmain-photo-stage img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      object-position: center center;
-      padding: 1rem;
-      transition: opacity 0.35s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-      image-rendering: auto;
-      image-rendering: high-quality;
-    }
-    .balmain-img-primary {
-      opacity: 1;
-      transform: scale(1);
-      z-index: 1;
-    }
-    .balmain-img-secondary {
-      opacity: 0;
-      transform: scale(1);
-      z-index: 2;
-    }
-    .balmain-card:hover .balmain-img-primary.has-alt {
-      opacity: 0;
-      transform: scale(1.02);
-    }
-    .balmain-card:hover .balmain-img-secondary {
-      opacity: 1;
-      transform: scale(1.02);
-    }
-    .balmain-card:hover .balmain-img-primary:not(.has-alt),
-    .balmain-card:hover .balmain-img-primary.no-alt {
-      opacity: 1;
-      transform: scale(1.03);
-    }
-
-    .balmain-hover-action {
-      display: none !important;
-    }
-    a, button, input, select, textarea {
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    /* Balmain Clean Typography */
-    .balmain-title {
-      font-family: var(--font-sans);
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #000000;
-      line-height: 1.35;
-    }
-    .balmain-price {
-      font-family: var(--font-sans);
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: #111111;
-      letter-spacing: 0.03em;
-    }
-
-    /* Luxury Filter Pills */
-    .filter-chip {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      color: #475569;
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 7px 16px;
-      border-radius: 9999px;
-      transition: all 0.25s ease;
-      white-space: nowrap;
-    }
-    .filter-chip:hover {
-      border-color: #0f172a;
-      color: #0f172a;
-    }
-    .filter-chip.active {
-      background: #090a0f;
-      color: #ffffff;
-      border-color: #090a0f;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
-    }
-
-    /* Slide-out cart drawer */
-    .cart-drawer {
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .cart-drawer.closed {
-      transform: translateX(100%);
-    }
-
-    /* Scrollbar hide */
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
-  </style>
+    <link rel="stylesheet" href="gm-gallery.css?v=1.0" />
 </head>
-<body class="selection:bg-slate-950 selection:text-white">
+<body class="bg-[#f8f8f8] text-[#111111] antialiased selection:bg-slate-900 selection:text-white">
 
-  <!-- Crystal White Main Header -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 py-3.5">
-    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
-      
-      <!-- Back to Storefront & Categories -->
-      <div class="flex items-center gap-5">
-        <a href="index.html" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-slate-600 hover:text-slate-950 transition-colors group">
-          <svg class="w-4 h-4 transition-transform group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-          </svg>
+  <aside class="bg-slate-950 text-white text-[10px] sm:text-xs font-medium tracking-[0.2em] uppercase py-2 px-4 text-center">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+      <span>EYE CARE ATELIER • RAY-BAN TIMELESS HERITAGE COLLECTION</span>
+    </div>
+  </aside>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-neutral-200 transition-all">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+
+      <div class="flex items-center gap-4 whitespace-nowrap flex-shrink-0">
+        <a href="index.html" class="flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-slate-800 hover:text-slate-950 transition-colors whitespace-nowrap" title="Return to Home Atelier">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
           <span class="hidden sm:inline">Home Atelier</span>
         </a>
-        <a href="category.html?cat=all" class="text-xs font-semibold uppercase tracking-[0.16em] text-slate-600 hover:text-slate-950 transition-colors hidden md:inline">
+        <div class="h-4 w-px bg-slate-200 hidden sm:block"></div>
+        <a href="category.html?cat=all" class="text-xs font-bold tracking-widest uppercase text-slate-500 hover:text-slate-950 transition-colors whitespace-nowrap">
           Categories
         </a>
       </div>
 
-      <!-- Brand Logo Presentation -->
-      <div class="flex items-center justify-center gap-3">
-        <a href="rayban.html" class="flex items-center group" aria-label="Ray-Ban Home">
-          <img 
-            src="rayban-official-logo.svg" 
-            alt="Ray-Ban" 
-            class="h-6 sm:h-7 w-auto object-contain transition-transform group-hover:scale-105" 
-          />
-        </a>
-        <span class="text-slate-300">|</span>
-        <a href="index.html" class="inline-flex items-center group" title="EYE CARE">
-          <img src="eyecare-nav-logo.png?v=9" alt="EYE CARE" class="h-5 sm:h-6 w-auto object-contain transition-transform group-hover:scale-105 filter brightness-0 invert" />
-          <span class="sr-only">EYE CARE</span>
-        </a>
-      </div>
+      <a href="rayban.html" class="flex items-center py-1 group flex-shrink-0" aria-label="Ray-Ban">
+        <img src="rayban-official-logo.svg" alt="Ray-Ban" class="h-4 sm:h-5 w-auto object-contain transition-transform group-hover:scale-105" />
+      </a>
 
-      <!-- Right Header Actions -->
       <div class="flex items-center gap-3">
-        <!-- Shopping Bag Trigger -->
-        <button onclick="toggleCart()" class="relative p-2 text-slate-900 hover:text-red-600 transition-colors" title="View Shopping Bag">
+        <button onclick="EyecareGallery.toggleCart()" class="relative p-2 text-slate-900 hover:text-slate-600 transition-colors" title="View Shopping Bag">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
             <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
           </svg>
-          <span id="headerCartCount" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center">0</span>
+          <span id="headerCartCount" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center shadow-xs">0</span>
         </button>
 
-        <div class="hidden sm:flex items-center p-1 bg-slate-100 rounded-full text-[11px] font-medium tracking-wider">
-          <a href="armani-exchange.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">A|X (70)</a>
-          <a href="arnette.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">ARNETTE (81)</a>
-          <a href="balmain.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors">BALMAIN (31)</a>
-          <a href="philipp-plein.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 font-medium">
-            <span>PHILIP PLEIN (69)</span>
-          </a>
-          <a href="police.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 font-medium">
-            <span>POLICE (41)</span>
-          </a>
-          <span class="px-3 py-1 rounded-full bg-red-600 text-white font-bold shadow-xs">RAY-BAN (785)</span>
+        <div class="hidden xl:flex items-center p-1 bg-slate-100 rounded-full text-[10px] font-medium tracking-wider whitespace-nowrap flex-shrink-0">
+          <a href="armani-exchange.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">A|X (70)</a>
+          <a href="arnette.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">ARNETTE (81)</a>
+          <a href="balmain.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">BALMAIN (31)</a>
+          <a href="philipp-plein.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">PHILIP PLEIN (69)</a>
+          <a href="police.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">POLICE (41)</a>
+          <span class="px-2.5 py-1 rounded-full bg-slate-950 text-white font-bold shadow-xs flex items-center gap-1.5 whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span><span>RAY-BAN (785)</span></span>
+          <a href="rosvin-bugs.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">ROSVIN BUGS (75)</a>
           <div class="relative group inline-block">
             <button type="button"
               onclick="const m=this.nextElementSibling; const open=m.classList.contains('!opacity-100'); m.classList.toggle('!opacity-100', !open); m.classList.toggle('!translate-y-0', !open); m.classList.toggle('!pointer-events-auto', !open);"
-              class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 font-medium cursor-pointer">
+              class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 cursor-pointer whitespace-nowrap">
               <span>AI GLASSES</span>
               <svg class="w-3 h-3 opacity-60 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
             <div class="absolute top-full right-0 mt-1.5 w-48 p-1.5 bg-white/45 backdrop-blur-2xl border border-white/60 ring-1 ring-slate-200/60 rounded-xl shadow-2xl opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
-              <a href="category.html?cat=ai-glasses" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-900 font-bold text-[11px] uppercase tracking-wider">
+              <a href="category.html?cat=ai-glasses" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/65 text-slate-900 font-bold text-[11px] uppercase tracking-wider">
                 <span>Ray-Ban Meta</span>
-                <span class="text-[10px] font-mono text-slate-400">44</span>
+                <span class="text-[10px] font-mono text-slate-500">44</span>
               </a>
             </div>
           </div>
-          <a href="tomford.html" class="px-3 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1.5 font-medium">
-            <span>TOM FORD (231)</span>
-          </a>
+          <a href="tomford.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">TOM FORD (231)</a>
         </div>
       </div>
 
     </div>
   </header>
 
-  <!-- Semantic Main Landmark (AI Crawling & Accessibility) -->
-  <main id="mainContent" itemscope itemtype="https://schema.org/CollectionPage">
+  <main id="mainContent">
 
-  <!-- Editorial Brand Hero Section with Answer-First Executive Summary -->
-  <section class="relative bg-gradient-to-b from-white via-slate-50/70 to-white py-12 md:py-16 px-6 border-b border-slate-200/90" id="catalogAnchor">
-    <div class="max-w-4xl mx-auto text-center">
-      
-      <!-- Official Stockist Badge -->
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600/10 border border-red-600/20 text-red-700 text-[11px] font-mono font-bold tracking-widest uppercase mb-6 shadow-xs">
-        <span class="w-2 h-2 rounded-full bg-red-600"></span>
-        <span>RAY-BAN ARCHIVE • 785 PIECES</span>
-      </div>
-
-      <!-- Official Ray-Ban Logo Hero Showcase -->
-      <div class="flex flex-col items-center justify-center pb-2">
-        <h1 class="sr-only">Ray-Ban Official Haute Eyewear Collection</h1>
-        <img 
-          src="rayban-official-logo.svg" 
-          alt="Ray-Ban Genuine Since 1937" 
-          class="h-14 sm:h-20 md:h-24 lg:h-28 w-auto object-contain mx-auto" 
-        />
-        <span class="font-serif-luxury text-xs sm:text-sm tracking-[0.35em] text-slate-500 uppercase mt-3.5 block font-semibold">
-          GENUINE SINCE 1937
-        </span>
-      </div>
-
-    </div>
-  </section>
-
-
-
-  <!-- Controls Strip: Filter Chips, Search, Sort & Price -->
-  <section class="sticky top-[69px] z-30 bg-white/95 backdrop-blur-md border-b border-slate-100 py-4 px-6 shadow-xs">
-    <div class="max-w-7xl mx-auto space-y-3">
-      
-      <!-- Top Row: Search & Sort -->
-      <div class="flex flex-col md:flex-row items-center justify-between gap-3">
-        
-        <!-- Live Instant Search -->
-        <div class="relative w-full md:w-80">
-          <input 
-            type="text" 
-            id="searchInput" 
-            placeholder="Search by title, model (e.g. Aviator, RB3025, Wayfarer)..." 
-            class="w-full pl-9 pr-4 py-2.5 text-xs rounded-full border border-slate-200 bg-slate-50/70 focus:bg-white focus:outline-none focus:border-slate-950 focus:ring-1 focus:ring-slate-950 transition-all"
-          />
-          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-          </svg>
-        </div>
-
-        <!-- Meta Results Info & Sort Dropdown -->
-        <div class="flex items-center justify-between md:justify-end gap-2 sm:gap-3 w-full md:w-auto flex-wrap">
-          <!-- Multi-Grid Switcher (1 Photo, 4 Photo, 6 Photo) -->
-          <div class="flex items-center gap-0.5 sm:gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200" id="raybanGridSwitcher">
-            <button onclick="setGridLayout(1)" id="gridBtn1" class="grid-layout-btn px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="1 Photo Grid (Full Width)">
-              <span>1 GRID</span>
+    <section class="relative bg-[#f8f8f8] pt-7 pb-3 px-4 sm:px-8">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="flex items-center justify-between gap-4 pb-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="rayban-official-logo.svg" alt="Ray-Ban" class="h-3.5 sm:h-4 w-auto object-contain flex-shrink-0" />
+            <button type="button" onclick="EyecareGallery.toggleFilterPanel()"
+              class="flex items-center gap-2 text-[13px] font-medium text-[#111111] hover:opacity-70 transition-opacity cursor-pointer truncate">
+              <span>View all</span>
+              <span id="brandCounter" class="text-neutral-500 font-normal">Products (785)</span>
+              <svg id="productsChevronIcon" class="w-3.5 h-3.5 text-neutral-600 transition-transform duration-200 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M19 9l-7 7-7-7" />
+              </svg>
             </button>
-            <button onclick="setGridLayout(4)" id="gridBtn4" class="grid-layout-btn active px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="4 Photo Grid (2x2)">
-              <span>4 GRID</span>
-            </button>
-            <button onclick="setGridLayout(6)" id="gridBtn6" class="grid-layout-btn px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="6 Photo Grid (3x2)">
-              <span>6 GRID</span>
-            </button>
+            <h1 class="sr-only">Ray-Ban Collection — EYE CARE</h1>
           </div>
 
-          <span id="resultsCount" class="text-xs font-semibold text-slate-500 hidden sm:inline">
-            Showing 0 of 785 pieces
-          </span>
-
-          <select id="sortSelect" class="text-xs font-bold py-2.5 px-4 rounded-full border border-slate-200 bg-white text-slate-800 focus:outline-none focus:border-slate-950 cursor-pointer shadow-xs">
-            <option value="featured">Sort: Curated Featured</option>
-            <option value="price-low">Price: Low to High</option>
-            <option value="price-high">Price: High to Low</option>
-            <option value="name">Model: A to Z</option>
-          </select>
+          <button type="button" id="gmFilterToggleBtn" onclick="EyecareGallery.toggleFilterPanel()" aria-expanded="false"
+            class="flex items-center gap-2 text-[13px] font-medium text-[#111111] hover:opacity-70 transition-opacity cursor-pointer flex-shrink-0">
+            <span>Filter</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 8h16M8 5v6M4 16h16M15 13v6" />
+            </svg>
+          </button>
         </div>
 
-      </div>
+        <div id="gmFilterPanel" class="hidden bg-white border border-neutral-200 rounded-xl p-4 sm:p-5 mt-2 mb-4 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-neutral-100">
+            <div class="flex items-center gap-2 px-3 py-1.5 bg-neutral-50 rounded-md border border-neutral-200 w-full sm:w-80">
+              <svg class="w-3.5 h-3.5 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              <input
+                type="text"
+                id="brandSearchInput"
+                placeholder="Search Ray-Ban (e.g. RB2140, Aviator, Wayfarer, Ferrari)..."
+                oninput="handleSearch(this.value)"
+                class="bg-transparent text-xs text-neutral-900 placeholder-neutral-400 focus:outline-none w-full"
+              />
+            </div>
 
-      <!-- Bottom Row: Filter Chips Carousel -->
-      <div class="flex items-center gap-2 overflow-x-auto pb-1 no-scrollbar" id="categoryChips">
-        <button class="filter-chip active" data-filter="all">All Models (785)</button>
-        <button class="filter-chip" data-filter="Aviator">Aviator (66)</button>
-        <button class="filter-chip" data-filter="Wayfarer">Wayfarer (54)</button>
-        <button class="filter-chip" data-filter="Scuderia Ferrari">Scuderia Ferrari (19)</button>
-        <button class="filter-chip" data-filter="Clubmaster">Clubmaster (22)</button>
-        <button class="filter-chip" data-filter="Titanium">Titanium (7)</button>
-        <button class="filter-chip" data-filter="Reverse Collection">Reverse Concave (21)</button>
-        <button class="filter-chip" data-filter="Round & Geometric">Round & Geometric (40)</button>
-        <button class="filter-chip" data-filter="Optical Frames">Optical Frames (37)</button>
-        <button class="filter-chip" data-filter="Iconic Heritage">Iconic Heritage (144)</button>
-        <button class="filter-chip" data-filter="Metal Classics">Metal Classics (101)</button>
-      </div>
+            <div class="flex items-center gap-3 text-xs flex-wrap">
+              <div class="flex items-center gap-0.5 bg-neutral-100 p-1 rounded-md border border-neutral-200" id="brandGridSwitcher">
+                <button onclick="changeGridLayout(1)" id="gridBtn1" class="grid-layout-btn px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>1 GRID</span></button>
+                <button onclick="changeGridLayout(2)" id="gridBtn2" class="grid-layout-btn px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>2 GRID</span></button>
+                <button onclick="changeGridLayout(4)" id="gridBtn4" class="grid-layout-btn active px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>4 GRID</span></button>
+                <button onclick="changeGridLayout(6)" id="gridBtn6" class="grid-layout-btn px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>6 GRID</span></button>
+              </div>
+              <select id="brandSort" onchange="handleSort(this.value)" class="bg-white border border-neutral-200 rounded px-2.5 py-1.5 text-xs text-neutral-900 focus:outline-none font-medium">
+                <option value="featured">Featured (In Stock First)</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="title-asc">Model: A to Z</option>
+              </select>
+            </div>
+          </div>
 
-    </div>
-  </section>
-
-  <!-- Product Grid Main Container -->
-  <section class="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <div class="flex items-center justify-between pb-3.5 mb-6 border-b border-slate-200">
-      <span class="text-xs font-bold uppercase tracking-[0.2em] text-slate-950">ALL EYEWEAR</span>
-      <span id="resultsCountHeader" class="text-[11px] text-slate-500 uppercase tracking-widest font-medium">785 Pieces</span>
-    </div>
-
-    <!-- Grid -->
-    <div id="productGrid" class="balmain-grid">
-      <!-- Rendered dynamically -->
-    </div>
-
-    <!-- Empty Filter Notice -->
-    <div id="emptyNotice" class="hidden py-24 text-center">
-      <p class="font-serif-luxury text-lg text-slate-400 mb-2">NO RAY-BAN FRAMES MATCH YOUR CRITERIA</p>
-      <p class="text-xs text-slate-500 mb-6">Try refining your keyword query or resetting the category selection.</p>
-      <button onclick="resetFilters()" class="text-xs font-bold uppercase tracking-widest bg-slate-950 text-white px-6 py-3 rounded-full hover:bg-slate-800 transition-colors">
-        Reset All Filters
-      </button>
-    </div>
-
-    <!-- Pagination & Progress Indicator -->
-    <div id="paginationContainer" class="mt-16 text-center space-y-4">
-      <div class="max-w-xs mx-auto">
-        <div class="flex justify-between text-[11px] font-bold uppercase text-slate-400 mb-1.5">
-          <span>Catalog Progress</span>
-          <span id="progressPercent">0%</span>
+          <div class="mt-3 flex flex-wrap items-center gap-2">
+            <button class="filter-chip active" data-filter="all" onclick="setFilter('all')">
+              All Models (<span data-filter-count="all">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Aviator" onclick="setFilter('Aviator')">
+              Aviator (<span data-filter-count="Aviator">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Wayfarer" onclick="setFilter('Wayfarer')">
+              Wayfarer (<span data-filter-count="Wayfarer">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Scuderia Ferrari" onclick="setFilter('Scuderia Ferrari')">
+              Scuderia Ferrari (<span data-filter-count="Scuderia Ferrari">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Clubmaster" onclick="setFilter('Clubmaster')">
+              Clubmaster (<span data-filter-count="Clubmaster">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Titanium" onclick="setFilter('Titanium')">
+              Titanium (<span data-filter-count="Titanium">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Reverse Collection" onclick="setFilter('Reverse Collection')">
+              Reverse Collection (<span data-filter-count="Reverse Collection">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Round & Geometric" onclick="setFilter('Round & Geometric')">
+              Round & Geometric (<span data-filter-count="Round & Geometric">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Optical Frames" onclick="setFilter('Optical Frames')">
+              Optical Frames (<span data-filter-count="Optical Frames">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Iconic Heritage" onclick="setFilter('Iconic Heritage')">
+              Iconic Heritage (<span data-filter-count="Iconic Heritage">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Metal Classics" onclick="setFilter('Metal Classics')">
+              Metal Classics (<span data-filter-count="Metal Classics">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="in-stock" onclick="setFilter('in-stock')">
+              In Stock (<span data-filter-count="in-stock">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="inquire-now" onclick="setFilter('inquire-now')">
+              Inquire Now (<span data-filter-count="inquire-now">0</span>)
+            </button>
+          </div>
         </div>
-        <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
-          <div id="progressBar" class="h-full bg-slate-950 transition-all duration-500" style="width: 5%;"></div>
-        </div>
       </div>
+    </section>
 
-      <button id="loadMoreBtn" onclick="loadMore()" class="bg-slate-950 hover:bg-red-600 text-white font-bold text-xs uppercase tracking-widest px-8 py-3.5 rounded-full transition-all duration-300 shadow-lg shadow-slate-950/10 hover:shadow-red-600/20">
-        Load Next 28 Exclusive Frames
-      </button>
-
-      <p class="text-[11px] text-slate-400">
-        Or continue scrolling down for automatic infinite loading.
-      </p>
-    </div>
-
-  </section>
+    <section class="max-w-[1440px] mx-auto px-4 sm:px-8 pt-2 pb-16">
+      <div id="brandGrid" class="gm-grid grid-view-4">
+        <!-- Populated by EyecareGallery -->
+      </div>
+      <div id="paginationContainer" class="mt-12 flex flex-col items-center justify-center gap-3">
+        <div class="w-48 h-1 bg-neutral-200 rounded-full overflow-hidden">
+          <div id="progressBar" class="h-full bg-[#111111] transition-all duration-300" style="width: 10%"></div>
+        </div>
+        <span id="progressText" class="text-[11px] text-neutral-500">Showing 0 of 785 pieces</span>
+        <button id="loadMoreBtn" onclick="loadMore()" class="mt-1 px-7 py-2.5 bg-[#111111] hover:bg-neutral-800 text-white text-[11px] font-medium uppercase tracking-widest rounded transition-colors cursor-pointer">
+          Load More Pieces
+        </button>
+      </div>
+    </section>
 
   </main>
 
-  <!-- Sliding Cart Drawer -->
-  <div id="cartDrawer" class="cart-drawer closed fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl border-l border-slate-100 flex flex-col justify-between">
-    
-    <div class="p-6 border-b border-slate-100 flex items-center justify-between">
-      <div class="flex items-center gap-2">
-        <h3 class="font-serif-luxury text-base font-bold text-slate-950 uppercase tracking-widest">Shopping Bag</h3>
-        <span id="drawerBagCount" class="text-xs font-bold text-slate-400">(0)</span>
+  <div id="cartBackdrop" onclick="EyecareGallery.toggleCart()" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-sm bg-white z-50 shadow-2xl p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <div class="flex items-center gap-2">
+          <span class="font-bold text-sm tracking-widest uppercase text-slate-950">Shopping Bag</span>
+          <span id="drawerBagCount" class="text-xs font-mono text-slate-400">(0)</span>
+        </div>
+        <button onclick="EyecareGallery.toggleCart()" class="p-1 text-slate-400 hover:text-slate-950">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
       </div>
-      <button onclick="toggleCart()" class="p-2 text-slate-400 hover:text-slate-950 transition-colors">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
-      </button>
-    </div>
-
-    <div id="drawerBagItems" class="flex-grow overflow-y-auto p-6 space-y-4">
-      <p class="text-xs text-slate-400 text-center py-16">Your shopping bag is currently empty.</p>
-    </div>
-
-    <div class="p-6 border-t border-slate-100 bg-slate-50/70 space-y-4">
-      <div class="flex items-center justify-between text-sm">
-        <span class="text-slate-500 font-medium">Subtotal</span>
-        <span id="drawerBagSubtotal" class="font-black text-slate-950 text-lg">₹0</span>
+      <div id="drawerBagList" class="mt-6 space-y-4 max-h-[60vh] overflow-y-auto pr-1">
+        <p class="text-xs text-slate-400 text-center py-16">Your shopping bag is currently empty.</p>
       </div>
-      <p class="text-[10px] text-slate-400 leading-tight">All luxury orders include complimentary priority insured shipping and presentation case.</p>
-      
-      <button onclick="checkoutBag()" class="w-full bg-slate-950 hover:bg-red-600 text-white font-bold text-xs uppercase tracking-widest py-3.5 rounded-full transition-all duration-300 shadow-lg">
-        Proceed to Checkout
+    </div>
+    <div class="pt-5 border-t border-slate-100 space-y-3">
+      <div class="flex justify-between text-xs font-bold">
+        <span class="text-slate-500">Estimated Total</span>
+        <span id="drawerBagTotal" class="text-slate-950 font-mono text-sm">₹0</span>
+      </div>
+      <button onclick="window.ShopifyStorefront ? window.ShopifyStorefront.proceedToCheckout() : null" class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg cursor-pointer">
+        Proceed to Checkout →
       </button>
     </div>
   </div>
 
-  <!-- Cart Backdrop -->
-  <div id="cartBackdrop" onclick="toggleCart()" class="fixed inset-0 bg-slate-950/40 backdrop-blur-xs z-40 hidden transition-opacity"></div>
-
-  <!-- Luxury Footer -->
-  <footer class="border-t border-slate-100 bg-white py-12 px-6 mt-16 text-center text-xs text-slate-400">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-      <div class="flex items-center gap-2">
-        <span class="font-black italic text-red-600">Ray•Ban</span>
+  <footer class="mt-20 border-t border-neutral-200 bg-white py-12 px-6">
+    <div class="max-w-[1440px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="text-sm font-bold tracking-[0.2em] text-slate-950">EYE CARE</span>
+        <p class="text-xs text-slate-400 mt-1">Curated Ray-Ban, Rosvin Bugs, Police, Philipp Plein, Balmain, Tom Ford &amp; Ray-Ban Collection.</p>
       </div>
-      <div class="flex items-center gap-4 flex-wrap justify-center">
-        <a href="police.html" class="font-bold text-slate-900 hover:text-slate-600 transition-colors">Explore Police Catalog (41) →</a>
-        <span class="text-slate-300">|</span>
-        <a href="philipp-plein.html" class="font-bold text-slate-900 hover:text-slate-600 transition-colors">Explore Philipp Plein Catalog (69) →</a>
-        <span class="text-slate-300">|</span>
-        <a href="tomford.html" class="font-bold text-amber-600 hover:text-slate-900 transition-colors">Explore Tom Ford Catalog (231) →</a>
-        <span class="text-slate-300">|</span>
-        <a href="return-policy.html" class="font-semibold text-slate-600 hover:text-slate-950 underline underline-offset-4 transition-colors">Return Policy</a>
-        <span class="text-slate-300">|</span>
-        <a href="index.html" class="font-bold text-slate-800 hover:text-red-600 transition-colors">Return to Home Storefront →</a>
+      <div class="flex items-center gap-6 text-xs font-bold tracking-widest uppercase text-slate-600 flex-wrap">
+        <a href="index.html" class="hover:text-slate-950">Home</a>
+        <a href="armani-exchange.html" class="hover:text-slate-950">A|X</a>
+        <a href="arnette.html" class="hover:text-slate-950">Arnette</a>
+        <a href="balmain.html" class="hover:text-slate-950">Balmain</a>
+        <a href="philipp-plein.html" class="hover:text-slate-950">Philipp Plein</a>
+        <a href="police.html" class="hover:text-slate-950">Police</a>
+        <a href="rayban.html" class="hover:text-slate-950">Ray-Ban</a>
+        <a href="rosvin-bugs.html" class="hover:text-slate-950">Rosvin Bugs</a>
+        <a href="tomford.html" class="hover:text-slate-950">Tom Ford</a>
+        <a href="category.html?cat=all" class="hover:text-slate-950">Categories</a>
+        <a href="return-policy.html" class="hover:text-slate-950">Return Policy</a>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
   <script src="rayban-data.js?v=2.2"></script>
   <script src="shopify-storefront.js?v=2.1"></script>
+  <script src="gm-gallery.js?v=1.1"></script>
+
   <script>
-    const PAGE_SIZE = 28;
+    const PAGE_SIZE = 48;
+    let rawProducts = [];
+    let filteredList = [];
     let visibleCount = PAGE_SIZE;
     let activeFilter = 'all';
     let searchQuery = '';
     let activeSort = 'featured';
-    let filteredList = [];
     let currentGridMode = parseInt(localStorage.getItem('preferredGridCols') || '4', 10);
-
-    function setGridLayout(mode) {
-      currentGridMode = mode;
-      localStorage.setItem('preferredGridCols', mode);
-      const grid = document.getElementById('productGrid');
-      if (grid) {
-        grid.classList.remove('grid-view-1', 'grid-view-4', 'grid-view-6');
-        grid.classList.add(`grid-view-${mode}`);
-      }
-      document.querySelectorAll('#raybanGridSwitcher .grid-layout-btn').forEach(btn => btn.classList.remove('active'));
-      const activeBtn = document.getElementById(`gridBtn${mode}`);
-      if (activeBtn) activeBtn.classList.add('active');
-    }
-
-    const fallbackImage = 'eyewear-product.jpg';
 
     function isMetaEntry(item) {
       if (!item) return false;
@@ -698,154 +396,82 @@
       return /\bmeta\b/i.test(item.brand || '') || /\bmeta\b/i.test(item.category || '') || /\bmeta\b/i.test(item.subCategory || '') || /\bmeta\b/i.test(item.title || '') || /^0?rw\d/i.test(item.modelCode || '');
     }
 
-    function getFilteredProducts() {
-      if (!window.RAYBAN_PRODUCTS) return [];
+    function matchesCategoryFilter(p, key) {
+      if (key === 'all') return true;
+      const pt = String(p.productType || '').toLowerCase();
+      const cat = String(p.category || '').toLowerCase();
+      const isAvail = window.ShopifyStorefront ? window.ShopifyStorefront.getAvailabilityState(p).canAddToCart : Boolean(p.inStock);
+      if (key === 'in-stock') return isAvail;
+      if (key === 'inquire-now') return !isAvail;
+      if (key === 'Sunglasses') return pt.includes('sunglass') || cat === 'sunglasses';
+      if (key === 'Optical Frames') return pt.includes('optical') || pt.includes('eyeglass') || cat === 'optical frames' || cat === 'eyeglasses';
+      return (p.category === key) || (p.productType === key) || (p.collectionName && p.collectionName.toLowerCase().includes(key.toLowerCase()));
+    }
 
-      return window.RAYBAN_PRODUCTS.filter(item => {
-        if (isMetaEntry(item)) return false;
-        const matchesCat = (activeFilter === 'all') || (item.category === activeFilter);
-        const q = searchQuery.toLowerCase();
-        const matchesSearch = !q || 
-          item.title.toLowerCase().includes(q) || 
-          item.category.toLowerCase().includes(q) ||
-          (item.modelCode && item.modelCode.toLowerCase().includes(q));
+    function init() {
+      let src = window.RAYBAN_PRODUCTS || [];
+      src = src.filter(p => !isMetaEntry(p));
+      rawProducts = src;
+      EyecareGallery.registerCatalog(rawProducts);
 
-        return matchesCat && matchesSearch;
+      // Update filter chip counts accurately
+      document.querySelectorAll('[data-filter-count]').forEach(el => {
+        const key = el.getAttribute('data-filter-count');
+        el.textContent = rawProducts.filter(p => matchesCategoryFilter(p, key)).length;
       });
+
+      // Handle deep links (?cat=, ?q=, ?returnTo=)
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('q') || params.get('search');
+      if (q) {
+        searchQuery = q;
+        const inp = document.getElementById('brandSearchInput');
+        if (inp) inp.value = q;
+      }
+      const cat = params.get('cat') || params.get('category');
+      if (cat && document.querySelector(`.filter-chip[data-filter="${cat}"]`)) {
+        activeFilter = cat;
+        document.querySelectorAll('.filter-chip').forEach(btn => btn.classList.toggle('active', btn.dataset.filter === cat));
+      }
+      const returnTo = params.get('returnTo');
+      if (returnTo && PAGE_SIZE < rawProducts.length) {
+        const hitIdx = rawProducts.findIndex(p => String(p.id) === String(returnTo));
+        if (hitIdx >= visibleCount) visibleCount = hitIdx + 12;
+      }
+
+      changeGridLayout(currentGridMode);
+      renderCatalog();
+      EyecareGallery.updateCartUI();
+
+      if (returnTo) {
+        setTimeout(() => {
+          const card = document.getElementById('gm-card-' + returnTo);
+          if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 250);
+      }
     }
 
-    function sortProducts(list) {
-      if (activeSort === 'price-low') {
-        return list.sort((a, b) => a.price - b.price);
-      } else if (activeSort === 'price-high') {
-        return list.sort((a, b) => b.price - a.price);
-      } else if (activeSort === 'name') {
-        return list.sort((a, b) => a.title.localeCompare(b.title));
-      }
-      return window.ShopifyStorefront ? window.ShopifyStorefront.sortAvailableFirst(list) : list; // Available pieces initially, Inquire Now afterwards
+    function changeGridLayout(mode) {
+      currentGridMode = mode;
+      EyecareGallery.setGridLayout('brandGrid', 'brandGridSwitcher', mode);
     }
 
-    function renderCatalog() {
-      filteredList = sortProducts(getFilteredProducts());
+    function setFilter(key) {
+      activeFilter = key;
+      visibleCount = PAGE_SIZE;
+      document.querySelectorAll('.filter-chip').forEach(btn => btn.classList.toggle('active', btn.dataset.filter === key));
+      renderCatalog();
+    }
 
-      const grid = document.getElementById('productGrid');
-      const empty = document.getElementById('emptyNotice');
-      const resultsText = document.getElementById('resultsCount');
-      const pagination = document.getElementById('paginationContainer');
-      const loadMoreBtn = document.getElementById('loadMoreBtn');
-      const progressBar = document.getElementById('progressBar');
-      const progressPercent = document.getElementById('progressPercent');
+    function handleSearch(val) {
+      searchQuery = String(val || '').trim().toLowerCase();
+      visibleCount = PAGE_SIZE;
+      renderCatalog();
+    }
 
-      const totalFound = filteredList.length;
-      const currentSlice = filteredList.slice(0, visibleCount);
-
-      resultsText.textContent = `Showing ${currentSlice.length} of ${totalFound} pieces`;
-
-      if (totalFound === 0) {
-        grid.innerHTML = '';
-        empty.classList.remove('hidden');
-        pagination.classList.add('hidden');
-        return;
-      }
-
-      empty.classList.add('hidden');
-      pagination.classList.remove('hidden');
-
-      // Progress bar calculation
-      const pct = Math.min(100, Math.round((currentSlice.length / totalFound) * 100));
-      progressBar.style.width = pct + '%';
-      progressPercent.textContent = pct + '%';
-
-      if (currentSlice.length >= totalFound) {
-        loadMoreBtn.classList.add('hidden');
-      } else {
-        loadMoreBtn.classList.remove('hidden');
-      }
-
-      const resultsCountHeader = document.getElementById('resultsCountHeader');
-      if (resultsCountHeader) resultsCountHeader.textContent = `${totalFound} Pieces`;
-
-      grid.innerHTML = currentSlice.map(item => {
-        const altImg = item.hoverImage;
-        const hasAlt = Boolean(altImg && altImg !== item.mainImage);
-        const fbSrc = (item.cachedMainImage && item.cachedMainImage !== item.mainImage) ? item.cachedMainImage : fallbackImage;
-
-        return `
-        <article id="card-${item.id}" class="balmain-card group">
-          <div class="flex flex-col h-full justify-between">
-            <!-- Portrait Photo Stage with Dual-Perspective Crossfade -->
-            <div class="balmain-photo-stage">
-              <a href="product.html?id=${item.id}" class="absolute inset-0 block product-link" aria-label="${item.title}">
-                <img 
-                  src="${item.mainImage}" 
-                  alt="${item.title}" 
-                  class="img-primary balmain-img-primary ${hasAlt ? 'has-alt' : 'no-alt'}" 
-                  loading="eager" 
-                  decoding="async"
-                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fbSrc}';}" 
-                />
-                ${hasAlt ? `
-                <img 
-                  src="${altImg}" 
-                  alt="${item.title} angle" 
-                  class="img-secondary balmain-img-secondary" 
-                  loading="lazy" 
-                  decoding="async"
-                  onerror="this.style.display='none'; const p = this.closest('.balmain-photo-stage')?.querySelector('.img-primary'); if(p) { p.classList.remove('has-alt'); p.classList.add('no-alt'); }" 
-                />
-                ` : ''}
-              </a>
-
-              <!-- Top Left Direct Brand Name (Aligned on 12px Baseline) -->
-              <div class="absolute top-3 left-3 z-10 pointer-events-none">
-                <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-[0.22em] text-slate-900/85">RAY-BAN</span>
-              </div>
-
-              <!-- Top Right Model Code Tag (Aligned on 12px Baseline) -->
-              <span class="absolute top-3 right-3 text-[9px] font-mono tracking-wider text-slate-400 font-medium z-10">
-                ${item.modelCode || 'RB'}
-              </span>
-
-            </div>
-
-            <!-- Balmain Clean Typography Info with Strict Baseline Alignment -->
-            <div class="p-4 sm:p-5 flex flex-col justify-between flex-grow">
-              <div>
-                <a href="product.html?id=${item.id}" class="block mb-1.5 product-link">
-                  <h3 class="balmain-title line-clamp-1 hover:text-red-700 transition-colors">
-                    ${item.title}
-                  </h3>
-                </a>
-
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span class="text-[11px] text-slate-400 uppercase tracking-wider truncate min-w-0 flex-1">
-                    ${item.category || 'Ray-Ban Eyewear'}
-                  </span>
-                  ${(item.images && item.images.length > 1) ? `
-                    <span class="text-[10px] text-slate-400 font-mono flex-shrink-0">
-                      ${item.images.length} views
-                    </span>
-                  ` : ''}
-                </div>
-              </div>
-
-              <!-- Price Pinned to Bottom Baseline -->
-              <div class="flex items-center justify-between pt-2 border-t border-slate-100 gap-2 overflow-visible flex-nowrap mt-auto">
-                <span class="balmain-price whitespace-nowrap flex-shrink-0">${item.formattedPrice}</span>
-                <div class="card-stock-badge whitespace-nowrap flex-shrink-0" data-product-id="${item.id}">
-                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(item) : ''}
-                </div>
-              </div>
-            </div>
-          </div>
-        </article>
-      `;
-      }).join('');
-
-      if (window.ShopifyStorefront) {
-        window.ShopifyStorefront.syncVisibleCards(currentSlice);
-        window.ShopifyStorefront.enableAutoResync(() => filteredList.slice(0, visibleCount));
-      }
+    function handleSort(val) {
+      activeSort = val;
+      renderCatalog();
     }
 
     function loadMore() {
@@ -853,181 +479,64 @@
       renderCatalog();
     }
 
-    // Infinite scroll observer
-    window.addEventListener('scroll', () => {
-      if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 500) {
-        if (filteredList.length > visibleCount) {
-          visibleCount += PAGE_SIZE;
-          renderCatalog();
+    function getFilteredSortedList() {
+      let list = rawProducts.filter(p => {
+        if (!matchesCategoryFilter(p, activeFilter)) return false;
+        if (searchQuery) {
+          const hay = `${p.title || ''} ${p.modelCode || ''} ${p.color || ''} ${p.category || ''}`.toLowerCase();
+          if (!hay.includes(searchQuery)) return false;
         }
-      }
-    });
-
-    // Category Filter Chips
-    document.querySelectorAll('.filter-chip').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-chip').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeFilter = btn.dataset.filter;
-        visibleCount = PAGE_SIZE;
-        renderCatalog();
+        return true;
       });
-    });
 
-    // Search Input
-    document.getElementById('searchInput').addEventListener('input', (e) => {
-      searchQuery = e.target.value.trim();
-      visibleCount = PAGE_SIZE;
-      renderCatalog();
-    });
-
-    // Sort Dropdown
-    document.getElementById('sortSelect').addEventListener('change', (e) => {
-      activeSort = e.target.value;
-      visibleCount = PAGE_SIZE;
-      renderCatalog();
-    });
-
-    function resetFilters() {
-      activeFilter = 'all';
-      searchQuery = '';
-      activeSort = 'featured';
-      visibleCount = PAGE_SIZE;
-      document.getElementById('searchInput').value = '';
-      document.getElementById('sortSelect').value = 'featured';
-      document.querySelectorAll('.filter-chip').forEach((b, i) => {
-        if (i === 0) b.classList.add('active');
-        else b.classList.remove('active');
-      });
-      renderCatalog();
-    }
-
-    /* Shopping Bag System */
-    function getBag() {
-      try {
-        return JSON.parse(localStorage.getItem('luxury_cart') || '[]');
-      } catch (e) {
-        return [];
+      if (activeSort === 'price-asc') {
+        list.sort((a, b) => (a.price || 0) - (b.price || 0));
+      } else if (activeSort === 'price-desc') {
+        list.sort((a, b) => (b.price || 0) - (a.price || 0));
+      } else if (activeSort === 'title-asc') {
+        list.sort((a, b) => EyecareGallery.formatMinimalTitle(a).localeCompare(EyecareGallery.formatMinimalTitle(b)));
+      } else if (window.ShopifyStorefront) {
+        list = window.ShopifyStorefront.sortAvailableFirst(list);
       }
+      return list;
     }
 
-    function saveBag(bag) {
-      localStorage.setItem('luxury_cart', JSON.stringify(bag));
-      updateBagUI();
-    }
+    function renderCatalog() {
+      filteredList = getFilteredSortedList();
+      const grid = document.getElementById('brandGrid');
+      const counter = document.getElementById('brandCounter');
+      if (counter) counter.textContent = `Products (${filteredList.length})`;
 
-    function quickAddToCart(id) {
-      const item = window.RAYBAN_PRODUCTS.find(p => p.id === id);
-      if (!item) return;
-
-      const bag = getBag();
-      const existing = bag.find(i => i.id === id);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        bag.push({
-          id: item.id,
-          title: item.title,
-          price: item.price,
-          formattedPrice: item.formattedPrice,
-          image: item.mainImage,
-          category: item.category,
-          qty: 1
-        });
-      }
-      saveBag(bag);
-      toggleCart(true);
-    }
-
-    function updateBagUI() {
-      const bag = getBag();
-      const count = bag.reduce((acc, i) => acc + i.qty, 0);
-
-      const headerCount = document.getElementById('headerCartCount');
-      if (headerCount) headerCount.textContent = count;
-
-      const drawerCount = document.getElementById('drawerBagCount');
-      if (drawerCount) drawerCount.textContent = `(${count})`;
-
-      const list = document.getElementById('drawerBagItems');
-      const subtotalEl = document.getElementById('drawerBagSubtotal');
-
-      if (!list || !subtotalEl) return;
-
-      if (bag.length === 0) {
-        list.innerHTML = '<p class="text-xs text-slate-400 text-center py-16">Your shopping bag is currently empty.</p>';
-        subtotalEl.textContent = '₹0';
-        return;
-      }
-
-      let subtotal = 0;
-      list.innerHTML = bag.map(i => {
-        subtotal += i.price * i.qty;
-        return `
-          <div class="flex items-center justify-between gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100">
-            <img src="${i.image}" alt="${i.title}" class="w-14 h-12 object-contain bg-white rounded-lg p-1" onerror="this.src='eyewear-product.jpg';" />
-            <div class="flex-grow min-w-0">
-              <h5 class="text-xs font-bold text-slate-900 truncate">${i.title}</h5>
-              <span class="text-[11px] font-black text-slate-900">${i.formattedPrice} × ${i.qty}</span>
-            </div>
-            <button onclick="removeBagItem(${i.id})" class="text-slate-400 hover:text-red-600 p-1">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
+      const slice = filteredList.slice(0, visibleCount);
+      if (!slice.length) {
+        grid.innerHTML = `
+          <div class="col-span-full py-20 text-center">
+            <p class="text-neutral-500 text-sm">No Ray-Ban eyewear found matching your selection.</p>
+            <button onclick="activeFilter='all'; searchQuery=''; if(document.getElementById('brandSearchInput'))document.getElementById('brandSearchInput').value=''; setFilter('all');" class="mt-4 px-5 py-2 bg-[#111111] text-white text-xs font-medium uppercase tracking-wider rounded cursor-pointer">
+              Reset Filter
             </button>
           </div>
         `;
-      }).join('');
-
-      subtotalEl.textContent = '₹' + subtotal.toLocaleString('en-IN');
-    }
-
-    function removeBagItem(id) {
-      let bag = getBag();
-      bag = bag.filter(i => i.id !== id);
-      saveBag(bag);
-    }
-
-    function toggleCart(forceOpen = false) {
-      const drawer = document.getElementById('cartDrawer');
-      const backdrop = document.getElementById('cartBackdrop');
-      const isOpen = !drawer.classList.contains('closed');
-
-      if (forceOpen || !isOpen) {
-        drawer.classList.remove('closed');
-        backdrop.classList.remove('hidden');
       } else {
-        drawer.classList.add('closed');
-        backdrop.classList.add('hidden');
+        EyecareGallery.renderGridCards(grid, slice, { eagerCount: 8 });
       }
-    }
 
-    function checkoutBag() {
+      const progBar = document.getElementById('progressBar');
+      const progTxt = document.getElementById('progressText');
+      const loadBtn = document.getElementById('loadMoreBtn');
+      if (progBar && progTxt && loadBtn) {
+        const pct = filteredList.length ? Math.min(100, Math.round((slice.length / filteredList.length) * 100)) : 0;
+        progBar.style.width = pct + '%';
+        progTxt.textContent = `Showing ${slice.length} of ${filteredList.length} pieces`;
+        loadBtn.classList.toggle('hidden', slice.length >= filteredList.length);
+      }
+
       if (window.ShopifyStorefront) {
-        window.ShopifyStorefront.proceedToCheckout();
-        return;
-      }
-      const bag = getBag();
-      if (bag.length === 0) {
-        alert('Your shopping bag is empty.');
-        return;
+        window.ShopifyStorefront.enableAutoResync(() => filteredList.slice(0, visibleCount).map(bp => EyecareGallery.getActiveCardVariant(bp)));
       }
     }
 
-    function initCatalogWithRetry(retries = 0) {
-      if (window.RAYBAN_PRODUCTS && window.RAYBAN_PRODUCTS.length > 0) {
-        setGridLayout(currentGridMode);
-        renderCatalog();
-        updateBagUI();
-      } else if (retries < 50) {
-        setTimeout(() => initCatalogWithRetry(retries + 1), 100);
-      }
-    }
-
-    if (document.readyState === 'complete' || document.readyState === 'interactive') {
-      initCatalogWithRetry();
-    } else {
-      document.addEventListener('DOMContentLoaded', () => initCatalogWithRetry());
-    }
-    window.addEventListener('load', () => initCatalogWithRetry());
+    document.addEventListener('DOMContentLoaded', init);
   </script>
 </body>
 </html>

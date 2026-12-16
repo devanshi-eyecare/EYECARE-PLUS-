@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#ffffff" />
+    <meta name="referrer" content="no-referrer" />
+<meta name="theme-color" content="#ffffff" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="format-detection" content="telephone=no" />
@@ -142,947 +143,321 @@
     }
   </script>
 
-  <style>
-    :root {
-      --font-gucci: 'Gucci Sans', 'GucciSans', 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-sans: var(--font-gucci);
-      --font-serif: var(--font-gucci);
-      --font-editorial: var(--font-gucci);
-    }
-    body {
-      font-family: var(--font-gucci);
-      background-color: #fbfbfd;
-      color: #0b0c0e;
-      letter-spacing: -0.01em;
-      overflow-x: hidden;
-    }
-    .font-serif-luxury {
-      font-family: var(--font-gucci);
-      letter-spacing: 0.08em;
-    }
-    .font-editorial {
-      font-family: var(--font-gucci);
-    }
-    .track-loose {
-      letter-spacing: 0.22em;
-    }
-
-    /* Balmain Paris Architectural Grid System with Strict Row Height Parity */
-    .balmain-grid {
-      display: grid;
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-      grid-auto-rows: 1fr;
-      border-top: 1px solid #e5e7eb;
-      border-left: 1px solid #e5e7eb;
-      background: #ffffff;
-    }
-    @media (min-width: 640px) {
-      .balmain-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-    @media (min-width: 1024px) {
-      .balmain-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
-    }
-
-    /* Dynamic Grid View Switcher Styles (1 Photo, 4 Photo, 6 Photo) */
-    .grid-layout-btn {
-      color: #64748b;
-      background: transparent;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .grid-layout-btn:hover {
-      color: #0f172a;
-    }
-    .grid-layout-btn.active {
-      background: #0f172a !important;
-      color: #ffffff !important;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-    }
-
-    .balmain-grid.grid-view-1 {
-      grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
-    }
-    .balmain-grid.grid-view-4 {
-      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    }
-    @media (min-width: 1024px) {
-      .balmain-grid.grid-view-4 {
-        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-      }
-    }
-    .balmain-grid.grid-view-6 {
-      grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    }
-    @media (min-width: 1024px) {
-      .balmain-grid.grid-view-6 {
-        grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
-      }
-    }
-
-    /* Compact adjustments for 4-photo & 6-photo dense view */
-    .balmain-grid.grid-view-4 .balmain-photo-stage img { padding: 1.15rem !important; }
-    .balmain-grid.grid-view-4 .balmain-card-info { padding: 0.75rem 0.85rem !important; }
-    .balmain-grid.grid-view-4 .balmain-title { font-size: 0.70rem !important; }
-    .balmain-grid.grid-view-4 .balmain-title-wrap { height: 2.2rem !important; min-height: 2.2rem !important; max-height: 2.2rem !important; }
-
-    .balmain-grid.grid-view-6 .balmain-photo-stage img { padding: 0.55rem !important; }
-    .balmain-grid.grid-view-6 .balmain-card-info { padding: 0.45rem 0.55rem !important; }
-    .balmain-grid.grid-view-6 .balmain-title { font-size: 0.58rem !important; line-height: 1.25 !important; }
-    .balmain-grid.grid-view-6 .balmain-title-wrap { height: 1.75rem !important; min-height: 1.75rem !important; max-height: 1.75rem !important; }
-    .balmain-grid.grid-view-6 .balmain-meta-row { height: 1.05rem !important; min-height: 1.05rem !important; max-height: 1.05rem !important; }
-    .balmain-grid.grid-view-6 .balmain-price { font-size: 0.65rem !important; }
-    .balmain-grid.grid-view-6 .card-stock-badge span { font-size: 8px !important; padding: 2px 4px !important; }
-    .balmain-grid.grid-view-6 .photo-flow-dots,
-    .balmain-grid.grid-view-6 .balmain-hover-action { display: none !important; }
-
-    .balmain-card {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      height: 100%;
-      width: 100%;
-      border-right: 1px solid #e5e7eb;
-      border-bottom: 1px solid #e5e7eb;
-      background: #ffffff;
-      transition: background-color 0.2s ease, box-shadow 0.2s ease;
-      box-sizing: border-box;
-    }
-    .balmain-card:hover {
-      background: #fafafa;
-    }
-
-    .balmain-card-info {
-      display: flex;
-      flex-direction: column;
-      flex: 1 1 auto;
-      justify-content: space-between;
-      padding: 0.85rem 1rem;
-      box-sizing: border-box;
-      background: #ffffff;
-    }
-
-    .balmain-title-wrap {
-      min-height: 2.35rem;
-      max-height: 2.35rem;
-      height: 2.35rem;
-      margin-bottom: 0.35rem;
-      display: flex;
-      align-items: flex-start;
-      overflow: hidden;
-    }
-
-    .balmain-meta-row {
-      height: 1.35rem;
-      min-height: 1.35rem;
-      max-height: 1.35rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      margin-bottom: 0.45rem;
-      overflow: hidden;
-    }
-    .card-color-name {
-      min-width: 0;
-      flex: 1 1 auto;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .balmain-price-row {
-      margin-top: auto;
-      padding-top: 0.45rem;
-      border-top: 1px solid rgba(226, 232, 240, 0.7);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.35rem;
-      min-height: 1.75rem;
-      height: 1.75rem;
-      max-height: 1.75rem;
-      overflow: hidden;
-      flex-wrap: nowrap;
-    }
-    .card-price {
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    .card-stock-badge {
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    /* Balmain Portrait Photo Stage with Steady Luxury "EYE CARE" Watermark */
-    .balmain-photo-stage {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      background: #ffffff;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .balmain-photo-stage::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background-image: url('eyecare-nav-logo.png?v=10');
-      background-repeat: no-repeat;
-      background-position: center center;
-      background-size: clamp(90px, 40%, 180px) auto;
-      opacity: 0.06;
-      filter: grayscale(100%);
-      pointer-events: none;
-      z-index: 0;
-      user-select: none;
-    }
-
-    /* Unified, Synchronized Image Zoom & Optical Crossfade */
-    .balmain-photo-stage img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      object-position: center center;
-      padding: 1rem;
-      transition: opacity 0.35s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-      image-rendering: auto;
-      image-rendering: high-quality;
-    }
-    .balmain-img-primary {
-      opacity: 1;
-      transform: scale(1);
-      z-index: 1;
-    }
-    .balmain-img-secondary {
-      opacity: 0;
-      transform: scale(1);
-      z-index: 2;
-    }
-    /* When secondary angle exists: primary crossfades to angle */
-    .balmain-card:hover .balmain-img-primary.has-alt {
-      opacity: 0;
-      transform: scale(1.02);
-    }
-    .balmain-card:hover .balmain-img-secondary {
-      opacity: 1;
-      transform: scale(1.02);
-    }
-    /* When only single image exists: smooth clean optical zoom without fade */
-    .balmain-card:hover .balmain-img-primary:not(.has-alt),
-    .balmain-card:hover .balmain-img-primary.no-alt {
-      opacity: 1;
-      transform: scale(1.03);
-    }
-
-    /* Balmain Quick Action Bar on Hover */
-    .balmain-hover-action {
-      display: none !important;
-    }
-    a, button, input, select, textarea {
-      touch-action: manipulation;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    /* Balmain Clean Typography */
-    .balmain-title {
-      font-family: var(--font-sans);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
-      color: #0b0c0e;
-      line-height: 1.35;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .balmain-price {
-      font-family: var(--font-sans);
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: #111111;
-      letter-spacing: 0.03em;
-    }
-
-    /* Luxury Filter Chips */
-    .filter-chip {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      color: #475569;
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 8px 18px;
-      border-radius: 9999px;
-      transition: all 0.25s ease;
-      white-space: nowrap;
-    }
-    .filter-chip:hover {
-      border-color: #0b0c0e;
-      color: #0b0c0e;
-    }
-    .filter-chip.active {
-      background: #0b0c0e;
-      border-color: #0b0c0e;
-      color: #ffffff;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.14);
-    }
-
-    /* Color Variant Dots / Chips */
-    .color-dot {
-      width: 14px;
-      height: 14px;
-      border-radius: 9999px;
-      display: inline-block;
-      border: 1.5px solid rgba(0, 0, 0, 0.18);
-      transition: transform 0.2s ease, border-color 0.2s ease;
-      cursor: pointer;
-    }
-    .color-dot:hover, .color-dot.active {
-      transform: scale(1.35);
-      border-color: #0b0c0e;
-    }
-
-    /* Cart Drawer */
-    #cartDrawer {
-      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    #cartDrawer.closed {
-      transform: translateX(100%);
-    }
-  </style>
+    <link rel="stylesheet" href="gm-gallery.css?v=1.0" />
 </head>
-<body class="selection:bg-neutral-900 selection:text-white">
+<body class="bg-[#f8f8f8] text-[#111111] antialiased selection:bg-slate-900 selection:text-white">
 
-  <!-- Sticky Luxury Header (Crystal White Base with Official Tom Ford Logo) -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-xl border-b border-slate-200/90 py-3.5 transition-all">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4">
-      
-      <!-- Authentic Tom Ford Logo on Top Left -->
-      <a href="tomford.html" class="flex items-center py-1 group" aria-label="TOM FORD">
-        <img 
-          src="tomford-official-logo.svg" 
-          alt="TOM FORD" 
-          class="h-5 sm:h-6 md:h-7 w-auto object-contain transition-opacity duration-300 group-hover:opacity-70" 
-        />
-      </a>
+  <aside class="bg-slate-950 text-white text-[10px] sm:text-xs font-medium tracking-[0.2em] uppercase py-2 px-4 text-center">
+    <div class="flex items-center justify-center gap-2">
+      <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+      <span>EYE CARE ATELIER • TOM FORD HANDCRAFTED ITALIAN EYEWEAR</span>
+    </div>
+  </aside>
 
-      <!-- Atelier Switcher / Brand Navigation -->
-      <div class="hidden md:flex items-center gap-6">
-        <a href="index.html" class="text-[11px] font-semibold tracking-[0.16em] uppercase text-slate-500 hover:text-slate-950 transition-colors flex items-center gap-1.5">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
-          Home Atelier
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-neutral-200 transition-all">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+
+      <div class="flex items-center gap-4 whitespace-nowrap flex-shrink-0">
+        <a href="index.html" class="flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-slate-800 hover:text-slate-950 transition-colors whitespace-nowrap" title="Return to Home Atelier">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+          <span class="hidden sm:inline">Home Atelier</span>
         </a>
-        <a href="category.html?cat=all" class="text-[11px] font-semibold tracking-[0.16em] uppercase text-slate-500 hover:text-slate-950 transition-colors">
+        <div class="h-4 w-px bg-slate-200 hidden sm:block"></div>
+        <a href="category.html?cat=all" class="text-xs font-bold tracking-widest uppercase text-slate-500 hover:text-slate-950 transition-colors whitespace-nowrap">
           Categories
         </a>
-        <div class="flex items-center p-1 bg-slate-100/90 border border-slate-200/80 rounded-full">
-          <a href="armani-exchange.html" class="px-3.5 py-1.5 rounded-full text-slate-600 hover:text-slate-950 font-medium text-xs tracking-wider transition-colors">
-            A|X (70)
-          </a>
-          <a href="arnette.html" class="px-3.5 py-1.5 rounded-full text-slate-600 hover:text-slate-950 font-medium text-xs tracking-wider transition-colors">
-            ARNETTE (81)
-          </a>
-          <a href="balmain.html" class="px-3.5 py-1.5 rounded-full text-slate-600 hover:text-slate-950 font-medium text-xs tracking-wider transition-colors">
-            BALMAIN (31)
-          </a>
-          <a href="philipp-plein.html" class="px-3.5 py-1.5 rounded-full text-slate-600 hover:text-slate-950 font-medium text-xs tracking-wider transition-colors flex items-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-            <span>PHILIP PLEIN (69)</span>
-          </a>
-          <a href="police.html" class="px-3.5 py-1.5 rounded-full text-slate-600 hover:text-slate-950 font-medium text-xs tracking-wider transition-colors flex items-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-slate-900"></span>
-            <span>POLICE (41)</span>
-          </a>
-          <a href="rayban.html" class="px-3.5 py-1.5 rounded-full text-slate-600 hover:text-slate-950 font-medium text-xs tracking-wider transition-colors flex items-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-red-600"></span>
-            <span>RAY-BAN (785)</span>
-          </a>
+      </div>
+
+      <a href="tomford.html" class="flex items-center py-1 group flex-shrink-0" aria-label="Tom Ford">
+        <img src="tomford-official-logo.svg" alt="Tom Ford" class="h-4 sm:h-5 w-auto object-contain transition-transform group-hover:scale-105" />
+      </a>
+
+      <div class="flex items-center gap-3">
+        <button onclick="EyecareGallery.toggleCart()" class="relative p-2 text-slate-900 hover:text-slate-600 transition-colors" title="View Shopping Bag">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+          </svg>
+          <span id="headerCartCount" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center shadow-xs">0</span>
+        </button>
+
+        <div class="hidden xl:flex items-center p-1 bg-slate-100 rounded-full text-[10px] font-medium tracking-wider whitespace-nowrap flex-shrink-0">
+          <a href="armani-exchange.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">A|X (70)</a>
+          <a href="arnette.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">ARNETTE (81)</a>
+          <a href="balmain.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">BALMAIN (31)</a>
+          <a href="philipp-plein.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">PHILIP PLEIN (69)</a>
+          <a href="police.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">POLICE (41)</a>
+          <a href="rayban.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">RAY-BAN (785)</a>
+          <a href="rosvin-bugs.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">ROSVIN BUGS (75)</a>
           <div class="relative group inline-block">
             <button type="button"
               onclick="const m=this.nextElementSibling; const open=m.classList.contains('!opacity-100'); m.classList.toggle('!opacity-100', !open); m.classList.toggle('!translate-y-0', !open); m.classList.toggle('!pointer-events-auto', !open);"
-              class="px-3.5 py-1.5 rounded-full text-slate-600 hover:text-slate-950 font-medium text-xs tracking-wider transition-colors flex items-center gap-1 cursor-pointer">
+              class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors flex items-center gap-1 cursor-pointer whitespace-nowrap">
               <span>AI GLASSES</span>
               <svg class="w-3 h-3 opacity-60 group-hover:rotate-180 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
             </button>
             <div class="absolute top-full right-0 mt-1.5 w-48 p-1.5 bg-white/45 backdrop-blur-2xl border border-white/60 ring-1 ring-slate-200/60 rounded-xl shadow-2xl opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
-              <a href="category.html?cat=ai-glasses" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-900 font-bold text-[11px] uppercase tracking-wider">
+              <a href="category.html?cat=ai-glasses" class="flex items-center justify-between px-3 py-2 rounded-lg hover:bg-white/65 text-slate-900 font-bold text-[11px] uppercase tracking-wider">
                 <span>Ray-Ban Meta</span>
-                <span class="text-[10px] font-mono text-slate-400">44</span>
+                <span class="text-[10px] font-mono text-slate-500">44</span>
               </a>
             </div>
           </div>
-          <span class="px-3.5 py-1.5 rounded-full bg-slate-950 text-white font-medium text-xs tracking-wider shadow-sm">
-            TOM FORD (231)
-          </span>
+          <span class="px-2.5 py-1 rounded-full bg-slate-950 text-white font-bold shadow-xs flex items-center gap-1.5 whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span><span>TOM FORD (231)</span></span>
         </div>
-      </div>
-
-      <!-- Header Actions: Search, Bag -->
-      <div class="flex items-center gap-3">
-        <!-- Live Instant Search Bar -->
-        <div class="relative w-36 sm:w-60">
-          <input 
-            type="text" 
-            id="searchInput" 
-            placeholder="Search Tom Ford..." 
-            class="w-full bg-slate-50 border border-slate-200 rounded-full py-2 pl-9 pr-3 text-xs tracking-wide text-slate-900 placeholder-slate-400 focus:outline-none focus:border-slate-950 focus:ring-1 focus:ring-slate-950 focus:bg-white transition-all"
-            oninput="handleSearch(this.value)"
-          />
-          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-          </svg>
-        </div>
-
-        <!-- Shopping Bag Trigger -->
-        <button onclick="toggleCart()" class="relative p-2.5 rounded-full bg-slate-50 border border-slate-200 hover:border-slate-950 text-slate-900 hover:text-slate-950 transition-all" aria-label="Shopping Bag">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
-          </svg>
-          <span id="bagCounterBadge" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center shadow-sm">0</span>
-        </button>
       </div>
 
     </div>
   </header>
 
-  <!-- Semantic Main Landmark (AI Crawling & Accessibility) -->
-  <main id="mainContent" itemscope itemtype="https://schema.org/CollectionPage">
+  <main id="mainContent">
 
-  <!-- Hero Editorial Banner (Crystal White Theme) with Answer-First Executive Summary -->
-  <section class="relative bg-gradient-to-b from-white via-slate-50/70 to-white border-b border-slate-200/90 py-12 md:py-16 overflow-hidden" id="catalogAnchor">
-    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#94a3b8_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none"></div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 text-center">
-      
-      <!-- Official Stockist Badge -->
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-800 text-[10px] font-mono font-bold tracking-widest uppercase mb-6 shadow-xs">
-        <span class="w-2 h-2 rounded-full bg-amber-500"></span>
-        <span>TOM FORD ARCHIVE • 231 PIECES</span>
-      </div>
+    <section class="relative bg-[#f8f8f8] pt-7 pb-3 px-4 sm:px-8">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="flex items-center justify-between gap-4 pb-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="tomford-official-logo.svg" alt="Tom Ford" class="h-3.5 sm:h-4 w-auto object-contain flex-shrink-0" />
+            <button type="button" onclick="EyecareGallery.toggleFilterPanel()"
+              class="flex items-center gap-2 text-[13px] font-medium text-[#111111] hover:opacity-70 transition-opacity cursor-pointer truncate">
+              <span>View all</span>
+              <span id="brandCounter" class="text-neutral-500 font-normal">Products (231)</span>
+              <svg id="productsChevronIcon" class="w-3.5 h-3.5 text-neutral-600 transition-transform duration-200 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <h1 class="sr-only">Tom Ford Collection — EYE CARE</h1>
+          </div>
 
-      <!-- Official Tom Ford Logo Hero Showcase -->
-      <div class="flex items-center justify-center pb-2">
-        <h1 class="sr-only">Tom Ford Eyewear Official Haute Sunglasses &amp; Optical Collection</h1>
-        <img 
-          src="tomford-official-logo.svg" 
-          alt="TOM FORD EYEWEAR" 
-          class="h-9 sm:h-12 md:h-15 lg:h-18 w-auto object-contain mx-auto" 
-        />
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Filter & Sorting Toolbar (Crystal White) -->
-  <section class="sticky top-[73px] z-30 bg-white/95 backdrop-blur-xl border-b border-slate-200 py-3.5 px-4 sm:px-6">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-      
-      <!-- Category Pills Scroll -->
-      <div class="flex items-center gap-2 overflow-x-auto w-full md:w-auto pb-1 md:pb-0 scrollbar-none" id="filterPillsContainer">
-        <button class="filter-chip active" data-filter="all" onclick="setFilter('all', this)">All (231)</button>
-        <button class="filter-chip" data-filter="Sunglasses" onclick="setFilter('Sunglasses', this)">Sunglasses</button>
-        <button class="filter-chip" data-filter="Optical Frames" onclick="setFilter('Optical Frames', this)">Optical Frames</button>
-        <button class="filter-chip" data-filter="Clip-On" onclick="setFilter('Clip-On', this)">Clip-On Series</button>
-        <button class="filter-chip" data-filter="Private Collection Real Horn" onclick="setFilter('Private Collection Real Horn', this)">Real Horn Luxury</button>
-        <button class="filter-chip" data-filter="Icon Collection" onclick="setFilter('Icon Collection', this)">Icon Collection</button>
-        <button class="filter-chip" data-filter="Eco Collection" onclick="setFilter('Eco Collection', this)">Eco Series</button>
-      </div>
-
-      <!-- Right: Grid Switcher, Sort & Results Count -->
-      <div class="flex items-center justify-between md:justify-end w-full md:w-auto gap-3 sm:gap-4 text-xs flex-wrap">
-        <!-- Multi-Grid Switcher (1 Photo, 4 Photo, 6 Photo) -->
-        <div class="flex items-center gap-0.5 sm:gap-1 bg-slate-100 p-1 rounded-xl border border-slate-200" id="tomfordGridSwitcher">
-          <button onclick="setGridLayout(1)" id="gridBtn1" class="grid-layout-btn px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="1 Photo Grid (Full Width)">
-            <span>1 GRID</span>
-          </button>
-          <button onclick="setGridLayout(4)" id="gridBtn4" class="grid-layout-btn active px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="4 Photo Grid (2x2)">
-            <span>4 GRID</span>
-          </button>
-          <button onclick="setGridLayout(6)" id="gridBtn6" class="grid-layout-btn px-2 py-1 rounded-lg text-[10px] font-bold tracking-wider" title="6 Photo Grid (3x2)">
-            <span>6 GRID</span>
+          <button type="button" id="gmFilterToggleBtn" onclick="EyecareGallery.toggleFilterPanel()" aria-expanded="false"
+            class="flex items-center gap-2 text-[13px] font-medium text-[#111111] hover:opacity-70 transition-opacity cursor-pointer flex-shrink-0">
+            <span>Filter</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 8h16M8 5v6M4 16h16M15 13v6" />
+            </svg>
           </button>
         </div>
 
-        <span id="resultsCount" class="text-slate-500 font-mono hidden sm:inline">Showing 0 pieces</span>
-        <select 
-          id="sortSelect" 
-          onchange="handleSort(this.value)"
-          class="bg-slate-50 border border-slate-200 text-slate-800 rounded-full px-3.5 py-1.5 text-xs font-bold focus:outline-none focus:border-amber-500 cursor-pointer"
-        >
-          <option value="featured" class="bg-white text-slate-900">Featured Order</option>
-          <option value="price-low" class="bg-white text-slate-900">Price: Low to High</option>
-          <option value="price-high" class="bg-white text-slate-900">Price: High to Low</option>
-          <option value="name" class="bg-white text-slate-900">Model Name</option>
-        </select>
+        <div id="gmFilterPanel" class="hidden bg-white border border-neutral-200 rounded-xl p-4 sm:p-5 mt-2 mb-4 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-neutral-100">
+            <div class="flex items-center gap-2 px-3 py-1.5 bg-neutral-50 rounded-md border border-neutral-200 w-full sm:w-80">
+              <svg class="w-3.5 h-3.5 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              <input
+                type="text"
+                id="brandSearchInput"
+                placeholder="Search Tom Ford (e.g. TF5942B, FT1045, Icon)..."
+                oninput="handleSearch(this.value)"
+                class="bg-transparent text-xs text-neutral-900 placeholder-neutral-400 focus:outline-none w-full"
+              />
+            </div>
+
+            <div class="flex items-center gap-3 text-xs flex-wrap">
+              <div class="flex items-center gap-0.5 bg-neutral-100 p-1 rounded-md border border-neutral-200" id="brandGridSwitcher">
+                <button onclick="changeGridLayout(1)" id="gridBtn1" class="grid-layout-btn px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>1 GRID</span></button>
+                <button onclick="changeGridLayout(2)" id="gridBtn2" class="grid-layout-btn px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>2 GRID</span></button>
+                <button onclick="changeGridLayout(4)" id="gridBtn4" class="grid-layout-btn active px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>4 GRID</span></button>
+                <button onclick="changeGridLayout(6)" id="gridBtn6" class="grid-layout-btn px-2 py-1 rounded text-[10px] font-medium tracking-wider"><span>6 GRID</span></button>
+              </div>
+              <select id="brandSort" onchange="handleSort(this.value)" class="bg-white border border-neutral-200 rounded px-2.5 py-1.5 text-xs text-neutral-900 focus:outline-none font-medium">
+                <option value="featured">Featured (In Stock First)</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="title-asc">Model: A to Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="mt-3 flex flex-wrap items-center gap-2">
+            <button class="filter-chip active" data-filter="all" onclick="setFilter('all')">
+              All Pieces (<span data-filter-count="all">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Sunglasses" onclick="setFilter('Sunglasses')">
+              Sunglasses (<span data-filter-count="Sunglasses">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Optical Frames" onclick="setFilter('Optical Frames')">
+              Optical Frames (<span data-filter-count="Optical Frames">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Clip-On" onclick="setFilter('Clip-On')">
+              Clip-On Series (<span data-filter-count="Clip-On">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Private Collection Real Horn" onclick="setFilter('Private Collection Real Horn')">
+              Real Horn Luxury (<span data-filter-count="Private Collection Real Horn">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Icon Collection" onclick="setFilter('Icon Collection')">
+              Icon Collection (<span data-filter-count="Icon Collection">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="Eco Collection" onclick="setFilter('Eco Collection')">
+              Eco Collection (<span data-filter-count="Eco Collection">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="in-stock" onclick="setFilter('in-stock')">
+              In Stock (<span data-filter-count="in-stock">0</span>)
+            </button>
+            <button class="filter-chip " data-filter="inquire-now" onclick="setFilter('inquire-now')">
+              Inquire Now (<span data-filter-count="inquire-now">0</span>)
+            </button>
+          </div>
+        </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- Product Catalog Grid -->
-  <section class="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <div class="flex items-center justify-between pb-3.5 mb-6 border-b border-slate-200">
-      <span class="text-xs font-bold uppercase tracking-[0.2em] text-slate-950">ALL EYEWEAR</span>
-      <span id="resultsCountHeader" class="text-[11px] text-slate-500 uppercase tracking-widest font-medium">231 Pieces</span>
-    </div>
-
-    <!-- Grid Stage -->
-    <div id="productGrid" class="balmain-grid">
-      <!-- Dynamically Rendered -->
-    </div>
-
-    <!-- Empty State -->
-    <div id="emptyNotice" class="hidden py-24 text-center">
-      <div class="w-16 h-16 rounded-full bg-slate-100 border border-slate-200 flex items-center justify-center mx-auto mb-4 text-slate-400">
-        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+    <section class="max-w-[1440px] mx-auto px-4 sm:px-8 pt-2 pb-16">
+      <div id="brandGrid" class="gm-grid grid-view-4">
+        <!-- Populated by EyecareGallery -->
       </div>
-      <h3 class="font-serif-luxury text-lg font-bold text-slate-950 mb-1">No Matching Tom Ford Frames Found</h3>
-      <p class="text-xs text-slate-500 mb-6">Try refining your search query or selecting a different collection filter.</p>
-      <button onclick="resetFilters()" class="px-5 py-2.5 rounded-full bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider hover:bg-amber-300 transition-colors shadow-sm">
-        Reset All Filters
-      </button>
-    </div>
-
-    <!-- Load More / Progress Bar -->
-    <div id="paginationContainer" class="mt-16 flex flex-col items-center gap-4">
-      <div class="w-64 bg-slate-200 rounded-full h-1 overflow-hidden">
-        <div id="progressBar" class="bg-slate-950 h-full transition-all duration-300" style="width: 25%;"></div>
+      <div id="paginationContainer" class="mt-12 flex flex-col items-center justify-center gap-3">
+        <div class="w-48 h-1 bg-neutral-200 rounded-full overflow-hidden">
+          <div id="progressBar" class="h-full bg-[#111111] transition-all duration-300" style="width: 10%"></div>
+        </div>
+        <span id="progressText" class="text-[11px] text-neutral-500">Showing 0 of 231 pieces</span>
+        <button id="loadMoreBtn" onclick="loadMore()" class="mt-1 px-7 py-2.5 bg-[#111111] hover:bg-neutral-800 text-white text-[11px] font-medium uppercase tracking-widest rounded transition-colors cursor-pointer">
+          Load More Pieces
+        </button>
       </div>
-      <span id="progressPercent" class="text-[11px] font-mono tracking-wider text-slate-500">Loading catalog...</span>
-      <button id="loadMoreBtn" onclick="loadMore()" class="px-8 py-3.5 rounded-full bg-slate-950 hover:bg-neutral-800 text-white font-medium text-xs uppercase tracking-[0.2em] transition-all shadow-md active:scale-95">
-        Load More Tom Ford Frames ↓
-      </button>
-    </div>
-  </section>
+    </section>
 
   </main>
 
-  <!-- Shopping Bag Slide-out Drawer (Crystal White) -->
-  <div id="cartBackdrop" onclick="toggleCart()" class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
-  <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white border-l border-slate-200 text-slate-950 z-50 p-6 flex flex-col justify-between closed shadow-2xl">
+  <div id="cartBackdrop" onclick="EyecareGallery.toggleCart()" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-sm bg-white z-50 shadow-2xl p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300">
     <div>
       <div class="flex items-center justify-between pb-4 border-b border-slate-100">
         <div class="flex items-center gap-2">
-          <span class="font-serif-luxury font-medium text-sm tracking-wider uppercase text-slate-950">SHOPPING BAG</span>
-          <span id="drawerCount" class="text-xs font-mono text-slate-600 font-bold">(0)</span>
+          <span class="font-bold text-sm tracking-widest uppercase text-slate-950">Shopping Bag</span>
+          <span id="drawerBagCount" class="text-xs font-mono text-slate-400">(0)</span>
         </div>
-        <button onclick="toggleCart()" class="p-1.5 text-slate-400 hover:text-slate-950 transition-colors">
+        <button onclick="EyecareGallery.toggleCart()" class="p-1 text-slate-400 hover:text-slate-950">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
         </button>
       </div>
-
-      <!-- Cart Items List -->
-      <div id="drawerItemsList" class="mt-6 space-y-4 max-h-[60vh] overflow-y-auto pr-1">
-        <p class="text-xs text-slate-400 text-center py-12">Your luxury bag is currently empty.</p>
+      <div id="drawerBagList" class="mt-6 space-y-4 max-h-[60vh] overflow-y-auto pr-1">
+        <p class="text-xs text-slate-400 text-center py-16">Your shopping bag is currently empty.</p>
       </div>
     </div>
-
-    <!-- Drawer Footer Subtotal & Checkout -->
-    <div class="pt-6 border-t border-slate-100 space-y-4">
-      <div class="flex items-center justify-between text-sm">
-        <span class="text-slate-500 font-medium">Subtotal</span>
-        <span id="drawerSubtotal" class="font-serif-luxury font-medium text-slate-950 text-base">₹0</span>
+    <div class="pt-5 border-t border-slate-100 space-y-3">
+      <div class="flex justify-between text-xs font-bold">
+        <span class="text-slate-500">Estimated Total</span>
+        <span id="drawerBagTotal" class="text-slate-950 font-mono text-sm">₹0</span>
       </div>
-      <p class="text-[10px] text-slate-400 text-center">Complimentary white-glove courier & secure insured packaging included.</p>
-      <button onclick="checkoutCart()" class="w-full py-4 rounded-full bg-slate-950 hover:bg-neutral-800 text-white font-medium text-xs uppercase tracking-[0.2em] transition-all shadow-lg">
-        Proceed to Luxury Checkout →
+      <button onclick="window.ShopifyStorefront ? window.ShopifyStorefront.proceedToCheckout() : null" class="block w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest text-center rounded-xl transition-all shadow-lg cursor-pointer">
+        Proceed to Checkout →
       </button>
     </div>
-  </aside>
+  </div>
 
-  <!-- Footer (Crystal White Base) -->
-  <footer class="bg-white border-t border-slate-200 py-12 px-4 sm:px-6 text-slate-500 text-xs">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+  <footer class="mt-20 border-t border-neutral-200 bg-white py-12 px-6">
+    <div class="max-w-[1440px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
-        <span class="font-serif-luxury text-sm font-bold text-slate-950 tracking-widest block mb-1">EYE CARE</span>
-        <p>© 2026 EYE CARE. Luxury Optical Collection.</p>
+        <span class="text-sm font-bold tracking-[0.2em] text-slate-950">EYE CARE</span>
+        <p class="text-xs text-slate-400 mt-1">Curated Tom Ford, Rosvin Bugs, Police, Philipp Plein, Balmain, Tom Ford &amp; Ray-Ban Collection.</p>
       </div>
-      <div class="flex items-center gap-6 text-xs uppercase tracking-wider flex-wrap">
-        <a href="police.html" class="text-slate-500 hover:text-slate-950 transition-colors">Police (41)</a>
-        <a href="philipp-plein.html" class="text-slate-500 hover:text-slate-950 transition-colors">Philipp Plein (69)</a>
-        <a href="rayban.html" class="text-slate-500 hover:text-red-600 transition-colors">Ray-Ban Catalog (785)</a>
-        <a href="tomford.html" class="text-amber-600 font-bold">Tom Ford Catalog (231)</a>
-        <a href="return-policy.html" class="text-slate-600 hover:text-slate-950 underline underline-offset-4 transition-colors">Return Policy</a>
-        <a href="index.html" class="text-slate-500 hover:text-slate-950 transition-colors">Home Atelier</a>
+      <div class="flex items-center gap-6 text-xs font-bold tracking-widest uppercase text-slate-600 flex-wrap">
+        <a href="index.html" class="hover:text-slate-950">Home</a>
+        <a href="armani-exchange.html" class="hover:text-slate-950">A|X</a>
+        <a href="arnette.html" class="hover:text-slate-950">Arnette</a>
+        <a href="balmain.html" class="hover:text-slate-950">Balmain</a>
+        <a href="philipp-plein.html" class="hover:text-slate-950">Philipp Plein</a>
+        <a href="police.html" class="hover:text-slate-950">Police</a>
+        <a href="rayban.html" class="hover:text-slate-950">Ray-Ban</a>
+        <a href="rosvin-bugs.html" class="hover:text-slate-950">Rosvin Bugs</a>
+        <a href="tomford.html" class="hover:text-slate-950">Tom Ford</a>
+        <a href="category.html?cat=all" class="hover:text-slate-950">Categories</a>
+        <a href="return-policy.html" class="hover:text-slate-950">Return Policy</a>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
   <script src="tomford-data.js?v=3.1"></script>
   <script src="shopify-storefront.js?v=2.1"></script>
+  <script src="gm-gallery.js?v=1.1"></script>
+
   <script>
-    const PAGE_SIZE = 24;
+    const PAGE_SIZE = 48;
+    let rawProducts = [];
+    let filteredList = [];
     let visibleCount = PAGE_SIZE;
     let activeFilter = 'all';
     let searchQuery = '';
     let activeSort = 'featured';
-    let filteredList = [];
     let currentGridMode = parseInt(localStorage.getItem('preferredGridCols') || '4', 10);
 
-    function setGridLayout(mode) {
+    function isMetaEntry(item) {
+      if (!item) return false;
+      const tags = Array.isArray(item.tags) ? item.tags.map(t => String(t).trim().toLowerCase()) : [];
+      if (tags.includes('ai glasses') || tags.includes('ray-ban meta') || tags.includes('rayban meta')) return true;
+      if (String(item.productType || '').toLowerCase() === 'smart glasses') return true;
+      if (item.brandSlug === 'ai-glasses') return true;
+      return /\bmeta\b/i.test(item.brand || '') || /\bmeta\b/i.test(item.category || '') || /\bmeta\b/i.test(item.subCategory || '') || /\bmeta\b/i.test(item.title || '') || /^0?rw\d/i.test(item.modelCode || '');
+    }
+
+    function matchesCategoryFilter(p, key) {
+      if (key === 'all') return true;
+      const pt = String(p.productType || '').toLowerCase();
+      const cat = String(p.category || '').toLowerCase();
+      const isAvail = window.ShopifyStorefront ? window.ShopifyStorefront.getAvailabilityState(p).canAddToCart : Boolean(p.inStock);
+      if (key === 'in-stock') return isAvail;
+      if (key === 'inquire-now') return !isAvail;
+      if (key === 'Sunglasses') return pt.includes('sunglass') || cat === 'sunglasses';
+      if (key === 'Optical Frames') return pt.includes('optical') || pt.includes('eyeglass') || cat === 'optical frames' || cat === 'eyeglasses';
+      return (p.category === key) || (p.productType === key) || (p.collectionName && p.collectionName.toLowerCase().includes(key.toLowerCase()));
+    }
+
+    function init() {
+      let src = window.TOMFORD_PRODUCTS || [];
+      
+      rawProducts = src;
+      EyecareGallery.registerCatalog(rawProducts);
+
+      // Update filter chip counts accurately
+      document.querySelectorAll('[data-filter-count]').forEach(el => {
+        const key = el.getAttribute('data-filter-count');
+        el.textContent = rawProducts.filter(p => matchesCategoryFilter(p, key)).length;
+      });
+
+      // Handle deep links (?cat=, ?q=, ?returnTo=)
+      const params = new URLSearchParams(window.location.search);
+      const q = params.get('q') || params.get('search');
+      if (q) {
+        searchQuery = q;
+        const inp = document.getElementById('brandSearchInput');
+        if (inp) inp.value = q;
+      }
+      const cat = params.get('cat') || params.get('category');
+      if (cat && document.querySelector(`.filter-chip[data-filter="${cat}"]`)) {
+        activeFilter = cat;
+        document.querySelectorAll('.filter-chip').forEach(btn => btn.classList.toggle('active', btn.dataset.filter === cat));
+      }
+      const returnTo = params.get('returnTo');
+      if (returnTo && PAGE_SIZE < rawProducts.length) {
+        const hitIdx = rawProducts.findIndex(p => String(p.id) === String(returnTo));
+        if (hitIdx >= visibleCount) visibleCount = hitIdx + 12;
+      }
+
+      changeGridLayout(currentGridMode);
+      renderCatalog();
+      EyecareGallery.updateCartUI();
+
+      if (returnTo) {
+        setTimeout(() => {
+          const card = document.getElementById('gm-card-' + returnTo);
+          if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 250);
+      }
+    }
+
+    function changeGridLayout(mode) {
       currentGridMode = mode;
-      localStorage.setItem('preferredGridCols', mode);
-      const grid = document.getElementById('productGrid');
-      if (grid) {
-        grid.classList.remove('grid-view-1', 'grid-view-4', 'grid-view-6');
-        grid.classList.add(`grid-view-${mode}`);
-      }
-      document.querySelectorAll('#tomfordGridSwitcher .grid-layout-btn').forEach(btn => btn.classList.remove('active'));
-      const activeBtn = document.getElementById(`gridBtn${mode}`);
-      if (activeBtn) activeBtn.classList.add('active');
+      EyecareGallery.setGridLayout('brandGrid', 'brandGridSwitcher', mode);
     }
 
-    const fallbackImage = 'eyewear-product.jpg';
-
-    // Helper to get color swatch background style
-    function getColorBg(colorName) {
-      const c = (colorName || '').toLowerCase();
-      if (c.includes('black')) return '#111111';
-      if (c.includes('havana') || c.includes('tor')) return '#5a3825';
-      if (c.includes('blue')) return '#1d4ed8';
-      if (c.includes('grey') || c.includes('smoke')) return '#64748b';
-      if (c.includes('green')) return '#15803d';
-      if (c.includes('brown') || c.includes('horn')) return '#78350f';
-      if (c.includes('yellow') || c.includes('gold')) return '#eab308';
-      if (c.includes('silver') || c.includes('palladium')) return '#cbd5e1';
-      if (c.includes('white')) return '#f8fafc';
-      if (c.includes('red') || c.includes('burgundy')) return '#b91c1c';
-      if (c.includes('purple') || c.includes('violet')) return '#7e22ce';
-      return '#334155';
-    }
-
-    // Helper for stock status badge
-    function getStockBadge(stock) {
-      const s = (stock || '').toLowerCase().trim();
-      if (s.includes('inquire')) {
-        return `<span class="text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-300 shadow-sm">Inquire Now</span>`;
-      } else if (s.includes('fast') || s.includes('few') || s.includes('low')) {
-        return `<span class="text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-300">Selling Fast</span>`;
-      } else if (s.includes('sold')) {
-        return `<span class="text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 border border-rose-300">Sold Out</span>`;
-      } else if (s.includes('stock')) {
-        return `<span class="text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">In Stock</span>`;
-      }
-      return `<span class="text-[9px] font-black uppercase px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">${stock}</span>`;
-    }
-
-    function getFilteredProducts() {
-      if (!window.TOMFORD_PRODUCTS) return [];
-
-      return window.TOMFORD_PRODUCTS.filter(item => {
-        let matchesCat = true;
-        if (activeFilter !== 'all') {
-          matchesCat = (item.category === activeFilter) || 
-                       (item.collection === activeFilter) || 
-                       (item.productType === activeFilter);
-        }
-
-        const q = searchQuery.toLowerCase().trim();
-        const matchesSearch = !q || 
-          item.title.toLowerCase().includes(q) || 
-          item.modelCode.toLowerCase().includes(q) ||
-          item.family.toLowerCase().includes(q) ||
-          item.color.toLowerCase().includes(q) ||
-          item.collection.toLowerCase().includes(q);
-
-        return matchesCat && matchesSearch;
-      });
-    }
-
-    function sortProducts(list) {
-      const copy = [...list];
-      if (activeSort === 'price-low') {
-        return copy.sort((a, b) => a.price - b.price);
-      } else if (activeSort === 'price-high') {
-        return copy.sort((a, b) => b.price - a.price);
-      } else if (activeSort === 'name') {
-        return copy.sort((a, b) => a.title.localeCompare(b.title));
-      }
-      // Default Featured Order: In Stock / available items appear initially, Inquire Now items appear afterwards
-      if (window.ShopifyStorefront) {
-        return window.ShopifyStorefront.sortAvailableFirst(copy);
-      }
-      return copy.sort((a, b) => {
-        const aStock = a.inStock || (!a.isInquire && a.stockStatus && a.stockStatus.toLowerCase().includes('stock'));
-        const bStock = b.inStock || (!b.isInquire && b.stockStatus && b.stockStatus.toLowerCase().includes('stock'));
-        if (aStock && !bStock) return -1;
-        if (!aStock && bStock) return 1;
-        return 0;
-      });
-    }
-
-    // Clean color string helper to prevent Shopify/image URLs from ever displaying
-    function formatCardColor(color, altColor) {
-      const isClean = (str) => {
-        if (!str || typeof str !== 'string') return false;
-        const s = str.trim().toLowerCase();
-        if (s.startsWith('http') || s.startsWith('//') || s.includes('cdn.') || s.includes('shopify') || s.includes('.jpg') || s.includes('.png') || s.includes('.jpeg') || s.includes('.webp') || s.includes('/files/')) {
-          return false;
-        }
-        return true;
-      };
-      const c1 = isClean(color) ? color.trim() : '';
-      const c2 = isClean(altColor) ? altColor.trim() : '';
-      if (c1 && c2 && c1.toLowerCase() !== c2.toLowerCase()) {
-        return `${c1} • ${c2}`;
-      }
-      return c1 || c2 || 'Signature Finish';
-    }
-
-    // Dynamic Variant Swapping directly inside catalog card
-    window.selectCardVariant = function(event, productId, variantId) {
-      event.preventDefault();
-      event.stopPropagation();
-
-      const product = window.TOMFORD_PRODUCTS.find(p => p.id === productId);
-      if (!product || !product.variants) return;
-
-      const variant = product.variants.find(v => v.id === variantId);
-      if (!variant) return;
-
-      const card = document.getElementById(`card-${productId}`);
-      if (!card) return;
-
-      // Update primary and secondary images
-      const img1 = card.querySelector('.img-primary');
-      const img2 = card.querySelector('.img-secondary');
-      const hasAlt = Boolean(variant.hoverImage && variant.hoverImage !== variant.mainImage);
-      if (img1 && variant.mainImage) {
-        img1.src = variant.mainImage;
-        if (hasAlt) {
-          img1.classList.add('has-alt');
-          img1.classList.remove('no-alt');
-        } else {
-          img1.classList.add('no-alt');
-          img1.classList.remove('has-alt');
-        }
-      }
-      if (img2) {
-        if (hasAlt) {
-          img2.src = variant.hoverImage;
-          img2.style.display = '';
-        } else {
-          img2.style.display = 'none';
-        }
-      }
-
-      // Update price
-      const priceEl = card.querySelector('.card-price');
-      if (priceEl && variant.formattedPrice) priceEl.textContent = variant.formattedPrice;
-
-      // Update color label
-      const colorLabel = card.querySelector('.card-color-name');
-      if (colorLabel) colorLabel.textContent = formatCardColor(variant.color, variant.altColor);
-
-      // Update live stock action button for selected variant
-      const stockEl = card.querySelector('.card-stock-badge');
-      if (stockEl) {
-        stockEl.setAttribute('data-product-id', variant.id);
-        stockEl.innerHTML = window.ShopifyStorefront
-          ? window.ShopifyStorefront.renderCardActionHtml(variant)
-          : getStockBadge(variant.stockStatus);
-        if (window.ShopifyStorefront) window.ShopifyStorefront.syncVisibleCards([variant]);
-      }
-
-      // Update active dot styling
-      const dots = card.querySelectorAll('.color-dot');
-      dots.forEach(d => {
-        if (d.getAttribute('data-variant-id') == variantId) {
-          d.classList.add('active');
-        } else {
-          d.classList.remove('active');
-        }
-      });
-
-      // Update card link
-      const links = card.querySelectorAll('a.product-link');
-      links.forEach(l => {
-        l.href = `product.html?id=${variant.id}`;
-        l.setAttribute('onclick', `rememberProductClick(${variant.id})`);
-      });
-    };
-
-    function renderCatalog() {
-      filteredList = sortProducts(getFilteredProducts());
-
-      const grid = document.getElementById('productGrid');
-      const empty = document.getElementById('emptyNotice');
-      const resultsText = document.getElementById('resultsCount');
-      const pagination = document.getElementById('paginationContainer');
-      const loadMoreBtn = document.getElementById('loadMoreBtn');
-      const progressBar = document.getElementById('progressBar');
-      const progressPercent = document.getElementById('progressPercent');
-
-      const totalFound = filteredList.length;
-      const currentSlice = filteredList.slice(0, visibleCount);
-
-      resultsText.textContent = `Showing ${currentSlice.length} of ${totalFound} pieces`;
-
-      if (totalFound === 0) {
-        grid.innerHTML = '';
-        empty.classList.remove('hidden');
-        pagination.classList.add('hidden');
-        const resultsCountHeader = document.getElementById('resultsCountHeader');
-        if (resultsCountHeader) resultsCountHeader.textContent = '0 Pieces';
-        return;
-      }
-
-      empty.classList.add('hidden');
-      pagination.classList.remove('hidden');
-
-      const pct = Math.min(100, Math.round((currentSlice.length / totalFound) * 100));
-      progressBar.style.width = pct + '%';
-      progressPercent.textContent = `${currentSlice.length} of ${totalFound} pieces (${pct}%)`;
-
-      if (currentSlice.length >= totalFound) {
-        loadMoreBtn.classList.add('hidden');
-      } else {
-        loadMoreBtn.classList.remove('hidden');
-      }
-
-      const resultsCountHeader = document.getElementById('resultsCountHeader');
-      if (resultsCountHeader) resultsCountHeader.textContent = `${totalFound} Pieces`;
-
-      grid.innerHTML = currentSlice.map((item, itemIdx) => {
-        const variantsList = item.variants || [];
-        const altImg = item.hoverImage;
-        const hasAlt = Boolean(altImg && altImg !== item.mainImage);
-        const fbSrc = (item.cachedMainImage && item.cachedMainImage !== item.mainImage) ? item.cachedMainImage : 'eyewear-product.jpg';
-
-        return `
-          <article id="card-${item.id}" class="balmain-card group">
-            <!-- Portrait Photo Stage with Dual-Perspective Crossfade -->
-            <div class="balmain-photo-stage">
-              <a 
-                href="product.html?id=${item.id}" 
-                onclick="rememberProductClick(${item.id})"
-                class="absolute inset-0 block product-link" 
-                aria-label="${item.title}"
-              >
-                <img 
-                  src="${item.mainImage}" 
-                  alt="${item.title}" 
-                  class="img-primary balmain-img-primary ${hasAlt ? 'has-alt' : 'no-alt'}" 
-                  loading="eager" 
-                  decoding="async"
-                  onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fbSrc}';}"
-                />
-                ${hasAlt ? `
-                <img 
-                  src="${altImg}" 
-                  alt="${item.title} alternate view" 
-                  class="img-secondary balmain-img-secondary" 
-                  loading="eager" 
-                  decoding="async"
-                  onerror="this.style.display='none'; const p = this.closest('.balmain-photo-stage')?.querySelector('.img-primary'); if(p) { p.classList.remove('has-alt'); p.classList.add('no-alt'); }" 
-                />
-                ` : ''}
-              </a>
-
-              <!-- Top Left Direct Brand Name (Aligned on 12px Baseline) -->
-              <div class="absolute top-3 left-3 z-10 pointer-events-none">
-                <span class="text-[10px] sm:text-[11px] font-black uppercase tracking-[0.22em] text-slate-900/85">TOM FORD</span>
-              </div>
-
-              <!-- Top Right Model Code Tag (Aligned on 12px Baseline) -->
-              <span class="absolute top-3 right-3 text-[9px] font-mono tracking-wider text-slate-400 font-medium z-10">
-                ${item.modelCode || ''}
-              </span>
-
-            </div>
-
-            <!-- Balmain Clean Typography Info Box with Strict Baseline Alignment -->
-            <div class="balmain-card-info">
-              <!-- Top Info Group -->
-              <div class="balmain-card-top-group">
-                <!-- Title with Fixed 2-Line Height -->
-                <div class="balmain-title-wrap">
-                  <a 
-                    href="product.html?id=${item.id}" 
-                    onclick="rememberProductClick(${item.id})"
-                    class="block w-full product-link"
-                  >
-                    <h3 class="balmain-title hover:text-amber-900 transition-colors" title="${item.title}">
-                      ${item.title}
-                    </h3>
-                  </a>
-                </div>
-
-                <!-- Subtitle / Color & Variant Dots with Fixed Height -->
-                <div class="balmain-meta-row">
-                  <span class="card-color-name text-[10.5px] sm:text-[11px] text-slate-400 uppercase tracking-wider truncate">
-                    ${formatCardColor(item.color, item.altColor)}
-                  </span>
-
-                  ${variantsList.length > 1 ? `
-                    <div class="flex items-center gap-1.5 flex-shrink-0" title="${variantsList.length} color variants">
-                      ${variantsList.map(v => `
-                        <button 
-                          type="button"
-                          data-variant-id="${v.id}"
-                          class="color-dot ${v.id === item.id ? 'active' : ''}" 
-                          style="background-color: ${getColorBg(v.color)}; width: 9px; height: 9px;" 
-                          title="${v.color} - ${v.formattedPrice}"
-                          onclick="selectCardVariant(event, ${item.id}, ${v.id})"
-                        ></button>
-                      `).join('')}
-                    </div>
-                  ` : `
-                    <span class="inline-block w-2"></span>
-                  `}
-                </div>
-              </div>
-
-              <!-- Price & Stock Badge Pinned to Bottom Baseline -->
-              <div class="balmain-price-row">
-                <span class="card-price balmain-price">${item.formattedPrice}</span>
-                <div class="card-stock-badge" data-product-id="${item.id}">
-                  ${window.ShopifyStorefront ? window.ShopifyStorefront.renderCardActionHtml(item) : getStockBadge(item.stockStatus)}
-                </div>
-              </div>
-            </div>
-          </article>
-        `;
-      }).join('');
-
-      if (window.ShopifyStorefront) {
-        window.ShopifyStorefront.syncVisibleCards(currentSlice);
-        window.ShopifyStorefront.enableAutoResync(() => filteredList.slice(0, visibleCount));
-      }
-    }
-
-    function setFilter(category, buttonEl) {
-      activeFilter = category;
+    function setFilter(key) {
+      activeFilter = key;
       visibleCount = PAGE_SIZE;
-
-      document.querySelectorAll('#filterPillsContainer .filter-chip').forEach(btn => {
-        btn.classList.remove('active');
-      });
-      if (buttonEl) buttonEl.classList.add('active');
-
+      document.querySelectorAll('.filter-chip').forEach(btn => btn.classList.toggle('active', btn.dataset.filter === key));
       renderCatalog();
     }
 
     function handleSearch(val) {
-      searchQuery = val;
+      searchQuery = String(val || '').trim().toLowerCase();
       visibleCount = PAGE_SIZE;
       renderCatalog();
     }
@@ -1097,239 +472,64 @@
       renderCatalog();
     }
 
-    function resetFilters() {
-      activeFilter = 'all';
-      searchQuery = '';
-      activeSort = 'featured';
-      visibleCount = PAGE_SIZE;
+    function getFilteredSortedList() {
+      let list = rawProducts.filter(p => {
+        if (!matchesCategoryFilter(p, activeFilter)) return false;
+        if (searchQuery) {
+          const hay = `${p.title || ''} ${p.modelCode || ''} ${p.color || ''} ${p.category || ''}`.toLowerCase();
+          if (!hay.includes(searchQuery)) return false;
+        }
+        return true;
+      });
 
-      document.getElementById('searchInput').value = '';
-      document.getElementById('sortSelect').value = 'featured';
-
-      const firstBtn = document.querySelector('#filterPillsContainer .filter-chip');
-      setFilter('all', firstBtn);
-    }
-
-    /* Cart Handling */
-    function getCart() {
-      try {
-        return JSON.parse(localStorage.getItem('luxury_cart') || '[]');
-      } catch (e) {
-        return [];
+      if (activeSort === 'price-asc') {
+        list.sort((a, b) => (a.price || 0) - (b.price || 0));
+      } else if (activeSort === 'price-desc') {
+        list.sort((a, b) => (b.price || 0) - (a.price || 0));
+      } else if (activeSort === 'title-asc') {
+        list.sort((a, b) => EyecareGallery.formatMinimalTitle(a).localeCompare(EyecareGallery.formatMinimalTitle(b)));
+      } else if (window.ShopifyStorefront) {
+        list = window.ShopifyStorefront.sortAvailableFirst(list);
       }
+      return list;
     }
 
-    function saveCart(cart) {
-      localStorage.setItem('luxury_cart', JSON.stringify(cart));
-      updateCartUI();
-    }
+    function renderCatalog() {
+      filteredList = getFilteredSortedList();
+      const grid = document.getElementById('brandGrid');
+      const counter = document.getElementById('brandCounter');
+      if (counter) counter.textContent = `Products (${filteredList.length})`;
 
-    function quickAddToCart(id) {
-      const item = window.TOMFORD_PRODUCTS.find(p => p.id === id);
-      if (!item) return;
-
-      if (item.isInquire || (item.stockStatus && item.stockStatus.toLowerCase().includes('inquire'))) {
-        window.location.href = `product.html?id=${id}&inquire=1`;
-        return;
-      }
-
-      const cart = getCart();
-      const existing = cart.find(i => i.id === id);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        cart.push({
-          id: item.id,
-          title: item.title,
-          price: item.price,
-          formattedPrice: item.formattedPrice,
-          image: item.mainImage,
-          category: item.category,
-          brand: 'Tom Ford',
-          qty: 1
-        });
-      }
-      saveCart(cart);
-      toggleCart(true);
-    }
-
-    function removeFromCart(id) {
-      let cart = getCart();
-      cart = cart.filter(i => i.id !== id);
-      saveCart(cart);
-    }
-
-    function updateCartUI() {
-      const cart = getCart();
-      const count = cart.reduce((sum, item) => sum + item.qty, 0);
-
-      const badge = document.getElementById('bagCounterBadge');
-      if (badge) badge.textContent = count;
-
-      const drawerCount = document.getElementById('drawerCount');
-      if (drawerCount) drawerCount.textContent = `(${count})`;
-
-      const list = document.getElementById('drawerItemsList');
-      const subtotalEl = document.getElementById('drawerSubtotal');
-
-      if (!list || !subtotalEl) return;
-
-      if (cart.length === 0) {
-        list.innerHTML = '<p class="text-xs text-slate-400 text-center py-12">Your luxury bag is currently empty.</p>';
-        subtotalEl.textContent = '₹0';
-        return;
-      }
-
-      let subtotal = 0;
-      list.innerHTML = cart.map(item => {
-        subtotal += item.price * item.qty;
-        return `
-          <div class="flex items-center justify-between gap-3 p-3 bg-slate-50 rounded-xl border border-slate-200/80">
-            <img src="${item.image}" alt="${item.title}" class="w-14 h-12 object-contain bg-white rounded-lg p-1 border border-slate-100" onerror="this.src='${fallbackImage}';" />
-            <div class="flex-grow min-w-0">
-              <span class="text-[9px] uppercase font-bold text-amber-600 block">${item.brand || 'Tom Ford'}</span>
-              <h5 class="text-xs font-bold text-slate-950 truncate">${item.title}</h5>
-              <span class="text-[11px] font-black text-slate-950">${item.formattedPrice} × ${item.qty}</span>
-            </div>
-            <button onclick="removeFromCart(${item.id})" class="text-slate-400 hover:text-red-600 p-1" title="Remove item">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
+      const slice = filteredList.slice(0, visibleCount);
+      if (!slice.length) {
+        grid.innerHTML = `
+          <div class="col-span-full py-20 text-center">
+            <p class="text-neutral-500 text-sm">No Tom Ford eyewear found matching your selection.</p>
+            <button onclick="activeFilter='all'; searchQuery=''; if(document.getElementById('brandSearchInput'))document.getElementById('brandSearchInput').value=''; setFilter('all');" class="mt-4 px-5 py-2 bg-[#111111] text-white text-xs font-medium uppercase tracking-wider rounded cursor-pointer">
+              Reset Filter
             </button>
           </div>
         `;
-      }).join('');
-
-      subtotalEl.textContent = '₹' + subtotal.toLocaleString('en-IN');
-    }
-
-    function toggleCart(forceOpen = false) {
-      const drawer = document.getElementById('cartDrawer');
-      const backdrop = document.getElementById('cartBackdrop');
-
-      const isOpen = !drawer.classList.contains('closed');
-      if (forceOpen || !isOpen) {
-        drawer.classList.remove('closed');
-        backdrop.classList.remove('hidden');
       } else {
-        drawer.classList.add('closed');
-        backdrop.classList.add('hidden');
+        EyecareGallery.renderGridCards(grid, slice, { eagerCount: 8 });
       }
-    }
 
-    function checkoutCart() {
+      const progBar = document.getElementById('progressBar');
+      const progTxt = document.getElementById('progressText');
+      const loadBtn = document.getElementById('loadMoreBtn');
+      if (progBar && progTxt && loadBtn) {
+        const pct = filteredList.length ? Math.min(100, Math.round((slice.length / filteredList.length) * 100)) : 0;
+        progBar.style.width = pct + '%';
+        progTxt.textContent = `Showing ${slice.length} of ${filteredList.length} pieces`;
+        loadBtn.classList.toggle('hidden', slice.length >= filteredList.length);
+      }
+
       if (window.ShopifyStorefront) {
-        window.ShopifyStorefront.proceedToCheckout();
-        return;
-      }
-      const cart = getCart();
-      if (cart.length === 0) {
-        alert('Your shopping bag is empty.');
-        return;
+        window.ShopifyStorefront.enableAutoResync(() => filteredList.slice(0, visibleCount).map(bp => EyecareGallery.getActiveCardVariant(bp)));
       }
     }
 
-    function rememberProductClick(id) {
-      try {
-        sessionStorage.setItem('tomford_last_viewed_id', String(id));
-        sessionStorage.setItem('tomford_last_visible_count', String(visibleCount));
-        sessionStorage.setItem('tomford_last_filter', activeFilter);
-        sessionStorage.setItem('tomford_last_sort', activeSort);
-        sessionStorage.setItem('tomford_last_search', searchQuery);
-      } catch (e) {}
-    }
-
-    function restoreProductPosition() {
-      try {
-        const urlParams = new URLSearchParams(window.location.search);
-        const returnToParam = urlParams.get('returnTo');
-        const hashId = window.location.hash ? window.location.hash.replace('#card-', '').replace('#', '') : null;
-        const sessionReturnId = sessionStorage.getItem('tomford_last_viewed_id');
-
-        const targetId = returnToParam || hashId || sessionReturnId;
-        if (!targetId) return;
-
-        // Restore saved filter if present and active
-        const savedFilter = sessionStorage.getItem('tomford_last_filter');
-        if (savedFilter && savedFilter !== activeFilter) {
-          activeFilter = savedFilter;
-          document.querySelectorAll('#filterPillsContainer .filter-chip').forEach(btn => {
-            if (btn.getAttribute('data-filter') === savedFilter) {
-              btn.classList.add('active');
-            } else {
-              btn.classList.remove('active');
-            }
-          });
-        }
-
-        const savedSort = sessionStorage.getItem('tomford_last_sort');
-        if (savedSort && savedSort !== activeSort) {
-          activeSort = savedSort;
-          const sortSel = document.getElementById('sortSelect');
-          if (sortSel) sortSel.value = savedSort;
-        }
-
-        const savedSearch = sessionStorage.getItem('tomford_last_search');
-        if (savedSearch && savedSearch !== searchQuery) {
-          searchQuery = savedSearch;
-          const searchInp = document.getElementById('searchInput');
-          if (searchInp) searchInp.value = savedSearch;
-        }
-
-        // Recompute filtered list
-        filteredList = sortProducts(getFilteredProducts());
-
-        const targetIndex = filteredList.findIndex(p => String(p.id) === String(targetId));
-        if (targetIndex !== -1) {
-          // If the item is further down than currently visible, auto-expand visibleCount so it's in the DOM
-          if (targetIndex >= visibleCount) {
-            visibleCount = Math.max(visibleCount, Math.ceil((targetIndex + 1) / PAGE_SIZE) * PAGE_SIZE);
-          }
-
-          // Re-render catalog with sufficient cards
-          renderCatalog();
-
-          // Smoothly scroll to the target card
-          setTimeout(() => {
-            const cardEl = document.getElementById(`card-${targetId}`);
-            if (cardEl) {
-              cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-              
-              // Luxury focus highlight to orient the user
-              cardEl.classList.add('ring-2', 'ring-amber-500', 'shadow-2xl');
-              setTimeout(() => {
-                cardEl.classList.remove('ring-2', 'ring-amber-500', 'shadow-2xl');
-              }, 2500);
-            }
-          }, 150);
-        }
-
-        // Clean up URL query parameters without page reload
-        if (returnToParam && window.history && window.history.replaceState) {
-          const cleanUrl = window.location.pathname + (window.location.hash || '');
-          window.history.replaceState({}, document.title, cleanUrl);
-        }
-
-        // Clear session key so regular subsequent manual refreshes don't auto-jump
-        sessionStorage.removeItem('tomford_last_viewed_id');
-      } catch (e) {
-        console.warn('Scroll restore notice:', e);
-      }
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      setGridLayout(currentGridMode);
-      renderCatalog();
-      updateCartUI();
-      restoreProductPosition();
-    });
-
-    window.addEventListener('pageshow', (event) => {
-      // Handles returning via browser back-forward cache (Safari & Chrome)
-      restoreProductPosition();
-    });
-
-    window.addEventListener('popstate', () => {
-      restoreProductPosition();
-    });
+    document.addEventListener('DOMContentLoaded', init);
   </script>
 </body>
 </html>

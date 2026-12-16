@@ -1007,19 +1007,21 @@
 
     function formatMinimalTitle(p) {
       if (!p) return 'Eyewear Frame';
+      if (window.EyecareGallery && typeof window.EyecareGallery.formatMinimalTitle === 'function') {
+        return window.EyecareGallery.formatMinimalTitle(p);
+      }
       let raw = String(p.title || 'Eyewear Frame').replace(/https?:\/\/\S+/g, '').trim();
       const brand = String(p.brand || '').trim();
       const modelCode = String(p.modelCode || '').trim().toUpperCase();
       const sku = String(p.sku || '').trim();
+      const colorCode = String(p.colorCode || '').trim();
 
-      // Strip filler text cleanly
       raw = raw
         .replace(/\bfor\s+(Men|Women|Kids|Unisex|Gentlemen|Ladies)\b/gi, '')
-        .replace(/\b(Sunglasses|Eyeglasses|Optical Frames|Eye Frames|Prescription Glasses|Frame)\b/gi, '')
+        .replace(/\b(Sunglasses|Eyeglasses|Optical Frames|Eye Frames|Prescription Glasses|Authentics|Edition|Frame)\b/gi, '')
         .replace(/\s+/g, ' ')
         .trim();
 
-      // Rosvin Bugs: crisp Model - Code (e.g. Casablanca Sun - 002)
       if (/rosvin/i.test(brand)) {
         const cleanName = raw.replace(/^rosvin\s+bugs\s*/i, '').trim();
         const codeM = sku.match(/(\d{3}[A-Z]?|C\d+[A-Z]?)\s*$/i);
@@ -1027,7 +1029,6 @@
         return `${toTitleCaseClean(cleanName || modelCode)}${suf}`;
       }
 
-      // Ray-Ban Meta: crisp model + RW code
       if (/meta/i.test(brand)) {
         const clean = raw
           .replace(/ray-?ban\s*\|\s*meta|ray-?ban\s+meta|rayban\s+meta/gi, '')
@@ -1038,23 +1039,36 @@
         return clean ? `${toTitleCaseClean(clean)}${modelCode ? ' - ' + modelCode : ''}` : (modelCode || toTitleCaseClean(raw));
       }
 
-      // Strip trailing long opaque Arnette/Luxottica SKU suffixes (e.g. 0AN615274154) when modelCode is known
-      if (modelCode && raw.toUpperCase().includes(modelCode)) {
-        const escapedMc = modelCode.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        raw = raw.replace(new RegExp(escapedMc + '[A-Z0-9]*', 'gi'), '').replace(/\s+/g, ' ').trim();
-      }
       if (brand) {
-        const bEsc = brand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        raw = raw.replace(new RegExp('^' + bEsc + '\\s*', 'i'), '').trim();
+        const bVariants = [brand, brand.replace(/\s+/g, ''), 'PHILIPP PLEIN', 'PHILIP PLEIN', 'TOM FORD', 'TOMFORD', 'BALMAIN PARIS', 'BALMAIN', 'RAY-BAN', 'RAYBAN'];
+        for (const bv of bVariants) {
+          const bEsc = bv.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          raw = raw.replace(new RegExp('^' + bEsc + '\\s*', 'i'), '').trim();
+        }
       }
-      // Trim trailing 2-digit bridge/lens numbers if modelCode already included
+
+      if (modelCode && raw.toUpperCase().includes(modelCode.replace(/\s+/g, ''))) {
+        const compactMc = modelCode.replace(/\s+/g, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        raw = raw.replace(new RegExp(compactMc + '[A-Z0-9]+', 'gi'), '').replace(/\s+/g, ' ').trim();
+      } else if (modelCode && raw.toUpperCase().includes(modelCode)) {
+        const escMc = modelCode.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        raw = raw.replace(new RegExp('\\b' + escMc + '\\b', 'gi'), '').replace(/\s+/g, ' ').trim();
+      }
       raw = raw.replace(/\s+\b(?:4[0-9]|5[0-9]|6[0-5])\b\s*$/g, '').trim();
 
-      const niceName = raw ? toTitleCaseClean(raw) : toTitleCaseClean(brand);
-      if (modelCode && !niceName.toUpperCase().includes(modelCode)) {
+      if (/philip|plein|armani|tom\s*ford|tomford|police/i.test(brand)) {
+        const sub = (colorCode || raw || '').replace(/\s+/g, ' ').trim();
+        if (modelCode && sub && !sub.toUpperCase().includes(modelCode)) {
+          return `${modelCode} - ${toTitleCaseClean(sub)}`;
+        }
+        return modelCode || toTitleCaseClean(sub || raw);
+      }
+
+      const niceName = raw ? toTitleCaseClean(raw) : '';
+      if (modelCode && niceName && !niceName.toUpperCase().includes(modelCode)) {
         return `${niceName} - ${modelCode}`;
       }
-      return niceName || modelCode || 'Eyewear';
+      return niceName || modelCode || toTitleCaseClean(brand) || 'Eyewear';
     }
 
     function setGridLayout(mode) {
