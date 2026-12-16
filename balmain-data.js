@@ -238,18 +238,16 @@
     "isPolarized": true,
     "isPhotochromatic": false,
     "mainImage": "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861",
-    "hoverImage": "https://www.vijayopticians.com/cdn/shop/files/Screenshot_20221008-180159_ef7f02f3-10aa-410b-9e97-03bb2e720a15.jpg?v=1712381333",
+    "hoverImage": "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861",
     "images": [
-      "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861",
-      "https://www.vijayopticians.com/cdn/shop/files/Screenshot_20221008-180159_ef7f02f3-10aa-410b-9e97-03bb2e720a15.jpg?v=1712381333"
+      "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861"
     ],
     "allImages": [
-      "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861",
-      "https://www.vijayopticians.com/cdn/shop/files/Screenshot_20221008-180159_ef7f02f3-10aa-410b-9e97-03bb2e720a15.jpg?v=1712381333"
+      "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861"
     ],
-    "imageCount": 4,
+    "imageCount": 1,
     "cachedMainImage": "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861",
-    "cachedHoverImage": "https://www.vijayopticians.com/cdn/shop/files/Screenshot_20221008-180159_ef7f02f3-10aa-410b-9e97-03bb2e720a15.jpg?v=1712381333",
+    "cachedHoverImage": "https://www.fashioneyewear.com/cdn/shop/files/B-ARMYII-BPS-176A-54_02.jpg?v=1749720861",
     "handle": "https://www.rkumar.in/products/balmain-bps176d-blk-gld-54-sunglasses",
     "specs": {
       "modelCode": "BPS176D",
