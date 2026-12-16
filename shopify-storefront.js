@@ -660,6 +660,11 @@
    * Renders the compact card action control inside `.card-stock-badge`
    * matching existing card grid proportions cleanly on desktop & mobile.
    */
+  function renderMinimalAvailabilityHtml(product) {
+    const state = getAvailabilityState(product);
+    return state.isInquire ? `<span class="gm-availability text-[12px] text-neutral-500 font-normal leading-snug block">Inquire Now</span>` : '';
+  }
+
   function renderCardActionHtml(product, opts) {
     const state = getAvailabilityState(product);
     const idArg = JSON.stringify(product.id);
@@ -724,7 +729,14 @@
       if (live) {
         mergeLiveIntoProduct(prod, live);
       }
-      el.innerHTML = renderCardActionHtml(prod);
+      if (el.hasAttribute('data-minimal-status')) {
+        el.innerHTML = renderMinimalAvailabilityHtml(prod);
+        const cardRoot = el.closest('.gm-card, .product-card, .rosvin-card');
+        const priceNode = cardRoot ? cardRoot.querySelector('.gm-card-price') : null;
+        if (priceNode && prod.formattedPrice) priceNode.textContent = prod.formattedPrice;
+      } else {
+        el.innerHTML = renderCardActionHtml(prod);
+      }
     });
   }
 
@@ -1077,6 +1089,7 @@
     buildWhatsAppUrl,
     toggleCardInquiryMenu,
     togglePdpInquiryChannels,
+    renderMinimalAvailabilityHtml,
     renderCardActionHtml,
     syncVisibleCards,
     enableAutoResync,
