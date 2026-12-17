@@ -597,7 +597,7 @@
       modelCode: product.modelCode || '',
       title,
       variantColor,
-      whatsappUrl: buildWhatsAppUrl(title, product.modelCode || '', variantColor)
+      whatsappUrl: buildWhatsAppUrl(title, sku || product.modelCode || '', variantColor, product.formattedPrice || (product.price ? formatInr(product.price) : ''))
     };
   }
 
@@ -612,16 +612,20 @@
       .map(entry => entry.item);
   }
 
-  function buildWhatsAppUrl(title, modelCode, variantColor) {
+  function buildWhatsAppUrl(title, modelCode, variantColor, formattedPrice) {
     const cleanTitle = String(title || 'Luxury Frame').replace(/\s+/g, ' ').trim();
     const cleanModel = String(modelCode || '').replace(/\s+/g, ' ').trim();
     const cleanColor = String(variantColor || '').replace(/\s+/g, ' ').trim();
+    const cleanPrice = String(formattedPrice || '').replace(/\s+/g, ' ').trim();
     let detail = cleanTitle;
     if (cleanModel && !cleanTitle.toLowerCase().includes(cleanModel.toLowerCase())) {
       detail += ` (${cleanModel})`;
     }
-    if (cleanColor && !/^(default title|n\/a|standard|classic)$/i.test(cleanColor) && !cleanTitle.toLowerCase().includes(cleanColor.toLowerCase())) {
+    if (cleanColor && !/^(default title|n\/a|standard|classic|color)$/i.test(cleanColor) && !cleanTitle.toLowerCase().includes(cleanColor.toLowerCase())) {
       detail += ` - ${cleanColor}`;
+    }
+    if (cleanPrice && cleanPrice !== '₹0') {
+      detail += ` [${cleanPrice}]`;
     }
     const message = `Hi EYE CARE, I would like to inquire about ${detail}`;
     return `https://wa.me/${SHOPIFY_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
@@ -770,61 +774,31 @@
     const dispatchNote = document.getElementById('dispatchTimingNote');
 
     if (stockEl) {
-      if (state.isInquire) {
-        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-300">INQUIRE NOW</span>`;
-      } else {
-        stockEl.innerHTML = `<span class="text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">IN STOCK</span>`;
-      }
+      stockEl.innerHTML = '';
     }
 
     if (slot) {
       if (state.canAddToCart) {
         slot.innerHTML = `
-          <button id="addToBagBtn" onclick="addToBagCurrent()" class="w-full bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-slate-950/15 flex items-center justify-center gap-2 group cursor-pointer">
-            <svg id="addBtnIcon" class="w-4 h-4 transition-transform group-hover:scale-110" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
-            </svg>
-            <span id="addBtnLabel">Add to Cart</span>
+          <button id="addToBagBtn" type="button" onclick="addToBagCurrent()" class="w-full h-12 bg-[#111111] hover:bg-[#2a2a2a] text-white text-[13px] font-medium tracking-[0.02em] rounded-full transition-colors duration-200 flex items-center justify-center cursor-pointer">
+            <span id="addBtnLabel">ADD TO CART</span>
           </button>`;
       } else {
         const isParamOpen = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('inquire') === '1';
         slot.innerHTML = `
-          <button type="button" id="inquireNowBtn" onclick="window.ShopifyStorefront && window.ShopifyStorefront.togglePdpInquiryChannels()" aria-expanded="${isParamOpen ? 'true' : 'false'}" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-widest py-4 rounded-full transition-all duration-300 shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2 cursor-pointer">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-            <span>Inquire Now</span>
+          <button type="button" id="inquireNowBtn" onclick="window.ShopifyStorefront && window.ShopifyStorefront.togglePdpInquiryChannels()" aria-expanded="${isParamOpen ? 'true' : 'false'}" class="w-full h-12 bg-[#8e8e8e] hover:bg-[#737373] text-white text-[13px] font-medium tracking-[0.02em] rounded-full transition-colors duration-200 flex items-center justify-center cursor-pointer">
+            <span>INQUIRE NOW</span>
           </button>
-          <div id="inquirySlotsContainer" class="${isParamOpen ? '' : 'hidden '}space-y-2 pt-1">
-            <div class="p-3.5 bg-amber-50/80 rounded-2xl border border-amber-200/90 space-y-2.5">
-              <div class="flex items-center justify-between px-1">
-                <span class="text-[10px] font-black uppercase tracking-wider text-amber-950 flex items-center gap-1.5">
-                  <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-                  Direct Atelier Inquiry Channels
-                </span>
-              </div>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                <a id="inquiryWhatsappSlot" href="${state.whatsappUrl}" target="_blank" rel="noopener noreferrer" data-contact-slot="whatsapp" class="flex items-center p-2.5 rounded-xl bg-white hover:bg-emerald-50/60 border border-slate-200 hover:border-emerald-400 shadow-xs transition-all text-slate-800 hover:text-slate-950 cursor-pointer" title="Chat with our concierge on WhatsApp">
-                  <div class="flex items-center gap-2.5 min-w-0">
-                    <div class="w-7 h-7 rounded-lg bg-emerald-500/10 text-emerald-600 flex items-center justify-center shrink-0">
-                      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                    </div>
-                    <div class="text-left min-w-0">
-                      <span class="text-[11px] font-bold block leading-tight text-slate-900">WhatsApp</span>
-                      <span class="text-[10px] text-slate-500 block leading-snug">Chat with our concierge (+91 81609 78349)</span>
-                    </div>
-                  </div>
-                </a>
-                <a id="inquiryCallSlot" href="tel:+918160978349" data-contact-slot="call" class="flex items-center p-2.5 rounded-xl bg-white hover:bg-sky-50/60 border border-slate-200 hover:border-sky-400 shadow-xs transition-all text-slate-800 hover:text-slate-950 cursor-pointer" title="Call +91 81609 78349">
-                  <div class="flex items-center gap-2.5 min-w-0">
-                    <div class="w-7 h-7 rounded-lg bg-sky-500/10 text-sky-600 flex items-center justify-center shrink-0">
-                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                    </div>
-                    <div class="text-left min-w-0">
-                      <span class="text-[11px] font-bold block leading-tight text-slate-900">Call Now</span>
-                      <span class="text-[10px] text-slate-500 block leading-snug">Call +91 81609 78349</span>
-                    </div>
-                  </div>
-                </a>
-              </div>
+          <div id="inquirySlotsContainer" class="${isParamOpen ? '' : 'hidden '}pt-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <a id="inquiryWhatsappSlot" href="${state.whatsappUrl}" target="_blank" rel="noopener noreferrer" data-contact-slot="whatsapp" class="h-11 px-4 rounded-full border border-[#d4d4d4] bg-white hover:border-[#111111] hover:bg-[#fafafa] text-[#111111] text-[12px] font-medium tracking-[0.01em] flex items-center justify-center gap-2 transition-colors cursor-pointer" title="Chat with our concierge on WhatsApp (+91 81609 78349)">
+                <svg class="w-4 h-4 text-[#16a34a] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a id="inquiryCallSlot" href="tel:+918160978349" data-contact-slot="call" class="h-11 px-4 rounded-full border border-[#d4d4d4] bg-white hover:border-[#111111] hover:bg-[#fafafa] text-[#111111] text-[12px] font-medium tracking-[0.01em] flex items-center justify-center gap-2 transition-colors cursor-pointer" title="Call +91 81609 78349">
+                <svg class="w-4 h-4 text-[#111111] flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>Call +91 81609 78349</span>
+              </a>
             </div>
           </div>`;
       }

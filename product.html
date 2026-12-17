@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
   <meta name="referrer" content="no-referrer" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#f7f7f7" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="format-detection" content="telephone=no" />
-  <title>Ray-Ban Exclusive Frame | EYE CARE Eyewear Atelier</title>
-  
+  <title>Eyewear Piece | EYE CARE Atelier</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -20,7 +20,7 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Gucci Sans"', '"GucciSans"', '"Plus Jakarta Sans"', 'Satoshi', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'Satoshi', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
           }
         }
       }
@@ -29,660 +29,591 @@
 
   <style>
     :root {
-      --font-gucci: 'Gucci Sans', 'GucciSans', 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-serif: var(--font-gucci);
-      --font-sans: var(--font-gucci);
+      --font-sans: 'Plus Jakarta Sans', 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --canvas-bg: #f7f7f7;
     }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: var(--font-gucci);
-      background-color: #ffffff;
-      color: #090a0c;
+      font-family: var(--font-sans);
+      background-color: var(--canvas-bg);
+      color: #111111;
       letter-spacing: -0.01em;
+      -webkit-font-smoothing: antialiased;
       -webkit-tap-highlight-color: transparent;
     }
+
     a, button, input, select, textarea {
       touch-action: manipulation;
     }
+
     @media screen and (max-width: 768px) {
       input, select, textarea {
         font-size: 16px !important;
       }
     }
-    .font-serif-luxury {
-      font-family: var(--font-gucci);
-      letter-spacing: 0.04em;
-    }
-    .track-wide {
-      letter-spacing: 0.18em;
-    }
-    /* Ultra High-Res Optical Rendering & Razor-Sharp Clarity */
-    img, 
-    .img-primary, 
-    .img-secondary, 
-    #mainProductView, 
-    .slider-slide img, 
-    .slider-slide-img, 
-    .gallery-thumb-btn img {
+
+    /* Ultra High-Res Optical Rendering */
+    .pdp-gallery-img,
+    .pdp-variant-thumb-img,
+    .pdp-lightbox-img {
       image-rendering: auto;
       image-rendering: high-quality;
       object-fit: contain;
       object-position: center;
-      -webkit-backface-visibility: visible;
-      backface-visibility: visible;
-      transform: none;
       filter: none !important;
-      -webkit-font-smoothing: subpixel-antialiased;
-    }
-    #mainProductView {
-      max-height: 480px;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      object-position: center;
-      transition: opacity 0.2s ease-in-out, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    /* Studio Gallery Stage */
-    .gallery-stage {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      position: relative;
-    }
-    .balmain-detail-stage {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      position: relative;
-    }
-    /* Primary Slider Stage & Controlled Zoom */
-    .main-slider-stage {
-      position: relative !important;
-      width: 100% !important;
-      height: 560px !important;
-      min-height: 500px !important;
-      max-height: 580px !important;
-      overflow: hidden !important;
-      cursor: grab;
-      touch-action: none !important;
-      overscroll-behavior: contain !important;
-      background: #ffffff !important;
-      border: 1px solid #e2e8f0;
-      border-radius: 12px;
-      user-select: none;
-      display: flex !important;
-      flex-direction: column !important;
-      align-items: stretch !important;
-      justify-content: stretch !important;
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-    .main-slider-stage:active {
-      cursor: grabbing;
-    }
-    .main-slider-stage.is-zoomed-mode {
-      cursor: zoom-out !important;
-      background: #ffffff;
-    }
-    .main-slider-stage::before, .gallery-stage::before {
-      display: none !important;
-      content: none !important;
-    }
-
-    .slider-track {
-      display: flex !important;
-      height: 100% !important;
-      width: 100% !important;
-      min-height: 100% !important;
-      flex-grow: 1 !important;
-      transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-    .slider-slide {
-      flex: 0 0 100% !important;
-      width: 100% !important;
-      height: 100% !important;
-      min-height: 100% !important;
-      display: flex !important;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      overflow: hidden;
-      user-select: none;
-      padding: 0.75rem;
-      background: #ffffff;
-      margin: 0 !important;
-    }
-    .slider-slide img {
-      max-height: 92%;
-      max-width: 92%;
-      width: auto;
-      height: auto;
-      object-fit: contain;
-      position: relative;
-      z-index: 2;
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
       user-select: none;
       -webkit-user-drag: none;
-      filter: none !important;
-      image-rendering: auto;
-      image-rendering: high-quality;
     }
-    .main-slider-stage.is-zoomed-mode .slider-slide.is-active-slide img {
-      cursor: zoom-out;
-      transition: transform-origin 0.05s ease-out, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      filter: none !important;
-      image-rendering: auto;
-      image-rendering: high-quality;
+
+    /* Asymmetric Editorial Split Grid (65% Left / 35% Right Sticky) */
+    .pdp-editorial-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
     }
-    .slider-nav-btn {
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+
+    @media (min-width: 1024px) {
+      .pdp-editorial-grid {
+        grid-template-columns: minmax(0, 65fr) minmax(330px, 35fr);
+        gap: 48px;
+        align-items: start;
+      }
     }
-    .slider-nav-btn:hover {
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+
+    @media (min-width: 1280px) {
+      .pdp-editorial-grid {
+        gap: 72px;
+      }
     }
-    /* Typography & Text Collision Prevention */
-    #productTitle {
-      line-height: 1.35 !important;
-      word-break: break-word;
-      overflow-wrap: break-word;
-    }
-    .variant-option-btn {
-      transition: all 0.2s ease;
-      white-space: nowrap;
-    }
-    .variant-option-btn.active-variant {
-      background: #0f172a !important;
-      color: #ffffff !important;
-      border-color: #0f172a !important;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.18);
-    }
-    .slider-dots-container {
-      transition: opacity 0.2s ease;
-    }
-    .main-slider-stage.is-zoomed-mode .slider-dots-container,
-    .main-slider-stage.is-zoomed-mode .slider-nav-btn {
-      opacity: 0 !important;
-      pointer-events: none !important;
-    }
-    .slider-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 9999px;
-      background: #cbd5e1;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      cursor: pointer;
-      border: none;
-      padding: 0;
-    }
-    .slider-dot.active {
-      width: 22px;
-      background: #0f172a;
-    }
-    /* Dynamic Gallery Carousel Track */
-    .gallery-carousel-track {
+
+    /* Left Gallery Stack Frames */
+    .pdp-photo-card {
+      background-color: #f3f3f3;
+      width: 100%;
+      min-height: 290px;
+      height: clamp(290px, 44vw, 580px);
       display: flex;
-      gap: 12px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      scrollbar-width: thin;
-      padding: 4px 2px 8px 2px;
-      scroll-behavior: smooth;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-in;
+      overflow: hidden;
+      transition: background-color 0.25s ease;
     }
-    .gallery-carousel-track::-webkit-scrollbar {
-      height: 4px;
+
+    @media (min-width: 1024px) {
+      .pdp-photo-card {
+        min-height: 480px;
+        height: clamp(460px, 42vw, 640px);
+        padding: 40px 56px;
+      }
     }
-    .gallery-carousel-track::-webkit-scrollbar-thumb {
-      background: #cbd5e1;
-      border-radius: 9999px;
+
+    .pdp-photo-card:hover {
+      background-color: #efefef;
     }
-    .gallery-carousel-item {
-      flex: 0 0 calc(25% - 9px);
-      min-width: 95px;
-      scroll-snap-align: start;
+
+    .pdp-gallery-img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      mix-blend-mode: multiply;
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .gallery-thumb-btn {
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-      background: #ffffff !important;
-      border: 1px solid #e2e8f0;
-      border-radius: 6px !important;
+
+    .pdp-photo-card:hover .pdp-gallery-img {
+      transform: scale(1.025);
     }
-    .gallery-thumb-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px -6px rgba(0, 0, 0, 0.12);
+
+    /* Visual Color Variant Miniature Frame Thumbnails */
+    .pdp-variant-thumb {
+      position: relative;
+      width: 58px;
+      height: 42px;
+      padding: 3px 4px;
+      background: transparent;
+      border: none;
+      border-bottom: 1.5px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0.62;
+      transition: opacity 0.2s ease, border-color 0.2s ease;
+      flex-shrink: 0;
     }
-    .gallery-thumb-btn.active-thumb {
-      border-color: #0f172a !important;
-      box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.2), 0 8px 18px -4px rgba(0, 0, 0, 0.12);
+
+    .pdp-variant-thumb:hover {
+      opacity: 0.95;
     }
-    /* Sizing diagram */
-    .spec-item {
-      border-bottom: 1px solid #f1f5f9;
-      padding: 12px 0;
+
+    .pdp-variant-thumb.is-active {
+      opacity: 1;
+      border-bottom-color: #111111;
     }
-    /* Drawer overlay */
+
+    .pdp-variant-thumb-img {
+      max-width: 100%;
+      max-height: 100%;
+      mix-blend-mode: multiply;
+    }
+
+    /* Bookmark / Wishlist Icon */
+    .gm-bookmark-btn {
+      color: #525252;
+      padding: 4px;
+      cursor: pointer;
+      transition: color 0.15s ease, transform 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .gm-bookmark-btn:hover,
+    .gm-bookmark-btn.is-saved {
+      color: #111111;
+    }
+
+    /* Hairline + / - Specification Accordions */
+    .pdp-accordion-row {
+      border-bottom: 1px solid #e4e4e4;
+    }
+
+    .pdp-accordion-row:first-child {
+      border-top: 1px solid #e4e4e4;
+    }
+
+    .pdp-accordion-trigger {
+      width: 100%;
+      padding: 15px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 500;
+      color: #111111;
+      background: transparent;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+
+    .pdp-accordion-trigger:hover {
+      opacity: 0.7;
+    }
+
+    .pdp-accordion-panel {
+      overflow: hidden;
+    }
+
+    /* Related Card Neutral Minimalism */
+    .gm-photo-stage {
+      background: #f3f3f3;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .gm-photo-stage img {
+      max-width: 90%;
+      max-height: 90%;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .gm-card:hover .gm-photo-stage img {
+      transform: scale(1.04);
+    }
+
+    /* Lightbox Zoom Stage */
+    #pdpLightbox.is-zoomed .pdp-lightbox-img {
+      transform: scale(1.85);
+      cursor: zoom-out;
+    }
+
+    .pdp-lightbox-img {
+      cursor: zoom-in;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Sliding Cart Drawer */
     .cart-drawer {
       transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .cart-drawer.closed {
       transform: translateX(100%);
     }
   </style>
 </head>
-<body class="selection:bg-slate-900 selection:text-white min-h-screen flex flex-col justify-between">
+<body class="selection:bg-neutral-900 selection:text-white min-h-screen flex flex-col justify-between bg-[#f7f7f7]">
 
-  <!-- Micro Brand Header Strip -->
-  <div class="bg-slate-950 text-slate-300 text-[11px] font-medium tracking-widest py-2 px-6 flex justify-between items-center uppercase">
-    <div class="flex items-center gap-2">
-      <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-      <span>EYE CARE Luxury Optical Atelier</span>
-    </div>
-    <div class="hidden sm:flex items-center gap-6">
-      <span>Complimentary Insured Delivery</span>
-      <span>Bespoke Optical Fitting</span>
-      <span>Authenticity Certificate</span>
-    </div>
-    <div class="flex items-center gap-1 font-semibold text-white">
-      <span>INR (₹)</span>
-    </div>
-  </div>
+  <!-- Minimalist Editorial Header -->
+  <header class="sticky top-0 z-40 bg-[#f7f7f7]/92 backdrop-blur-md border-b border-black/[0.06]">
+    <div class="max-w-[1600px] mx-auto px-4 sm:px-8 lg:px-12 h-[64px] flex items-center justify-between gap-4">
 
-  <!-- Luxury Nav -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-[0_1px_3px_rgba(0,0,0,0.03)]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
-      
-      <!-- Left: Back Navigation -->
-      <div class="flex items-center gap-3 min-w-0 flex-shrink-0">
-        <a id="backCollectionLink" href="category.html?cat=all" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-950 transition-colors group" title="Return to Collection">
-          <svg class="w-4 h-4 transition-transform group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+      <!-- Left: Clean Back Navigation -->
+      <div class="flex items-center gap-4 min-w-0 flex-1">
+        <a id="backCollectionLink" href="category.html?cat=all" class="inline-flex items-center gap-1.5 text-[12px] font-medium text-[#111111] hover:opacity-65 transition-opacity group truncate" title="Return to Collection">
+          <svg class="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
           </svg>
-          <span id="backCollectionText" class="hidden sm:inline">Back to Collection</span>
+          <span id="backCollectionText" class="truncate hidden sm:inline">Back to Collection</span>
           <span class="sm:hidden">Back</span>
         </a>
+        <a href="category.html?cat=all" class="hidden md:inline-block text-[12px] font-normal text-[#525252] hover:text-[#111111] transition-colors">
+          Shop All
+        </a>
       </div>
 
-      <!-- Center: Dedicated, Prominent Brand Name / Official Logo & Store Logo -->
-      <div class="flex items-center justify-center gap-2.5 sm:gap-3.5 text-center flex-grow min-w-0">
-        <img id="headerBrandLogoImg" src="meta/rayban-meta-logo.png" alt="Ray-Ban | Meta" class="hidden h-8 sm:h-10 md:h-11 w-auto object-contain flex-shrink-0" />
-        <h1 id="headerBrandTitle" class="text-base sm:text-lg md:text-xl font-black uppercase tracking-[0.24em] text-slate-950 font-serif-luxury truncate">
-          LUXURY ATELIER
-        </h1>
-        <span class="text-slate-300 hidden sm:inline font-light">|</span>
-        <a href="index.html" class="inline-flex items-center group flex-shrink-0" title="EYE CARE Atelier">
-          <img src="eyecare-nav-logo.png?v=12" alt="EYE CARE" class="h-4 sm:h-5 w-auto object-contain opacity-75 group-hover:opacity-100 transition-opacity" />
+      <!-- Center: Clean EYE CARE / Brand Mark -->
+      <div class="flex items-center justify-center gap-3 flex-shrink-0">
+        <a href="index.html" class="inline-flex items-center hover:opacity-80 transition-opacity" title="EYE CARE Atelier">
+          <img src="eyecare-nav-logo.png?v=12" alt="EYE CARE" class="h-5 sm:h-6 w-auto object-contain" />
           <span class="sr-only">EYE CARE</span>
         </a>
+        <span class="text-neutral-300 hidden sm:inline font-light">|</span>
+        <img id="headerBrandLogoImg" src="meta/rayban-meta-logo.png" alt="Ray-Ban | Meta" class="hidden h-6 sm:h-7 w-auto object-contain flex-shrink-0" />
+        <span id="headerBrandTitle" class="hidden sm:inline-block text-[11px] font-semibold uppercase tracking-[0.2em] text-[#111111]">
+          LUXURY ATELIER
+        </span>
       </div>
 
-      <!-- Right Header Actions: Bag Trigger -->
-      <div class="flex items-center gap-3 sm:gap-4 flex-shrink-0">
-        <a href="category.html?cat=all" class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-slate-950 transition-colors hidden md:inline">
-          Explore All
+      <!-- Right: Explore All & Shopping Bag -->
+      <div class="flex items-center justify-end gap-4 flex-1">
+        <a href="category.html?cat=all" class="text-[12px] font-normal text-[#525252] hover:text-[#111111] transition-colors hidden sm:inline">
+          Archive
         </a>
-        <button id="headerBagBtn" onclick="toggleCart()" class="relative p-2 text-slate-900 hover:text-slate-600 transition-colors touch-manipulation" title="View Shopping Bag">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+        <button id="headerBagBtn" type="button" onclick="toggleCart()" class="relative p-1.5 text-[#111111] hover:opacity-65 transition-opacity cursor-pointer" title="View Shopping Bag" aria-label="Open Shopping Bag">
+          <svg class="w-[19px] h-[19px]" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.6">
             <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
           </svg>
-          <span id="bagCounterBadge" class="absolute -top-1 -right-1 bg-slate-950 text-white text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center">0</span>
+          <span id="bagCounterBadge" class="absolute -top-0.5 -right-1 bg-[#111111] text-white text-[9px] font-semibold w-4 h-4 rounded-full flex items-center justify-center">0</span>
         </button>
       </div>
 
     </div>
   </header>
 
-  <!-- Product Detail Section -->
-  <main class="max-w-[1560px] mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12 w-full flex-grow">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 xl:gap-14 items-start">
-      <!-- Left Column: Interactive Image Showcase Gallery & Gesture Slider (7 cols) -->
-      <div class="lg:col-span-7 flex flex-col w-full h-full space-y-6">
+  <!-- Asymmetric Editorial Split Main -->
+  <main class="max-w-[1600px] w-full mx-auto px-4 sm:px-8 lg:px-12 py-5 sm:py-8 lg:py-10 flex-grow">
+    <div class="pdp-editorial-grid">
 
-        <!-- Primary Showcase Stage (Image Slider with Touch & Mouse Gestures) -->
-        <div id="mainStageContainer" class="main-slider-stage w-full h-full min-h-[520px] sm:min-h-[580px] lg:min-h-[640px] relative flex flex-col items-stretch justify-stretch overflow-hidden select-none border border-slate-200 bg-white rounded-2xl shadow-xs group">
-          
-          <!-- Live Slider Track (Horizontal Flex) -->
-          <div id="sliderTrack" class="slider-track w-full h-full flex items-stretch flex-grow">
-            <!-- Dynamically populated with .slider-slide elements -->
-          </div>
-
-          <!-- Feature Tag Badge: Top Left (Only shown when product is New/Polarized) -->
-          <div class="absolute top-4 left-4 flex items-center gap-2 flex-wrap z-20 pointer-events-none">
-            <span id="productTagBadge" class="hidden text-[10px] font-black tracking-wider uppercase bg-amber-400 text-slate-950 px-2.5 py-1 shadow-xs pointer-events-auto"></span>
-          </div>
-
-          <!-- Counter Badge: Top Right -->
-          <span id="galleryCounterBadge" class="absolute top-4 right-4 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-700 bg-white/95 backdrop-blur-md px-3 py-1 border border-slate-200 shadow-xs z-20 pointer-events-none">
-            1 / 1
-          </span>
-
-          <!-- Left Prev Arrow Button -->
-          <button id="sliderPrevBtn" type="button" onclick="prevGalleryImage()" class="slider-nav-btn absolute left-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-slate-950 hover:text-white text-slate-800 border border-slate-200 shadow-md backdrop-blur-sm flex items-center justify-center transition-all opacity-0 group-hover:opacity-95 hover:opacity-100 hover:scale-105 active:scale-95 cursor-pointer" title="Previous Perspective (← or Swipe Right)">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-          </button>
-
-          <!-- Right Next Arrow Button -->
-          <button id="sliderNextBtn" type="button" onclick="nextGalleryImage()" class="slider-nav-btn absolute right-3 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white/90 hover:bg-slate-950 hover:text-white text-slate-800 border border-slate-200 shadow-md backdrop-blur-sm flex items-center justify-center transition-all opacity-0 group-hover:opacity-95 hover:opacity-100 hover:scale-105 active:scale-95 cursor-pointer" title="Next Perspective (→ or Swipe Left)">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-          </button>
-
-          <!-- Dynamic Dot Indicators: Bottom Center -->
-          <div id="sliderDotsTrack" class="slider-dots-container absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-slate-200/80 shadow-xs">
-            <!-- Dynamically populated dots -->
-          </div>
-
-          <!-- Controlled Zoom Toggle Button: Bottom Right -->
-          <button id="zoomToggleBtn" type="button" class="zoom-pill-btn absolute bottom-4 right-4 text-[10px] font-bold uppercase tracking-wider text-slate-700 bg-white/95 hover:bg-white px-3 py-1.5 border border-slate-200 flex items-center gap-1.5 shadow-sm z-20 cursor-pointer rounded-lg transition-all active:scale-95" title="Toggle Optical Magnifier">
-            <svg class="w-3.5 h-3.5 text-slate-800" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" /></svg>
-            <span id="zoomToggleText" class="hidden sm:inline">Click to Zoom</span>
-            <span class="sm:hidden">Zoom</span>
-          </button>
-        </div>
-
-        <!-- Attached Angles Quick Track -->
-        <div class="space-y-2">
-          <div class="flex items-center justify-between px-1">
-            <div class="flex items-center gap-2">
-              <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Attached Perspectives</span>
-              <span class="text-[9px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 border border-emerald-200">Full Master Resolution</span>
-            </div>
-            <span id="galleryTotalBadge" class="text-[10px] font-mono font-medium text-slate-600 bg-slate-100 px-2.5 py-0.5">Perspectives</span>
-          </div>
-          
-          <div class="relative group/carousel">
-            <!-- Left Carousel Scroll Arrow -->
-            <button id="scrollLeftBtn" type="button" onclick="scrollGalleryThumbnails(-240)" class="hidden absolute -left-3 top-1/2 -translate-y-1/2 z-20 w-8 h-8 bg-white text-slate-900 shadow-md border border-slate-200 flex items-center justify-center hover:bg-slate-50 transition-all opacity-90 hover:opacity-100 cursor-pointer" title="Scroll Left">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-            </button>
-
-            <!-- Scrollable Carousel Track -->
-            <div id="productGalleryThumbnails" class="gallery-carousel-track">
-              <!-- Dynamically populated from all attached image columns -->
-            </div>
-
-            <!-- Right Carousel Scroll Arrow -->
-            <button id="scrollRightBtn" type="button" onclick="scrollGalleryThumbnails(240)" class="hidden absolute -right-3 top-1/2 -translate-y-1/2 z-20 w-8 h-8 bg-white text-slate-900 shadow-md border border-slate-200 flex items-center justify-center hover:bg-slate-50 transition-all opacity-90 hover:opacity-100 cursor-pointer" title="Scroll Right">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
-
+      <!-- Left Column (~65%): Vertical Stack of High-Resolution Images -->
+      <div id="pdpGalleryStack" class="flex flex-col gap-3 sm:gap-5 w-full">
+        <!-- Populated dynamically by renderGallery() -->
       </div>
 
-      <!-- Right Column: Product Narrative, Sizing & Actions (5 cols) Sticky -->
-      <div class="lg:col-span-5 space-y-8 lg:sticky lg:top-24">
-        
-        <div>
-          <!-- Brand • Category • Model Code • Stock Status -->
-          <div class="flex items-center gap-2 mb-3 flex-wrap">
-            <span id="brandTagLabel" class="text-xs font-black tracking-widest text-slate-900 uppercase">LUXURY EYEWEAR</span>
-            <span class="text-slate-300">•</span>
-            <span id="productCategoryBadge" class="text-xs font-bold uppercase tracking-wider text-slate-500">OPTICAL FRAMES</span>
-            <span class="text-slate-300">•</span>
-            <span id="modelCodeLabel" class="text-xs font-mono font-bold text-slate-500 uppercase tracking-widest">ATELIER</span>
-            <span id="stockStatusBadge" class="ml-auto"></span>
-          </div>
-          
-          <h1 id="productTitle" class="font-serif-luxury text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-950 leading-snug mb-3.5 break-words">
-            Loading Frame...
-          </h1>
+      <!-- Right Column (~35%): Sticky Minimalist Info & Action Panel -->
+      <div class="lg:sticky lg:top-[90px] w-full">
 
-          <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-5">
-            <span id="productPrice" class="text-3xl sm:text-4xl font-black text-slate-950">₹0</span>
-            <span class="text-xs text-slate-400 font-medium">Inclusive of all luxury taxes & customs</span>
-          </div>
-
-          <!-- Attribute & Generation Badges (badge-1, badge-2, Sub-Category) -->
-          <div id="productBadgesRow" class="hidden flex flex-wrap items-center gap-2 mb-5"></div>
-
-          <!-- Color Variant Options Selector (under each frame model) -->
-          <div id="variantSection" class="hidden mb-6 p-4 rounded-2xl bg-slate-50 border border-slate-100">
-            <div class="flex items-center justify-between mb-2.5">
-              <span class="text-xs font-bold uppercase tracking-wider text-slate-700">Available Color Variants:</span>
-              <span id="selectedColorName" class="text-xs font-black text-slate-950">Classic</span>
+        <!-- Title + Wishlist Bookmark -->
+        <div class="flex items-start justify-between gap-4">
+          <div class="min-w-0 flex-1">
+            <h1 id="productTitle" class="text-[18px] sm:text-[20px] font-medium text-[#111111] leading-[1.32] tracking-[-0.015em] break-words">
+              Loading Frame...
+            </h1>
+            <div class="mt-1.5 flex items-baseline gap-2.5 flex-wrap">
+              <span id="productPrice" class="text-[15px] font-normal text-[#111111]">₹0</span>
+              <span class="text-[11px] text-[#737373] font-normal">Inclusive of all taxes</span>
             </div>
-            <div id="colorVariantsList" class="flex flex-wrap gap-2"></div>
           </div>
-
-          <p id="productDescription" class="text-xs md:text-sm text-slate-600 leading-relaxed font-normal">
-            Description loading...
-          </p>
+          <button id="pdpBookmarkBtn" type="button" onclick="togglePdpWishlist()" class="gm-bookmark-btn" aria-label="Save frame to wishlist" title="Save to Wishlist">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-4-7 4V5z" />
+            </svg>
+          </button>
         </div>
 
-        <!-- Frame Sizing & Ergonomic Fit -->
-        <div class="border-t border-slate-100 pt-6">
-          <div class="flex items-center justify-between mb-4">
-            <h3 class="text-xs font-bold uppercase tracking-widest text-slate-900">Dimensions & Frame Architecture</h3>
-            <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">Universal Fit</span>
-          </div>
+        <!-- Hidden Compatibility Hooks Preserved Silently -->
+        <span id="stockStatusBadge" class="sr-only"></span>
+        <span id="modelCodeLabel" class="sr-only"></span>
+        <span id="brandTagLabel" class="sr-only"></span>
+        <span id="productCategoryBadge" class="sr-only"></span>
 
-          <div class="grid grid-cols-3 gap-3 p-4 bg-slate-50/80 rounded-2xl border border-slate-100 text-center">
-            <div>
-              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Lens Width</span>
-              <span id="specLens" class="text-sm font-bold text-slate-900">58 mm</span>
-            </div>
-            <div class="border-x border-slate-200">
-              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Bridge Width</span>
-              <span id="specBridge" class="text-sm font-bold text-slate-900">14 mm</span>
-            </div>
-            <div>
-              <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1">Temple Length</span>
-              <span id="specTemple" class="text-sm font-bold text-slate-900">140 mm</span>
-            </div>
+        <!-- Visual Color Variant Frame Thumbnails -->
+        <div id="variantSection" class="mt-6">
+          <div id="colorVariantsList" class="flex items-center gap-2.5 overflow-x-auto pb-1"></div>
+          <div class="mt-2 flex items-center gap-2 text-[12px] text-[#525252]">
+            <span id="selectedColorName" class="font-normal">Classic</span>
           </div>
         </div>
 
-        <!-- Luxury Purchase & Inquiry Actions -->
-        <div class="space-y-3 pt-2">
-          
-          <p id="aiNonReturnableNote" class="hidden text-[11px] font-bold tracking-wide text-rose-700 bg-rose-50/90 border border-rose-200 rounded-xl px-3.5 py-2 text-center">
+        <!-- Primary Rounded Pill CTA (ADD TO CART vs INQUIRE NOW) -->
+        <div class="mt-6 space-y-2.5">
+          <p id="aiNonReturnableNote" class="hidden text-[11px] font-medium text-rose-700 bg-rose-50/90 border border-rose-200/80 rounded-lg px-3 py-2 text-center">
             NOTE: This item is non-returnable and non-exchangeable.
           </p>
 
-          <div id="pdpPurchaseActionSlot" class="space-y-3"></div>
+          <div id="pdpPurchaseActionSlot" class="space-y-2"></div>
 
-          <a id="privateConsultationBtn" href="https://wa.me/918160978349" target="_blank" rel="noopener noreferrer" class="w-full bg-white hover:bg-slate-50 text-slate-900 border border-slate-300 font-bold text-xs uppercase tracking-widest py-3.5 rounded-full transition-colors flex items-center justify-center gap-2 cursor-pointer">
-            <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg>
-            <span>Request Private Atelier Consultation</span>
-          </a>
-
-          <p id="dispatchTimingNote" class="hidden text-[11px] text-center text-slate-500 pt-1 leading-relaxed">
+          <p id="dispatchTimingNote" class="hidden text-[11px] text-[#737373] leading-relaxed pt-1">
             USUAL DISPATCH TIME: 3–5 BUSINESS DAYS. This is the time your order takes to leave our warehouse. Transit time to your delivery address is additional.
-          </p>
-
-          <p class="text-[11px] text-center pt-0.5">
-            <a href="return-policy.html" class="text-slate-500 hover:text-slate-950 underline underline-offset-4 transition-colors">
-              7-Day Return, Exchange &amp; Refund Policy →
-            </a>
           </p>
         </div>
 
-        <!-- Detailed Technical Specifications -->
-        <div class="border-t border-slate-100 pt-6">
-          <h3 class="text-xs font-bold uppercase tracking-widest text-slate-950 mb-4">Technical Specifications</h3>
-          
-          <div class="text-xs space-y-2 text-slate-600">
-            <div class="spec-item flex justify-between">
-              <span class="text-slate-400">Frame Material</span>
-              <span id="specMaterial" class="font-semibold text-slate-900 text-right">Hypoallergenic Monel Alloy</span>
-            </div>
-            <div class="spec-item flex justify-between">
-              <span class="text-slate-400">Lens Technology</span>
-              <span id="specLensTech" class="font-semibold text-slate-900 text-right">Polarized Mineral Glass</span>
-            </div>
-            <div class="spec-item flex justify-between">
-              <span class="text-slate-400">Frame Silhouette</span>
-              <span id="specShape" class="font-semibold text-slate-900 text-right">Pilot Aviator</span>
-            </div>
-            <div id="rowGender" class="spec-item flex justify-between">
-              <span class="text-slate-400">Gender / Suitability</span>
-              <span id="specGender" class="font-semibold text-slate-900 text-right">Unisex</span>
-            </div>
-            <div id="rowColorVariant" class="spec-item flex justify-between">
-              <span class="text-slate-400">Colorway / Code</span>
-              <span id="specColorVariant" class="font-semibold text-slate-900 text-right">Classic</span>
-            </div>
-            <div id="rowAltColor" class="spec-item flex justify-between">
-              <span class="text-slate-400">Secondary Accent / Lens Color</span>
-              <span id="specAltColor" class="font-semibold text-slate-900 text-right">None</span>
-            </div>
-            <div class="spec-item flex justify-between">
-              <span class="text-slate-400">Weight</span>
-              <span id="specWeight" class="font-semibold text-slate-900 text-right">28 grams</span>
-            </div>
-            <div class="spec-item flex justify-between">
-              <span class="text-slate-400">Atelier Origin</span>
-              <span id="specOrigin" class="font-semibold text-slate-900 text-right">Handcrafted in Belluno, Italy</span>
-            </div>
-            <div id="rowStoreHandle" class="spec-item flex justify-between items-center">
-              <span class="text-slate-400">Boutique Reference</span>
-              <span id="specHandle" class="font-semibold text-slate-900 text-right">Official Stock</span>
+        <!-- Minimalist + / - Expandable Specification Accordions -->
+        <div class="mt-8">
+
+          <!-- Accordion 1: Description & Key Features (Expanded cleanly by default) -->
+          <div class="pdp-accordion-row">
+            <button type="button" class="pdp-accordion-trigger" onclick="togglePdpAccordion(this)" aria-expanded="true">
+              <span>Description &amp; Key Features</span>
+              <span class="accordion-sign text-[16px] font-light leading-none text-[#111111]">−</span>
+            </button>
+            <div class="pdp-accordion-panel pb-4">
+              <div id="productBadgesRow" class="hidden flex flex-wrap items-center gap-1.5 mb-2.5"></div>
+              <p id="productDescription" class="text-[12.5px] text-[#525252] leading-[1.65] font-normal">
+                Description loading...
+              </p>
             </div>
           </div>
+
+          <!-- Accordion 2: Dimensions & Frame Architecture -->
+          <div class="pdp-accordion-row">
+            <button type="button" class="pdp-accordion-trigger" onclick="togglePdpAccordion(this)" aria-expanded="false">
+              <span>Dimensions &amp; Frame Architecture</span>
+              <span class="accordion-sign text-[16px] font-light leading-none text-[#111111]">+</span>
+            </button>
+            <div class="pdp-accordion-panel hidden pb-4 text-[12px] text-[#525252] space-y-2.5">
+              <div class="grid grid-cols-3 gap-2 py-2.5 px-3 bg-white border border-black/[0.06] text-center">
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-[#737373] block">Lens Width</span>
+                  <span id="specLens" class="font-medium text-[#111111] mt-0.5 block">58 mm</span>
+                </div>
+                <div class="border-x border-black/[0.06]">
+                  <span class="text-[10px] uppercase tracking-wider text-[#737373] block">Bridge</span>
+                  <span id="specBridge" class="font-medium text-[#111111] mt-0.5 block">14 mm</span>
+                </div>
+                <div>
+                  <span class="text-[10px] uppercase tracking-wider text-[#737373] block">Temple</span>
+                  <span id="specTemple" class="font-medium text-[#111111] mt-0.5 block">140 mm</span>
+                </div>
+              </div>
+
+              <div class="space-y-1.5 pt-1">
+                <div class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Frame Material</span>
+                  <span id="specMaterial" class="font-medium text-[#111111] text-right">Italian Acetate</span>
+                </div>
+                <div class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Lens Technology</span>
+                  <span id="specLensTech" class="font-medium text-[#111111] text-right">UV400 Protection</span>
+                </div>
+                <div class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Silhouette</span>
+                  <span id="specShape" class="font-medium text-[#111111] text-right">Classic</span>
+                </div>
+                <div id="rowGender" class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Suitability</span>
+                  <span id="specGender" class="font-medium text-[#111111] text-right">Unisex</span>
+                </div>
+                <div id="rowColorVariant" class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Colorway</span>
+                  <span id="specColorVariant" class="font-medium text-[#111111] text-right">Classic</span>
+                </div>
+                <div id="rowAltColor" class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Lens / Trim</span>
+                  <span id="specAltColor" class="font-medium text-[#111111] text-right">Standard</span>
+                </div>
+                <div class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Weight</span>
+                  <span id="specWeight" class="font-medium text-[#111111] text-right">28 grams</span>
+                </div>
+                <div class="flex justify-between gap-4 py-1 border-b border-black/[0.05]">
+                  <span class="text-[#737373]">Origin</span>
+                  <span id="specOrigin" class="font-medium text-[#111111] text-right">Italy</span>
+                </div>
+                <div id="rowStoreHandle" class="flex justify-between gap-4 py-1">
+                  <span class="text-[#737373]">Reference SKU</span>
+                  <span id="specHandle" class="font-medium text-[#111111] text-right font-mono text-[11px]">ATELIER</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordion 3: Authenticity & Packaging -->
+          <div class="pdp-accordion-row">
+            <button type="button" class="pdp-accordion-trigger" onclick="togglePdpAccordion(this)" aria-expanded="false">
+              <span>Authenticity &amp; Packaging</span>
+              <span class="accordion-sign text-[16px] font-light leading-none text-[#111111]">+</span>
+            </button>
+            <div class="pdp-accordion-panel hidden pb-4 text-[12.5px] text-[#525252] leading-[1.65] space-y-2">
+              <p>Every frame curated by EYE CARE is 100% genuine, sourced through official brand distribution channels, and inspected prior to dispatch.</p>
+              <p id="specWarrantyLine">Delivered complete with the official designer presentation box, protective eyewear case, microfiber cleaning cloth, and brand authenticity card/booklet.</p>
+            </div>
+          </div>
+
+          <!-- Accordion 4: Shipping & Returns -->
+          <div class="pdp-accordion-row">
+            <button type="button" class="pdp-accordion-trigger" onclick="togglePdpAccordion(this)" aria-expanded="false">
+              <span>Shipping &amp; Returns</span>
+              <span class="accordion-sign text-[16px] font-light leading-none text-[#111111]">+</span>
+            </button>
+            <div class="pdp-accordion-panel hidden pb-4 text-[12.5px] text-[#525252] leading-[1.65] space-y-2">
+              <p>Complimentary insured pan-India courier delivery. Ready-stock frames dispatch within 3–5 business days; made-to-order or Inquire Now editions are coordinated directly via concierge.</p>
+              <p>Eligible unworn non-prescription eyewear qualifies for a 7-day return or exchange window. Opened/activated AI Smart Eyewear and custom prescription lenses are final sale. Support: Mon–Sat 11:00 AM–8:00 PM, Sun 11:00 AM–2:00 PM.</p>
+              <p>
+                <a href="return-policy.html" class="text-[#111111] underline underline-offset-4 hover:opacity-70 transition-opacity">
+                  Read Full Return, Exchange &amp; Refund Policy
+                </a>
+              </p>
+            </div>
+          </div>
+
         </div>
 
       </div>
-
     </div>
 
-    <!-- Related Curated Frames Carousel/Grid -->
-    <section class="mt-20 pt-12 border-t border-slate-100">
-      <div class="flex items-center justify-between mb-8">
-        <div>
-          <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Curated Pairing</span>
-          <h2 class="font-serif-luxury text-xl md:text-2xl font-bold text-slate-950">You May Also Admire</h2>
-        </div>
-        <a id="relatedViewAllLink" href="rayban.html" class="text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-slate-950 transition-colors">
-          View All Frames →
+    <!-- Related Curated Frames -->
+    <section class="mt-20 pt-12 border-t border-black/[0.08]">
+      <div class="flex items-center justify-between mb-7">
+        <h2 class="text-[14px] sm:text-[15px] font-medium text-[#111111]">You May Also Admire</h2>
+        <a id="relatedViewAllLink" href="rayban.html" class="text-[12px] font-normal text-[#525252] hover:text-[#111111] transition-colors">
+          View All →
         </a>
       </div>
 
-      <div id="relatedGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div id="relatedGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10">
         <!-- Rendered dynamically -->
       </div>
     </section>
   </main>
 
+  <!-- Fullscreen Lightbox Zoom Modal -->
+  <div id="pdpLightbox" class="fixed inset-0 z-50 hidden bg-white/98 backdrop-blur-md flex flex-col justify-between p-4 sm:p-8 select-none" onclick="if(event.target === this) closeLightbox();">
+    <div class="flex items-center justify-between">
+      <span id="lightboxCounter" class="text-[12px] font-normal text-[#525252]">1 / 1</span>
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="toggleLightboxZoom()" class="text-[11px] uppercase tracking-wider px-3 py-1.5 border border-black/15 rounded-full text-[#111111] hover:border-black transition-colors cursor-pointer">
+          Zoom
+        </button>
+        <button type="button" onclick="closeLightbox()" class="p-2 text-[#111111] hover:opacity-60 transition-opacity cursor-pointer" aria-label="Close lightbox">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="relative flex-grow flex items-center justify-center overflow-hidden my-4" id="lightboxStage">
+      <button type="button" id="lightboxPrevBtn" onclick="stepLightbox(-1)" class="absolute left-1 sm:left-4 z-10 w-10 h-10 rounded-full bg-white/90 border border-black/10 flex items-center justify-center text-[#111111] hover:border-black transition-colors cursor-pointer" aria-label="Previous image">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+      </button>
+
+      <img id="lightboxImg" src="" alt="Eyewear frame enlarged view" onclick="toggleLightboxZoom()" class="pdp-lightbox-img max-h-[80vh] max-w-[88vw] object-contain" />
+
+      <button type="button" id="lightboxNextBtn" onclick="stepLightbox(1)" class="absolute right-1 sm:right-4 z-10 w-10 h-10 rounded-full bg-white/90 border border-black/10 flex items-center justify-center text-[#111111] hover:border-black transition-colors cursor-pointer" aria-label="Next image">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+
+    <div class="text-center text-[11px] text-[#737373]">
+      Click image to zoom • Use arrow keys or Esc to close
+    </div>
+  </div>
+
   <!-- Sliding Cart Drawer -->
   <div id="cartDrawer" class="cart-drawer closed fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl border-l border-slate-100 flex flex-col justify-between">
-    
-    <!-- Drawer Header -->
     <div class="p-6 border-b border-slate-100 flex items-center justify-between">
       <div class="flex items-center gap-2">
-        <h3 class="font-serif-luxury text-base font-bold text-slate-950 uppercase tracking-widest">Your Shopping Bag</h3>
-        <span id="drawerCount" class="text-xs font-bold text-slate-400">(0)</span>
+        <h3 class="text-sm font-semibold text-[#111111] uppercase tracking-widest">Your Shopping Bag</h3>
+        <span id="drawerCount" class="text-xs font-medium text-slate-400">(0)</span>
       </div>
-      <button onclick="toggleCart()" class="p-2 text-slate-400 hover:text-slate-950 transition-colors">
+      <button type="button" onclick="toggleCart()" class="p-2 text-slate-400 hover:text-[#111111] transition-colors cursor-pointer">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
       </button>
     </div>
 
-    <!-- Drawer Items List -->
     <div id="drawerItemsList" class="flex-grow overflow-y-auto p-6 space-y-4">
       <p class="text-xs text-slate-400 text-center py-12">Your shopping bag is currently empty.</p>
     </div>
 
-    <!-- Drawer Footer -->
     <div class="p-6 border-t border-slate-100 bg-slate-50/70 space-y-4">
       <div class="flex items-center justify-between text-sm">
         <span class="text-slate-500 font-medium">Subtotal</span>
-        <span id="drawerSubtotal" class="font-black text-slate-950 text-lg">₹0</span>
+        <span id="drawerSubtotal" class="font-bold text-[#111111] text-base">₹0</span>
       </div>
-      <p class="text-[10px] text-slate-400">Complimentary priority insured shipping and duties calculated at order placement.</p>
-      
-      <button onclick="checkoutCart()" class="w-full bg-slate-950 hover:bg-red-600 text-white font-bold text-xs uppercase tracking-widest py-3.5 rounded-full transition-all duration-300 shadow-lg">
+      <p class="text-[10px] text-slate-400">Complimentary priority insured shipping and duties included.</p>
+
+      <button type="button" onclick="checkoutCart()" class="w-full h-12 bg-[#111111] hover:bg-[#2a2a2a] text-white font-medium text-xs uppercase tracking-widest rounded-full transition-colors cursor-pointer">
         Proceed to Secure Checkout
       </button>
     </div>
   </div>
 
-  <!-- VIP Inquiry Modal with Empty Contact Slots -->
+  <!-- Concierge Inquiry Modal (opened via ?inquire=1 or direct concierge links) -->
   <div id="inquiryModal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
     <div id="inquiryModalCard" class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-100 relative z-10 space-y-6">
       <div class="flex items-center justify-between pb-4 border-b border-slate-100">
         <div>
-          <span class="text-[10px] font-mono tracking-widest uppercase text-amber-600 font-bold block">DIRECT ATELIER INQUIRY</span>
-          <h3 id="inquiryModalTitle" class="text-base font-bold text-slate-950 mt-0.5 leading-snug">Product Inquiry</h3>
+          <span class="text-[10px] font-mono tracking-widest uppercase text-[#525252] font-semibold block">DIRECT ATELIER INQUIRY</span>
+          <h3 id="inquiryModalTitle" class="text-base font-medium text-[#111111] mt-0.5 leading-snug">Product Inquiry</h3>
         </div>
-        <button onclick="closeInquiryModal()" class="p-2 text-slate-400 hover:text-slate-900 rounded-full hover:bg-slate-100 transition-colors">
+        <button type="button" onclick="closeInquiryModal()" class="p-2 text-slate-400 hover:text-[#111111] rounded-full hover:bg-slate-100 transition-colors cursor-pointer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
         </button>
       </div>
 
       <div class="space-y-4">
-        <div class="p-4 bg-slate-50 rounded-2xl flex items-center justify-between">
+        <div class="p-4 bg-[#f7f7f7] rounded-2xl flex items-center justify-between">
           <div>
-            <span id="inquiryModalModel" class="text-xs font-mono font-bold text-slate-500 block">AX3140U</span>
-            <span id="inquiryModalPrice" class="text-base font-black text-slate-950 mt-0.5 block">₹7,590</span>
+            <span id="inquiryModalModel" class="text-xs font-mono text-[#525252] block">ATELIER</span>
+            <span id="inquiryModalPrice" class="text-base font-medium text-[#111111] mt-0.5 block">₹0</span>
           </div>
-          <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-amber-100 text-amber-900">
+          <span class="text-[11px] font-medium px-3 py-1 rounded-full bg-neutral-200 text-[#111111]">
             Inquire Now
           </span>
         </div>
 
-        <div class="space-y-3">
-          <label class="text-xs font-bold uppercase tracking-wider text-slate-800 block">Select Contact Channel</label>
-          
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <!-- WhatsApp Contact Channel -->
-            <a 
-              id="modalWhatsappSlot" 
-              href="https://wa.me/918160978349" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              data-action-slot="whatsapp" 
-              class="flex flex-col p-4 rounded-2xl border-2 border-slate-200 hover:border-emerald-500 bg-white hover:bg-emerald-50/20 transition-all cursor-pointer group"
-            >
-              <div class="w-8 h-8 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center mb-2">
-                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-              </div>
-              <span class="text-xs font-bold text-slate-900">WhatsApp Atelier</span>
-              <span class="text-[11px] text-slate-500 mt-1">Chat with our concierge (+91 81609 78349)</span>
-            </a>
-
-            <!-- Direct Call Contact Channel -->
-            <a 
-              id="modalCallSlot" 
-              href="tel:+918160978349" 
-              data-action-slot="call" 
-              class="flex flex-col p-4 rounded-2xl border-2 border-slate-200 hover:border-sky-500 bg-white hover:bg-sky-50/20 transition-all cursor-pointer group"
-            >
-              <div class="w-8 h-8 rounded-xl bg-sky-500/10 text-sky-600 flex items-center justify-center mb-2">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-              </div>
-              <span class="text-xs font-bold text-slate-900">Direct Calling</span>
-              <span class="text-[11px] text-slate-500 mt-1">Call +91 81609 78349</span>
-            </a>
-          </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <a id="modalWhatsappSlot" href="https://wa.me/918160978349" target="_blank" rel="noopener noreferrer" class="flex flex-col p-4 rounded-2xl border border-neutral-200 hover:border-[#111111] bg-white transition-all cursor-pointer">
+            <span class="text-xs font-medium text-[#111111]">WhatsApp Inquiry</span>
+            <span class="text-[11px] text-[#737373] mt-1">Chat with our concierge (+91 81609 78349)</span>
+          </a>
+          <a id="modalCallSlot" href="tel:+918160978349" class="flex flex-col p-4 rounded-2xl border border-neutral-200 hover:border-[#111111] bg-white transition-all cursor-pointer">
+            <span class="text-xs font-medium text-[#111111]">Call Now</span>
+            <span class="text-[11px] text-[#737373] mt-1">Call +91 81609 78349</span>
+          </a>
         </div>
       </div>
 
-      <div class="pt-2">
-        <button onclick="closeInquiryModal()" class="w-full py-3.5 bg-slate-950 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-widest rounded-full transition-all cursor-pointer">
-          Close Window
-        </button>
-      </div>
+      <button type="button" onclick="closeInquiryModal()" class="w-full h-11 bg-[#111111] hover:bg-[#2a2a2a] text-white font-medium text-xs uppercase tracking-widest rounded-full transition-colors cursor-pointer">
+        Close
+      </button>
     </div>
-    <div onclick="closeInquiryModal()" class="fixed inset-0 bg-slate-950/60 backdrop-blur-xs"></div>
+    <div onclick="closeInquiryModal()" class="fixed inset-0 bg-black/50 backdrop-blur-xs"></div>
   </div>
 
   <!-- Cart Backdrop -->
-  <div id="cartBackdrop" onclick="toggleCart()" class="fixed inset-0 bg-slate-950/40 backdrop-blur-xs z-40 hidden transition-opacity"></div>
+  <div id="cartBackdrop" onclick="toggleCart()" class="fixed inset-0 bg-black/35 backdrop-blur-xs z-40 hidden transition-opacity"></div>
 
-  <!-- Footer -->
-  <footer class="border-t border-slate-100 bg-white py-10 px-6 text-center text-xs text-slate-400">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+  <!-- Minimalist Footer -->
+  <footer class="border-t border-black/[0.06] bg-white py-10 px-6 text-center text-xs text-slate-400">
+    <div class="max-w-[1600px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-2">
-        <span id="footerBrandBadge" class="font-black italic text-red-600">Ray•Ban</span>
-        <span class="text-slate-500">• Luxury Optical Collection</span>
+        <span id="footerBrandBadge" class="font-semibold text-[#111111]">EYE CARE</span>
+        <span class="text-slate-400">• Curated Eyewear Atelier</span>
       </div>
       <p id="footerCatalogText">© 2026 EYE CARE. Authenticated luxury eyewear distribution.</p>
       <div class="flex items-center gap-4 flex-wrap justify-center">
-        <a href="return-policy.html" class="font-semibold text-slate-600 hover:text-slate-950 underline underline-offset-4 transition-colors">Return &amp; Refund Policy</a>
+        <a href="return-policy.html" class="font-medium text-slate-600 hover:text-[#111111] underline underline-offset-4 transition-colors">Return &amp; Refund Policy</a>
         <span class="text-slate-300">|</span>
-        <a id="footerCatalogLink" href="rayban.html" class="font-bold text-slate-800 hover:text-amber-500 transition-colors">Catalog Overview →</a>
+        <a id="footerCatalogLink" href="rayban.html" class="font-medium text-[#111111] hover:opacity-65 transition-opacity">Catalog Overview →</a>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts with cache-busting -->
+  <!-- Scripts -->
   <script src="ai-glasses-data.js?v=1.3"></script>
   <script src="balmain-data.js?v=2.3"></script>
   <script src="rayban-data.js?v=2.3"></script>
@@ -692,20 +623,18 @@
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
   <script src="rosvin-bugs-data.js?v=1.1"></script>
-  <script src="shopify-storefront.js?v=2.1"></script>
+  <script src="shopify-storefront.js?v=2.2"></script>
   <script>
+    const WISHLIST_KEY = 'ec_wishlist';
     let currentProduct = null;
-    let activeView = 'quarter';
+    let currentGalleryImages = [];
+    let currentLightboxIndex = 0;
 
     function getQueryParam(param) {
-      const urlParams = new URLSearchParams(window.location.search);
-      return urlParams.get(param);
+      return new URLSearchParams(window.location.search).get(param);
     }
 
-    const META_SHOWCASE_PRODUCTS = [];
-
     function getAllProducts() {
-      const meta = META_SHOWCASE_PRODUCTS;
       const ai = window.AI_GLASSES_PRODUCTS || [];
       const rb = window.RAYBAN_PRODUCTS || [];
       const tf = window.TOMFORD_PRODUCTS || [];
@@ -716,11 +645,118 @@
       const police = window.POLICE_PRODUCTS || [];
       const rbugs = window.ROSVIN_BUGS_VARIANTS || window.ROSVIN_BUGS_PRODUCTS || [];
       if (ai.length || rb.length || tf.length || bm.length || ax.length || arnette.length || pp.length || police.length || rbugs.length) {
-        return meta.concat(ai).concat(rb).concat(tf).concat(bm).concat(ax).concat(arnette).concat(pp).concat(police).concat(rbugs);
+        return ai.concat(rb).concat(tf).concat(bm).concat(ax).concat(arnette).concat(pp).concat(police).concat(rbugs);
       }
-      if (window.STORE_PRODUCTS && window.STORE_PRODUCTS.length) return meta.concat(window.STORE_PRODUCTS);
-      if (window.ALL_PRODUCTS && window.ALL_PRODUCTS.length) return meta.concat(window.ALL_PRODUCTS);
-      return meta;
+      if (window.STORE_PRODUCTS && window.STORE_PRODUCTS.length) return window.STORE_PRODUCTS;
+      if (window.ALL_PRODUCTS && window.ALL_PRODUCTS.length) return window.ALL_PRODUCTS;
+      return [];
+    }
+
+    function toTitleCaseClean(str) {
+      return String(str || '').trim().split(/\s+/).map(w => {
+        if (/^(?:0?[A-Z]{2,3}\d+[A-Z0-9]*|\d+[A-Z]+[A-Z0-9]*|\d{3}[A-Z]?|GEN|UV\d+|II|III)$/i.test(w)) return w.toUpperCase();
+        return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+      }).join(' ');
+    }
+
+    function formatEditorialTitle(p) {
+      if (!p) return 'Eyewear Frame';
+      let raw = String(p.title || 'Eyewear Frame').replace(/https?:\/\/\S+/g, '').trim();
+      const brand = String(p.brand || '').trim();
+      const modelCode = String(p.modelCode || (p.specs && p.specs.modelCode) || '').trim().toUpperCase();
+      const sku = String(p.sku || '').trim();
+      const colorCode = String(p.colorCode || '').trim();
+
+      raw = raw
+        .replace(/\bfor\s+(Men|Women|Kids|Unisex|Gentlemen|Ladies)\b/gi, '')
+        .replace(/\b(Sunglasses|Eyeglasses|Optical Frames|Eye Frames|Prescription Glasses|Authentics|Edition|Frame)\b/gi, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+      if (/rosvin/i.test(brand)) {
+        const cleanName = raw.replace(/^rosvin\s+bugs\s*/i, '').trim();
+        const codeM = sku.match(/(\d{3}[A-Z]?|C\d+[A-Z]?)\s*$/i);
+        const suf = codeM ? ` ${codeM[1].toUpperCase()}` : '';
+        return `${toTitleCaseClean(cleanName || modelCode)}${suf}`;
+      }
+
+      if (/meta/i.test(brand)) {
+        const clean = raw
+          .replace(/ray-?ban\s*\|\s*meta|ray-?ban\s+meta|rayban\s+meta/gi, '')
+          .replace(modelCode ? new RegExp('\\b' + modelCode.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'gi') : /$^/, '')
+          .replace(/\b\d{2}\b$/gi, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+        const brandPrefix = /oakley/i.test(brand) ? 'Oakley Meta' : 'Ray-Ban Meta';
+        return clean ? `${brandPrefix} ${toTitleCaseClean(clean)}${modelCode ? ' - ' + modelCode : ''}` : `${brandPrefix} ${modelCode}`;
+      }
+
+      if (brand) {
+        const bVariants = [brand, brand.replace(/\s+/g, ''), 'PHILIPP PLEIN', 'PHILIP PLEIN', 'TOM FORD', 'TOMFORD', 'BALMAIN PARIS', 'BALMAIN', 'RAY-BAN', 'RAYBAN'];
+        for (const bv of bVariants) {
+          const bEsc = bv.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+          raw = raw.replace(new RegExp('^' + bEsc + '\\s*', 'i'), '').trim();
+        }
+      }
+
+      if (modelCode && raw.toUpperCase().includes(modelCode.replace(/\s+/g, ''))) {
+        const compactMc = modelCode.replace(/\s+/g, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        raw = raw.replace(new RegExp(compactMc + '[A-Z0-9]*', 'gi'), '').replace(/\s+/g, ' ').trim();
+      } else if (modelCode && raw.toUpperCase().includes(modelCode)) {
+        const escMc = modelCode.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        raw = raw.replace(new RegExp('\\b' + escMc + '\\b', 'gi'), '').replace(/\s+/g, ' ').trim();
+      }
+      raw = raw.replace(/\s+\b(?:4[0-9]|5[0-9]|6[0-5])\b\s*$/g, '').trim();
+
+      const niceName = raw ? toTitleCaseClean(raw) : '';
+      const niceBrand = toTitleCaseClean(brand).replace(/^Tomford$/i, 'Tom Ford').replace(/^Philip Plein$/i, 'Philipp Plein');
+      const codeStr = [modelCode, colorCode && !modelCode.includes(colorCode.toUpperCase()) ? colorCode.toUpperCase() : ''].filter(Boolean).join(' ');
+
+      if (niceName && codeStr && !niceName.toUpperCase().includes(modelCode)) {
+        return `${niceName} - ${codeStr}`;
+      }
+      if (codeStr && niceBrand) {
+        return `${niceBrand} - ${codeStr}`;
+      }
+      return niceName || codeStr || toTitleCaseClean(p.title || 'Eyewear Frame');
+    }
+
+    function getWishlistSet() {
+      try {
+        return new Set((JSON.parse(localStorage.getItem(WISHLIST_KEY) || '[]')).map(String));
+      } catch (_) {
+        return new Set();
+      }
+    }
+
+    function updateBookmarkBtn() {
+      const btn = document.getElementById('pdpBookmarkBtn');
+      if (!btn || !currentProduct) return;
+      const saved = getWishlistSet().has(String(currentProduct.id));
+      btn.classList.toggle('is-saved', saved);
+      const path = btn.querySelector('path');
+      if (path) path.setAttribute('fill', saved ? 'currentColor' : 'none');
+    }
+
+    function togglePdpWishlist() {
+      if (!currentProduct) return;
+      const idStr = String(currentProduct.id);
+      const set = getWishlistSet();
+      if (set.has(idStr)) set.delete(idStr);
+      else set.add(idStr);
+      try { localStorage.setItem(WISHLIST_KEY, JSON.stringify(Array.from(set))); } catch (_) {}
+      updateBookmarkBtn();
+    }
+
+    function togglePdpAccordion(triggerBtn) {
+      const row = triggerBtn.closest('.pdp-accordion-row');
+      if (!row) return;
+      const panel = row.querySelector('.pdp-accordion-panel');
+      const sign = triggerBtn.querySelector('.accordion-sign');
+      const isExpanded = triggerBtn.getAttribute('aria-expanded') === 'true';
+      triggerBtn.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
+      if (panel) panel.classList.toggle('hidden', isExpanded);
+      if (sign) sign.textContent = isExpanded ? '+' : '−';
     }
 
     let isProductPageInitialized = false;
@@ -729,16 +765,14 @@
       if (isProductPageInitialized && currentProduct) return;
       const allProducts = getAllProducts();
       if (!allProducts || !allProducts.length) {
-        if (retries < 50) {
-          setTimeout(() => initProductPage(retries + 1), 100);
-        }
+        if (retries < 50) setTimeout(() => initProductPage(retries + 1), 100);
         return;
       }
 
       isProductPageInitialized = true;
       const paramId = getQueryParam('id');
       const paramHandle = getQueryParam('handle');
-      // Match exact handle or numeric/slug ID first so altId never shadows real catalog IDs (e.g. 1..4)
+
       currentProduct =
         (paramHandle && allProducts.find(p => String(p.shopifyHandle || '').toLowerCase() === String(paramHandle).toLowerCase())) ||
         allProducts.find(p => String(p.id) === String(paramId) || (p.slugId && String(p.slugId) === String(paramId))) ||
@@ -748,14 +782,177 @@
       window.currentProduct = currentProduct;
 
       renderProductDetails();
-      setupRetinaZoom();
       renderRelated();
       updateCartUI();
 
       if (getQueryParam('inquire') === '1') {
-        setTimeout(() => openInquiryModal(), 300);
+        setTimeout(() => {
+          if (window.ShopifyStorefront) window.ShopifyStorefront.togglePdpInquiryChannels(true);
+        }, 300);
       }
     }
+
+    function getFullResImageUrl(url) {
+      if (!url || typeof url !== 'string') return '';
+      let u = url.trim();
+      if (u.startsWith('//')) u = 'https:' + u;
+      try {
+        const parsed = new URL(u);
+        ['height', 'h', 'format', 'width', 'w', 'crop', 'sz', 'size'].forEach(k => parsed.searchParams.delete(k));
+        parsed.pathname = parsed.pathname.replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
+        return parsed.toString();
+      } catch (e) {
+        u = u.replace(/([?&])(width|w|height|h|crop|sz|size|format)=[^&]*/gi, '');
+        u = u.replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
+        return u.replace(/\?&/g, '?').replace(/&&/g, '&').replace(/[?&]$/, '');
+      }
+    }
+
+    function getProductImages(product) {
+      if (!product) return [];
+      const foundUrls = [];
+      const seenUrls = new Set();
+
+      function addUrl(rawUrl) {
+        if (!rawUrl || typeof rawUrl !== 'string') return;
+        const clean = rawUrl.trim();
+        if (!clean || clean.length < 5) return;
+        if (clean.includes('eyewear-product.jpg')) return;
+        if (clean.includes('8Cases_may_very_as_per_model')) return;
+        if (clean.includes('/products/') && !/\.(jpg|jpeg|png|webp|gif|svg)(\?.*)?$/i.test(clean)) return;
+        const full = getFullResImageUrl(clean);
+        if (full && !seenUrls.has(full)) {
+          seenUrls.add(full);
+          foundUrls.push(full);
+        }
+      }
+
+      if (Array.isArray(product.images) && product.images.length > 0) product.images.forEach(addUrl);
+      else if (Array.isArray(product.allImages) && product.allImages.length > 0) product.allImages.forEach(addUrl);
+
+      if (foundUrls.length === 0) {
+        const dataSources = [product.rawColumns, product.allColumns, product.attributes, product.row].filter(Boolean);
+        for (const src of dataSources) {
+          if (src['scale-in src']) addUrl(src['scale-in src']);
+          if (src['transition src']) addUrl(src['transition src']);
+          Object.keys(src).filter(k => k.trim().toLowerCase().startsWith('image')).sort().forEach(k => {
+            const val = src[k];
+            if (Array.isArray(val)) val.forEach(addUrl);
+            else if (typeof val === 'string') addUrl(val);
+          });
+        }
+      }
+
+      if (foundUrls.length === 0) {
+        if (product.mainImage) addUrl(product.mainImage);
+        if (product.hoverImage) addUrl(product.hoverImage);
+      }
+
+      if (foundUrls.length === 0 && Array.isArray(product.rawImages)) {
+        product.rawImages.forEach(addUrl);
+      }
+
+      if (foundUrls.length === 0) foundUrls.push('eyewear-product.jpg');
+      return foundUrls;
+    }
+
+    window.prunePdpStackImage = function(imgEl) {
+      if (!imgEl || !imgEl.dataset || imgEl.dataset.pruned) return;
+      imgEl.dataset.pruned = '1';
+      const failedUrl = imgEl.getAttribute('data-raw-url') || imgEl.src;
+      const cards = document.querySelectorAll('#pdpGalleryStack .pdp-photo-card');
+      if (cards.length <= 1) {
+        imgEl.src = 'eyewear-product.jpg';
+        return;
+      }
+      const card = imgEl.closest('.pdp-photo-card');
+      if (card) card.remove();
+      currentGalleryImages = currentGalleryImages.filter(u => u !== failedUrl);
+    };
+
+    function renderGallery() {
+      const stack = document.getElementById('pdpGalleryStack');
+      if (!stack || !currentProduct) return;
+
+      currentGalleryImages = getProductImages(currentProduct);
+      const displayTitle = formatEditorialTitle(currentProduct);
+
+      stack.innerHTML = currentGalleryImages.map((url, idx) => `
+        <div class="pdp-photo-card group" onclick="openLightbox(${idx})" title="Click to enlarge">
+          <img
+            src="${url}"
+            data-raw-url="${url}"
+            alt="${displayTitle} - View ${idx + 1}"
+            class="pdp-gallery-img"
+            loading="${idx < 2 ? 'eager' : 'lazy'}"
+            decoding="async"
+            onerror="prunePdpStackImage(this)"
+          />
+        </div>
+      `).join('');
+    }
+
+    /* Fullscreen Lightbox */
+    function openLightbox(idx) {
+      if (!currentGalleryImages.length) return;
+      currentLightboxIndex = Math.max(0, Math.min(idx || 0, currentGalleryImages.length - 1));
+      const lb = document.getElementById('pdpLightbox');
+      const prevBtn = document.getElementById('lightboxPrevBtn');
+      const nextBtn = document.getElementById('lightboxNextBtn');
+      if (!lb) return;
+      lb.classList.remove('hidden', 'is-zoomed');
+      document.body.style.overflow = 'hidden';
+      if (prevBtn) prevBtn.classList.toggle('hidden', currentGalleryImages.length <= 1);
+      if (nextBtn) nextBtn.classList.toggle('hidden', currentGalleryImages.length <= 1);
+      updateLightboxImage();
+    }
+
+    function closeLightbox() {
+      const lb = document.getElementById('pdpLightbox');
+      if (lb) lb.classList.add('hidden', 'is-zoomed');
+      document.body.style.overflow = '';
+    }
+
+    function updateLightboxImage() {
+      const img = document.getElementById('lightboxImg');
+      const cnt = document.getElementById('lightboxCounter');
+      const lb = document.getElementById('pdpLightbox');
+      if (lb) lb.classList.remove('is-zoomed');
+      if (img && currentGalleryImages[currentLightboxIndex]) {
+        img.src = currentGalleryImages[currentLightboxIndex];
+        img.style.transformOrigin = '50% 50%';
+      }
+      if (cnt) cnt.textContent = `${currentLightboxIndex + 1} / ${currentGalleryImages.length}`;
+    }
+
+    function stepLightbox(delta) {
+      if (currentGalleryImages.length <= 1) return;
+      currentLightboxIndex = (currentLightboxIndex + delta + currentGalleryImages.length) % currentGalleryImages.length;
+      updateLightboxImage();
+    }
+
+    function toggleLightboxZoom() {
+      const lb = document.getElementById('pdpLightbox');
+      if (lb) lb.classList.toggle('is-zoomed');
+    }
+
+    document.addEventListener('mousemove', (e) => {
+      const lb = document.getElementById('pdpLightbox');
+      const img = document.getElementById('lightboxImg');
+      if (!lb || lb.classList.contains('hidden') || !lb.classList.contains('is-zoomed') || !img) return;
+      const rect = lb.getBoundingClientRect();
+      const xPct = Math.min(100, Math.max(0, ((e.clientX - rect.left) / rect.width) * 100));
+      const yPct = Math.min(100, Math.max(0, ((e.clientY - rect.top) / rect.height) * 100));
+      img.style.transformOrigin = `${xPct}% ${yPct}%`;
+    });
+
+    window.addEventListener('keydown', (e) => {
+      const lb = document.getElementById('pdpLightbox');
+      if (!lb || lb.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft') stepLightbox(-1);
+      else if (e.key === 'ArrowRight') stepLightbox(1);
+    });
 
     function renderProductDetails() {
       if (!currentProduct) return;
@@ -771,98 +968,67 @@
       const isAX = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && (((typeof pid === 'number' && pid >= 4000 && pid < 5000)) || bLower.includes('armani') || bLower.includes('exchange'));
       const isBalmain = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && (((typeof pid === 'number' && pid >= 2000 && pid < 3000)) || bLower.includes('balmain'));
       const isTomFord = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && (((typeof pid === 'number' && pid >= 1000 && pid < 2000)) || bLower.includes('tom ford') || bLower.includes('tomford'));
-      const isRayBan = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && !isTomFord;
 
-      // Update Meta & Title
-      const brandDisplay = isMeta ? (isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta') : isRosvinBugs ? 'Rosvin Bugs' : isPolice ? 'POLICE' : isPhilippPlein ? 'PHILIP PLEIN' : isMontblanc ? 'Montblanc' : isArnette ? 'Arnette' : isAX ? 'Armani Exchange' : isBalmain ? 'Balmain Paris' : isTomFord ? (currentProduct.brand === 'TOMFORD' ? 'TOMFORD' : 'Tom Ford') : 'Ray-Ban';
-      document.title = `${currentProduct.title} | ${brandDisplay} — EYE CARE`;
+      const brandDisplay = isMeta ? (isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta') : isRosvinBugs ? 'Rosvin Bugs' : isPolice ? 'POLICE' : isPhilippPlein ? 'PHILIPP PLEIN' : isMontblanc ? 'Montblanc' : isArnette ? 'Arnette' : isAX ? 'Armani Exchange' : isBalmain ? 'Balmain Paris' : isTomFord ? 'Tom Ford' : 'Ray-Ban';
+      const displayTitle = formatEditorialTitle(currentProduct);
+      document.title = `${displayTitle} | ${brandDisplay} — EYE CARE`;
 
-      // Brand tag & header badges
-      const brandTag = document.getElementById('brandTagLabel');
       const backLink = document.getElementById('backCollectionLink');
       const backText = document.getElementById('backCollectionText');
-      const headerBadge = document.getElementById('headerBrandBadge');
       const relatedLink = document.getElementById('relatedViewAllLink');
 
       if (backLink && backText) {
         if (isMeta) {
           backLink.href = String(pid).startsWith('meta-') ? 'index.html#showcase-skyler' : 'category.html?cat=ai-glasses';
-          backText.textContent = 'Back to AI Smart Glasses';
+          backText.textContent = 'AI Smart Glasses';
         } else if (isRosvinBugs) {
           backLink.href = `rosvin-bugs.html#card-${currentProduct.parentModelId || currentProduct.id}`;
-          backText.textContent = 'Back to Rosvin Bugs';
+          backText.textContent = 'Rosvin Bugs';
         } else if (isPolice) {
           backLink.href = `police.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to POLICE';
-          try { sessionStorage.setItem('police_last_viewed_id', String(currentProduct.id)); } catch(e) {}
+          backText.textContent = 'POLICE';
         } else if (isPhilippPlein) {
           backLink.href = `philipp-plein.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to PHILIP PLEIN';
-          try { sessionStorage.setItem('philipp_plein_last_viewed_id', String(currentProduct.id)); } catch(e) {}
+          backText.textContent = 'Philipp Plein';
         } else if (isMontblanc) {
           backLink.href = `montblanc.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to Montblanc';
-          try { sessionStorage.setItem('montblanc_last_viewed_id', String(currentProduct.id)); } catch(e) {}
+          backText.textContent = 'Montblanc';
         } else if (isArnette) {
           backLink.href = `arnette.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to Arnette';
+          backText.textContent = 'Arnette';
         } else if (isAX) {
           backLink.href = `armani-exchange.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to Armani Exchange';
+          backText.textContent = 'Armani Exchange';
         } else if (isBalmain) {
           backLink.href = `balmain.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to Balmain';
+          backText.textContent = 'Balmain';
         } else if (isTomFord) {
           backLink.href = `tomford.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to Tom Ford';
-          try { sessionStorage.setItem('tomford_last_viewed_id', String(currentProduct.id)); } catch(e) {}
+          backText.textContent = 'Tom Ford';
         } else {
           backLink.href = `rayban.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
-          backText.textContent = 'Back to Ray-Ban';
+          backText.textContent = 'Ray-Ban';
         }
       }
 
       if (relatedLink) {
-        if (isMeta) {
-          relatedLink.href = 'category.html?cat=ai-glasses';
-          relatedLink.textContent = 'View All AI Glasses →';
-        } else if (isRosvinBugs) {
-          relatedLink.href = 'rosvin-bugs.html';
-          relatedLink.textContent = 'View All 75 Pieces →';
-        } else if (isPolice) {
-          relatedLink.href = 'police.html';
-          relatedLink.textContent = 'View All 41 Pieces →';
-        } else if (isPhilippPlein) {
-          relatedLink.href = 'philipp-plein.html';
-          relatedLink.textContent = 'View All 69 Pieces →';
-        } else if (isMontblanc) {
-          relatedLink.href = 'montblanc.html';
-          relatedLink.textContent = 'View All 113 Pieces →';
-        } else if (isArnette) {
-          relatedLink.href = 'arnette.html';
-          relatedLink.textContent = 'View All 81 Frames →';
-        } else if (isAX) {
-          relatedLink.href = 'armani-exchange.html';
-          relatedLink.textContent = 'View All 70 Frames →';
-        } else if (isBalmain) {
-          relatedLink.href = 'balmain.html';
-          relatedLink.textContent = 'View All 31 Frames →';
-        } else if (isTomFord) {
-          relatedLink.href = 'tomford.html';
-          relatedLink.textContent = 'View All 231 Frames →';
-        } else {
-          relatedLink.href = 'rayban.html';
-          relatedLink.textContent = 'View All 785 Frames →';
-        }
+        if (isMeta) relatedLink.href = 'category.html?cat=ai-glasses';
+        else if (isRosvinBugs) relatedLink.href = 'rosvin-bugs.html';
+        else if (isPolice) relatedLink.href = 'police.html';
+        else if (isPhilippPlein) relatedLink.href = 'philipp-plein.html';
+        else if (isMontblanc) relatedLink.href = 'montblanc.html';
+        else if (isArnette) relatedLink.href = 'arnette.html';
+        else if (isAX) relatedLink.href = 'armani-exchange.html';
+        else if (isBalmain) relatedLink.href = 'balmain.html';
+        else if (isTomFord) relatedLink.href = 'tomford.html';
+        else relatedLink.href = 'rayban.html';
       }
+
       const headerBrandTitle = document.getElementById('headerBrandTitle');
       const headerBrandLogoImg = document.getElementById('headerBrandLogoImg');
-      const prodCategoryBadge = document.getElementById('productCategoryBadge');
       const aiNonReturnableNote = document.getElementById('aiNonReturnableNote');
 
-      if (aiNonReturnableNote) {
-        aiNonReturnableNote.classList.toggle('hidden', !isMeta);
-      }
+      if (aiNonReturnableNote) aiNonReturnableNote.classList.toggle('hidden', !isMeta);
 
       if (headerBrandLogoImg && headerBrandTitle) {
         if (isMeta) {
@@ -878,164 +1044,18 @@
         } else {
           headerBrandLogoImg.classList.add('hidden');
           headerBrandTitle.classList.remove('hidden');
+          headerBrandTitle.textContent = brandDisplay.toUpperCase();
         }
       }
 
-      if (headerBrandTitle) {
-        if (isMeta) {
-          headerBrandTitle.textContent = isOakley ? 'OAKLEY | META' : 'RAY-BAN | META';
-        } else if (isRosvinBugs) {
-          headerBrandTitle.textContent = 'ROSVIN BUGS';
-        } else if (isPolice) {
-          headerBrandTitle.textContent = 'POLICE';
-        } else if (isPhilippPlein) {
-          headerBrandTitle.textContent = 'PHILIP PLEIN';
-        } else if (isMontblanc) {
-          headerBrandTitle.textContent = 'MONTBLANC';
-        } else if (isArnette) {
-          headerBrandTitle.textContent = 'ARNETTE';
-        } else if (isAX) {
-          headerBrandTitle.textContent = 'ARMANI EXCHANGE';
-        } else if (isBalmain) {
-          headerBrandTitle.textContent = 'BALMAIN PARIS';
-        } else if (isTomFord) {
-          headerBrandTitle.textContent = 'TOM FORD';
-        } else {
-          headerBrandTitle.textContent = 'RAY-BAN';
-        }
-      }
-
-      if (prodCategoryBadge) {
-        prodCategoryBadge.textContent = currentProduct.subCategory
-          ? `${currentProduct.category || 'AI Glasses'} • ${currentProduct.subCategory}`.toUpperCase()
-          : (currentProduct.category || 'Sunglasses').toUpperCase();
-      }
-
-      if (headerBadge) {
-        if (isMeta) {
-          headerBadge.textContent = isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta';
-          headerBadge.className = 'bg-slate-900 text-amber-400 font-black text-[11px] px-2.5 py-0.5 rounded tracking-wider uppercase border border-amber-400/30';
-        } else if (isRosvinBugs) {
-          headerBadge.textContent = 'ROSVIN BUGS';
-          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
-        } else if (isPolice) {
-          headerBadge.textContent = 'POLICE';
-          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
-        } else if (isPhilippPlein) {
-          headerBadge.textContent = 'PHILIP PLEIN';
-          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
-        } else if (isMontblanc) {
-          headerBadge.textContent = 'Montblanc';
-          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
-        } else if (isArnette) {
-          headerBadge.textContent = 'Arnette';
-          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
-        } else if (isAX) {
-          headerBadge.textContent = 'Armani Exchange';
-          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-widest uppercase';
-        } else if (isBalmain) {
-          headerBadge.textContent = 'Balmain Paris';
-          headerBadge.className = 'bg-slate-950 text-white font-bold text-[11px] px-2.5 py-0.5 rounded tracking-wider uppercase';
-        } else if (isTomFord) {
-          headerBadge.textContent = 'Tom Ford';
-          headerBadge.className = 'bg-amber-400 text-slate-950 font-black text-[11px] px-2.5 py-0.5 rounded tracking-wider uppercase';
-        } else {
-          headerBadge.textContent = 'Ray•Ban';
-          headerBadge.className = 'bg-red-600 text-white font-black text-[11px] px-2 py-0.5 rounded tracking-tighter italic';
-        }
-      }
-
-      if (brandTag) {
-        if (isMeta) {
-          brandTag.textContent = isOakley ? 'GENUINE OAKLEY | META AI GLASSES' : 'GENUINE RAY-BAN | META AI GLASSES';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isRosvinBugs) {
-          brandTag.textContent = 'GENUINE ROSVIN BUGS • ESSENTIALS';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isPolice) {
-          brandTag.textContent = 'GENUINE POLICE';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isPhilippPlein) {
-          brandTag.textContent = 'GENUINE PHILIP PLEIN';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isMontblanc) {
-          brandTag.textContent = 'GENUINE MONTBLANC';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isArnette) {
-          brandTag.textContent = 'GENUINE ARNETTE';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isAX) {
-          brandTag.textContent = 'GENUINE ARMANI EXCHANGE';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isBalmain) {
-          brandTag.textContent = 'GENUINE BALMAIN PARIS';
-          brandTag.className = 'text-xs font-black tracking-widest text-slate-900 uppercase';
-        } else if (isTomFord) {
-          brandTag.textContent = 'GENUINE TOM FORD';
-          brandTag.className = 'text-xs font-black tracking-wider text-amber-600';
-        } else {
-          brandTag.textContent = 'GENUINE RAY-BAN';
-          brandTag.className = 'text-xs font-black italic tracking-wider text-red-600';
-        }
-      }
-
-      // Dynamic Footer Brand Updates
       const footerBadge = document.getElementById('footerBrandBadge');
-      const footerText = document.getElementById('footerCatalogText');
       const footerLink = document.getElementById('footerCatalogLink');
-      if (footerBadge && footerText && footerLink) {
-        if (isRosvinBugs) {
-          footerBadge.textContent = 'ROSVIN BUGS';
-          footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
-          footerText.textContent = '© 2026 EYE CARE. Official Rosvin Bugs contemporary eyewear collection.';
-          footerLink.href = 'rosvin-bugs.html';
-        } else if (isPolice) {
-          footerBadge.textContent = 'POLICE';
-          footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
-          footerText.textContent = '© 2026 EYE CARE. Official POLICE luxury Italian eyewear collection.';
-          footerLink.href = 'police.html';
-        } else if (isPhilippPlein) {
-          footerBadge.textContent = 'PHILIP PLEIN';
-          footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
-          footerText.textContent = '© 2026 EYE CARE. Official Philip Plein Swiss-Italian luxury eyewear collection.';
-          footerLink.href = 'philipp-plein.html';
-        } else if (isMontblanc) {
-          footerBadge.textContent = 'MONTBLANC';
-          footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
-          footerText.textContent = '© 2026 EYE CARE. Official Montblanc luxury eyewear collection.';
-          footerLink.href = 'montblanc.html';
-        } else if (isArnette) {
-          footerBadge.textContent = 'ARNETTE';
-          footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
-          footerText.textContent = '© 2026 EYE CARE. Official Arnette luxury eyewear collection.';
-          footerLink.href = 'arnette.html';
-        } else if (isAX) {
-          footerBadge.textContent = 'ARMANI EXCHANGE';
-          footerBadge.className = 'font-bold uppercase tracking-widest text-slate-950';
-          footerText.textContent = '© 2026 EYE CARE. Official Armani Exchange luxury eyewear collection.';
-          footerLink.href = 'armani-exchange.html';
-        } else if (isBalmain) {
-          footerBadge.textContent = 'BALMAIN PARIS';
-          footerBadge.className = 'font-black uppercase tracking-wider text-slate-950';
-          footerText.textContent = '© 2026 EYE CARE. Official Balmain Paris Akoni eyewear.';
-          footerLink.href = 'balmain.html';
-        } else if (isTomFord) {
-          footerBadge.textContent = 'TOM FORD';
-          footerBadge.className = 'font-black uppercase tracking-wider text-amber-500';
-          footerText.textContent = '© 2026 EYE CARE. Official Tom Ford luxury eyewear collection.';
-          footerLink.href = 'tomford.html';
-        } else {
-          footerBadge.textContent = 'Ray•Ban';
-          footerBadge.className = 'font-black italic text-red-600';
-          footerText.textContent = '© 2026 EYE CARE. Official Ray-Ban luxury eyewear collection.';
-          footerLink.href = 'rayban.html';
-        }
-      }
+      if (footerBadge) footerBadge.textContent = brandDisplay.toUpperCase();
+      if (footerLink && relatedLink) footerLink.href = relatedLink.href;
 
-      // Live Shopify availability & Add to Cart vs Inquire Now (Call + WhatsApp) state
-      const urlParams = new URLSearchParams(window.location.search);
-      const isInquireParam = urlParams.get('inquire') === '1';
-      if (isInquireParam) currentProduct.hasInquireTag = true;
+      if (getQueryParam('inquire') === '1') {
+        currentProduct.hasInquireTag = true;
+      }
 
       if (window.ShopifyStorefront) {
         window.ShopifyStorefront.syncProductDetailActions(currentProduct, (updatedProd) => {
@@ -1044,19 +1064,14 @@
         });
       }
 
-      // Set Text Elements
-      document.getElementById('productTitle').textContent = currentProduct.title;
-      const catBadge = document.getElementById('productCategoryBadge');
-      if (catBadge) {
-        catBadge.textContent = currentProduct.subCategory
-          ? `${currentProduct.category || 'AI Glasses'} • ${currentProduct.subCategory}`.toUpperCase()
-          : (currentProduct.category || 'Sunglasses').toUpperCase();
-      }
-      document.getElementById('productPrice').textContent = currentProduct.formattedPrice;
-      document.getElementById('productDescription').textContent = currentProduct.description;
-      document.getElementById('modelCodeLabel').textContent = currentProduct.modelCode || (isPolice ? 'POLICE' : isPhilippPlein ? 'PP-LUXURY' : isMontblanc ? 'MB-LUXURY' : isTomFord ? 'TF-LUXURY' : 'RB-LUXURY');
+      // Title, Price, Bookmark
+      document.getElementById('productTitle').textContent = displayTitle;
+      document.getElementById('productPrice').textContent = currentProduct.formattedPrice || ('₹' + (currentProduct.price || 0).toLocaleString('en-IN'));
+      document.getElementById('productDescription').textContent = currentProduct.description || '';
+      document.getElementById('modelCodeLabel').textContent = currentProduct.modelCode || (currentProduct.specs && currentProduct.specs.modelCode) || '';
+      updateBookmarkBtn();
 
-      // Render CSV Badges (badge-1, badge-2, Sub-Category)
+      // Subtle Feature Chips Inside Description Accordion (only when badges exist)
       const badgesRow = document.getElementById('productBadgesRow');
       if (badgesRow) {
         const badgeList = [];
@@ -1068,19 +1083,9 @@
         }
         const uniqueBadges = [...new Set(badgeList.filter(Boolean))];
         if (uniqueBadges.length > 0) {
-          badgesRow.innerHTML = uniqueBadges.map(b => {
-            const bl = String(b).toLowerCase();
-            const cls = bl.includes('gen') || bl.includes('ray-ban meta')
-              ? 'bg-slate-950 text-white border border-slate-950'
-              : bl.includes('photochromatic')
-                ? 'bg-purple-600 text-white border border-purple-600'
-                : bl.includes('polarized')
-                  ? 'bg-sky-600 text-white border border-sky-600'
-                  : bl.includes('blue light')
-                    ? 'bg-cyan-700 text-white border border-cyan-700'
-                    : 'bg-slate-100 text-slate-800 border border-slate-200';
-            return `<span class="text-[10px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full ${cls}">${b}</span>`;
-          }).join('');
+          badgesRow.innerHTML = uniqueBadges.map(b =>
+            `<span class="text-[10px] font-medium uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white border border-black/10 text-[#111111]">${b}</span>`
+          ).join('');
           badgesRow.classList.remove('hidden');
         } else {
           badgesRow.innerHTML = '';
@@ -1088,64 +1093,41 @@
         }
       }
 
-      // Excel Sheet Columns & Tags
-      const tagBadge = document.getElementById('productTagBadge');
-      if (tagBadge) {
-        if (currentProduct.isNew) {
-          tagBadge.textContent = 'New Release';
-          tagBadge.className = 'text-[10px] font-black tracking-wider uppercase bg-amber-400 text-slate-950 px-2.5 py-1 rounded-full shadow-sm';
-          tagBadge.classList.remove('hidden');
-        } else if (currentProduct.isPolarized) {
-          tagBadge.textContent = 'Polarized Edition';
-          tagBadge.className = 'text-[10px] font-black tracking-wider uppercase bg-sky-500 text-white px-2.5 py-1 rounded-full shadow-sm';
-          tagBadge.classList.remove('hidden');
-        } else if (currentProduct.isPhotochromatic) {
-          tagBadge.textContent = 'Photochromic';
-          tagBadge.className = 'text-[10px] font-black tracking-wider uppercase bg-purple-500 text-white px-2.5 py-1 rounded-full shadow-sm';
-          tagBadge.classList.remove('hidden');
-        } else if (currentProduct.category === 'Clip-On') {
-          tagBadge.textContent = 'Clip-On Sun Shield';
-          tagBadge.className = 'text-[10px] font-black tracking-wider uppercase bg-indigo-500 text-white px-2.5 py-1 rounded-full shadow-sm';
-          tagBadge.classList.remove('hidden');
-        } else {
-          tagBadge.classList.add('hidden');
-        }
-      }
-
-      // Render Dynamic Gallery with all attached images
-      currentGalleryIndex = 0;
+      // Vertical Left Gallery Stack
       renderGallery();
 
-      // Specifications
+      // Specifications Accordion Details
       if (currentProduct.specs) {
-        document.getElementById('specMaterial').textContent = currentProduct.specs.material;
-        document.getElementById('specLensTech').textContent = currentProduct.specs.lensTech;
-        document.getElementById('specShape').textContent = currentProduct.specs.shape;
-        document.getElementById('specWeight').textContent = currentProduct.specs.weight;
-        document.getElementById('specOrigin').textContent = currentProduct.specs.origin;
-        
+        document.getElementById('specMaterial').textContent = currentProduct.specs.material || 'Handcrafted Acetate / Titanium';
+        document.getElementById('specLensTech').textContent = currentProduct.specs.lensTech || '100% UV400 Protective Optics';
+        document.getElementById('specShape').textContent = currentProduct.specs.shape || 'Signature';
+        document.getElementById('specWeight').textContent = currentProduct.specs.weight || '30 grams';
+        document.getElementById('specOrigin').textContent = currentProduct.specs.origin || 'Official Designer Atelier';
+        if (currentProduct.specs.warranty) {
+          document.getElementById('specWarrantyLine').textContent = `${currentProduct.specs.warranty}. Delivered complete with original designer case, microfiber cloth, and authenticity documentation.`;
+        }
         if (currentProduct.specs.sizing) {
           const sizingParts = currentProduct.specs.sizing.split('-');
           if (sizingParts.length >= 3) {
-            document.getElementById('specLens').textContent = sizingParts[0] + ' mm';
-            document.getElementById('specBridge').textContent = sizingParts[1] + ' mm';
-            document.getElementById('specTemple').textContent = sizingParts[2].split(' ')[0] + ' mm';
+            document.getElementById('specLens').textContent = sizingParts[0].trim() + ' mm';
+            document.getElementById('specBridge').textContent = sizingParts[1].trim() + ' mm';
+            document.getElementById('specTemple').textContent = sizingParts[2].split(' ')[0].trim() + ' mm';
           }
         }
       }
 
-      // Populate Excel Technical Specification Rows
       const elGender = document.getElementById('specGender');
       if (elGender) elGender.textContent = currentProduct.gender || currentProduct.categoryTag || 'Unisex';
 
+      const colorDisplay = (currentProduct.primaryColor || currentProduct.colorVariant || currentProduct.color || currentProduct.colorCode || 'Classic').trim();
       const elVariant = document.getElementById('specColorVariant');
-      if (elVariant) elVariant.textContent = currentProduct.colorVariant || currentProduct.color || 'Classic';
+      if (elVariant) elVariant.textContent = /^color$/i.test(colorDisplay) ? (currentProduct.modelCode || 'Signature Edition') : colorDisplay;
 
       const elAltColor = document.getElementById('specAltColor');
       const rowAltColor = document.getElementById('rowAltColor');
       if (elAltColor) {
         const altStr = (currentProduct.altColor || '').trim();
-        const isUrl = altStr.startsWith('http') || altStr.includes('shopify') || altStr.includes('cdn.') || altStr.includes('.jpg') || altStr.includes('.png');
+        const isUrl = altStr.startsWith('http') || altStr.includes('shopify') || altStr.includes('cdn.') || /\.(jpg|png|webp)/i.test(altStr);
         if (altStr && !isUrl) {
           elAltColor.textContent = altStr;
           if (rowAltColor) rowAltColor.classList.remove('hidden');
@@ -1155,503 +1137,142 @@
       }
 
       const elHandle = document.getElementById('specHandle');
-      if (elHandle) {
-        elHandle.textContent = currentProduct.modelCode || 'Verified EYE CARE Stock';
-      }
+      if (elHandle) elHandle.textContent = currentProduct.sku || currentProduct.modelCode || 'Verified EYE CARE Stock';
 
-      // Color Variants Under Each Model
+      // Miniature Color Variant Thumbnails
       renderColorVariants();
 
-      // Non-blocking live sync from official boutique source if available
+      // Background live boutique perspective fetch if product only has 1 local image
       if (currentProduct && currentProduct.handle && currentProduct.handle.startsWith('http')) {
         fetchProductLiveImages(currentProduct);
       }
     }
 
-    let currentGalleryIndex = 0;
-
-    // Background live fetch to ensure all perspectives from official boutique source render seamlessly
     async function fetchProductLiveImages(product) {
-      if (!product || !product.handle || product._liveImagesSynced) return;
-      if (!product.handle.startsWith('http')) return;
+      if (!product || !product.handle || product._liveImagesSynced || !product.handle.startsWith('http')) return;
       product._liveImagesSynced = true;
-
-      // If this variant already has its clean sequential images from the imported CSV catalog,
-      // preserve them directly to avoid mixing images across color variants
       if (Array.isArray(product.images) && product.images.length > 1) return;
-
       try {
-        const cleanHandle = product.handle.split('?')[0];
-        const jsonUrl = cleanHandle + '.js';
-        const res = await fetch(jsonUrl);
+        const res = await fetch(product.handle.split('?')[0] + '.js');
         if (!res.ok) return;
         const data = await res.json();
         if (data && Array.isArray(data.images) && data.images.length > 0) {
           let hasNew = false;
           if (!product.images) product.images = [];
-          if (!product.rawColumns) product.rawColumns = {};
-
-          data.images.forEach((raw) => {
+          data.images.forEach(raw => {
             const full = getFullResImageUrl(raw);
             if (full && !product.images.includes(full)) {
               product.images.push(full);
-              product.rawColumns[`image ${product.images.length}`] = full;
               hasNew = true;
             }
           });
+          if (hasNew && product === currentProduct) renderGallery();
+        }
+      } catch (_) {}
+    }
 
-          if (hasNew && product === currentProduct) {
-            console.log(`Live sync: rendered all ${product.images.length} perspective angles from boutique source`);
-            renderGallery();
+    function resolveVariantList(product) {
+      const all = getAllProducts();
+      const mapById = new Map();
+
+      if (Array.isArray(product.variants) && product.variants.length > 0) {
+        product.variants.forEach(v => {
+          const full = all.find(p => String(p.id) === String(v.id));
+          const merged = full ? { ...full, ...v, mainImage: v.mainImage || v.image || full.mainImage } : { ...v };
+          mapById.set(String(merged.id), merged);
+        });
+      }
+
+      // Also check siblings sharing the same brand & modelCode
+      const mc = String(product.modelCode || '').trim().toUpperCase();
+      const br = String(product.brand || '').trim().toUpperCase();
+      if (mc && br && mapById.size <= 1) {
+        all.forEach(p => {
+          if (String(p.brand || '').trim().toUpperCase() === br && String(p.modelCode || '').trim().toUpperCase() === mc) {
+            if (!mapById.has(String(p.id))) mapById.set(String(p.id), p);
           }
-        }
-      } catch (e) {
-        // Silently ignore live fetch errors
+        });
       }
+
+      if (mapById.size === 0) {
+        mapById.set(String(product.id), product);
+      }
+
+      return Array.from(mapById.values());
     }
-
-    // Helper to strip downscaling parameters and deliver pristine native 4K high-definition master assets
-    function getFullResImageUrl(url) {
-      if (!url || typeof url !== 'string') return '';
-      let u = url.trim();
-      if (u.startsWith('//')) u = 'https:' + u;
-
-      try {
-        const parsed = new URL(u);
-        ['height', 'h', 'format', 'width', 'w', 'crop', 'sz', 'size'].forEach(k => parsed.searchParams.delete(k));
-        parsed.pathname = parsed.pathname
-          .replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
-        return parsed.toString();
-      } catch (e) {
-        u = u.replace(/([?&])(width|w|height|h|crop|sz|size|format)=[^&]*/gi, '');
-        u = u.replace(/_(pico|icon|thumb|small|compact|medium|large|grande|master|original|\d*x\d*)(?:@\d+x)?(?=\.[a-z0-9]+$)/gi, '');
-        u = u.replace(/\?&/g, '?').replace(/&&/g, '&').replace(/[?&]$/, '');
-        return u;
-      }
-    }
-
-    // Returns all authentic high-resolution master images matching CSV format
-    function getProductImages(product) {
-      if (!product) return [];
-
-      const foundUrls = [];
-      const seenUrls = new Set();
-
-      function addUrl(rawUrl) {
-        if (!rawUrl || typeof rawUrl !== 'string') return;
-        const clean = rawUrl.trim();
-        if (!clean || clean.length < 5) return;
-        if (clean.includes('eyewear-product.jpg')) return;
-        if (clean.includes('8Cases_may_very_as_per_model')) return;
-        if (clean.includes('/products/') && !/\.(jpg|jpeg|png|webp|gif|svg)(\?.*)?$/i.test(clean)) return;
-
-        const fullResUrl = getFullResImageUrl(clean);
-        if (fullResUrl && !seenUrls.has(fullResUrl)) {
-          seenUrls.add(fullResUrl);
-          foundUrls.push(fullResUrl);
-        }
-      }
-
-      if (Array.isArray(product.images) && product.images.length > 0) {
-        product.images.forEach(addUrl);
-      } else if (Array.isArray(product.allImages) && product.allImages.length > 0) {
-        product.allImages.forEach(addUrl);
-      }
-
-      if (foundUrls.length === 0) {
-        const dataSources = [product.rawColumns, product.allColumns, product.attributes, product.row].filter(Boolean);
-        for (const src of dataSources) {
-          if (src['scale-in src']) addUrl(src['scale-in src']);
-          if (src['transition src']) addUrl(src['transition src']);
-          const imageKeys = Object.keys(src).filter(k => k.trim().toLowerCase().startsWith('image')).sort();
-          for (const key of imageKeys) {
-            const val = src[key];
-            if (Array.isArray(val)) val.forEach(addUrl);
-            else if (typeof val === 'string') addUrl(val);
-          }
-        }
-      }
-
-      if (foundUrls.length === 0) {
-        if (product.mainImage) addUrl(product.mainImage);
-        if (product.hoverImage) addUrl(product.hoverImage);
-      }
-
-      // If still empty and product has rawImages in CSV
-      if (foundUrls.length === 0 && Array.isArray(product.rawImages)) {
-        product.rawImages.forEach(addUrl);
-      }
-
-      // Full Image Extraction: return every single image URL without capping
-      return foundUrls;
-    }
-
-    window.pruneGalleryAngle = function(imgEl) {
-      if (!imgEl || !imgEl.dataset) return;
-      if (imgEl.dataset.pruned) return;
-      imgEl.dataset.pruned = '1';
-      const failedUrl = imgEl.getAttribute('data-raw-url') || imgEl.getAttribute('src');
-      const slides = [...document.querySelectorAll('#sliderTrack .slider-slide')];
-      if (slides.length <= 1) {
-        if (!imgEl.dataset.fb) {
-          imgEl.dataset.fb = '1';
-          imgEl.src = 'eyewear-product.jpg';
-        }
-        return;
-      }
-      document.querySelectorAll('#sliderTrack .slider-slide, #sliderDotsTrack .slider-dot, #productGalleryThumbnails .gallery-carousel-item').forEach(el => {
-        if (el.getAttribute('data-url') === failedUrl) el.remove();
-      });
-      // Re-index click handlers cleanly to match remaining DOM positions
-      const remSlides = document.querySelectorAll('#sliderTrack .slider-slide');
-      const remDots = document.querySelectorAll('#sliderDotsTrack .slider-dot');
-      const remThumbs = document.querySelectorAll('#productGalleryThumbnails .gallery-thumb-btn');
-      remDots.forEach((d, i) => d.setAttribute('onclick', `selectGalleryIndex(${i})`));
-      remThumbs.forEach((b, i) => {
-        b.setAttribute('data-gallery-idx', i);
-        b.setAttribute('onclick', `selectGalleryIndex(${i})`);
-      });
-      window.TOTAL_GALLERY_ITEMS = remSlides.length;
-      if (currentGalleryIndex >= remSlides.length) currentGalleryIndex = Math.max(0, remSlides.length - 1);
-      const totalBadge = document.getElementById('galleryTotalBadge');
-      if (totalBadge) totalBadge.textContent = `${remSlides.length} Master Photos (4K Definition)`;
-      updateSliderTrackPosition(false);
-    };
-
-    // High-Resolution 2D Master Product Photography Gallery
-    function renderGallery() {
-      const staticImages = getProductImages(currentProduct);
-      const TOTAL_GALLERY_ITEMS = staticImages.length;
-      window.TOTAL_GALLERY_ITEMS = TOTAL_GALLERY_ITEMS;
-
-      const sliderTrack = document.getElementById('sliderTrack');
-      const dotsTrack = document.getElementById('sliderDotsTrack');
-      const container = document.getElementById('productGalleryThumbnails');
-      const counterBadge = document.getElementById('galleryCounterBadge');
-      const totalBadge = document.getElementById('galleryTotalBadge');
-      const scrollLeftBtn = document.getElementById('scrollLeftBtn');
-      const scrollRightBtn = document.getElementById('scrollRightBtn');
-      const prevBtn = document.getElementById('sliderPrevBtn');
-      const nextBtn = document.getElementById('sliderNextBtn');
-
-      if (currentGalleryIndex >= TOTAL_GALLERY_ITEMS) {
-        currentGalleryIndex = 0;
-      }
-
-      // 1. Populate slider track with High-Resolution 2D Master Photography Cards
-      if (sliderTrack) {
-        const altLabels = ['Primary Frontal View', 'Perspective Angle', 'Profile & Silhouette', 'Case & Presentation Box'];
-        sliderTrack.innerHTML = staticImages.map((url, idx) => {
-          const isSelected = idx === currentGalleryIndex;
-          const altLabel = altLabels[idx] || `Perspective ${idx + 1}`;
-          return `
-            <div class="slider-slide ${isSelected ? 'is-active-slide' : ''}" data-slide-idx="${idx}" data-url="${url}">
-              <img 
-                src="${url}" 
-                data-raw-url="${url}"
-                alt="${currentProduct.title || 'Eyewear Frame'} - ${altLabel}" 
-                class="slider-slide-img max-h-[92%] max-w-[92%] object-contain select-none pointer-events-none transition-transform duration-300" 
-                loading="eager"
-                decoding="async"
-                onerror="pruneGalleryAngle(this)"
-              />
-            </div>
-          `;
-        }).join('');
-      }
-
-      // 2. Populate dot indicators
-      if (dotsTrack) {
-        dotsTrack.classList.remove('hidden');
-        dotsTrack.innerHTML = staticImages.map((url, idx) => `
-          <button 
-            type="button" 
-            data-url="${url}"
-            onclick="selectGalleryIndex(${idx})" 
-            class="slider-dot ${idx === currentGalleryIndex ? 'active' : ''}" 
-            title="Perspective ${idx + 1}" 
-            aria-label="Perspective ${idx + 1}"
-          ></button>
-        `).join('');
-      }
-
-      // 3. Navigation arrows
-      if (prevBtn && nextBtn) {
-        prevBtn.classList.remove('hidden');
-        nextBtn.classList.remove('hidden');
-      }
-
-      // Badges
-      if (counterBadge) {
-        counterBadge.classList.remove('hidden');
-        counterBadge.textContent = `${currentGalleryIndex + 1} / ${TOTAL_GALLERY_ITEMS}`;
-      }
-      if (totalBadge) {
-        totalBadge.textContent = `${TOTAL_GALLERY_ITEMS} Master Photos (4K Definition)`;
-      }
-
-      // 4. Populate 2D gallery thumbnails
-      if (container) {
-        const labels = ['Primary View', 'Perspective Angle', 'Profile / Packaging', 'Atelier Case'];
-        let thumbsHtml = staticImages.map((url, idx) => {
-          const isSelected = idx === currentGalleryIndex;
-          const label = labels[idx] || `Perspective ${idx + 1}`;
-
-          return `
-            <div class="gallery-carousel-item flex-shrink-0 w-24 sm:w-28" data-url="${url}">
-              <button 
-                type="button" 
-                data-gallery-idx="${idx}"
-                onclick="selectGalleryIndex(${idx})" 
-                class="gallery-thumb-btn w-full gallery-stage rounded-2xl p-2 flex flex-col items-center justify-center border-2 transition-all cursor-pointer ${
-                  isSelected 
-                    ? 'active-thumb border-slate-950 shadow-md ring-2 ring-slate-900/10' 
-                    : 'border-transparent hover:border-slate-300 opacity-80 hover:opacity-100'
-                }"
-                title="View ${label} (4K Master Definition)"
-              >
-                <div class="h-16 w-full flex items-center justify-center overflow-hidden">
-                  <img 
-                    src="${url}" 
-                    data-raw-url="${url}"
-                    alt="${currentProduct.title} - ${label}" 
-                    class="max-h-full max-w-full object-contain transition-transform group-hover:scale-105" 
-                    loading="eager" 
-                    decoding="async"
-                    onerror="pruneGalleryAngle(this)"
-                  />
-                </div>
-                <span class="text-[9px] font-bold uppercase tracking-wider text-slate-700 mt-1.5 truncate max-w-full block">
-                  ${label}
-                </span>
-              </button>
-            </div>
-          `;
-        }).join('');
-
-        container.innerHTML = thumbsHtml;
-      }
-
-      // Thumbnail arrows visibility
-      if (scrollLeftBtn && scrollRightBtn) {
-        scrollLeftBtn.classList.add('hidden');
-        scrollRightBtn.classList.add('hidden');
-      }
-
-      // Position track without animation on initial render
-      updateSliderTrackPosition(false);
-    }
-
-    function updateSliderTrackPosition(animate = true) {
-      const sliderTrack = document.getElementById('sliderTrack');
-      if (!sliderTrack) return;
-
-      const totalItems = (typeof window.TOTAL_GALLERY_ITEMS === 'number' && window.TOTAL_GALLERY_ITEMS > 0)
-        ? window.TOTAL_GALLERY_ITEMS 
-        : (sliderTrack.querySelectorAll('.slider-slide').length || 3);
-
-      if (!animate) {
-        sliderTrack.style.transition = 'none';
-      } else {
-        sliderTrack.style.transition = 'transform 0.38s cubic-bezier(0.16, 1, 0.3, 1)';
-      }
-      sliderTrack.style.transform = `translateX(-${currentGalleryIndex * 100}%)`;
-
-      // Update active slide classes
-      const slides = sliderTrack.querySelectorAll('.slider-slide');
-      slides.forEach((slide, idx) => {
-        const img = slide.querySelector('img');
-        if (idx === currentGalleryIndex) {
-          slide.classList.add('is-active-slide');
-        } else {
-          slide.classList.remove('is-active-slide');
-          if (img) {
-            img.style.transform = 'scale(1)';
-            img.style.transformOrigin = 'center center';
-          }
-        }
-      });
-
-      // Update dot indicators
-      const dots = document.querySelectorAll('#sliderDotsTrack .slider-dot');
-      dots.forEach((dot, idx) => {
-        dot.classList.toggle('active', idx === currentGalleryIndex);
-      });
-
-      // Update counter badge
-      const counterBadge = document.getElementById('galleryCounterBadge');
-      if (counterBadge) {
-        counterBadge.classList.remove('hidden');
-        counterBadge.textContent = `${currentGalleryIndex + 1} / ${totalItems}`;
-      }
-
-      // Update thumbnail active styles
-      const buttons = document.querySelectorAll('#productGalleryThumbnails .gallery-thumb-btn');
-      buttons.forEach((btn, i) => {
-        if (i === currentGalleryIndex) {
-          btn.className = 'gallery-thumb-btn w-full gallery-stage rounded-2xl p-2 flex flex-col items-center justify-center border-2 border-slate-950 active-thumb shadow-md ring-2 ring-slate-900/10 transition-all cursor-pointer';
-          const thumbTrack = document.getElementById('productGalleryThumbnails');
-          if (thumbTrack && btn) {
-            const btnOffset = btn.offsetLeft - thumbTrack.offsetLeft;
-            const targetLeft = btnOffset - (thumbTrack.clientWidth / 2) + (btn.clientWidth / 2);
-            thumbTrack.scrollTo({ left: targetLeft, behavior: 'smooth' });
-          }
-        } else {
-          btn.className = 'gallery-thumb-btn w-full gallery-stage rounded-2xl p-2 flex flex-col items-center justify-center border-2 border-transparent hover:border-slate-300 opacity-80 hover:opacity-100 transition-all cursor-pointer';
-        }
-      });
-
-      // Zoom Button visibility
-      const zoomBtn = document.getElementById('zoomToggleBtn');
-      if (zoomBtn) {
-        zoomBtn.classList.remove('hidden');
-      }
-    }
-
-    function selectGalleryIndex(idx) {
-      const sliderTrack = document.getElementById('sliderTrack');
-      const totalItems = (typeof window.TOTAL_GALLERY_ITEMS === 'number' && window.TOTAL_GALLERY_ITEMS > 0)
-        ? window.TOTAL_GALLERY_ITEMS 
-        : (sliderTrack ? sliderTrack.querySelectorAll('.slider-slide').length : 3);
-
-      if (idx < 0 || idx >= totalItems) return;
-      if (window.isGalleryZoomed) {
-        toggleZoomMode(false);
-      }
-      currentGalleryIndex = idx;
-      updateSliderTrackPosition(true);
-    }
-
-    function scrollGalleryThumbnails(offset) {
-      const track = document.getElementById('productGalleryThumbnails');
-      if (track) {
-        track.scrollBy({ left: offset, behavior: 'smooth' });
-      }
-    }
-
-    function prevGalleryImage() {
-      const sliderTrack = document.getElementById('sliderTrack');
-      const totalItems = (typeof window.TOTAL_GALLERY_ITEMS === 'number' && window.TOTAL_GALLERY_ITEMS > 0)
-        ? window.TOTAL_GALLERY_ITEMS 
-        : (sliderTrack ? sliderTrack.querySelectorAll('.slider-slide').length : 3);
-      const newIdx = (currentGalleryIndex - 1 + totalItems) % totalItems;
-      selectGalleryIndex(newIdx);
-    }
-
-    function nextGalleryImage() {
-      const sliderTrack = document.getElementById('sliderTrack');
-      const totalItems = (typeof window.TOTAL_GALLERY_ITEMS === 'number' && window.TOTAL_GALLERY_ITEMS > 0)
-        ? window.TOTAL_GALLERY_ITEMS 
-        : (sliderTrack ? sliderTrack.querySelectorAll('.slider-slide').length : 3);
-      const newIdx = (currentGalleryIndex + 1) % totalItems;
-      selectGalleryIndex(newIdx);
-    }
-
-    function switchView(view) {
-      if (view === 'front') {
-        selectGalleryIndex(0);
-      } else if (view === 'angle') {
-        selectGalleryIndex(1);
-      } else {
-        selectGalleryIndex(2);
-      }
-    }
-
-
-    // Keyboard arrow keys navigation for gallery
-    window.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowLeft') prevGalleryImage();
-      if (e.key === 'ArrowRight') nextGalleryImage();
-    });
 
     function renderColorVariants() {
-      const variantSection = document.getElementById('variantSection');
+      const section = document.getElementById('variantSection');
       const list = document.getElementById('colorVariantsList');
-      const colorNameLabel = document.getElementById('selectedColorName');
+      const label = document.getElementById('selectedColorName');
+      if (!section || !list) return;
 
-      if (!variantSection || !list) return;
+      const variants = resolveVariantList(currentProduct);
+      const activeColor = (currentProduct.primaryColor || currentProduct.color || currentProduct.colorVariant || currentProduct.colorCode || '').trim();
+      const cleanColorLabel = /^(?:color|standard|classic)$/i.test(activeColor) || !activeColor
+        ? (currentProduct.modelCode || (currentProduct.specs && currentProduct.specs.modelCode) || 'Signature Edition')
+        : activeColor;
 
-      const variants = currentProduct.variants || [];
-      if (variants.length <= 1) {
-        variantSection.classList.add('hidden');
+      if (label) label.textContent = cleanColorLabel;
+
+      if (variants.length <= 1 && !activeColor && !(currentProduct.mainImage || (currentProduct.images && currentProduct.images[0]))) {
+        section.classList.add('hidden');
         return;
       }
 
-      variantSection.classList.remove('hidden');
-      colorNameLabel.textContent = currentProduct.color || 'Standard';
-
+      section.classList.remove('hidden');
       list.innerHTML = variants.map(v => {
-        const isSelected = v.id === currentProduct.id;
+        const isSelected = String(v.id) === String(currentProduct.id);
+        const thumbUrl = getFullResImageUrl(v.mainImage || v.image || (v.images && v.images[0]) || currentProduct.mainImage || 'eyewear-product.jpg');
+        const vColor = (v.primaryColor || v.color || v.colorVariant || v.colorCode || 'Classic').trim();
+        const tooltip = /^color$/i.test(vColor) ? (v.modelCode || 'Variant') : vColor;
         return `
-          <button 
-            type="button" 
-            onmouseenter="switchColorVariant(${JSON.stringify(v.id)})"
-            onclick="switchColorVariant(${JSON.stringify(v.id)})" 
-            class="variant-option-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border flex items-center gap-2 ${
-              isSelected 
-                ? 'active-variant bg-slate-900 text-white border-slate-900 shadow-sm' 
-                : 'bg-white text-slate-700 border-slate-200 hover:border-slate-900 hover:bg-slate-50'
-            }"
+          <button
+            type="button"
+            onclick="switchColorVariant(${JSON.stringify(v.id)})"
+            class="pdp-variant-thumb ${isSelected ? 'is-active' : ''}"
+            title="${tooltip}"
+            aria-label="Select colorway ${tooltip}"
+            aria-pressed="${isSelected ? 'true' : 'false'}"
           >
-            <span class="w-3 h-3 rounded-full border border-black/20 flex-shrink-0" style="background-color: ${getColorBg(v.color)};"></span>
-            <span class="whitespace-nowrap">${v.color}</span>
-            <span class="text-[10px] opacity-75 font-mono flex-shrink-0">(${v.formattedPrice || ('₹' + (v.price || 0).toLocaleString('en-IN'))})</span>
+            <img
+              src="${thumbUrl}"
+              alt="${tooltip}"
+              class="pdp-variant-thumb-img"
+              loading="eager"
+              onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='eyewear-product.jpg';}"
+            />
           </button>
         `;
       }).join('');
-    }
-
-    function getColorBg(colorName) {
-      const c = (colorName || '').toLowerCase();
-      if (c.includes('black')) return '#111111';
-      if (c.includes('havana') || c.includes('tor')) return '#5a3825';
-      if (c.includes('pink') || c.includes('rose')) return '#ec4899';
-      if (c.includes('blue') || c.includes('sapphire') || c.includes('aquamarine')) return '#1d4ed8';
-      if (c.includes('grey') || c.includes('gray') || c.includes('smoke')) return '#64748b';
-      if (c.includes('green') || c.includes('jade') || c.includes('graphite')) return '#15803d';
-      if (c.includes('brown') || c.includes('horn') || c.includes('copper')) return '#78350f';
-      if (c.includes('yellow') || c.includes('gold')) return '#eab308';
-      if (c.includes('silver') || c.includes('palladium')) return '#cbd5e1';
-      if (c.includes('white')) return '#f8fafc';
-      if (c.includes('red') || c.includes('burgundy')) return '#b91c1c';
-      if (c.includes('purple') || c.includes('violet') || c.includes('amethyst')) return '#7e22ce';
-      return '#334155';
     }
 
     function switchColorVariant(variantId) {
       if (currentProduct && String(currentProduct.id) === String(variantId)) return;
       const allProducts = getAllProducts();
       let variant = allProducts.find(p => String(p.id) === String(variantId));
-      if (!variant && currentProduct && currentProduct.variants) {
+
+      if (!variant && currentProduct && Array.isArray(currentProduct.variants)) {
         const sub = currentProduct.variants.find(v => String(v.id) === String(variantId));
         if (sub) {
           variant = {
             ...currentProduct,
             ...sub,
-            primaryColor: sub.color || currentProduct.primaryColor,
-            color: sub.color || currentProduct.color,
+            primaryColor: sub.primaryColor || sub.color || currentProduct.primaryColor,
+            color: sub.color || sub.primaryColor || currentProduct.color,
             variants: currentProduct.variants
           };
         }
       }
       if (!variant) return;
 
-      // Preserve full siblings variants list across switches
       if ((!variant.variants || variant.variants.length <= 1) && currentProduct && currentProduct.variants) {
         variant.variants = currentProduct.variants;
       }
 
       currentProduct = variant;
       window.currentProduct = currentProduct;
-      currentGalleryIndex = 0;
-      if (isGalleryZoomed) {
-        toggleZoomMode(false);
-      }
 
-      const slots = document.getElementById('inquirySlotsContainer');
-      if (slots) slots.classList.add('hidden');
-
-      // Update URL query without page reload
       const newUrl = new URL(window.location);
       newUrl.searchParams.set('id', variant.id);
       if (variant.shopifyHandle) newUrl.searchParams.set('handle', variant.shopifyHandle);
@@ -1661,282 +1282,43 @@
       renderProductDetails();
     }
 
-
-    let isGalleryZoomed = false;
-
-    function toggleZoomMode(forceState) {
-      const stage = document.getElementById('mainStageContainer');
-      const toggleBtn = document.getElementById('zoomToggleBtn');
-      const toggleText = document.getElementById('zoomToggleText');
-      if (!stage) return;
-
-      if (typeof forceState === 'boolean') {
-        isGalleryZoomed = forceState;
-      } else {
-        isGalleryZoomed = !isGalleryZoomed;
-      }
-
-      const activeSlide = stage.querySelector('.slider-slide.is-active-slide');
-      const activeImg = activeSlide ? activeSlide.querySelector('img') : null;
-
-      if (isGalleryZoomed) {
-        stage.classList.add('is-zoomed-mode');
-        if (toggleBtn) {
-          toggleBtn.classList.add('bg-slate-900', 'text-white', 'border-slate-900');
-        }
-        if (toggleText) {
-          toggleText.textContent = 'Exit Magnifier ✕';
-        }
-        if (activeImg) {
-          activeImg.style.imageRendering = 'auto';
-          activeImg.style.filter = 'none';
-          activeImg.style.transform = 'scale(2.0)';
-          activeImg.style.transformOrigin = '50% 50%';
-        }
-      } else {
-        stage.classList.remove('is-zoomed-mode');
-        if (toggleBtn) {
-          toggleBtn.classList.remove('bg-slate-900', 'text-white', 'border-slate-900');
-        }
-        if (toggleText) {
-          toggleText.textContent = window.innerWidth < 640 ? 'Zoom' : 'Click to Zoom';
-        }
-        if (activeImg) {
-          activeImg.style.imageRendering = 'auto';
-          activeImg.style.filter = 'none';
-          activeImg.style.transform = 'scale(1)';
-          activeImg.style.transformOrigin = 'center center';
-        }
-      }
-    }
-
-    function setupRetinaZoom() {
-      const stage = document.getElementById('mainStageContainer');
-      const toggleBtn = document.getElementById('zoomToggleBtn');
-      if (!stage || stage.dataset.gesturesBound) return;
-      stage.dataset.gesturesBound = 'true';
-
-      // Mouse drag sliding state
-      let isMouseDown = false;
-      let mouseStartX = 0;
-      let mouseStartY = 0;
-      let mouseStartTime = 0;
-      let mouseDragged = false;
-
-      // Touch swipe state
-      let touchStartX = 0;
-      let touchStartY = 0;
-      let touchStartTime = 0;
-      let touchDirectionLocked = null;
-      let lastTouchTap = 0;
-
-      function getActiveImg() {
-        const activeSlide = stage.querySelector('.slider-slide.is-active-slide');
-        return activeSlide ? activeSlide.querySelector('img') : null;
-      }
-
-      // 1. Mouse Dragging & Hover Zoom Handlers
-      stage.addEventListener('mousedown', (e) => {
-        if (e.target.closest('#zoomToggleBtn') || e.target.closest('.slider-nav-btn') || e.target.closest('.slider-dots-container')) return;
-        if (!isGalleryZoomed) {
-          isMouseDown = true;
-          mouseDragged = false;
-          mouseStartX = e.clientX;
-          mouseStartY = e.clientY;
-          mouseStartTime = Date.now();
-          const track = document.getElementById('sliderTrack');
-          if (track) track.style.transition = 'none';
-        }
-      });
-
-      window.addEventListener('mousemove', (e) => {
-        // If zoomed in: controlled uniform hover magnification pan across lens details
-        if (isGalleryZoomed) {
-          const rect = stage.getBoundingClientRect();
-          if (e.clientX >= rect.left && e.clientX <= rect.right && e.clientY >= rect.top && e.clientY <= rect.bottom) {
-            const xPct = Math.min(100, Math.max(0, ((e.clientX - rect.left) / rect.width) * 100));
-            const yPct = Math.min(100, Math.max(0, ((e.clientY - rect.top) / rect.height) * 100));
-            const img = getActiveImg();
-            if (img) img.style.transformOrigin = `${xPct}% ${yPct}%`;
-          }
-          return;
-        }
-
-        // Desktop mouse drag 1:1 displacement tracking
-        if (isMouseDown) {
-          const diffX = e.clientX - mouseStartX;
-          if (Math.abs(diffX) > 6) {
-            mouseDragged = true;
-          }
-          const track = document.getElementById('sliderTrack');
-          if (track) {
-            track.style.transform = `translateX(calc(-${currentGalleryIndex * 100}% + ${diffX}px))`;
-          }
-        }
-      });
-
-      window.addEventListener('mouseup', (e) => {
-        if (isMouseDown) {
-          isMouseDown = false;
-          if (mouseDragged) {
-            const diffX = e.clientX - mouseStartX;
-            const diffTime = Date.now() - mouseStartTime;
-            const velocity = Math.abs(diffX) / Math.max(1, diffTime);
-            if (diffX < -50 || (diffX < -20 && velocity > 0.28)) {
-              nextGalleryImage();
-            } else if (diffX > 50 || (diffX > 20 && velocity > 0.28)) {
-              prevGalleryImage();
-            } else {
-              updateSliderTrackPosition(true);
-            }
-          } else {
-            updateSliderTrackPosition(true);
-          }
-          mouseDragged = false;
-        }
-      });
-
-      // Click on stage: toggle zoom if not dragged
-      stage.addEventListener('click', (e) => {
-        if (e.target.closest('#zoomToggleBtn') || e.target.closest('.slider-nav-btn') || e.target.closest('.slider-dots-container')) return;
-        if (mouseDragged) {
-          e.preventDefault();
-          e.stopPropagation();
-          return;
-        }
-        toggleZoomMode();
-      });
-
-      // Double-click on stage: toggle zoom mode
-      stage.addEventListener('dblclick', (e) => {
-        if (e.target.closest('#zoomToggleBtn') || e.target.closest('.slider-nav-btn') || e.target.closest('.slider-dots-container')) return;
-        e.preventDefault();
-        toggleZoomMode();
-      });
-
-      // Zoom Toggle Button click
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          e.preventDefault();
-          toggleZoomMode();
-        });
-      }
-
-      // 2. Mobile Touch Swiping Gestures (Zero page scroll on swipe)
-      stage.addEventListener('touchstart', (e) => {
-        if (e.target.closest('#zoomToggleBtn') || e.target.closest('.slider-nav-btn') || e.target.closest('.slider-dots-container')) return;
-        if (e.touches.length === 1) {
-          const now = Date.now();
-          if (now - lastTouchTap < 320) {
-            if (e.cancelable) e.preventDefault();
-            toggleZoomMode();
-            lastTouchTap = 0;
-            return;
-          }
-          lastTouchTap = now;
-
-          touchStartX = e.touches[0].clientX;
-          touchStartY = e.touches[0].clientY;
-          touchStartTime = now;
-          touchDirectionLocked = null;
-
-          if (!isGalleryZoomed) {
-            const track = document.getElementById('sliderTrack');
-            if (track) track.style.transition = 'none';
-          }
-        }
-      }, { passive: false });
-
-      stage.addEventListener('touchmove', (e) => {
-        if (e.touches.length === 1) {
-          // Strictly prevent vertical page scrolling down whenever user touches or swipes the product showcase
-          if (e.cancelable) e.preventDefault();
-
-          const curX = e.touches[0].clientX;
-          const curY = e.touches[0].clientY;
-          const diffX = curX - touchStartX;
-          const diffY = curY - touchStartY;
-
-          if (isGalleryZoomed) {
-            const rect = stage.getBoundingClientRect();
-            const xPct = Math.min(100, Math.max(0, ((curX - rect.left) / rect.width) * 100));
-            const yPct = Math.min(100, Math.max(0, ((curY - rect.top) / rect.height) * 100));
-            const img = getActiveImg();
-            if (img) img.style.transformOrigin = `${xPct}% ${yPct}%`;
-            return;
-          }
-
-          const track = document.getElementById('sliderTrack');
-          if (track) {
-            track.style.transform = `translateX(calc(-${currentGalleryIndex * 100}% + ${diffX}px))`;
-          }
-        }
-      }, { passive: false });
-
-      stage.addEventListener('touchend', (e) => {
-        if (e.touches.length === 0) {
-          if (!isGalleryZoomed) {
-            const touch = e.changedTouches[0];
-            const diffX = touch.clientX - touchStartX;
-            const diffTime = Date.now() - touchStartTime;
-            const velocity = Math.abs(diffX) / Math.max(1, diffTime);
-
-            if (diffX < -35 || (diffX < -15 && velocity > 0.25)) {
-              nextGalleryImage();
-            } else if (diffX > 35 || (diffX > 15 && velocity > 0.25)) {
-              prevGalleryImage();
-            } else {
-              updateSliderTrackPosition(true);
-            }
-          } else {
-            updateSliderTrackPosition(true);
-          }
-          touchDirectionLocked = null;
-        }
-      });
-
-      // Keyboard Esc to exit zoom
-      window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && isGalleryZoomed) {
-          toggleZoomMode(false);
-        }
-      });
-    }
-
     function renderRelated() {
       const relatedContainer = document.getElementById('relatedGrid');
       if (!relatedContainer || !currentProduct) return;
 
       const allProducts = getAllProducts();
       const curIsMeta = /\bmeta\b/i.test(currentProduct.brand || '') || /\bmeta\b/i.test(currentProduct.category || '') || String(currentProduct.id).startsWith('meta') || currentProduct.brandSlug === 'ai-glasses';
-      const isTomFord = !curIsMeta && (currentProduct.brand === 'Tom Ford' || currentProduct.brand === 'TOMFORD' || (currentProduct.id >= 1000 && currentProduct.id < 2000));
+      const isTomFord = !curIsMeta && (/tom\s*ford|tomford/i.test(currentProduct.brand || '') || (currentProduct.id >= 1000 && currentProduct.id < 2000));
 
       const related = allProducts
         .filter(p => {
-          if (p.id === currentProduct.id) return false;
+          if (String(p.id) === String(currentProduct.id)) return false;
           const pIsMeta = /\bmeta\b/i.test(p.brand || '') || /\bmeta\b/i.test(p.category || '') || String(p.id).startsWith('meta') || p.brandSlug === 'ai-glasses';
           if (curIsMeta) return pIsMeta;
           if (pIsMeta) return false;
-          if (isTomFord) return (p.brand === 'TOMFORD' || p.brand === 'Tom Ford');
-          return (p.brand === currentProduct.brand) && (p.category === currentProduct.category || Math.abs(p.price - currentProduct.price) < 15000);
+          if (isTomFord) return /tom\s*ford|tomford/i.test(p.brand || '');
+          return (p.brand === currentProduct.brand) && (p.category === currentProduct.category || Math.abs((p.price || 0) - (currentProduct.price || 0)) < 15000);
         })
         .slice(0, 4);
 
       relatedContainer.innerHTML = related.map(p => {
         const fbSrc = (p.cachedMainImage && p.cachedMainImage !== p.mainImage) ? p.cachedMainImage : 'eyewear-product.jpg';
+        const cleanTitle = formatEditorialTitle(p);
+        const mainUrl = getFullResImageUrl(p.mainImage || (p.images && p.images[0]) || '');
+        const availHtml = window.ShopifyStorefront ? window.ShopifyStorefront.renderMinimalAvailabilityHtml(p) : '';
         return `
-        <a href="product.html?id=${p.id}" class="bg-white rounded-2xl border border-slate-100 p-4 group hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
-          <div class="gallery-stage rounded-xl p-4 mb-3 flex items-center justify-center min-h-[160px]">
-            <img src="${p.mainImage}" alt="${p.title}" class="h-28 object-contain transition-transform duration-300 group-hover:scale-105" loading="eager" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fbSrc}';}" />
-          </div>
-          <div>
-            <span class="text-[9px] font-bold uppercase ${isTomFord ? 'text-amber-600' : 'text-slate-400'} tracking-wider block mb-1">${p.brand} • ${p.category}</span>
-            <h4 class="font-serif-luxury text-xs font-bold text-slate-900 line-clamp-1 group-hover:${isTomFord ? 'text-amber-600' : 'text-red-600'} transition-colors mb-2">${p.title}</h4>
-            <span class="text-xs font-black text-slate-950">${p.formattedPrice}</span>
-          </div>
-        </a>
-      `;
+          <a href="product.html?id=${p.id}" class="gm-card group block">
+            <div class="gm-photo-stage mb-3">
+              <img src="${mainUrl}" alt="${cleanTitle}" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fbSrc}';}" />
+            </div>
+            <div class="space-y-1">
+              <div class="w-3.5 h-px bg-neutral-300 mb-2"></div>
+              <h4 class="text-[13px] font-medium text-[#111111] truncate">${cleanTitle}</h4>
+              <span class="text-[13px] font-normal text-[#525252] block">${p.formattedPrice}</span>
+              ${availHtml}
+            </div>
+          </a>
+        `;
       }).join('');
     }
 
@@ -1944,7 +1326,7 @@
     function getCart() {
       try {
         return JSON.parse(localStorage.getItem('luxury_cart') || '[]');
-      } catch (e) {
+      } catch (_) {
         return [];
       }
     }
@@ -1965,17 +1347,16 @@
         updateCartUI();
         const label = document.getElementById('addBtnLabel');
         if (label) {
-          label.textContent = '✓ Added to Cart';
-          setTimeout(() => { label.textContent = 'Add to Cart'; }, 1600);
+          label.textContent = '✓ ADDED TO CART';
+          setTimeout(() => { label.textContent = 'ADD TO CART'; }, 1600);
         }
         toggleCart(true);
         return;
       }
       const cart = getCart();
       const existing = cart.find(i => String(i.id) === String(currentProduct.id));
-      if (existing) {
-        existing.qty += 1;
-      } else {
+      if (existing) existing.qty += 1;
+      else {
         cart.push({
           id: currentProduct.id,
           title: currentProduct.title,
@@ -1993,7 +1374,7 @@
     function updateCartUI() {
       const cart = getCart();
       const count = cart.reduce((sum, item) => sum + item.qty, 0);
-      
+
       const badge = document.getElementById('bagCounterBadge');
       if (badge) badge.textContent = count;
 
@@ -2002,7 +1383,6 @@
 
       const list = document.getElementById('drawerItemsList');
       const subtotalEl = document.getElementById('drawerSubtotal');
-
       if (!list || !subtotalEl) return;
 
       if (cart.length === 0) {
@@ -2013,15 +1393,15 @@
 
       let subtotal = 0;
       list.innerHTML = cart.map(item => {
-        subtotal += item.price * item.qty;
+        subtotal += (item.price || 0) * (item.qty || 1);
         return `
-          <div class="flex items-center justify-between gap-3 p-3 bg-slate-50 rounded-xl border border-slate-100">
+          <div class="flex items-center justify-between gap-3 p-3 bg-[#f7f7f7] rounded-xl border border-black/[0.06]">
             <img src="${item.image}" alt="${item.title}" class="w-14 h-12 object-contain bg-white rounded-lg p-1" loading="eager" />
             <div class="flex-grow min-w-0">
-              <h5 class="text-xs font-bold text-slate-900 truncate">${item.title}</h5>
-              <span class="text-[11px] font-black text-slate-900">${item.formattedPrice} × ${item.qty}</span>
+              <h5 class="text-xs font-medium text-[#111111] truncate">${item.title}</h5>
+              <span class="text-[11px] font-normal text-[#525252]">${item.formattedPrice} × ${item.qty}</span>
             </div>
-            <button onclick="removeFromCart(${item.id})" class="text-slate-400 hover:text-red-600 p-1">
+            <button type="button" onclick="removeFromCart(${JSON.stringify(item.id)})" class="text-slate-400 hover:text-red-600 p-1 cursor-pointer" aria-label="Remove item">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
             </button>
           </div>
@@ -2040,9 +1420,7 @@
     function toggleCart(forceOpen = false) {
       const drawer = document.getElementById('cartDrawer');
       const backdrop = document.getElementById('cartBackdrop');
-      
       const isOpen = !drawer.classList.contains('closed');
-
       if (forceOpen || !isOpen) {
         drawer.classList.remove('closed');
         backdrop.classList.remove('hidden');
@@ -2061,13 +1439,11 @@
       const modalWaEl = document.getElementById('modalWhatsappSlot');
 
       if (titleEl) titleEl.textContent = currentProduct.title;
-      if (modelEl) modelEl.textContent = currentProduct.modelCode || 'Atelier Frame';
+      if (modelEl) modelEl.textContent = currentProduct.sku || currentProduct.modelCode || 'Atelier Frame';
       if (priceEl) priceEl.textContent = currentProduct.formattedPrice;
       if (modalWaEl && window.ShopifyStorefront) {
-        const st = window.ShopifyStorefront.getAvailabilityState(currentProduct);
-        modalWaEl.href = st.whatsappUrl;
+        modalWaEl.href = window.ShopifyStorefront.getAvailabilityState(currentProduct).whatsappUrl;
       }
-
       if (modal) modal.classList.remove('hidden');
     }
 
@@ -2076,23 +1452,14 @@
       if (modal) modal.classList.add('hidden');
     }
 
-    function requestConcierge() {
-      openInquiryModal();
-    }
-
     function checkoutCart() {
       if (window.ShopifyStorefront) {
         window.ShopifyStorefront.proceedToCheckout();
         return;
       }
-      const cart = getCart();
-      if (cart.length === 0) {
-        alert('Your shopping bag is empty.');
-        return;
-      }
+      if (getCart().length === 0) alert('Your shopping bag is empty.');
     }
 
-    // Re-check live Shopify inventory whenever user returns to PDP tab/window
     window.addEventListener('focus', () => {
       if (currentProduct && window.ShopifyStorefront) {
         window.ShopifyStorefront.syncProductDetailActions(currentProduct);
