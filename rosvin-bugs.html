@@ -8,8 +8,8 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="format-detection" content="telephone=no" />
-  <meta name="description" content="Explore the official Rosvin Bugs Sunglasses Collection at EYE CARE Essentials. Contemporary architectural eyewear in crystal acetate and ultralight alloy." />
-  <title>ROSVIN BUGS | EYE CARE Essentials Collection — 75 Pieces</title>
+  <meta name="description" content="Explore the official Rosvin Bugs Sunglasses and Prescription Eyeglasses Collection at EYE CARE Essentials. Contemporary architectural eyewear in crystal acetate and ultralight alloy." />
+  <title>ROSVIN BUGS | EYE CARE Essentials Collection — 184 Pieces</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -272,7 +272,7 @@
           <a href="rayban.html" class="px-2 py-1 rounded-full text-slate-600 hover:text-slate-950 transition-colors whitespace-nowrap">RAY-BAN (785)</a>
           <span class="px-3 py-1 rounded-full bg-slate-950 text-white font-bold shadow-xs flex items-center gap-1.5 whitespace-nowrap">
             <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-            <span>ROSVIN BUGS (75)</span>
+            <span>ROSVIN BUGS (184)</span>
           </span>
           <div class="relative group inline-block">
             <button type="button"
@@ -307,7 +307,7 @@
             <button type="button" onclick="toggleGmFilterPanel()"
               class="flex items-center gap-2 text-[13px] font-medium text-[#111111] hover:opacity-70 transition-opacity cursor-pointer truncate">
               <span>View all</span>
-              <span id="rosvinCounter" class="text-neutral-500 font-normal">Products (75)</span>
+              <span id="rosvinCounter" class="text-neutral-500 font-normal">Products (184)</span>
               <svg id="productsChevronIcon" class="w-3.5 h-3.5 text-neutral-600 transition-transform duration-200 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M19 9l-7 7-7-7" />
               </svg>
@@ -355,13 +355,19 @@
 
           <div class="mt-3 flex flex-wrap items-center gap-2">
             <button class="filter-chip active" data-filter="all" onclick="setFilter('all')">
-              All Models (<span id="catCount_all">75</span>)
+              All Models (<span id="catCount_all">184</span>)
+            </button>
+            <button class="filter-chip" data-filter="optical" onclick="setFilter('optical')">
+              Optical / Prescription (<span id="catCount_optical">113</span>)
+            </button>
+            <button class="filter-chip" data-filter="sunglasses" onclick="setFilter('sunglasses')">
+              Sunglasses (<span id="catCount_sunglasses">75</span>)
             </button>
             <button class="filter-chip" data-filter="in-stock" onclick="setFilter('in-stock')">
-              In Stock Variants (<span id="catCount_instock">11</span>)
+              In Stock (<span id="catCount_instock">30</span>)
             </button>
             <button class="filter-chip" data-filter="inquire-now" onclick="setFilter('inquire-now')">
-              Order on Inquiry (<span id="catCount_inquire">64</span>)
+              Inquire Now (<span id="catCount_inquire">154</span>)
             </button>
           </div>
         </div>
@@ -424,8 +430,8 @@
     </div>
   </footer>
 
-  <script src="rosvin-bugs-data.js?v=1.1"></script>
-  <script src="shopify-storefront.js?v=2.1"></script>
+  <script src="rosvin-bugs-data.js?v=1.2"></script>
+  <script src="shopify-storefront.js?v=2.2"></script>
 
   <script>
     const WISHLIST_KEY = 'ec_wishlist';
@@ -529,19 +535,38 @@
       return model;
     }
 
+    function isOpticalModel(p) {
+      return p.category === 'Optical Frames' || p.productType === 'Optical Frames' || Boolean(p.isOpticalAlso) || (Array.isArray(p.tags) && p.tags.includes('Optical Frames'));
+    }
+
     function init() {
       models = window.ROSVIN_BUGS_PRODUCTS || [];
       const allVars = window.ROSVIN_BUGS_VARIANTS || models;
       variantById = new Map(allVars.map(v => [String(v.id), v]));
 
+      const opticalModels = models.filter(isOpticalModel).length;
+      const sunModels = models.filter(p => p.category === 'Sunglasses').length;
       const inStockModels = models.filter(p => p.inStockVariantCount > 0 || p.inStock).length;
       const inqModels = models.length - inStockModels;
       const elAll = document.getElementById('catCount_all');
+      const elOpt = document.getElementById('catCount_optical');
+      const elSun = document.getElementById('catCount_sunglasses');
       const elIn = document.getElementById('catCount_instock');
       const elIq = document.getElementById('catCount_inquire');
       if (elAll) elAll.textContent = models.length;
+      if (elOpt) elOpt.textContent = opticalModels;
+      if (elSun) elSun.textContent = sunModels;
       if (elIn) elIn.textContent = inStockModels;
       if (elIq) elIq.textContent = inqModels;
+
+      const urlParams = new URLSearchParams(window.location.search);
+      const initialFilter = (urlParams.get('type') || urlParams.get('filter') || '').toLowerCase();
+      if (['optical', 'sunglasses', 'in-stock', 'inquire-now'].includes(initialFilter)) {
+        activeFilter = initialFilter;
+        document.querySelectorAll('.filter-chip').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.filter === initialFilter);
+        });
+      }
 
       setGridLayout(currentGridMode);
       renderGrid();
@@ -570,7 +595,11 @@
     function getFilteredSortedList() {
       let list = models.slice();
 
-      if (activeFilter === 'in-stock') {
+      if (activeFilter === 'optical') {
+        list = list.filter(isOpticalModel);
+      } else if (activeFilter === 'sunglasses') {
+        list = list.filter(p => p.category === 'Sunglasses');
+      } else if (activeFilter === 'in-stock') {
         list = list.filter(p => p.inStockVariantCount > 0 || (variantById.get(String(getActiveProductState(p).id)) || p).inStock);
       } else if (activeFilter === 'inquire-now') {
         list = list.filter(p => p.inStockVariantCount === 0);
@@ -579,7 +608,7 @@
       if (searchQuery) {
         list = list.filter(p => {
           const variantsText = (p.variants || []).map(v => `${v.color} ${v.sku}`).join(' ').toLowerCase();
-          const hay = `${p.title} ${p.modelCode} ${p.color} ${p.shape || ''} ${variantsText}`.toLowerCase();
+          const hay = `${p.title} ${p.modelCode} ${p.category} ${p.color} ${p.shape || ''} ${variantsText}`.toLowerCase();
           return hay.includes(searchQuery);
         });
       }
