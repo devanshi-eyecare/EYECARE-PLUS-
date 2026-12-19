@@ -696,6 +696,7 @@
       root.PHILIPP_PLEIN_PRODUCTS,
       root.ARMANI_EXCHANGE_PRODUCTS,
       root.ARNETTE_PRODUCTS,
+      root.OPIUM_PRODUCTS,
       root.ROSVIN_BUGS_VARIANTS,
       root.ROSVIN_BUGS_PRODUCTS,
       lastLiveIndex && lastLiveIndex.items

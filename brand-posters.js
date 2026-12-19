@@ -22,14 +22,14 @@
       { id: 'tom-ford', brand: 'TOM FORD', hasCatalogue: true, url: 'tomford.html' }
     ],
     section3: [
-      { id: 'opium-aalim', brand: 'OPIUM', hasCatalogue: false, url: 'opium.html', src: 'assets/circular-grid/opt_IMG_20261009_195241_161.jpg.webp', w: 280, h: 198, alt: 'Opium x Aalim Hakim' },
+      { id: 'opium-aalim', brand: 'OPIUM', hasCatalogue: true, url: 'opium.html?q=Aalim%20Hakim', src: 'assets/circular-grid/opt_IMG_20261009_195241_161.jpg.webp', w: 280, h: 198, alt: 'Opium x Aalim Hakim' },
       { id: 'ray-ban', brand: 'RAY-BAN', hasCatalogue: true, url: 'rayban.html', src: 'assets/circular-grid/opt_ray-ban-the-icons-2025-ad-campaign-the-impression-005-scaled.jpg.webp', w: 195, h: 260, alt: 'Ray-Ban The Icons' },
       { id: 'tommy-hilfiger', brand: 'TOMMY HILFIGER', hasCatalogue: false, url: 'tommy-hilfiger.html', src: 'assets/circular-grid/opt_brandposter_tommy_hilfiger_24_frames.webp', w: 280, h: 140, alt: 'Tommy Hilfiger 24 Frames' },
       { id: 'david-jones', brand: 'DAVID JONES', hasCatalogue: false, url: 'david-jones.html', src: 'assets/circular-grid/opt_Banner_WMGM.webp', w: 208, h: 260, alt: 'David Jones Eyewear' },
       { id: 'vogue', brand: 'VOGUE EYEWEAR', hasCatalogue: false, url: 'vogue.html', src: 'assets/circular-grid/opt_IMG_67ca403a-edbc-44f3-9279-8f54acce6df1.jpg.webp', w: 280, h: 198, alt: 'Vogue Eyewear' },
       { id: 'pepe-jeans', brand: 'PEPE JEANS', hasCatalogue: false, url: 'pepe-jeans.html', src: 'assets/circular-grid/opt_IMG_f169cfa9-ee62-4a95-9f9d-cb5fbee468a9.jpg.webp', w: 195, h: 260, alt: 'Pepe Jeans London Eyewear' },
       { id: 'rosvin-bugs', brand: 'ROSVIN BUGS', hasCatalogue: true, url: 'rosvin-bugs.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-48-31-056.jpg.webp', w: 250, h: 250, alt: 'Rosvin Bugs' },
-      { id: 'opium', brand: 'OPIUM', hasCatalogue: false, url: 'opium.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-42-19-318.webp', w: 280, h: 224, alt: 'Opium Eyewear' },
+      { id: 'opium', brand: 'OPIUM', hasCatalogue: true, url: 'opium.html', src: 'assets/circular-grid/opt_Picsart_26-10-09_19-42-19-318.webp', w: 280, h: 224, alt: 'Opium Eyewear' },
       { id: 'scott', brand: 'SCOTT EYEWEAR', hasCatalogue: false, url: 'scott.html', src: 'assets/circular-grid/opt_images (1).webp', w: 208, h: 260, alt: 'Scott Eyewear' },
       { id: 'if-eyewear', brand: 'iF EYEWEAR', hasCatalogue: false, url: 'if-eyewear.html', src: 'assets/circular-grid/opt_IMG_fa6819e9-4741-43ea-8400-8583afa480ce.jpg.webp', w: 250, h: 250, alt: 'iF Essential Series' },
       { id: 'idee', brand: 'IDEE', hasCatalogue: false, url: 'idee.html', src: 'assets/circular-grid/opt_IMG_8b8fcec3-9be2-4247-9f8a-62ee30da939c.jpg.webp', w: 250, h: 250, alt: 'Idee Famewear' },

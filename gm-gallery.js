@@ -76,6 +76,23 @@
       return `${toTitleCaseClean(cleanName || modelCode)}${suf}`;
     }
 
+    if (/^opium$/i.test(brand)) {
+      let clean = String(p.title || 'Opium Sunglass')
+        .replace(/https?:\/\/\S+/g, '')
+        .replace(/^opium\s+x\s+aalim\s+hakim\b/i, 'Aalim Hakim')
+        .replace(/^opium\s+/i, '')
+        .replace(/(?:^|\s)-\s*eoss\b/gi, '')
+        .replace(/\b(?:men|women|unisex)'s\b/gi, '')
+        .replace(/\b(?:limited[- ]?edition|polarized|uv\s*protection|uv400|sunglasses|sunglass|men|women|unisex|for\s+men|for\s+women|for\s+unisex|and)\b/gi, '')
+        .replace(/\s*&\s*/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      const codePart = [modelCode, colorCode].filter(Boolean).join(' ');
+      const nice = clean ? toTitleCaseClean(clean) : '';
+      if (nice && codePart) return `${nice} - ${codePart}`;
+      return codePart || nice || 'Opium Sunglass';
+    }
+
     if (/meta/i.test(brand)) {
       const clean = raw
         .replace(/ray-?ban\s*\|\s*meta|ray-?ban\s+meta|rayban\s+meta/gi, '')

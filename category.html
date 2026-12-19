@@ -401,6 +401,11 @@
                 <span>POLICE</span>
                 <span class="text-[10px] font-mono text-slate-400" id="headerBrandCount_PL">41</span>
               </a>
+              <a href="opium.html"
+                class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors text-xs font-bold tracking-wider uppercase mt-1">
+                <span>OPIUM</span>
+                <span class="text-[10px] font-mono text-slate-400" id="headerBrandCount_OP">511</span>
+              </a>
               <a href="rayban.html"
                 class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors text-xs font-bold tracking-wider uppercase mt-1">
                 <span>RAY-BAN</span>
@@ -692,6 +697,7 @@
           <button class="brand-chip" data-brand="Balmain" onclick="selectBrand('Balmain')">Balmain (<span id="brandCount_BM">31</span>)</button>
           <button class="brand-chip" data-brand="PHILIP PLEIN" onclick="selectBrand('PHILIP PLEIN')">PHILIP PLEIN (<span id="brandCount_PP">69</span>)</button>
           <button class="brand-chip" data-brand="POLICE" onclick="selectBrand('POLICE')">POLICE (<span id="brandCount_PL">41</span>)</button>
+          <button class="brand-chip" data-brand="OPIUM" onclick="selectBrand('OPIUM')">OPIUM (<span id="brandCount_OP">511</span>)</button>
           <button class="brand-chip" data-brand="Ray-Ban" onclick="selectBrand('Ray-Ban')">Ray-Ban (<span id="brandCount_RB">785</span>)</button>
           <button class="brand-chip" data-brand="Rosvin Bugs" onclick="selectBrand('Rosvin Bugs')">Rosvin Bugs (<span id="brandCount_RBUG">184</span>)</button>
           <button class="brand-chip" data-brand="Tom Ford" onclick="selectBrand('Tom Ford')">Tom Ford (<span id="brandCount_TF">231</span>)</button>
@@ -915,8 +921,9 @@
   <script src="arnette-data.js?v=2.5"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
+  <script src="opium-data.js?v=1.0"></script>
   <script src="rosvin-bugs-data.js?v=1.2"></script>
-  <script src="store-data.js?v=4.8"></script>
+  <script src="store-data.js?v=4.9"></script>
   <script src="shopify-storefront.js?v=2.2"></script>
 
   <script>
@@ -1027,6 +1034,23 @@
         const codeM = sku.match(/(\d{3}[A-Z]?|C\d+[A-Z]?)\s*$/i);
         const suf = codeM ? ` - ${codeM[1].toUpperCase()}` : '';
         return `${toTitleCaseClean(cleanName || modelCode)}${suf}`;
+      }
+
+      if (/^opium$/i.test(brand)) {
+        let clean = String(p.title || 'Opium Sunglass')
+          .replace(/https?:\/\/\S+/g, '')
+          .replace(/^opium\s+x\s+aalim\s+hakim\b/i, 'Aalim Hakim')
+          .replace(/^opium\s+/i, '')
+          .replace(/(?:^|\s)-\s*eoss\b/gi, '')
+          .replace(/\b(?:men|women|unisex)'s\b/gi, '')
+          .replace(/\b(?:limited[- ]?edition|polarized|uv\s*protection|uv400|sunglasses|sunglass|men|women|unisex|for\s+men|for\s+women|for\s+unisex|and)\b/gi, '')
+          .replace(/\s*&\s*/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+        const codePart = [modelCode, colorCode].filter(Boolean).join(' ');
+        const nice = clean ? toTitleCaseClean(clean) : '';
+        if (nice && codePart) return `${nice} - ${codePart}`;
+        return codePart || nice || 'Opium Sunglass';
       }
 
       if (/meta/i.test(brand)) {
@@ -1209,8 +1233,9 @@
         const an = window.ARNETTE_PRODUCTS || [];
         const pp = window.PHILIPP_PLEIN_PRODUCTS || [];
         const pl = window.POLICE_PRODUCTS || [];
+        const op = window.OPIUM_PRODUCTS || [];
         const rbugs = window.ROSVIN_BUGS_PRODUCTS || [];
-        allProducts = rb.concat(ai).concat(tf).concat(bm).concat(ax).concat(an).concat(pp).concat(pl).concat(rbugs);
+        allProducts = rb.concat(ai).concat(tf).concat(bm).concat(ax).concat(an).concat(pp).concat(pl).concat(op).concat(rbugs);
       }
 
       // Assign brands and category sets with Meta check before p.id < 1000
@@ -1232,6 +1257,8 @@
           p.brand = 'Arnette';
         } else if (p.id >= 4000 && p.id < 5000) {
           p.brand = 'Armani Exchange';
+        } else if (p.id >= 3000 && p.id < 4000) {
+          p.brand = 'OPIUM';
         } else if (p.id >= 2000 && p.id < 3000) {
           p.brand = 'Balmain';
         } else if (p.id >= 1000 && p.id < 2000) {
@@ -1358,6 +1385,7 @@
         'Montblanc': 0,
         'PHILIP PLEIN': 0,
         'POLICE': 0,
+        'OPIUM': 0,
         'Philipp Plein': 0,
         'Tom Ford': 0,
         'Ray-Ban': 0,
@@ -1380,6 +1408,11 @@
       if (elPL) elPL.textContent = bCounts['POLICE'] || 41;
       const elNavPL = document.getElementById('headerBrandCount_PL');
       if (elNavPL) elNavPL.textContent = bCounts['POLICE'] || 41;
+
+      const elOP = document.getElementById('brandCount_OP');
+      if (elOP) elOP.textContent = bCounts['OPIUM'] || 511;
+      const elNavOP = document.getElementById('headerBrandCount_OP');
+      if (elNavOP) elNavOP.textContent = bCounts['OPIUM'] || 511;
 
       const elPP = document.getElementById('brandCount_PP');
       if (elPP) elPP.textContent = bCounts['PHILIP PLEIN'] || bCounts['Philipp Plein'] || 69;
@@ -1585,6 +1618,11 @@
             title: 'Rosvin Bugs Eyewear',
             subtitle: 'EYE CARE ESSENTIALS • CONTEMPORARY ARCHITECTURE',
             desc: 'Sculptural contemporary sunglasses crafted in lightweight bio-acetate and surgical alloy across 75 curated models and 427 colorways.'
+          },
+          'OPIUM': {
+            title: 'OPIUM Eyewear',
+            subtitle: 'EYE CARE ESSENTIALS • AVANT-GARDE SUNGLASSES & AALIM HAKIM EDITIONS',
+            desc: 'Bold sculptural Indian designer sunglasses and limited-edition Aalim Hakim silhouettes with UV400 protection across 511 curated pieces.'
           }
         };
         const bInfo = brandHeaders[currentBrand];

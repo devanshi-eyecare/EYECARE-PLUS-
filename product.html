@@ -622,6 +622,7 @@
   <script src="arnette-data.js?v=2.3"></script>
   <script src="philipp-plein-data.js?v=2.2"></script>
   <script src="police-data.js?v=2.1"></script>
+  <script src="opium-data.js?v=1.0"></script>
   <script src="rosvin-bugs-data.js?v=1.2"></script>
   <script src="shopify-storefront.js?v=2.2"></script>
   <script>
@@ -643,9 +644,10 @@
       const arnette = window.ARNETTE_PRODUCTS || [];
       const pp = window.PHILIPP_PLEIN_PRODUCTS || window.PLEIN_PRODUCTS || [];
       const police = window.POLICE_PRODUCTS || [];
+      const opium = window.OPIUM_PRODUCTS || [];
       const rbugs = window.ROSVIN_BUGS_VARIANTS || window.ROSVIN_BUGS_PRODUCTS || [];
-      if (ai.length || rb.length || tf.length || bm.length || ax.length || arnette.length || pp.length || police.length || rbugs.length) {
-        return ai.concat(rb).concat(tf).concat(bm).concat(ax).concat(arnette).concat(pp).concat(police).concat(rbugs);
+      if (ai.length || rb.length || tf.length || bm.length || ax.length || arnette.length || pp.length || police.length || opium.length || rbugs.length) {
+        return ai.concat(rb).concat(tf).concat(bm).concat(ax).concat(arnette).concat(pp).concat(police).concat(opium).concat(rbugs);
       }
       if (window.STORE_PRODUCTS && window.STORE_PRODUCTS.length) return window.STORE_PRODUCTS;
       if (window.ALL_PRODUCTS && window.ALL_PRODUCTS.length) return window.ALL_PRODUCTS;
@@ -678,6 +680,23 @@
         const codeM = sku.match(/(\d{3}[A-Z]?|C\d+[A-Z]?)\s*$/i);
         const suf = codeM ? ` ${codeM[1].toUpperCase()}` : '';
         return `${toTitleCaseClean(cleanName || modelCode)}${suf}`;
+      }
+
+      if (/^opium$/i.test(brand)) {
+        let clean = String(p.title || 'Opium Sunglass')
+          .replace(/https?:\/\/\S+/g, '')
+          .replace(/^opium\s+x\s+aalim\s+hakim\b/i, 'Aalim Hakim')
+          .replace(/^opium\s+/i, '')
+          .replace(/(?:^|\s)-\s*eoss\b/gi, '')
+          .replace(/\b(?:men|women|unisex)'s\b/gi, '')
+          .replace(/\b(?:limited[- ]?edition|polarized|uv\s*protection|uv400|sunglasses|sunglass|men|women|unisex|for\s+men|for\s+women|for\s+unisex|and)\b/gi, '')
+          .replace(/\s*&\s*/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+        const codePart = [modelCode, colorCode].filter(Boolean).join(' ');
+        const nice = clean ? toTitleCaseClean(clean) : '';
+        if (nice && codePart) return `${nice} - ${codePart}`;
+        return codePart || nice || 'Opium Sunglass';
       }
 
       if (/meta/i.test(brand)) {
@@ -961,15 +980,16 @@
       const isMeta = bLower.includes('meta') || String(pid).startsWith('meta');
       const isOakley = isMeta && bLower.includes('oakley');
       const isRosvinBugs = !isMeta && (((typeof pid === 'number' && pid >= 10000 && pid < 20000)) || bLower.includes('rosvin'));
-      const isPolice = !isMeta && !isRosvinBugs && (((typeof pid === 'number' && pid >= 7000 && pid < 8000)) || bLower.includes('police'));
-      const isPhilippPlein = !isMeta && !isRosvinBugs && !isPolice && (((typeof pid === 'number' && pid >= 8000 && pid < 9000)) || bLower.includes('philipp') || bLower.includes('plein'));
-      const isMontblanc = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && (((typeof pid === 'number' && pid >= 6000 && pid < 7000)) || bLower.includes('montblanc') || bLower.includes('mont blanc'));
-      const isArnette = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && (((typeof pid === 'number' && pid >= 5000 && pid < 6000)) || bLower.includes('arnette'));
-      const isAX = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && (((typeof pid === 'number' && pid >= 4000 && pid < 5000)) || bLower.includes('armani') || bLower.includes('exchange'));
-      const isBalmain = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && (((typeof pid === 'number' && pid >= 2000 && pid < 3000)) || bLower.includes('balmain'));
-      const isTomFord = !isMeta && !isRosvinBugs && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && (((typeof pid === 'number' && pid >= 1000 && pid < 2000)) || bLower.includes('tom ford') || bLower.includes('tomford'));
+      const isOpium = !isMeta && !isRosvinBugs && (((typeof pid === 'number' && pid >= 3000 && pid < 4000)) || bLower === 'opium');
+      const isPolice = !isMeta && !isRosvinBugs && !isOpium && (((typeof pid === 'number' && pid >= 7000 && pid < 8000)) || bLower.includes('police'));
+      const isPhilippPlein = !isMeta && !isRosvinBugs && !isOpium && !isPolice && (((typeof pid === 'number' && pid >= 8000 && pid < 9000)) || bLower.includes('philipp') || bLower.includes('plein'));
+      const isMontblanc = !isMeta && !isRosvinBugs && !isOpium && !isPolice && !isPhilippPlein && (((typeof pid === 'number' && pid >= 6000 && pid < 7000)) || bLower.includes('montblanc') || bLower.includes('mont blanc'));
+      const isArnette = !isMeta && !isRosvinBugs && !isOpium && !isPolice && !isPhilippPlein && !isMontblanc && (((typeof pid === 'number' && pid >= 5000 && pid < 6000)) || bLower.includes('arnette'));
+      const isAX = !isMeta && !isRosvinBugs && !isOpium && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && (((typeof pid === 'number' && pid >= 4000 && pid < 5000)) || bLower.includes('armani') || bLower.includes('exchange'));
+      const isBalmain = !isMeta && !isRosvinBugs && !isOpium && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && (((typeof pid === 'number' && pid >= 2000 && pid < 3000)) || bLower.includes('balmain'));
+      const isTomFord = !isMeta && !isRosvinBugs && !isOpium && !isPolice && !isPhilippPlein && !isMontblanc && !isArnette && !isAX && !isBalmain && (((typeof pid === 'number' && pid >= 1000 && pid < 2000)) || bLower.includes('tom ford') || bLower.includes('tomford'));
 
-      const brandDisplay = isMeta ? (isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta') : isRosvinBugs ? 'Rosvin Bugs' : isPolice ? 'POLICE' : isPhilippPlein ? 'PHILIPP PLEIN' : isMontblanc ? 'Montblanc' : isArnette ? 'Arnette' : isAX ? 'Armani Exchange' : isBalmain ? 'Balmain Paris' : isTomFord ? 'Tom Ford' : 'Ray-Ban';
+      const brandDisplay = isMeta ? (isOakley ? 'Oakley | Meta' : 'Ray-Ban | Meta') : isRosvinBugs ? 'Rosvin Bugs' : isOpium ? 'OPIUM' : isPolice ? 'POLICE' : isPhilippPlein ? 'PHILIPP PLEIN' : isMontblanc ? 'Montblanc' : isArnette ? 'Arnette' : isAX ? 'Armani Exchange' : isBalmain ? 'Balmain Paris' : isTomFord ? 'Tom Ford' : 'Ray-Ban';
       const displayTitle = formatEditorialTitle(currentProduct);
       document.title = `${displayTitle} | ${brandDisplay} — EYE CARE`;
 
@@ -984,6 +1004,9 @@
         } else if (isRosvinBugs) {
           backLink.href = `rosvin-bugs.html#card-${currentProduct.parentModelId || currentProduct.id}`;
           backText.textContent = 'Rosvin Bugs';
+        } else if (isOpium) {
+          backLink.href = `opium.html?returnTo=${currentProduct.id}#gm-card-${currentProduct.id}`;
+          backText.textContent = 'OPIUM';
         } else if (isPolice) {
           backLink.href = `police.html?returnTo=${currentProduct.id}#card-${currentProduct.id}`;
           backText.textContent = 'POLICE';
@@ -1014,6 +1037,7 @@
       if (relatedLink) {
         if (isMeta) relatedLink.href = 'category.html?cat=ai-glasses';
         else if (isRosvinBugs) relatedLink.href = 'rosvin-bugs.html';
+        else if (isOpium) relatedLink.href = 'opium.html';
         else if (isPolice) relatedLink.href = 'police.html';
         else if (isPhilippPlein) relatedLink.href = 'philipp-plein.html';
         else if (isMontblanc) relatedLink.href = 'montblanc.html';
