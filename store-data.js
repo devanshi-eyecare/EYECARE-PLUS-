@@ -155218,6 +155218,27 @@
         ],
         "inStock": false,
         "isInquire": true
+      },
+      {
+        "id": 3512,
+        "sku": "OP-10384-C01-51",
+        "shopifyHandle": "op-10384-c01-51-tangerine-polarized-and-uv-protection-oval-unisex-sunglasses",
+        "color": "Green / Gold",
+        "primaryColor": "Green / Gold",
+        "colorCode": "C01",
+        "size": "Small",
+        "price": 3850,
+        "formattedPrice": "₹3,850",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-4.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-5.jpg?v=1755865663"
+        ],
+        "inStock": false,
+        "isInquire": true
       }
     ]
   },
@@ -155354,6 +155375,27 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-1.jpg?v=1755865688",
           "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-4.jpg?v=1755865688"
+        ],
+        "inStock": false,
+        "isInquire": true
+      },
+      {
+        "id": 3512,
+        "sku": "OP-10384-C01-51",
+        "shopifyHandle": "op-10384-c01-51-tangerine-polarized-and-uv-protection-oval-unisex-sunglasses",
+        "color": "Green / Gold",
+        "primaryColor": "Green / Gold",
+        "colorCode": "C01",
+        "size": "Small",
+        "price": 3850,
+        "formattedPrice": "₹3,850",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-4.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-5.jpg?v=1755865663"
         ],
         "inStock": false,
         "isInquire": true
@@ -167951,6 +167993,27 @@
         ],
         "inStock": false,
         "isInquire": true
+      },
+      {
+        "id": 3512,
+        "sku": "OP-10384-C01-51",
+        "shopifyHandle": "op-10384-c01-51-tangerine-polarized-and-uv-protection-oval-unisex-sunglasses",
+        "color": "Green / Gold",
+        "primaryColor": "Green / Gold",
+        "colorCode": "C01",
+        "size": "Small",
+        "price": 3850,
+        "formattedPrice": "₹3,850",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-4.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-5.jpg?v=1755865663"
+        ],
+        "inStock": false,
+        "isInquire": true
       }
     ]
   },
@@ -168087,6 +168150,27 @@
         "images": [
           "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-1.jpg?v=1755865688",
           "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-4.jpg?v=1755865688"
+        ],
+        "inStock": false,
+        "isInquire": true
+      },
+      {
+        "id": 3512,
+        "sku": "OP-10384-C01-51",
+        "shopifyHandle": "op-10384-c01-51-tangerine-polarized-and-uv-protection-oval-unisex-sunglasses",
+        "color": "Green / Gold",
+        "primaryColor": "Green / Gold",
+        "colorCode": "C01",
+        "size": "Small",
+        "price": 3850,
+        "formattedPrice": "₹3,850",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-4.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-5.jpg?v=1755865663"
         ],
         "inStock": false,
         "isInquire": true
@@ -206792,6 +206876,170 @@
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
     "description": "Mayday Men's UV Protection Pilot Sunglasses crafted in high-grade lightweight materials with UV400 protection. Finished in Blue / Silver (Medium • 53mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee."
+  },
+  {
+    "id": 3512,
+    "title": "OPIUM Tangerine Polarized & Uv Protection Oval Unisex Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Unisex",
+    "shape": "Round",
+    "modelCode": "OP-10384",
+    "colorCode": "C01",
+    "color": "Green / Gold",
+    "primaryColor": "Green / Gold",
+    "size": "Small",
+    "sku": "OP-10384-C01-51",
+    "shopifyHandle": "op-10384-c01-51-tangerine-polarized-and-uv-protection-oval-unisex-sunglasses",
+    "productUrl": "https://www.opiumeyewear.com/products/op-10384-c01-51-tangerine-polarized-and-uv-protection-oval-unisex-sunglasses",
+    "price": 3850,
+    "mrp": 3850,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,850",
+    "formattedMrp": "₹3,850",
+    "discountBadge": "",
+    "stock": "inquire now",
+    "stockStatus": "Inquire Now",
+    "inStock": false,
+    "isInquire": true,
+    "hasInquireTag": true,
+    "availableForSale": false,
+    "quantityAvailable": 0,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Round",
+      "Unisex",
+      "Polarized",
+      "inquire-now"
+    ],
+    "badges": [
+      "POLARIZED",
+      "UV400"
+    ],
+    "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-4.jpg?v=1755865663",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01.jpg?v=1755865663",
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-4.jpg?v=1755865663",
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-5.jpg?v=1755865663"
+    ],
+    "specs": {
+      "modelCode": "OP-10384",
+      "material": "Sculpted Bio-Acetate & Optical Alloy",
+      "lensTech": "Polarized 100% UV400 Sun Protection",
+      "shape": "Round",
+      "sizing": "51-18-145 mm",
+      "weight": "32 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "Meant for both the ladies and the men, the Opium sunglasses spell CLASSY letter by letter. Also, their uncanny appearance adds a level of quirk to your persona without giving everything way. Finished in Green / Gold (Small • 51mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee.",
+    "variants": [
+      {
+        "id": 3093,
+        "sku": "OP-10384-C06-51",
+        "shopifyHandle": "op-10384-c06-51-tangerine-uv-protection-oval-unisex-sunglasses",
+        "color": "Red / Silver",
+        "primaryColor": "Red / Silver",
+        "colorCode": "C06",
+        "size": "Small",
+        "price": 3450,
+        "formattedPrice": "₹3,450",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C06-1.jpg?v=1755865706",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C06-1.jpg?v=1755865706",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C06-1.jpg?v=1755865706",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C06-4.jpg?v=1755865706"
+        ],
+        "inStock": false,
+        "isInquire": true
+      },
+      {
+        "id": 3094,
+        "sku": "OP-10384-C05-51",
+        "shopifyHandle": "op-10384-c05-51-tangerine-uv-protection-oval-unisex-sunglasses",
+        "color": "Blue / Silver",
+        "primaryColor": "Blue / Silver",
+        "colorCode": "C05",
+        "size": "Small",
+        "price": 3450,
+        "formattedPrice": "₹3,450",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C05-1.jpg?v=1755865697",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C05-1.jpg?v=1755865697",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C05-1.jpg?v=1755865697",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C05-4.jpg?v=1755865697"
+        ],
+        "inStock": false,
+        "isInquire": true
+      },
+      {
+        "id": 3198,
+        "sku": "OP-10384-C09-51",
+        "shopifyHandle": "op-10384-c09-51-tangerine-uv-protection-oval-unisex-sunglasses",
+        "color": "Maroon / Black",
+        "primaryColor": "Maroon / Black",
+        "colorCode": "C09",
+        "size": "Small",
+        "price": 3450,
+        "formattedPrice": "₹3,450",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C09-1.jpg?v=1755865732",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C09-1.jpg?v=1755865732",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C09-1.jpg?v=1755865732",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C09-4.jpg?v=1755865732"
+        ],
+        "inStock": false,
+        "isInquire": true
+      },
+      {
+        "id": 3199,
+        "sku": "OP-10384-C04-51",
+        "shopifyHandle": "op-10384-c04-51-tangerine-uv-protection-oval-unisex-sunglasses",
+        "color": "Grey / Black",
+        "primaryColor": "Grey / Black",
+        "colorCode": "C04",
+        "size": "Small",
+        "price": 3450,
+        "formattedPrice": "₹3,450",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-1.jpg?v=1755865688",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-1.jpg?v=1755865688",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-1.jpg?v=1755865688",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C04-4.jpg?v=1755865688"
+        ],
+        "inStock": false,
+        "isInquire": true
+      },
+      {
+        "id": 3512,
+        "sku": "OP-10384-C01-51",
+        "shopifyHandle": "op-10384-c01-51-tangerine-polarized-and-uv-protection-oval-unisex-sunglasses",
+        "color": "Green / Gold",
+        "primaryColor": "Green / Gold",
+        "colorCode": "C01",
+        "size": "Small",
+        "price": 3850,
+        "formattedPrice": "₹3,850",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-1.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-4.jpg?v=1755865663",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10384-C01-5.jpg?v=1755865663"
+        ],
+        "inStock": false,
+        "isInquire": true
+      }
+    ]
   }
 ];
   root.STORE_PRODUCTS = allProducts;
