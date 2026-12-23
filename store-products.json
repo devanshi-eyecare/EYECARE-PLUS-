@@ -207039,5 +207039,65 @@
         "isInquire": true
       }
     ]
+  },
+  {
+    "id": 3513,
+    "title": "OPIUM SUNGLASS OP 10311",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Unisex",
+    "shape": "Geometric",
+    "modelCode": "OP-10311",
+    "colorCode": "C02",
+    "color": "Gold frame / Brown Tint (Cat. 2 UV Protection)",
+    "primaryColor": "Gold frame / Brown Tint (Cat. 2 UV Protection)",
+    "size": "49-19-143 mm",
+    "sku": "OP-10311-C02-49",
+    "shopifyHandle": "opium-sunglass-op-10311",
+    "price": 3990,
+    "mrp": 3990,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,990",
+    "formattedMrp": "₹3,990",
+    "discountBadge": "",
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Geometric",
+      "Unisex",
+      "OP-10311"
+    ],
+    "badges": [
+      "CAT. 2 UV PROTECTION"
+    ],
+    "mainImage": "https://cdn.woweye.in/norm/files/0_3_833d93cb-7209-4220-bcd2-ce07b4513d29-45189.webp",
+    "hoverImage": "https://cdn.woweye.in/norm/files/0_4_1b1c4e8e-daeb-4a9d-b086-29b6ac1bfe8b-45190.webp",
+    "images": [
+      "https://cdn.woweye.in/norm/files/0_3_833d93cb-7209-4220-bcd2-ce07b4513d29-45189.webp",
+      "https://cdn.woweye.in/norm/files/0_4_1b1c4e8e-daeb-4a9d-b086-29b6ac1bfe8b-45190.webp"
+    ],
+    "specs": {
+      "modelCode": "OP-10311",
+      "material": "Sculpted Metal Alloy with Adjustable Nose Pads",
+      "lensTech": "Cat. 2 Brown Tinted UV Protection",
+      "shape": "Geometric",
+      "sizing": "49-19-143 mm",
+      "weight": "28 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "The OPIUM OP-10311 showcases a sleek, geometric gold metal silhouette paired with warm brown tinted lenses (Cat. 2) and black temple tips for a clean, modern finish. Designed with adjustable nose pads for lightweight all-day comfort and curated under EYE CARE Essentials with official brand authenticity."
   }
 ]
