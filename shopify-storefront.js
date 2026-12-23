@@ -773,6 +773,8 @@
     const modalWaSlot = document.getElementById('modalWhatsappSlot');
     const modalCallSlot = document.getElementById('modalCallSlot');
     const dispatchNote = document.getElementById('dispatchTimingNote');
+    const inquireAvailabilityNote = document.getElementById('pdpInquireAvailabilityNote');
+    const inquireNoteWhatsapp = document.getElementById('pdpInquireNoteWhatsapp');
 
     if (stockEl) {
       stockEl.innerHTML = '';
@@ -807,6 +809,14 @@
 
     if (dispatchNote) {
       dispatchNote.classList.toggle('hidden', !state.canAddToCart);
+    }
+
+    if (inquireAvailabilityNote) {
+      inquireAvailabilityNote.classList.toggle('hidden', state.canAddToCart);
+    }
+
+    if (inquireNoteWhatsapp) {
+      inquireNoteWhatsapp.href = state.whatsappUrl;
     }
 
     if (consultationBtn) {
