@@ -64206,6 +64206,68 @@
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
     "description": "The OPIUM OP-10311 showcases a sleek, geometric gold metal silhouette paired with warm brown tinted lenses (Cat. 2) and black temple tips for a clean, modern finish. Designed with adjustable nose pads for lightweight all-day comfort and curated under EYE CARE Essentials with official brand authenticity."
+  },
+  {
+    "id": 3514,
+    "shopifyId": "gid://shopify/Product/15627524112461",
+    "variantId": "gid://shopify/ProductVariant/68532644511821",
+    "title": "OPIUM OP-10311-C03 Silver Purple Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Unisex",
+    "shape": "Geometric",
+    "modelCode": "OP-10311",
+    "colorCode": "C03",
+    "color": "Silver frame / Purple Tint (UV Protection)",
+    "primaryColor": "Silver frame / Purple Tint (UV Protection)",
+    "size": "49-19-143 mm",
+    "sku": "OP-10311-C03-49",
+    "shopifyHandle": "opium-op-10311-c03-silver-purple-sunglasses",
+    "price": 3990,
+    "mrp": 3990,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,990",
+    "formattedMrp": "₹3,990",
+    "discountBadge": "",
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Geometric",
+      "Unisex",
+      "OP-10311"
+    ],
+    "badges": [
+      "UV PROTECTION"
+    ],
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/0_5_4a76d5a7-fda4-48c3-bda8-c82326bd175c-45191-200w.webp?v=1798013899",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/0_6_7767534a-3c4d-4f44-97e1-ee5ee7dea4c8-45192-200w.webp?v=1798013899",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/0_5_4a76d5a7-fda4-48c3-bda8-c82326bd175c-45191-200w.webp?v=1798013899",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/0_6_7767534a-3c4d-4f44-97e1-ee5ee7dea4c8-45192-200w.webp?v=1798013899"
+    ],
+    "specs": {
+      "modelCode": "OP-10311",
+      "material": "Sculpted Metal Frame with Adjustable Nose Pads",
+      "lensTech": "Deep Purple-Tinted UV Protection",
+      "shape": "Geometric",
+      "sizing": "49-19-143 mm",
+      "weight": "28 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "The OPIUM OP-10311 features a sleek, geometric silver metal frame paired with deep purple-tinted UV-protection lenses and translucent grey temple tips for a crisp, contemporary look. Finished with adjustable nose pads for lightweight all-day comfort and curated under EYE CARE Essentials with official brand authenticity."
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
