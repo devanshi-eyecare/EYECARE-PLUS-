@@ -64564,5 +64564,70 @@
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
     "description": "OPIUM Sonic Unisex UV Protection Hexa Sunglasses crafted in a lightweight gold-toned geometric metal frame with smooth brown-tinted UV-protection gradient lenses for crisp, all-day comfort. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
+  },
+  {
+    "id": 3518,
+    "shopifyId": "gid://shopify/Product/15637312831565",
+    "variantId": "gid://shopify/ProductVariant/68573018718285",
+    "title": "OPIUM UV Protected CAT-EYE Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Women",
+    "shape": "Cat Eye",
+    "modelCode": "OP-10314",
+    "colorCode": "C03",
+    "color": "Dark Metal / Peach-Rose Tint",
+    "primaryColor": "Dark Metal / Peach-Rose Tint",
+    "size": "54 mm",
+    "sku": "OP-10314-C03-54",
+    "shopifyHandle": "opium-uv-protected-cat-eye-sunglasses",
+    "price": 3192,
+    "mrp": 3192,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,192",
+    "formattedMrp": "₹3,192",
+    "discountBadge": "",
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Cat-Eye",
+      "Women",
+      "OP-10314"
+    ],
+    "badges": [
+      "UV PROTECTION"
+    ],
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_04-2100.jpg?v=1798289880",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_01-2100.jpg?v=1798289881",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_04-2100.jpg?v=1798289880",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_01-2100.jpg?v=1798289881",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_02-2100.jpg?v=1798289881",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_03-2100.jpg?v=1798289881",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_06-2100.jpg?v=1798289881"
+    ],
+    "specs": {
+      "modelCode": "OP-10314-C03",
+      "material": "Sculpted Dark Metal Frame with Adjustable Nose Pads",
+      "lensTech": "Peach-Rose Tinted UV Protection",
+      "shape": "Cat-Eye",
+      "sizing": "54-18-145 mm",
+      "weight": "28 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "OPIUM UV Protected Cat-Eye Sunglasses featuring a sleek dark metal frame paired with peach-rose tinted UV-protection lenses and adjustable nose pads for lightweight, all-day comfort. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
   }
 ]
