@@ -207658,6 +207658,73 @@
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
     "description": "OPIUM UV Protected Cat-Eye Sunglasses featuring a sleek dark metal frame paired with peach-rose tinted UV-protection lenses and adjustable nose pads for lightweight, all-day comfort. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
+  },
+  {
+    "id": 3520,
+    "shopifyId": "gid://shopify/Product/15637383741517",
+    "variantId": "gid://shopify/ProductVariant/68573196615757",
+    "title": "OPIUM UV Protected Oval Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Women",
+    "shape": "Oval",
+    "modelCode": "OP-10503",
+    "colorCode": "C03",
+    "color": "Silver Metal / Green Tint",
+    "primaryColor": "Silver Metal / Green Tint",
+    "size": "55 mm",
+    "sku": "OP-10503-C03-55",
+    "shopifyHandle": "opium-uv-protected-oval-sunglasses",
+    "price": 3990,
+    "mrp": 3990,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,990",
+    "formattedMrp": "₹3,990",
+    "discountBadge": "",
+    "stock": "inquire now",
+    "stockStatus": "Inquire Now",
+    "inStock": false,
+    "isInquire": true,
+    "hasInquireTag": false,
+    "availableForSale": false,
+    "quantityAvailable": 0,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Oval",
+      "Women",
+      "OP-10503"
+    ],
+    "badges": [
+      "UV PROTECTED",
+      "CAT. 2"
+    ],
+    "mainImage": "assets/opium/op-10503-c03-1.png",
+    "hoverImage": "assets/opium/op-10503-c03-2.png",
+    "images": [
+      "assets/opium/op-10503-c03-1.png",
+      "assets/opium/op-10503-c03-2.png",
+      "assets/opium/op-10503-c03-3.png",
+      "assets/opium/op-10503-c03-4.png",
+      "assets/opium/op-10503-c03-5.png",
+      "assets/opium/op-10503-c03-6.png"
+    ],
+    "specs": {
+      "modelCode": "OP-10503-C03",
+      "material": "Lightweight Gunmetal-Silver Alloy with Adjustable Nose Pads",
+      "lensTech": "Green Tinted UV Protection (Cat. 2)",
+      "shape": "Oval",
+      "sizing": "55-19-145 mm",
+      "weight": "28 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "OPIUM UV Protected Oval Sunglasses featuring a sleek, lightweight metal oval frame paired with green-tinted UV-protection lenses and adjustable nose pads for clean, all-day comfort. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
   }
 ];
   root.STORE_PRODUCTS = allProducts;
