@@ -207448,11 +207448,11 @@
     "badges": [
       "CAT. 2 UV PROTECTION"
     ],
-    "mainImage": "https://cdn.woweye.in/norm/files/0_3_833d93cb-7209-4220-bcd2-ce07b4513d29-45189.webp",
-    "hoverImage": "https://cdn.woweye.in/norm/files/0_4_1b1c4e8e-daeb-4a9d-b086-29b6ac1bfe8b-45190.webp",
+    "mainImage": "assets/opium/op-10311-c02-1.png",
+    "hoverImage": "assets/opium/op-10311-c02-2.png",
     "images": [
-      "https://cdn.woweye.in/norm/files/0_3_833d93cb-7209-4220-bcd2-ce07b4513d29-45189.webp",
-      "https://cdn.woweye.in/norm/files/0_4_1b1c4e8e-daeb-4a9d-b086-29b6ac1bfe8b-45190.webp"
+      "assets/opium/op-10311-c02-1.png",
+      "assets/opium/op-10311-c02-2.png"
     ],
     "specs": {
       "modelCode": "OP-10311",

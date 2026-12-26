@@ -120,6 +120,7 @@ body {
   object-position: center center;
   padding: 0.5rem 0.65rem;
   mix-blend-mode: multiply;
+  transform-origin: center center;
   transition: opacity 0.3s ease, transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
   image-rendering: auto;
   image-rendering: high-quality;
@@ -131,10 +132,24 @@ body {
   }
 }
 
+.gm-photo-stage.is-opium-stage {
+  background: #ffffff;
+}
+
+.gm-photo-stage.is-opium-stage img {
+  padding: 0 !important;
+  transform-origin: center center;
+  transform: translate(var(--frame-tx, 0%), var(--frame-ty, 0%)) scale(var(--frame-scale, 1));
+}
+
 .gm-photo-stage .img-main {
   opacity: 1;
   transform: scale(1);
   z-index: 1;
+}
+
+.gm-photo-stage.is-opium-stage .img-main {
+  transform: translate(var(--frame-tx, 0%), var(--frame-ty, 0%)) scale(var(--frame-scale, 1));
 }
 
 .gm-photo-stage .img-alt {
@@ -143,9 +158,18 @@ body {
   z-index: 2;
 }
 
+.gm-photo-stage.is-opium-stage .img-alt {
+  transform: translate(var(--frame-tx, 0%), var(--frame-ty, 0%)) scale(var(--frame-scale, 1));
+}
+
 .gm-card:hover .gm-photo-stage .img-main.has-alt {
   opacity: 0;
   transform: scale(1.04);
+}
+
+.gm-card:hover .gm-photo-stage.is-opium-stage .img-main.has-alt {
+  opacity: 0;
+  transform: translate(var(--frame-tx, 0%), var(--frame-ty, 0%)) scale(calc(var(--frame-scale, 1) * 1.04));
 }
 
 .gm-card:hover .gm-photo-stage .img-alt {
@@ -153,10 +177,29 @@ body {
   transform: scale(1.04);
 }
 
+.gm-card:hover .gm-photo-stage.is-opium-stage .img-alt {
+  opacity: 1;
+  transform: translate(var(--frame-tx, 0%), var(--frame-ty, 0%)) scale(calc(var(--frame-scale, 1) * 1.04));
+}
+
 .gm-card:hover .gm-photo-stage .img-main:not(.has-alt),
 .gm-card:hover .gm-photo-stage .img-main.no-alt {
   opacity: 1;
   transform: scale(1.04);
+}
+
+.gm-card:hover .gm-photo-stage.is-opium-stage .img-main:not(.has-alt),
+.gm-card:hover .gm-photo-stage.is-opium-stage .img-main.no-alt {
+  opacity: 1;
+  transform: translate(var(--frame-tx, 0%), var(--frame-ty, 0%)) scale(calc(var(--frame-scale, 1) * 1.04));
+}
+
+.gm-card {
+  height: 100%;
+}
+
+.gm-card .card-stock-badge[data-minimal-status="1"] {
+  min-height: 17px;
 }
 
 .gm-rule {

@@ -215,6 +215,53 @@
     return [];
   }
 
+  function getOpiumFrameNorm(p, imgUrl) {
+    if (!p || !/^opium$/i.test(String(p.brand || '').trim())) {
+      return { isOpium: false, fixed: false, scale: 1, tx: '0%', ty: '0%' };
+    }
+    const u = String(imgUrl || '');
+    if (u.includes('assets/opium/')) {
+      return { isOpium: true, fixed: true, scale: 1, tx: '0%', ty: '0%' };
+    }
+    const sku = String(p.sku || '').toUpperCase();
+    const mc = String(p.modelCode || '').toUpperCase();
+    if (sku.startsWith('OP-10401-C03')) return { isOpium: true, fixed: true, scale: 1.43, tx: '0%', ty: '0%' };
+    if (sku.startsWith('OP-10401-C04')) return { isOpium: true, fixed: true, scale: 1.39, tx: '0%', ty: '0%' };
+    if (sku.startsWith('OP-10502-C04')) return { isOpium: true, fixed: true, scale: 1.42, tx: '0.1%', ty: '0.3%' };
+    if (sku.startsWith('OP-10502-C03')) return { isOpium: true, fixed: true, scale: 1.42, tx: '0.2%', ty: '0.1%' };
+    if (sku.startsWith('OP-10311-C03')) return { isOpium: true, fixed: true, scale: 1.56, tx: '1.7%', ty: '-2.8%' };
+    if (sku.startsWith('OP-10248-C01')) return { isOpium: true, fixed: true, scale: 1.65, tx: '-0.7%', ty: '-1.1%' };
+    if (mc === 'OP-10247') return { isOpium: true, fixed: true, scale: 1.66, tx: '-0.7%', ty: '-1.2%' };
+    if (mc === 'OP-10313') return { isOpium: true, fixed: true, scale: 1.40, tx: '0%', ty: '0%' };
+    return { isOpium: true, fixed: false, scale: 1, tx: '0%', ty: '0%' };
+  }
+
+  function normalizeLoadedImg(imgEl) {
+    if (!imgEl || !imgEl.naturalWidth || !imgEl.naturalHeight) return;
+    if (imgEl.dataset && imgEl.dataset.normFixed === '1') return;
+    const natAR = imgEl.naturalWidth / imgEl.naturalHeight;
+    let scale = 1;
+    if (natAR <= 0.78) scale = 1.44;
+    else if (natAR <= 0.90) scale = 1.40;
+    else if (natAR >= 1.45) scale = 0.85;
+    imgEl.style.setProperty('--frame-scale', String(scale));
+    imgEl.style.setProperty('--frame-tx', '0%');
+    imgEl.style.setProperty('--frame-ty', '0%');
+  }
+
+  function applyOpiumNormAttrs(imgEl, p, imgUrl) {
+    if (!imgEl) return;
+    const norm = getOpiumFrameNorm(p, imgUrl);
+    if (!norm.isOpium) return;
+    imgEl.dataset.normFixed = norm.fixed ? '1' : '0';
+    imgEl.style.setProperty('--frame-scale', String(norm.scale));
+    imgEl.style.setProperty('--frame-tx', norm.tx);
+    imgEl.style.setProperty('--frame-ty', norm.ty);
+    if (!norm.fixed && imgEl.complete && imgEl.naturalWidth) {
+      normalizeLoadedImg(imgEl);
+    }
+  }
+
   function renderGridCards(gridEl, productsList, opts) {
     if (!gridEl) return [];
     const list = Array.isArray(productsList) ? productsList : [];
@@ -241,14 +288,24 @@
       const activeIdArg = JSON.stringify(p.id);
       const loadMode = idx < eagerCount ? 'eager' : 'lazy';
       const decodeMode = idx < eagerCount ? 'sync' : 'async';
+      const normMain = getOpiumFrameNorm(p, mainImg);
+      const normAlt = getOpiumFrameNorm(p, hasAlt ? altImg : mainImg);
+      const stageExtraCls = normMain.isOpium ? 'is-opium-stage' : '';
+      const mainStyleAttr = normMain.isOpium ? `style="--frame-scale:${normMain.scale};--frame-tx:${normMain.tx};--frame-ty:${normMain.ty};"` : '';
+      const altStyleAttr = normAlt.isOpium ? `--frame-scale:${normAlt.scale};--frame-tx:${normAlt.tx};--frame-ty:${normAlt.ty};` : '';
+      const mainOnLoad = normMain.isOpium ? 'onload="EyecareGallery.normalizeLoadedImg(this)"' : '';
+      const altOnLoad = normAlt.isOpium ? 'onload="EyecareGallery.normalizeLoadedImg(this)"' : '';
 
       return `
         <article class="gm-card product-card group" id="gm-card-${baseProd.id}" data-base-id="${baseProd.id}">
-          <a href="product.html?id=${p.id}" id="gm-link-stage-${baseProd.id}" class="gm-photo-stage cursor-pointer block" title="${displayTitle}">
+          <a href="product.html?id=${p.id}" id="gm-link-stage-${baseProd.id}" class="gm-photo-stage ${stageExtraCls} cursor-pointer block" title="${displayTitle}">
             <img
               src="${mainImg}"
               alt="${displayTitle}"
               class="img-main ${hasAlt ? 'has-alt' : 'no-alt'}"
+              ${normMain.isOpium ? `data-norm-fixed="${normMain.fixed ? '1' : '0'}"` : ''}
+              ${mainStyleAttr}
+              ${mainOnLoad}
               loading="${loadMode}"
               decoding="${decodeMode}"
               onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${mainFb}';}else if(this.dataset.fb==='1'&&this.src!=='${mainFb}'.replace(/'/g,'')&&'${mainFb}'!=='eyewear-product.jpg'){this.dataset.fb='2';this.src='eyewear-product.jpg';}"
@@ -257,7 +314,9 @@
               src="${hasAlt ? altImg : mainImg}"
               alt="${displayTitle} Alternate Perspective"
               class="img-alt"
-              style="${hasAlt ? '' : 'display:none;'}"
+              ${normAlt.isOpium ? `data-norm-fixed="${normAlt.fixed ? '1' : '0'}"` : ''}
+              style="${altStyleAttr}${hasAlt ? '' : 'display:none;'}"
+              ${altOnLoad}
               loading="lazy"
               decoding="async"
               onerror="this.style.display='none'; const pm = this.previousElementSibling; if(pm){ pm.classList.remove('has-alt'); pm.classList.add('no-alt'); }"
@@ -341,12 +400,14 @@
 
     if (mainImg) {
       mainImg.dataset.fb = '';
+      applyOpiumNormAttrs(mainImg, nextVar, primarySrc);
       mainImg.src = primarySrc;
       mainImg.classList.toggle('has-alt', hasAlt);
       mainImg.classList.toggle('no-alt', !hasAlt);
     }
     if (altImg) {
       if (hasAlt) {
+        applyOpiumNormAttrs(altImg, nextVar, altSrc);
         altImg.src = altSrc;
         altImg.style.display = '';
       } else {
@@ -476,6 +537,8 @@
     getSwatchesForProduct,
     renderGridCards,
     selectCardVariant,
+    normalizeLoadedImg,
+    getOpiumFrameNorm,
     toggleFilterPanel,
     setGridLayout,
     updateCartUI,
