@@ -169562,7 +169562,100 @@
       "origin": "Curated by EYE CARE",
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
-    "description": "Moose Full Rim Oval Sunglass crafted in high-grade lightweight materials with UV400 protection. Finished in Purple / Silver (Small • 50mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee."
+    "description": "Moose Full Rim Oval Sunglass crafted in high-grade lightweight materials with UV400 protection. Finished in Purple / Silver (Small • 50mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee.",
+    "variants": [
+      {
+        "id": 3208,
+        "sku": "OP-10313-C04",
+        "shopifyHandle": "op-10313-c04-moose-purple-women",
+        "color": "Purple / Silver",
+        "primaryColor": "Purple / Silver",
+        "colorCode": "C04",
+        "size": "Small",
+        "price": 3192,
+        "formattedPrice": "₹3,192",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10313-C04-54-2.jpg?v=1741774241",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10313-C04-M.jpg?v=1741774241",
+        "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10313-C04-54-2.jpg?v=1741774241",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10313-C04-54-2.jpg?v=1741774241",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10313-C04-M.jpg?v=1741774241"
+        ],
+        "inStock": false,
+        "isInquire": true,
+        "title": "Moose Full Rim Oval Sunglass",
+        "brand": "OPIUM",
+        "modelCode": "OP-10313"
+      },
+      {
+        "id": 3516,
+        "parentModelId": 3208,
+        "shopifyId": "gid://shopify/Product/15636061159501",
+        "variantId": "gid://shopify/ProductVariant/68568576065613",
+        "title": "Moose Full Rim Oval Sunglass",
+        "brand": "OPIUM",
+        "brandSlug": "opium",
+        "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+        "sectionCategory": "Essentials",
+        "category": "Sunglasses",
+        "productType": "Sunglasses",
+        "gender": "Women",
+        "shape": "Round",
+        "modelCode": "OP-10313",
+        "colorCode": "C01",
+        "color": "Black / Grey",
+        "primaryColor": "Black / Grey",
+        "size": "Small",
+        "sku": "OP-10313-C01",
+        "shopifyHandle": "op-10313-c01-moose-grey-women",
+        "productUrl": "https://www.opiumeyewear.com/products/op-10313-c01-moose-grey-women",
+        "price": 4190,
+        "mrp": 4190,
+        "compareAtPrice": null,
+        "formattedPrice": "₹4,190",
+        "formattedMrp": "₹4,190",
+        "discountBadge": "",
+        "stock": "in stock",
+        "stockStatus": "In Stock",
+        "inStock": true,
+        "isInquire": false,
+        "hasInquireTag": false,
+        "availableForSale": true,
+        "quantityAvailable": 1,
+        "tags": [
+          "OPIUM",
+          "Essentials",
+          "Sunglasses",
+          "Round",
+          "Women",
+          "Black",
+          "OP-10313"
+        ],
+        "badges": [
+          "UV400"
+        ],
+        "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10313-C01-54-2.jpg?v=1798271508",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10313-C01-M.jpg?v=1798271508",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10313-C01-54-2.jpg?v=1798271508",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10313-C01-M.jpg?v=1798271508",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10313-C01-54-1_c596334e-6a1b-4e58-ad26-d926a84b6c04.jpg?v=1798271508",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10313-C01-54-5.jpg?v=1798271508",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10313-C01-54-6.jpg?v=1798271508"
+        ],
+        "specs": {
+          "modelCode": "OP-10313",
+          "material": "Sculpted Bio-Acetate & Optical Alloy",
+          "lensTech": "100% UV400 Sun Protection",
+          "shape": "Oval",
+          "sizing": "50-18-145 mm",
+          "weight": "30 grams",
+          "origin": "Curated by EYE CARE",
+          "warranty": "Official Brand Warranty & Authenticity Guarantee"
+        },
+        "description": "Moose Full Rim Oval Sunglass crafted in high-grade lightweight materials with UV400 protection. Finished in Black frame / Grey lens (Small • 50mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee."
+      }
+    ]
   },
   {
     "id": 3209,
