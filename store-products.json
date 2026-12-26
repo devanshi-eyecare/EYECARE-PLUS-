@@ -207395,5 +207395,68 @@
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
     "description": "The OPIUM OP-10311 features a sleek, geometric silver metal frame paired with deep purple-tinted UV-protection lenses and translucent grey temple tips for a crisp, contemporary look. Finished with adjustable nose pads for lightweight all-day comfort and curated under EYE CARE Essentials with official brand authenticity."
+  },
+  {
+    "id": 3517,
+    "shopifyId": "gid://shopify/Product/15636336607309",
+    "variantId": "gid://shopify/ProductVariant/68570080444493",
+    "title": "OPIUM Sonic Unisex UV Protection Hexa Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Unisex",
+    "shape": "Geometric",
+    "modelCode": "OP-10248",
+    "colorCode": "C01",
+    "color": "Gold frame / Brown Gradient lens",
+    "primaryColor": "Gold frame / Brown Gradient lens",
+    "size": "Small",
+    "sku": "OP-10248-C01",
+    "shopifyHandle": "opium-sonic-unisex-uv-proctection-hexa-sunglasses",
+    "price": 3290,
+    "mrp": 3290,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,290",
+    "formattedMrp": "₹3,290",
+    "discountBadge": "",
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Hexagon",
+      "Unisex",
+      "OP-10248"
+    ],
+    "badges": [
+      "UV400"
+    ],
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10248-C01-1.avif?v=1798273086",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10248-C01-2.avif?v=1798273086",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10248-C01-1.avif?v=1798273086",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10248-C01-2.avif?v=1798273086",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10248-C01.avif?v=1798273084"
+    ],
+    "specs": {
+      "modelCode": "OP-10248-C01",
+      "material": "Lightweight Geometric Metal Frame",
+      "lensTech": "Brown Gradient UV400 Protection",
+      "shape": "Hexagon",
+      "sizing": "Small (50-18-145 mm)",
+      "weight": "28 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "OPIUM Sonic Unisex UV Protection Hexa Sunglasses crafted in a lightweight gold-toned geometric metal frame with smooth brown-tinted UV-protection gradient lenses for crisp, all-day comfort. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
   }
 ]
