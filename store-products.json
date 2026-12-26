@@ -207503,14 +207503,14 @@
     "badges": [
       "UV PROTECTION"
     ],
-    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_04-2100.jpg?v=1798289880",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_01-2100.jpg?v=1798289881",
+    "mainImage": "assets/opium/op-10314-c03-1.png",
+    "hoverImage": "assets/opium/op-10314-c03-2.png",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_04-2100.jpg?v=1798289880",
-      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_01-2100.jpg?v=1798289881",
-      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_02-2100.jpg?v=1798289881",
-      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_03-2100.jpg?v=1798289881",
-      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/1000015582832_06-2100.jpg?v=1798289881"
+      "assets/opium/op-10314-c03-1.png",
+      "assets/opium/op-10314-c03-2.png",
+      "assets/opium/op-10314-c03-3.png",
+      "assets/opium/op-10314-c03-4.png",
+      "assets/opium/op-10314-c03-5.png"
     ],
     "specs": {
       "modelCode": "OP-10314-C03",
