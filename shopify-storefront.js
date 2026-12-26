@@ -705,8 +705,41 @@
       const hit = arr.find(p => String(p.id) === String(pid) || String(p.shopifyId) === String(pid));
       if (hit) return hit;
     }
+    for (const arr of collections) {
+      for (const p of arr) {
+        if (p && Array.isArray(p.variants)) {
+          const vHit = p.variants.find(v => v && (String(v.id) === String(pid) || String(v.shopifyId) === String(pid)));
+          if (vHit) return { ...p, ...v, variants: p.variants };
+        }
+      }
+    }
     return null;
   }
+
+  // Register non-top-level nested Opium variants (e.g. merged OP-10401 Pink/Gold) for category.html swatches & product.html?id=... without creating duplicate cards
+  (function registerNestedCatalogVariants() {
+    try {
+      const path = (root.location && root.location.pathname) || '';
+      if (/rosvin-bugs/i.test(path)) return;
+      const isDetailOrCat = /\/(?:category|product)(?:\.html)?\/?$/i.test(path) || /[?&](?:id|brand|cat)=/i.test((root.location && root.location.search) || '');
+      if (!isDetailOrCat) return;
+      const opiumArr = Array.isArray(root.OPIUM_PRODUCTS) ? root.OPIUM_PRODUCTS : [];
+      if (!opiumArr.length) return;
+      if (!Array.isArray(root.ROSVIN_BUGS_VARIANTS)) root.ROSVIN_BUGS_VARIANTS = [];
+      const topIds = new Set(opiumArr.map(x => String(x && x.id)));
+      const existing = new Set(root.ROSVIN_BUGS_VARIANTS.map(x => String(x && x.id)));
+      opiumArr.forEach(p => {
+        if (p && Array.isArray(p.variants) && p.variants.length > 1) {
+          p.variants.forEach(v => {
+            if (v && v.id !== undefined && !topIds.has(String(v.id)) && !existing.has(String(v.id))) {
+              existing.add(String(v.id));
+              root.ROSVIN_BUGS_VARIANTS.push({ ...p, ...v, variants: p.variants });
+            }
+          });
+        }
+      });
+    } catch (_) {}
+  })();
 
   /**
    * Synchronizes rendered product cards on the page against fresh uncached Shopify Storefront data.
