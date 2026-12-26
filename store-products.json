@@ -190174,6 +190174,9 @@
   },
   {
     "id": 3372,
+    "parentModelId": 3372,
+    "shopifyId": "gid://shopify/Product/15625609871437",
+    "variantId": "gid://shopify/ProductVariant/68524196298829",
     "title": "OPIUM Zara Women Cat Eye Polarized & Uv Protection Sunglasses",
     "brand": "OPIUM",
     "brandSlug": "opium",
@@ -190197,30 +190200,29 @@
     "formattedPrice": "₹4,290",
     "formattedMrp": "₹4,290",
     "discountBadge": "",
-    "stock": "inquire now",
-    "stockStatus": "Inquire Now",
-    "inStock": false,
-    "isInquire": true,
-    "hasInquireTag": true,
-    "availableForSale": false,
-    "quantityAvailable": 0,
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
     "tags": [
       "OPIUM",
       "Essentials",
       "Sunglasses",
       "Cat Eye",
       "Women",
-      "inquire-now",
       "Polarized"
     ],
     "badges": [
       "POLARIZED"
     ],
-    "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10502-C04-56-1.jpg?v=1787119022",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10502-C04-56-4.jpg?v=1787119022",
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-1.jpg?v=1797949970",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-4.jpg?v=1797949970",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10502-C04-56-1.jpg?v=1787119022",
-      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-10502-C04-56-4.jpg?v=1787119022"
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-1.jpg?v=1797949970",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-4.jpg?v=1797949970"
     ],
     "specs": {
       "modelCode": "OP-10502",
@@ -190232,7 +190234,139 @@
       "origin": "Curated by EYE CARE",
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
-    "description": "OPIUM Zara Women Cat Eye Polarized & Uv Protection Sunglasses crafted in high-grade lightweight materials with UV400 protection. Finished in Grey / Silver (Medium • 56mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee."
+    "description": "OPIUM Zara Women Cat Eye Polarized & Uv Protection Sunglasses crafted in high-grade lightweight materials with UV400 protection. Finished in Grey / Silver (Medium • 56mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee.",
+    "variants": [
+      {
+        "id": 3372,
+        "parentModelId": 3372,
+        "shopifyId": "gid://shopify/Product/15625609871437",
+        "variantId": "gid://shopify/ProductVariant/68524196298829",
+        "title": "OPIUM Zara Women Cat Eye Polarized & Uv Protection Sunglasses",
+        "brand": "OPIUM",
+        "brandSlug": "opium",
+        "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+        "sectionCategory": "Essentials",
+        "category": "Sunglasses",
+        "productType": "Sunglasses",
+        "gender": "Women",
+        "shape": "Cat Eye",
+        "modelCode": "OP-10502",
+        "colorCode": "C04",
+        "color": "Grey / Silver",
+        "primaryColor": "Grey / Silver",
+        "size": "Medium",
+        "sku": "OP-10502-C04-56",
+        "shopifyHandle": "op-10502-c04-56-opium-zara-women-cat-eye-polarized-and-uv-protection-sunglasses",
+        "productUrl": "https://www.opiumeyewear.com/products/op-10502-c04-56-opium-zara-women-cat-eye-polarized-and-uv-protection-sunglasses",
+        "price": 4290,
+        "mrp": 4290,
+        "compareAtPrice": null,
+        "formattedPrice": "₹4,290",
+        "formattedMrp": "₹4,290",
+        "discountBadge": "",
+        "stock": "in stock",
+        "stockStatus": "In Stock",
+        "inStock": true,
+        "isInquire": false,
+        "hasInquireTag": false,
+        "availableForSale": true,
+        "quantityAvailable": 1,
+        "tags": [
+          "OPIUM",
+          "Essentials",
+          "Sunglasses",
+          "Cat Eye",
+          "Women",
+          "Polarized"
+        ],
+        "badges": [
+          "POLARIZED"
+        ],
+        "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-1.jpg?v=1797949970",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-4.jpg?v=1797949970",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-1.jpg?v=1797949970",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C04-56-4.jpg?v=1797949970"
+        ],
+        "specs": {
+          "modelCode": "OP-10502",
+          "material": "Sculpted Bio-Acetate & Optical Alloy",
+          "lensTech": "Polarized UV400 Protective Optics",
+          "shape": "Cat Eye",
+          "sizing": "56-18-145 mm",
+          "weight": "32 grams",
+          "origin": "Curated by EYE CARE",
+          "warranty": "Official Brand Warranty & Authenticity Guarantee"
+        },
+        "description": "OPIUM Zara Women Cat Eye Polarized & Uv Protection Sunglasses crafted in high-grade lightweight materials with UV400 protection. Finished in Grey / Silver (Medium • 56mm) and curated under EYE CARE Essentials with official 100% authenticity guarantee."
+      },
+      {
+        "id": 3519,
+        "parentModelId": 3372,
+        "shopifyId": "gid://shopify/Product/15637380464717",
+        "variantId": "gid://shopify/ProductVariant/68573174956109",
+        "title": "OPIUM Zara Women Cat Eye Polarized & Uv Protection Sunglasses",
+        "brand": "OPIUM",
+        "brandSlug": "opium",
+        "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+        "sectionCategory": "Essentials",
+        "category": "Sunglasses",
+        "productType": "Sunglasses",
+        "gender": "Women",
+        "shape": "Cat Eye",
+        "modelCode": "OP-10502",
+        "colorCode": "C03",
+        "color": "Pink / Gold",
+        "primaryColor": "Pink / Gold",
+        "size": "Medium",
+        "sku": "OP-10502-C03-56",
+        "shopifyHandle": "opium-zara-women-cat-eye-polarized-uv-protection-sunglasses",
+        "productUrl": "https://www.opiumeyewear.com/products/op-10502-c03-56-opium-zara-women-cat-eye-polarized-uv-protection-sunglasses",
+        "price": 4290,
+        "mrp": 4290,
+        "compareAtPrice": null,
+        "formattedPrice": "₹4,290",
+        "formattedMrp": "₹4,290",
+        "discountBadge": "",
+        "stock": "in stock",
+        "stockStatus": "In Stock",
+        "inStock": true,
+        "isInquire": false,
+        "hasInquireTag": false,
+        "availableForSale": true,
+        "quantityAvailable": 1,
+        "tags": [
+          "OPIUM",
+          "Essentials",
+          "Sunglasses",
+          "Cat Eye",
+          "Women",
+          "Polarized"
+        ],
+        "badges": [
+          "POLARIZED"
+        ],
+        "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56.avif?v=1798292697",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-4.avif?v=1798292697",
+        "images": [
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56.avif?v=1798292697",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-5.avif?v=1798292697",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-4.avif?v=1798292697",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-1.avif?v=1798292696"
+        ],
+        "specs": {
+          "modelCode": "OP-10502-C03",
+          "material": "Lightweight Gold-Toned Metal Frame",
+          "lensTech": "Polarized Pink Gradient UV400 Optics",
+          "shape": "Cat Eye",
+          "sizing": "56-18-145 mm",
+          "weight": "32 grams",
+          "origin": "Curated by EYE CARE",
+          "warranty": "Official Brand Warranty & Authenticity Guarantee"
+        },
+        "description": "OPIUM Zara Women Cat Eye Polarized & Uv Protection Sunglasses crafted in a lightweight gold-toned metal cat-eye frame paired with polarized pink gradient UV400 lenses for crisp glare reduction and all-day comfort. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
+      }
+    ]
   },
   {
     "id": 3373,
