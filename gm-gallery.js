@@ -4,6 +4,7 @@
   const WISHLIST_KEY = 'ec_wishlist';
   const activeVariantByCardId = new Map();
   let variantLookupById = new Map();
+  let pdpReachableIdSet = new Set();
   let siblingsByModelKey = new Map();
 
   function formatHighResUrl(url) {
@@ -169,11 +170,13 @@
 
   function registerCatalog(products, extraVariants) {
     variantLookupById = new Map();
+    pdpReachableIdSet = new Set();
     siblingsByModelKey = new Map();
     const list = Array.isArray(products) ? products : [];
     const extras = Array.isArray(extraVariants) ? extraVariants : [];
 
     list.forEach(p => {
+      pdpReachableIdSet.add(String(p.id));
       variantLookupById.set(String(p.id), p);
       const mc = String(p.modelCode || '').trim().toUpperCase();
       if (mc) {
@@ -190,7 +193,10 @@
       }
     });
     extras.forEach(v => {
-      if (v && v.id !== undefined) variantLookupById.set(String(v.id), v);
+      if (v && v.id !== undefined) {
+        pdpReachableIdSet.add(String(v.id));
+        variantLookupById.set(String(v.id), v);
+      }
     });
   }
 
@@ -237,6 +243,14 @@
       return { isOpium: true, fixed: true, scale: 1.56, tx: '1.7%', ty: '-2.8%' };
     }
     if (sku.startsWith('OP-10248-C01')) return { isOpium: true, fixed: true, scale: 1.65, tx: '-0.7%', ty: '-1.1%' };
+    if (sku.startsWith('OP-10185-C02')) {
+      if (u.includes('OP-10185-C02-53-1')) return { isOpium: true, fixed: true, scale: 1.51, tx: '0%', ty: '0%' };
+      return { isOpium: true, fixed: true, scale: 1.49, tx: '0%', ty: '0%' };
+    }
+    if (sku.startsWith('OP-10185-C03')) {
+      if (u.includes('OP-10185-C03-53-1')) return { isOpium: true, fixed: true, scale: 1.53, tx: '0.2%', ty: '0.4%' };
+      return { isOpium: true, fixed: true, scale: 1.49, tx: '0.2%', ty: '1.2%' };
+    }
     if (mc === 'OP-10247') return { isOpium: true, fixed: true, scale: 1.66, tx: '-0.7%', ty: '-1.2%' };
     if (mc === 'OP-10313') return { isOpium: true, fixed: true, scale: 1.40, tx: '0%', ty: '0%' };
     return { isOpium: true, fixed: false, scale: 1, tx: '0%', ty: '0%' };
@@ -428,12 +442,13 @@
     const statusEl = document.getElementById(`gm-status-${baseId}`);
     const titleText = formatMinimalTitle(nextVar);
 
+    const pdpId = pdpReachableIdSet.has(String(nextVar.id)) ? nextVar.id : baseId;
     if (stageLink) {
-      stageLink.href = `product.html?id=${nextVar.id}`;
+      stageLink.href = `product.html?id=${pdpId}`;
       stageLink.title = titleText;
     }
     if (titleLink) {
-      titleLink.href = `product.html?id=${nextVar.id}`;
+      titleLink.href = `product.html?id=${pdpId}`;
       titleLink.textContent = titleText;
       titleLink.title = titleText;
     }
