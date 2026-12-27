@@ -228,8 +228,14 @@
     if (sku.startsWith('OP-10401-C03')) return { isOpium: true, fixed: true, scale: 1.43, tx: '0%', ty: '0%' };
     if (sku.startsWith('OP-10401-C04')) return { isOpium: true, fixed: true, scale: 1.39, tx: '0%', ty: '0%' };
     if (sku.startsWith('OP-10502-C04')) return { isOpium: true, fixed: true, scale: 1.42, tx: '0.1%', ty: '0.3%' };
-    if (sku.startsWith('OP-10502-C03')) return { isOpium: true, fixed: true, scale: 1.42, tx: '0.2%', ty: '0.1%' };
-    if (sku.startsWith('OP-10311-C03')) return { isOpium: true, fixed: true, scale: 1.56, tx: '1.7%', ty: '-2.8%' };
+    if (sku.startsWith('OP-10502-C03')) {
+      if (u.includes('OP-10502-C03-56-1')) return { isOpium: true, fixed: true, scale: 1.47, tx: '0.1%', ty: '0.3%' };
+      return { isOpium: true, fixed: true, scale: 1.42, tx: '0.2%', ty: '0.1%' };
+    }
+    if (sku.startsWith('OP-10311-C03')) {
+      if (u.includes('OP-10311-C03-49-2')) return { isOpium: true, fixed: true, scale: 1.62, tx: '0.3%', ty: '2.8%', clip: 'inset(0 22.3% 0 21.875%)' };
+      return { isOpium: true, fixed: true, scale: 1.56, tx: '1.7%', ty: '-2.8%' };
+    }
     if (sku.startsWith('OP-10248-C01')) return { isOpium: true, fixed: true, scale: 1.65, tx: '-0.7%', ty: '-1.1%' };
     if (mc === 'OP-10247') return { isOpium: true, fixed: true, scale: 1.66, tx: '-0.7%', ty: '-1.2%' };
     if (mc === 'OP-10313') return { isOpium: true, fixed: true, scale: 1.40, tx: '0%', ty: '0%' };
@@ -257,6 +263,7 @@
     imgEl.style.setProperty('--frame-scale', String(norm.scale));
     imgEl.style.setProperty('--frame-tx', norm.tx);
     imgEl.style.setProperty('--frame-ty', norm.ty);
+    imgEl.style.clipPath = norm.clip || '';
     if (!norm.fixed && imgEl.complete && imgEl.naturalWidth) {
       normalizeLoadedImg(imgEl);
     }
@@ -291,8 +298,8 @@
       const normMain = getOpiumFrameNorm(p, mainImg);
       const normAlt = getOpiumFrameNorm(p, hasAlt ? altImg : mainImg);
       const stageExtraCls = normMain.isOpium ? 'is-opium-stage' : '';
-      const mainStyleAttr = normMain.isOpium ? `style="--frame-scale:${normMain.scale};--frame-tx:${normMain.tx};--frame-ty:${normMain.ty};"` : '';
-      const altStyleAttr = normAlt.isOpium ? `--frame-scale:${normAlt.scale};--frame-tx:${normAlt.tx};--frame-ty:${normAlt.ty};` : '';
+      const mainStyleAttr = normMain.isOpium ? `style="--frame-scale:${normMain.scale};--frame-tx:${normMain.tx};--frame-ty:${normMain.ty};${normMain.clip ? 'clip-path:' + normMain.clip + ';' : ''}"` : '';
+      const altStyleAttr = normAlt.isOpium ? `--frame-scale:${normAlt.scale};--frame-tx:${normAlt.tx};--frame-ty:${normAlt.ty};${normAlt.clip ? 'clip-path:' + normAlt.clip + ';' : ''}` : '';
       const mainOnLoad = normMain.isOpium ? 'onload="EyecareGallery.normalizeLoadedImg(this)"' : '';
       const altOnLoad = normAlt.isOpium ? 'onload="EyecareGallery.normalizeLoadedImg(this)"' : '';
 

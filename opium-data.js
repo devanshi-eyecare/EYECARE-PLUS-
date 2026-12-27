@@ -6651,14 +6651,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
       },
       {
         "id": 3076,
@@ -6670,14 +6671,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
       },
       {
         "id": 3179,
@@ -9956,11 +9958,11 @@
     "badges": [
       "UV400"
     ],
-    "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+    "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
-      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355"
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
     ],
     "specs": {
       "modelCode": "OP-2777",
@@ -10003,14 +10005,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
       },
       {
         "id": 3076,
@@ -10022,14 +10025,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
       },
       {
         "id": 3179,
@@ -10114,11 +10118,11 @@
     "badges": [
       "UV400"
     ],
-    "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+    "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
-      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341"
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+      "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
     ],
     "specs": {
       "modelCode": "OP-2777",
@@ -10161,14 +10165,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
       },
       {
         "id": 3076,
@@ -10180,14 +10185,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
       },
       {
         "id": 3179,
@@ -10831,11 +10837,11 @@
     "badges": [
       "UV400"
     ],
-    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-4.avif?v=1798268716",
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-1.avif?v=1798268716",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
       "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-1.avif?v=1798268716",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
       "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-4.avif?v=1798268716",
       "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-5.avif?v=1798268716",
       "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03.avif?v=1798268716"
@@ -10898,11 +10904,11 @@
         "badges": [
           "UV400"
         ],
-        "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-4.avif?v=1798268716",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-1.avif?v=1798268716",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
           "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-1.avif?v=1798268716",
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57.avif?v=1798268715",
           "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-4.avif?v=1798268716",
           "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03-57-5.avif?v=1798268716",
           "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10401-C03.avif?v=1798268716"
@@ -22889,14 +22895,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
       },
       {
         "id": 3076,
@@ -22908,14 +22915,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
       },
       {
         "id": 3179,
@@ -47453,13 +47461,13 @@
         "badges": [
           "POLARIZED"
         ],
-        "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56.avif?v=1798292697",
-        "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-4.avif?v=1798292697",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-1.avif?v=1798292696",
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56.avif?v=1798292697",
         "images": [
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-1.avif?v=1798292696",
           "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56.avif?v=1798292697",
           "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-5.avif?v=1798292697",
-          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-4.avif?v=1798292697",
-          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-1.avif?v=1798292696"
+          "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10502-C03-56-4.avif?v=1798292697"
         ],
         "specs": {
           "modelCode": "OP-10502-C03",
@@ -52258,14 +52266,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55-2A.jpg?v=1775715355",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C02-55.jpg?v=1775715355"
       },
       {
         "id": 3076,
@@ -52277,14 +52286,15 @@
         "size": "Large",
         "price": 5590,
         "formattedPrice": "₹5,590",
-        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
+        "mainImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
         "image": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
         "images": [
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341",
-          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341"
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55-2A.jpg?v=1775715341",
+          "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
         ],
         "inStock": false,
-        "isInquire": true
+        "isInquire": true,
+        "hoverImage": "https://cdn.shopify.com/s/files/1/0613/5188/7027/files/OP-2777-C01-55.jpg?v=1775715341"
       },
       {
         "id": 3179,
@@ -64555,11 +64565,11 @@
     "badges": [
       "CAT. 2 UV PROTECTION"
     ],
-    "mainImage": "assets/opium/op-10311-c02-1.png",
-    "hoverImage": "assets/opium/op-10311-c02-2.png",
+    "mainImage": "assets/opium/op-10311-c02-2.png",
+    "hoverImage": "assets/opium/op-10311-c02-1.png",
     "images": [
-      "assets/opium/op-10311-c02-1.png",
-      "assets/opium/op-10311-c02-2.png"
+      "assets/opium/op-10311-c02-2.png",
+      "assets/opium/op-10311-c02-1.png"
     ],
     "specs": {
       "modelCode": "OP-10311",
@@ -64617,11 +64627,11 @@
     "badges": [
       "UV PROTECTION"
     ],
-    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-1_0566a131-16ab-4e45-9fb2-336604ea0332.avif?v=1798271127",
-    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-2.avif?v=1798271127",
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-2.avif?v=1798271127",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-1_0566a131-16ab-4e45-9fb2-336604ea0332.avif?v=1798271127",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-1_0566a131-16ab-4e45-9fb2-336604ea0332.avif?v=1798271127",
       "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-2.avif?v=1798271127",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-1_0566a131-16ab-4e45-9fb2-336604ea0332.avif?v=1798271127",
       "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-5.avif?v=1798271126",
       "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10311-C03-49-6.avif?v=1798271127"
     ],
@@ -64810,11 +64820,11 @@
       "UV PROTECTED",
       "CAT. 2"
     ],
-    "mainImage": "assets/opium/op-10503-c03-1.png",
-    "hoverImage": "assets/opium/op-10503-c03-2.png",
+    "mainImage": "assets/opium/op-10503-c03-2.png",
+    "hoverImage": "assets/opium/op-10503-c03-1.png",
     "images": [
-      "assets/opium/op-10503-c03-1.png",
       "assets/opium/op-10503-c03-2.png",
+      "assets/opium/op-10503-c03-1.png",
       "assets/opium/op-10503-c03-3.png",
       "assets/opium/op-10503-c03-4.png",
       "assets/opium/op-10503-c03-5.png",
