@@ -207928,5 +207928,71 @@
         "description": "OPIUM Glitz Women's UV Protection Hexa Sunglasses featuring a sleek dark-metal hexagonal frame paired with dark grey-tinted UV-protection lenses (53 mm) for sharp style and comfortable all-day wear. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
       }
     ]
+  },
+  {
+    "id": 3523,
+    "parentModelId": 3523,
+    "shopifyId": "gid://shopify/Product/15639228350541",
+    "variantId": "gid://shopify/ProductVariant/68580325195853",
+    "title": "OPIUM Eden Unisex Polarized & UV Protection Hexa Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Unisex",
+    "shape": "Hexagonal",
+    "modelCode": "OP-1874",
+    "colorCode": "C03",
+    "color": "Olive Green",
+    "primaryColor": "Olive Green",
+    "size": "Medium",
+    "sku": "OP-1874-C03",
+    "shopifyHandle": "opium-eden-unisex-polarized-uv-protection-hexa-sunglasses",
+    "productUrl": "https://www.opiumeyewear.com/products/opium-eden-unisex-polarized-uv-protection-hexa-sunglasses",
+    "price": 2990,
+    "mrp": 2990,
+    "compareAtPrice": null,
+    "formattedPrice": "₹2,990",
+    "formattedMrp": "₹2,990",
+    "discountBadge": "",
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Hexagonal",
+      "Unisex",
+      "Polarized"
+    ],
+    "badges": [
+      "POLARIZED"
+    ],
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-1874-C03-52-1.avif?v=1798359526",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-1874-C03-52.avif?v=1798359526",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-1874-C03-52-1.avif?v=1798359526",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-1874-C03-52.avif?v=1798359526",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-1874-C03-52-3.avif?v=1798359526",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-1874-C03-52-2.avif?v=1798359525"
+    ],
+    "specs": {
+      "modelCode": "OP-1874-C03",
+      "material": "Translucent Acetate & Optical Alloy Temples",
+      "lensTech": "Green Polarized UV400 Protective Optics",
+      "shape": "Hexagonal",
+      "sizing": "52 mm",
+      "weight": "29 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "OPIUM Eden Unisex Polarized & UV Protection Hexa Sunglasses featuring a translucent olive-green hexagonal frame paired with green polarized UV400 lenses (52 mm) for sharp glare reduction and comfortable all-day wear. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
   }
 ]

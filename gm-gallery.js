@@ -251,6 +251,10 @@
       if (u.includes('OP-10185-C03-53-1')) return { isOpium: true, fixed: true, scale: 1.53, tx: '0.2%', ty: '0.4%' };
       return { isOpium: true, fixed: true, scale: 1.49, tx: '0.2%', ty: '1.2%' };
     }
+    if (sku.startsWith('OP-1874-C03')) {
+      if (u.includes('OP-1874-C03-52-1')) return { isOpium: true, fixed: true, scale: 1.88, tx: '0.1%', ty: '-1.2%' };
+      return { isOpium: true, fixed: true, scale: 1.73, tx: '0.1%', ty: '-0.1%' };
+    }
     if (mc === 'OP-10247') return { isOpium: true, fixed: true, scale: 1.66, tx: '-0.7%', ty: '-1.2%' };
     if (mc === 'OP-10313') return { isOpium: true, fixed: true, scale: 1.40, tx: '0%', ty: '0%' };
     return { isOpium: true, fixed: false, scale: 1, tx: '0%', ty: '0%' };
