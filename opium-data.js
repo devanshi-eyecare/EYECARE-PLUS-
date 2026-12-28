@@ -65101,6 +65101,69 @@
       "warranty": "Official Brand Warranty & Authenticity Guarantee"
     },
     "description": "OPIUM Eden Unisex Polarized & UV Protection Hexa Sunglasses featuring a translucent olive-green hexagonal frame paired with green polarized UV400 lenses (52 mm) for sharp glare reduction and comfortable all-day wear. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
+  },
+  {
+    "id": 3524,
+    "parentModelId": 3524,
+    "shopifyId": "gid://shopify/Product/15639272882253",
+    "variantId": "gid://shopify/ProductVariant/68580382605389",
+    "title": "OPIUM Esme Women's UV Protection Hexa Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Women",
+    "shape": "Hexagonal",
+    "modelCode": "OP-10190",
+    "colorCode": "C04",
+    "color": "Gun Metal / Purple Gradient",
+    "primaryColor": "Gun Metal / Purple Gradient",
+    "size": "Medium",
+    "sku": "OP-10190-C04-57",
+    "shopifyHandle": "opium-esme-womens-uv-protection-hexa-sunglasses",
+    "productUrl": "https://www.opiumeyewear.com/products/op-10190-c04-57-opium-esme-womens-uv-protection-hexa-sunglasses",
+    "price": 3990,
+    "mrp": 3990,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,990",
+    "formattedMrp": "₹3,990",
+    "discountBadge": "",
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Hexagonal",
+      "Women"
+    ],
+    "badges": [],
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10190-C04-57-1.avif?v=1798359980",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10190-C04-57.avif?v=1798359980",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10190-C04-57-1.avif?v=1798359980",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10190-C04-57.avif?v=1798359980",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10190-C04-57-3.avif?v=1798359979",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10190-C04-57-2.avif?v=1798359980"
+    ],
+    "specs": {
+      "modelCode": "OP-10190-C04",
+      "material": "Lightweight Gun Metal Wire Frame",
+      "lensTech": "Purple Gradient UV400 Protective Optics",
+      "shape": "Hexagonal",
+      "sizing": "57 mm",
+      "weight": "28 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "OPIUM Esme Women's UV Protection Hexa Sunglasses featuring a sleek gunmetal-toned metal hexagonal frame paired with purple gradient UV-protection lenses and adjustable nose pads (57 mm) for refined style and comfortable, all-day wear. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
