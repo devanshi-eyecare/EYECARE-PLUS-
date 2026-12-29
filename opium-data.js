@@ -65364,6 +65364,72 @@
         "description": "OPIUM Luma Women Polarized & UV Protection Butterfly Sunglasses featuring a translucent navy-blue butterfly frame accented with sleek gold-toned temple inlays and warm brown polarized UV400 lenses (53-18-141 mm) for crisp glare reduction and all-day comfort. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
       }
     ]
+  },
+  {
+    "id": 3527,
+    "parentModelId": 3527,
+    "shopifyId": "gid://shopify/Product/15647394496589",
+    "variantId": "gid://shopify/ProductVariant/68613227577421",
+    "title": "Opium Rook Women Polarized & Uv Protection Cat Eye Sunglasses",
+    "brand": "OPIUM",
+    "brandSlug": "opium",
+    "collectionName": "EYE CARE Essentials • OPIUM Sunglasses",
+    "sectionCategory": "Essentials",
+    "category": "Sunglasses",
+    "productType": "Sunglasses",
+    "gender": "Women",
+    "shape": "Cat Eye",
+    "modelCode": "OP-10424",
+    "colorCode": "C02",
+    "color": "Dark Brown / Brown Tint",
+    "primaryColor": "Dark Brown / Brown Tint",
+    "size": "Medium",
+    "sku": "OP-10424-C02-54",
+    "shopifyHandle": "opium-rook-women-polarized-uv-protection-cat-eye-sunglasses",
+    "productUrl": "https://www.opiumeyewear.com/products/op-10424-c02-54-opium-rook-women-polarized-uv-protection-cat-eye-sunglasses",
+    "price": 3590,
+    "mrp": 3590,
+    "compareAtPrice": null,
+    "formattedPrice": "₹3,590",
+    "formattedMrp": "₹3,590",
+    "discountBadge": "",
+    "stock": "in stock",
+    "stockStatus": "In Stock",
+    "inStock": true,
+    "isInquire": false,
+    "hasInquireTag": false,
+    "availableForSale": true,
+    "quantityAvailable": 1,
+    "tags": [
+      "OPIUM",
+      "Essentials",
+      "Sunglasses",
+      "Cat Eye",
+      "Women",
+      "Polarized"
+    ],
+    "badges": [
+      "POLARIZED"
+    ],
+    "mainImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10424-C02-54-1.avif?v=1798526374",
+    "hoverImage": "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10424-C02-54.avif?v=1798526374",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10424-C02-54-1.avif?v=1798526374",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10424-C02-54.avif?v=1798526374",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10424-C02-54-5.avif?v=1798526373",
+      "https://cdn.shopify.com/s/files/1/0802/8592/5453/files/OP-10424-C02-54-4.avif?v=1798526374"
+    ],
+    "specs": {
+      "modelCode": "OP-10424-C02",
+      "material": "Sculpted Acetate & Metallic Hinge Accent",
+      "lensTech": "Brown Tinted Polarized UV400 Protective Optics",
+      "shape": "Cat Eye",
+      "sizing": "54-18-141 mm",
+      "weight": "31 grams",
+      "origin": "Curated by EYE CARE",
+      "warranty": "Official Brand Warranty & Authenticity Guarantee"
+    },
+    "description": "OPIUM Rook Women Polarized & UV Protection Cat Eye Sunglasses featuring a sleek dark brown frame paired with brown-tinted polarized UV400 lenses (54-18-141 mm) for crisp glare reduction and comfortable all-day wear. Curated under EYE CARE Essentials with official 100% authenticity guarantee."
   }
 ];
 })(typeof window !== 'undefined' ? window : globalThis);
