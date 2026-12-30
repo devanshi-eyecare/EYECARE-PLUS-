@@ -291,6 +291,18 @@
       if (u.includes('OP-10170-C01-59-1')) return { isOpium: true, fixed: true, scale: 1.47, tx: '0.2%', ty: '0.1%' };
       return { isOpium: true, fixed: true, scale: 1.43, tx: '0.7%', ty: '1.7%' };
     }
+    if (sku.startsWith('OP-1950-C01')) {
+      if (u.includes('OP-1950-C01-1')) return { isOpium: true, fixed: true, scale: 1.67, tx: '-0.1%', ty: '-0.1%' };
+      return { isOpium: true, fixed: true, scale: 1.55, tx: '0.1%', ty: '0%' };
+    }
+    if (sku.startsWith('OP-10076-C01')) {
+      if (u.includes('OP-10076-C01-1')) return { isOpium: true, fixed: true, scale: 1.78, tx: '0%', ty: '0%' };
+      return { isOpium: true, fixed: true, scale: 1.74, tx: '0%', ty: '0%' };
+    }
+    if (sku.startsWith('OP-10076-C02')) {
+      if (u.includes('OP-10076-C02-1')) return { isOpium: true, fixed: true, scale: 1.70, tx: '0.1%', ty: '0.1%' };
+      return { isOpium: true, fixed: true, scale: 1.68, tx: '0.1%', ty: '0.1%' };
+    }
     if (mc === 'OP-10247') return { isOpium: true, fixed: true, scale: 1.66, tx: '-0.7%', ty: '-1.2%' };
     if (mc === 'OP-10313') return { isOpium: true, fixed: true, scale: 1.40, tx: '0%', ty: '0%' };
     return { isOpium: true, fixed: false, scale: 1, tx: '0%', ty: '0%' };
