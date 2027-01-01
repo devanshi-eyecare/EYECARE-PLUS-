@@ -197,7 +197,7 @@
   <script src="lib/swiper-bundle.min.js" defer></script>
   <script src="lib/gsap.min.js" defer></script>
   <script src="lib/ScrollTrigger.min.js" defer></script>
-  <link rel="stylesheet" href="style.css?v=v15_translucent_dropdowns" />
+  <link rel="stylesheet" href="style.css?v=v16_mobile_drawer" />
   <link rel="stylesheet" href="showroom-rotunda.css" />
   <link rel="stylesheet" href="assets/circular-grid/circular-grid.css?v=v15_brand_routing" />
   <link rel="stylesheet" href="assets/mobile-hero/mobile-hero.css?v=v6_edge_to_edge" />
@@ -644,194 +644,203 @@
   </div>
 
   <!-- Slide-out Luxury Mobile Navigation Drawer -->
-  <div id="mobileMenuDrawer" class="fixed inset-0 z-50 pointer-events-none transition-opacity duration-300 opacity-0">
+  <div id="mobileMenuDrawer" class="fixed inset-0 h-[100dvh] z-50 pointer-events-none transition-opacity duration-300 opacity-0">
     <div id="mobileMenuBackdrop" onclick="toggleMobileMenu()" class="absolute inset-0 bg-black/60 backdrop-blur-sm">
     </div>
     <div
-      class="absolute top-0 right-0 h-full w-[82vw] max-w-xs bg-white text-slate-900 border-l border-slate-200 p-6 flex flex-col justify-between shadow-2xl transform translate-x-full transition-transform duration-300 pointer-events-auto"
+      class="fixed inset-y-0 right-0 h-[100dvh] w-[82vw] max-w-xs bg-white text-slate-900 border-l border-slate-200 p-6 flex flex-col shadow-2xl transform translate-x-full transition-transform duration-300 pointer-events-auto overflow-y-auto overscroll-contain"
       id="mobileDrawerPanel">
-      <div>
+      <div class="w-full">
         <div class="flex items-center justify-between pb-5 border-b border-slate-100">
           <div class="flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-red-600"></span>
             <img src="eyecare-nav-logo.png?v=9" alt="EYE CARE" class="h-5 sm:h-6 w-auto object-contain" />
           </div>
-          <button onclick="toggleMobileMenu()" class="p-2 text-slate-400 hover:text-slate-950">
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Close Navigation Menu" class="p-2 text-slate-400 hover:text-slate-950 cursor-pointer">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
         </div>
 
-        <nav class="mt-6 space-y-3 text-xs font-bold tracking-widest uppercase">
-          <div class="px-3 py-1.5 text-slate-400 font-extrabold text-[11px] tracking-widest">
-            BRANDS
-          </div>
-          <div class="pl-2 space-y-2 border-l border-slate-200 ml-2">
-            <a href="armani-exchange.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>ARMANI EXCHANGE</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        <nav id="mobileDrawerNav" class="mt-6 space-y-2 text-xs font-bold tracking-widest uppercase">
+          <!-- 1. BRANDS (Collapsible Accordion, closed by default) -->
+          <div class="border-b border-slate-100 pb-2">
+            <button type="button" id="mobileBrandsToggleBtn" onclick="toggleMobileSection('brands')" aria-expanded="false" aria-controls="mobileBrandsContent"
+              class="w-full flex items-center justify-between px-3 py-3 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors font-extrabold tracking-widest uppercase cursor-pointer">
+              <span>BRANDS</span>
+              <svg id="mobileBrandsChevron" class="w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
               </svg>
-            </a>
-            <a href="arnette.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>ARNETTE</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="balmain.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>BALMAIN PARIS</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="philipp-plein.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>PHILIP PLEIN</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="police.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>POLICE</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="opium.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>OPIUM</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="rayban.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>RAY-BAN</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="rosvin-bugs.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>ROSVIN BUGS</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-            <a href="tomford.html"
-              class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
-              <span>TOM FORD</span>
-              <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-              </svg>
-            </a>
-          </div>
-          <div class="px-3 py-1.5 text-slate-400 font-extrabold text-[11px] tracking-widest mt-1 uppercase">
-            CATEGORIES
-          </div>
-          <div class="space-y-2.5 px-2">
-            <!-- MAN -->
-            <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
-              <div
-                class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
-                <span>MAN</span>
-                <span class="text-[9px] font-mono text-slate-400">859 PIECES</span>
-              </div>
-              <div class="space-y-1">
-                <a href="category.html?cat=mens-sunglasses" onclick="toggleMobileMenu()"
-                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
-                  <span>SUNGLASSES</span>
-                  <span class="text-[9px] font-mono text-slate-400">693</span>
-                </a>
-                <a href="category.html?cat=mens-eyeglasses" onclick="toggleMobileMenu()"
-                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
-                  <span>PRESCRIPTION GLASSES</span>
-                  <span class="text-[9px] font-mono text-slate-400">166</span>
-                </a>
-              </div>
+            </button>
+            <div id="mobileBrandsContent" class="hidden pl-2 pt-1.5 pb-1 space-y-1.5 border-l-2 border-slate-200 ml-3">
+              <a href="arnette.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>ARNETTE</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="armani-exchange.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>ARMANI EXCHANGE</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="balmain.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>BALMAIN PARIS</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="philipp-plein.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>PHILIP PLEIN</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="police.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>POLICE</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="opium.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>OPIUM</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="rayban.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>RAY-BAN</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="rosvin-bugs.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>ROSVIN BUGS</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
+              <a href="tomford.html" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-900 font-bold transition-all border border-slate-200">
+                <span>TOM FORD</span>
+                <svg class="w-4 h-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+              </a>
             </div>
+          </div>
 
-            <!-- WOMEN -->
-            <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
-              <div
-                class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
-                <span>WOMEN</span>
-                <span class="text-[9px] font-mono text-slate-400">709 PIECES</span>
+          <!-- 2. CATEGORIES (Collapsible Accordion, closed by default) -->
+          <div class="border-b border-slate-100 pb-2">
+            <button type="button" id="mobileCategoriesToggleBtn" onclick="toggleMobileSection('categories')" aria-expanded="false" aria-controls="mobileCategoriesContent"
+              class="w-full flex items-center justify-between px-3 py-3 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors font-extrabold tracking-widest uppercase cursor-pointer">
+              <span>CATEGORIES</span>
+              <svg id="mobileCategoriesChevron" class="w-4 h-4 text-slate-500 transition-transform duration-200 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div id="mobileCategoriesContent" class="hidden pt-1.5 pb-1 space-y-2.5 px-1">
+              <!-- MAN -->
+              <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
+                <div class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
+                  <span>MAN</span>
+                  <span class="text-[9px] font-mono text-slate-400">859 PIECES</span>
+                </div>
+                <div class="space-y-1">
+                  <a href="category.html?cat=mens-sunglasses" onclick="closeAllNavOverlays()"
+                    class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                    <span>SUNGLASSES</span>
+                    <span class="text-[9px] font-mono text-slate-400">693</span>
+                  </a>
+                  <a href="category.html?cat=mens-eyeglasses" onclick="closeAllNavOverlays()"
+                    class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                    <span>PRESCRIPTION GLASSES</span>
+                    <span class="text-[9px] font-mono text-slate-400">166</span>
+                  </a>
+                </div>
               </div>
-              <div class="space-y-1">
-                <a href="category.html?cat=womens-sunglasses" onclick="toggleMobileMenu()"
-                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
-                  <span>SUNGLASSES</span>
-                  <span class="text-[9px] font-mono text-slate-400">619</span>
-                </a>
-                <a href="category.html?cat=womens-eyeglasses" onclick="toggleMobileMenu()"
-                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
-                  <span>PRESCRIPTION GLASSES</span>
-                  <span class="text-[9px] font-mono text-slate-400">90</span>
-                </a>
+
+              <!-- WOMEN -->
+              <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
+                <div class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
+                  <span>WOMEN</span>
+                  <span class="text-[9px] font-mono text-slate-400">709 PIECES</span>
+                </div>
+                <div class="space-y-1">
+                  <a href="category.html?cat=womens-sunglasses" onclick="closeAllNavOverlays()"
+                    class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                    <span>SUNGLASSES</span>
+                    <span class="text-[9px] font-mono text-slate-400">619</span>
+                  </a>
+                  <a href="category.html?cat=womens-eyeglasses" onclick="closeAllNavOverlays()"
+                    class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                    <span>PRESCRIPTION GLASSES</span>
+                    <span class="text-[9px] font-mono text-slate-400">90</span>
+                  </a>
+                </div>
               </div>
+
+              <!-- KIDS -->
+              <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
+                <div class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
+                  <span>KIDS</span>
+                  <span class="text-[9px] font-mono text-slate-400">71 PIECES</span>
+                </div>
+                <div class="space-y-1">
+                  <a href="category.html?cat=kids-sunglasses" onclick="closeAllNavOverlays()"
+                    class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                    <span>SUNGLASSES</span>
+                    <span class="text-[9px] font-mono text-slate-400">60</span>
+                  </a>
+                  <a href="category.html?cat=kids-eyeglasses" onclick="closeAllNavOverlays()"
+                    class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
+                    <span>PRESCRIPTION GLASSES</span>
+                    <span class="text-[9px] font-mono text-slate-400">11</span>
+                  </a>
+                </div>
+              </div>
+
+              <a href="category.html?cat=ai-glasses" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-2.5 rounded-xl bg-slate-100 text-slate-900 font-bold tracking-wider hover:bg-slate-200 transition-all text-xs mb-1.5">
+                <span>AI Glasses (Meta)</span>
+                <span class="text-[9px] font-mono text-slate-500">44</span>
+              </a>
+              <a href="category.html?cat=all" onclick="closeAllNavOverlays()"
+                class="flex items-center justify-between p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-300 font-bold tracking-wider transition-all text-xs">
+                <span>View All Pieces</span>
+                <span class="text-[9px] font-mono text-slate-600">1427</span>
+              </a>
             </div>
+          </div>
 
-            <!-- KIDS -->
-            <div class="bg-slate-50/80 rounded-xl p-2.5 border border-slate-100">
-              <div
-                class="flex items-center justify-between px-1 mb-1.5 text-xs font-black tracking-widest text-slate-900">
-                <span>KIDS</span>
-                <span class="text-[9px] font-mono text-slate-400">71 PIECES</span>
-              </div>
-              <div class="space-y-1">
-                <a href="category.html?cat=kids-sunglasses" onclick="toggleMobileMenu()"
-                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
-                  <span>SUNGLASSES</span>
-                  <span class="text-[9px] font-mono text-slate-400">60</span>
-                </a>
-                <a href="category.html?cat=kids-eyeglasses" onclick="toggleMobileMenu()"
-                  class="flex items-center justify-between p-2 rounded-lg hover:bg-white text-slate-700 hover:text-slate-950 text-xs font-medium transition-all">
-                  <span>PRESCRIPTION GLASSES</span>
-                  <span class="text-[9px] font-mono text-slate-400">11</span>
-                </a>
-              </div>
-            </div>
-
-            <a href="category.html?cat=ai-glasses" onclick="toggleMobileMenu()"
-              class="flex items-center justify-between p-2.5 rounded-xl bg-slate-100 text-slate-900 font-bold tracking-wider hover:bg-slate-200 transition-all text-xs mb-1.5">
-              <span>AI Glasses — Ray-Ban Meta</span>
-              <span class="text-[9px] font-mono text-slate-500">44</span>
-            </a>
-            <a href="category.html?cat=all" onclick="toggleMobileMenu()"
-              class="flex items-center justify-between p-2.5 rounded-xl bg-slate-900 text-white font-bold tracking-wider hover:bg-slate-800 transition-all text-xs">
-              <span>View All Pieces</span>
-              <span class="text-[9px] font-mono text-slate-300">1427</span>
+          <!-- 3. AI GLASSES (Direct route matching desktop) -->
+          <div class="border-b border-slate-100 pb-2">
+            <a href="category.html?cat=ai-glasses" onclick="closeAllNavOverlays()"
+              class="w-full flex items-center justify-between px-3 py-3 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors font-extrabold tracking-widest uppercase">
+              <span>AI GLASSES</span>
+              <span class="text-[10px] font-mono text-slate-400 font-semibold">44</span>
             </a>
           </div>
-          <a href="category.html?cat=ai-glasses" onclick="toggleMobileMenu()"
-            class="block p-3 rounded-xl hover:bg-slate-100 text-slate-800 transition-all font-semibold">
-            AI GLASSES — RAY-BAN META
-          </a>
-          <a href="#about-showroom-section" onclick="toggleMobileMenu()"
-            class="block p-3 rounded-xl hover:bg-slate-100 text-slate-900 transition-all font-bold flex items-center justify-between">
-            <span>ABOUT 3D SHOWROOM</span>
-            <span class="text-[10px] font-mono text-amber-600 bg-amber-100 px-2 py-0.5 rounded-full font-bold">360°
-              ROTUNDA</span>
-          </a>
-          <a href="#hero" onclick="toggleMobileMenu()"
-            class="block p-3 rounded-xl hover:bg-slate-100 text-slate-800 transition-all font-semibold">
-            HAUTE EYEWEAR ATELIER
-          </a>
+
+          <!-- 4. ABOUT US (Exact route & handler matching desktop) -->
+          <div>
+            <a href="#about-showroom-section" onclick="closeAllNavOverlays()"
+              class="w-full flex items-center gap-2 px-3 py-3 rounded-xl hover:bg-slate-100 text-slate-900 transition-colors font-extrabold tracking-widest uppercase">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
+              <span>ABOUT US</span>
+            </a>
+          </div>
         </nav>
-      </div>
-
-      <div class="pt-5 border-t border-slate-100">
-        <a href="rayban.html"
-          class="w-full py-3 bg-slate-950 hover:bg-slate-800 text-white font-black text-xs tracking-widest uppercase rounded-xl flex items-center justify-center gap-2 shadow-lg transition-colors">
-          <span>VIEW FULL 785+ PIECES →</span>
-        </a>
       </div>
     </div>
   </div>
@@ -1755,7 +1764,7 @@
 
     <script src="shopify-storefront.js?v=2.1"></script>
     <script src="brand-posters.js?v=1.5"></script>
-    <script src="app.js?v=v17_dom_sync"></script>
+    <script src="app.js?v=v18_mobile_drawer"></script>
     <script src="lib/three.min.js" defer></script>
     <script src="showroom-rotunda.js?v=raf_perf_v3" defer></script>
     <script>

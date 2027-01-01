@@ -1102,6 +1102,9 @@
       drawer.classList.add('opacity-0');
       panel.classList.add('translate-x-full');
     }
+    if (typeof window.resetMobileSections === 'function') {
+      window.resetMobileSections();
+    }
     document.body.style.overflow = '';
   };
 
@@ -1342,7 +1345,36 @@
         window.closeAllNavOverlays();
       }
     });
+
+    const restoreBodyScroll = () => {
+      document.body.style.overflow = '';
+    };
+    window.addEventListener('pagehide', restoreBodyScroll);
+    window.addEventListener('beforeunload', restoreBodyScroll);
   }
+
+  window.resetMobileSections = function() {
+    ['Brands', 'Categories'].forEach((sec) => {
+      const content = document.getElementById('mobile' + sec + 'Content');
+      const chev = document.getElementById('mobile' + sec + 'Chevron');
+      const btn = document.getElementById('mobile' + sec + 'ToggleBtn');
+      if (content) content.classList.add('hidden');
+      if (chev) chev.classList.remove('rotate-180');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
+  };
+
+  window.toggleMobileSection = function(sectionKey) {
+    const key = sectionKey === 'categories' ? 'Categories' : 'Brands';
+    const content = document.getElementById('mobile' + key + 'Content');
+    const chev = document.getElementById('mobile' + key + 'Chevron');
+    const btn = document.getElementById('mobile' + key + 'ToggleBtn');
+    if (!content) return;
+    const isCollapsed = content.classList.contains('hidden');
+    content.classList.toggle('hidden', !isCollapsed);
+    if (chev) chev.classList.toggle('rotate-180', isCollapsed);
+    if (btn) btn.setAttribute('aria-expanded', isCollapsed ? 'true' : 'false');
+  };
 
   // Slide-out Mobile Navigation Drawer Toggle with Instant Background Blur
   window.toggleMobileMenu = function() {
@@ -1352,6 +1384,9 @@
     const isClosed = panel.classList.contains('translate-x-full');
     if (isClosed) {
       window.closeAllNavOverlays();
+      if (typeof window.resetMobileSections === 'function') {
+        window.resetMobileSections();
+      }
       drawer.classList.remove('pointer-events-none');
       drawer.classList.add('opacity-100');
       drawer.classList.remove('opacity-0');

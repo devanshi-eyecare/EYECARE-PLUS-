@@ -795,13 +795,17 @@ header img,
   }
 
   #mobileDrawerPanel,
+  #mobileNavDrawerPanel,
   #luxuryProfileModal,
   #luxuryCartModal {
+    height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
     padding-top: max(1.5rem, env(safe-area-inset-top)) !important;
     padding-bottom: max(1.5rem, env(safe-area-inset-bottom)) !important;
     padding-right: max(1.5rem, env(safe-area-inset-right)) !important;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior-y: contain;
   }
 
   #mobileMenuDrawer nav,
@@ -2495,6 +2499,16 @@ body.nav-blur-active #mobileMenuBtn {
 /* ========================================================
    Pure White Menu & Drawer Base System
    ======================================================== */
+#mobileDrawerPanel,
+#mobileNavDrawerPanel {
+  height: 100dvh;
+  max-height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
 #mobileDrawerPanel,
 #mobileMenuDrawer .bg-slate-950,
 #luxuryProfileModal,
