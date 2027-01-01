@@ -90420,8 +90420,8 @@
   },
   {
     "id": 8001,
-    "title": "PHILIP PLEIN SPP005 0700 57 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP005 0700 57 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP005",
     "colorCode": "0700",
@@ -90469,12 +90469,12 @@
       "price": "32950",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP005 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP005 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8002,
-    "title": "PHILIP PLEIN SPP108 0700 56 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP108 0700 56 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP108",
     "colorCode": "0700",
@@ -90510,12 +90510,12 @@
       "price": "54990",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP108 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP108 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8003,
-    "title": "PHILIP PLEIN SPP143 0700 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP143 0700 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP143",
     "colorCode": "0700",
@@ -90557,12 +90557,12 @@
       "price": "34500",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP143 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP143 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8004,
-    "title": "PHILIP PLEIN SPP148 0722 57 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP148 0722 57 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP148",
     "colorCode": "0722",
@@ -90599,12 +90599,12 @@
       "price": "49900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP148 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP148 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8005,
-    "title": "PHILIP PLEIN SPP151 0700 51 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP151 0700 51 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP151",
     "colorCode": "0700",
@@ -90649,12 +90649,12 @@
       "price": "59500",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP151 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP151 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8006,
-    "title": "PHILIP PLEIN SPP152 0508 63 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP152 0508 63 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP152",
     "colorCode": "0508",
@@ -90690,12 +90690,12 @@
       "price": "59500",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP152 (0508). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP152 (0508). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8007,
-    "title": "PHILIP PLEIN SPP201V 0722 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP201V 0722 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP201V",
     "colorCode": "0722",
@@ -90728,12 +90728,12 @@
       "price": "34900",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP201V (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP201V (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8008,
-    "title": "PHILIP PLEIN SPP081 0700 55 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP081 0700 55 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP081",
     "colorCode": "0700",
@@ -90775,12 +90775,12 @@
       "price": "49700",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP081 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP081 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8009,
-    "title": "PHILIP PLEIN SPP106 0302 63 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP106 0302 63 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP106",
     "colorCode": "0302",
@@ -90816,12 +90816,12 @@
       "price": "76500",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP106 (0302). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP106 (0302). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8010,
-    "title": "PHILIP PLEIN SPP174S 09FP 57 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP174S 09FP 57 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP174S",
     "colorCode": "09FP",
@@ -90857,12 +90857,12 @@
       "price": "64800",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP174S (09FP). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP174S (09FP). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8011,
-    "title": "PHILIP PLEIN SPP179 0700 55 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP179 0700 55 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP179",
     "colorCode": "0700",
@@ -90898,12 +90898,12 @@
       "price": "49800",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP179 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP179 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8012,
-    "title": "PHILIP PLEIN SPP200V 0722 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP200V 0722 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP200V",
     "colorCode": "0722",
@@ -90939,12 +90939,12 @@
       "price": "34900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP200V (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP200V (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8013,
-    "title": "PHILIP PLEIN SPP205 301 64 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP205 301 64 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP205",
     "colorCode": "301",
@@ -90980,12 +90980,12 @@
       "price": "55900",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP205 (301). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP205 (301). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8014,
-    "title": "PHILIP PLEIN SPP229 0722 56 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP229 0722 56 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP229",
     "colorCode": "0722",
@@ -91021,12 +91021,12 @@
       "price": "38900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP229 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP229 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8015,
-    "title": "PHILIP PLEIN SPP214 0700 55 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP214 0700 55 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP214",
     "colorCode": "0700",
@@ -91062,12 +91062,12 @@
       "price": "54900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP214 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP214 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8016,
-    "title": "PHILIP PLEIN SPP206 700Y 54 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP206 700Y 54 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP206",
     "colorCode": "700Y",
@@ -91103,12 +91103,12 @@
       "price": "57900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP206 (700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP206 (700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8017,
-    "title": "PHILIP PLEIN SPP179 0722 55 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP179 0722 55 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP179",
     "colorCode": "0722",
@@ -91144,12 +91144,12 @@
       "price": "57900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP179 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP179 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8018,
-    "title": "PHILIP PLEIN SPP194 0700 53 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP194 0700 53 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP194",
     "colorCode": "0700",
@@ -91185,12 +91185,12 @@
       "price": "40900",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP194 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP194 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8019,
-    "title": "PHILIP PLEIN SPP229 0700Y 56 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP229 0700Y 56 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP229",
     "colorCode": "0700Y",
@@ -91226,12 +91226,12 @@
       "price": "38900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP229 (0700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP229 (0700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8020,
-    "title": "PHILIP PLEIN SPP200V 0700 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP200V 0700 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP200V",
     "colorCode": "0700",
@@ -91267,12 +91267,12 @@
       "price": "39900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP200V (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP200V (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8021,
-    "title": "PHILIP PLEIN SPP231 0700 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP231 0700 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP231",
     "colorCode": "0700",
@@ -91308,12 +91308,12 @@
       "price": "38900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP231 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP231 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8022,
-    "title": "PHILIP PLEIN SPP245 0300 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP245 0300 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP245",
     "colorCode": "0300",
@@ -91349,12 +91349,12 @@
       "price": "39900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP245 (0300). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP245 (0300). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8023,
-    "title": "PHILIP PLEIN SPP230 0722Y 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP230 0722Y 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP230",
     "colorCode": "0722Y",
@@ -91402,12 +91402,12 @@
       "price": "38900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN sunglasses piece SPP230 (0722Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN sunglasses piece SPP230 (0722Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8024,
-    "title": "PHILIP PLEIN VPP022M 0302 58 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP022M 0302 58 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP022M",
     "colorCode": "0302",
@@ -91443,12 +91443,12 @@
       "price": "43900",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP022M (0302). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP022M (0302). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8025,
-    "title": "PHILIP PLEIN VPP112 0700 51 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP112 0700 51 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP112",
     "colorCode": "0700",
@@ -91487,12 +91487,12 @@
       "price": "48120",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP112 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP112 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8026,
-    "title": "PHILIP PLEIN VPP193V 0722 56 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP193V 0722 56 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP193V",
     "colorCode": "0722",
@@ -91528,12 +91528,12 @@
       "price": "32900",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP193V (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP193V (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8027,
-    "title": "PHILIP PLEIN VPP195M 0703 56 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP195M 0703 56 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP195M",
     "colorCode": "0703",
@@ -91566,12 +91566,12 @@
       "price": "49800",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP195M (0703). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP195M (0703). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8028,
-    "title": "PHILIP PLEIN VPP021 0722 53 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP021 0722 53 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP021",
     "colorCode": "0722",
@@ -91604,12 +91604,12 @@
       "price": "40950",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP021 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP021 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8029,
-    "title": "PHILIP PLEIN VPP141 0722 54 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP141 0722 54 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP141",
     "colorCode": "0722",
@@ -91645,12 +91645,12 @@
       "price": "52500",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP141 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP141 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8030,
-    "title": "PHILIP PLEIN VPP142 703Y 55 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP142 703Y 55 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP142",
     "colorCode": "703Y",
@@ -91686,12 +91686,12 @@
       "price": "52500",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP142 (703Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP142 (703Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8031,
-    "title": "PHILIP PLEIN VPP142 700Y 55 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP142 700Y 55 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP142",
     "colorCode": "700Y",
@@ -91733,7 +91733,7 @@
       "image 1": "https://cdn-images.farfetch-contents.com/28/76/25/67/28762567_57977376_1000.jpg",
       "image 2": "https://cdn-images.farfetch-contents.com/28/76/25/67/28762567_57977373_1000.jpg"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP142 (700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate.",
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP142 (700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate.",
     "cachedMainImage": "https://cdn-images.farfetch-contents.com/28/76/25/67/28762567_57977376_1000.jpg",
     "cachedHoverImage": "https://cdn-images.farfetch-contents.com/28/76/25/67/28762567_57977373_1000.jpg",
     "allImages": [
@@ -91745,8 +91745,8 @@
   },
   {
     "id": 8032,
-    "title": "PHILIP PLEIN VPP145 0722 51 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP145 0722 51 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP145",
     "colorCode": "0722",
@@ -91779,12 +91779,12 @@
       "price": "31500",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP145 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP145 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8033,
-    "title": "PHILIP PLEIN VPP157 0544 58 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP157 0544 58 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP157",
     "colorCode": "0544",
@@ -91817,12 +91817,12 @@
       "price": "54500",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP157 (0544). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP157 (0544). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8034,
-    "title": "PHILIP PLEIN VPP158 0703 53 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP158 0703 53 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP158",
     "colorCode": "0703",
@@ -91858,12 +91858,12 @@
       "price": "56500",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP158 (0703). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP158 (0703). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8035,
-    "title": "PHILIP PLEIN VPP190 0700 54 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP190 0700 54 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP190",
     "colorCode": "0700",
@@ -91896,12 +91896,12 @@
       "price": "46900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP190 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP190 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8036,
-    "title": "PHILIP PLEIN VPP086M 0400 59 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP086M 0400 59 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP086M",
     "colorCode": "0400",
@@ -91934,12 +91934,12 @@
       "price": "48120",
       "stock": "inquires now"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP086M (0400). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP086M (0400). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8037,
-    "title": "PHILIP PLEIN VPP223 0700 57 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP223 0700 57 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP223",
     "colorCode": "0700",
@@ -91984,12 +91984,12 @@
       "price": "35900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP223 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP223 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8038,
-    "title": "PHILIP PLEIN VPP223 0722 57 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP223 0722 57 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP223",
     "colorCode": "0722",
@@ -92034,12 +92034,12 @@
       "price": "35900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP223 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP223 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8039,
-    "title": "PHILIP PLEIN VPP224 0700 56 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP224 0700 56 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP224",
     "colorCode": "0700",
@@ -92072,12 +92072,12 @@
       "price": "35900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP224 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP224 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8040,
-    "title": "PHILIP PLEIN VPP224 0722Y 56 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP224 0722Y 56 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP224",
     "colorCode": "0722Y",
@@ -92110,12 +92110,12 @@
       "price": "35900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP224 (0722Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP224 (0722Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8041,
-    "title": "PHILIP PLEIN VPP196 0722 52 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP196 0722 52 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP196",
     "colorCode": "0722",
@@ -92148,12 +92148,12 @@
       "price": "54900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP196 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP196 (0722). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8042,
-    "title": "PHILIP PLEIN VPP199V 0700Y 56 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP199V 0700Y 56 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP199V",
     "colorCode": "0700Y",
@@ -92188,12 +92188,12 @@
       "price": "35900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP199V (0700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP199V (0700Y). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8043,
-    "title": "PHILIP PLEIN VPP219M 0300 63 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP219M 0300 63 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP219M",
     "colorCode": "0300",
@@ -92226,12 +92226,12 @@
       "price": "45900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP219M (0300). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP219M (0300). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8044,
-    "title": "PHILIP PLEIN VPP195 0700 56 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP195 0700 56 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP195",
     "colorCode": "0700",
@@ -92270,12 +92270,12 @@
       "price": "54900",
       "stock": "in stock"
     },
-    "description": "Authentic PHILIP PLEIN optical frames piece VPP195 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
+    "description": "Authentic PHILIPP PLEIN optical frames piece VPP195 (0700). Handcrafted architectural frame engineered in high-density Italian acetate and surgical-grade ruthenium-plated titanium. Features iconic Philipp Plein hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified optics. Delivered in official Philipp Plein presentation vault with authenticity certificate."
   },
   {
     "id": 8046,
-    "title": "PHILIP PLEIN SPP225M PLEIN ROYAL 0300 61 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP225M PLEIN ROYAL 0300 61 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP225M",
     "colorCode": "0300",
@@ -92311,12 +92311,12 @@
       "price": "Rs. 54,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP225M from the PLEIN ROYAL collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP225M from the PLEIN ROYAL collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8047,
-    "title": "PHILIP PLEIN SPP203M U28Y 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP203M U28Y 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP203M",
     "colorCode": "U28Y",
@@ -92350,12 +92350,12 @@
       "price": "Rs. 41,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP203M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP203M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8048,
-    "title": "PHILIP PLEIN SPP194 0703 53 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP194 0703 53 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP194",
     "colorCode": "0703",
@@ -92387,12 +92387,12 @@
       "price": "Rs. 40,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP194 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP194 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8049,
-    "title": "PHILIP PLEIN VPP220M 0Z42 55 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP220M 0Z42 55 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP220M",
     "colorCode": "0Z42",
@@ -92428,12 +92428,12 @@
       "price": "Rs. 49,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP220M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP220M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8050,
-    "title": "PHILIP PLEIN SPP228 09X8 59 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP228 09X8 59 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP228",
     "colorCode": "09X8",
@@ -92469,12 +92469,12 @@
       "price": "Rs. 59,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP228 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP228 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8051,
-    "title": "PHILIP PLEIN VPP220 0U28 55 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP220 0U28 55 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP220",
     "colorCode": "0U28",
@@ -92510,12 +92510,12 @@
       "price": "Rs. 49,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP220 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP220 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8052,
-    "title": "PHILIP PLEIN SPP227 0700 61 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP227 0700 61 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP227",
     "colorCode": "0700",
@@ -92551,12 +92551,12 @@
       "price": "Rs. 59,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP227 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP227 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8053,
-    "title": "PHILIP PLEIN SPP205 340 64 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP205 340 64 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP205",
     "colorCode": "340",
@@ -92592,12 +92592,12 @@
       "price": "Rs. 62,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP205 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP205 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8054,
-    "title": "PHILIP PLEIN SPP211 722 60 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP211 722 60 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP211",
     "colorCode": "722",
@@ -92633,12 +92633,12 @@
       "price": "Rs. 38,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP211 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP211 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8055,
-    "title": "PHILIP PLEIN VPP208 0302 57 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP208 0302 57 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP208",
     "colorCode": "0302",
@@ -92674,12 +92674,12 @@
       "price": "Rs. 54,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP208 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP208 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8056,
-    "title": "PHILIP PLEIN VPP196 0700 52 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP196 0700 52 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP196",
     "colorCode": "0700",
@@ -92715,12 +92715,12 @@
       "price": "Rs. 54,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP196 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP196 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8057,
-    "title": "PHILIP PLEIN SPP072 PLEIN BRAVE SHADES 0700 57 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP072 PLEIN BRAVE SHADES 0700 57 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP072",
     "colorCode": "0700",
@@ -92756,12 +92756,12 @@
       "price": "Rs. 49,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP072 from the PLEIN BRAVE SHADES collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP072 from the PLEIN BRAVE SHADES collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8058,
-    "title": "PHILIP PLEIN SPP131 K07 64 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP131 K07 64 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP131",
     "colorCode": "K07",
@@ -92797,12 +92797,12 @@
       "price": "Rs. 61,950.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP131 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP131 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8059,
-    "title": "PHILIP PLEIN SPP132 0301 66 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP132 0301 66 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP132",
     "colorCode": "0301",
@@ -92838,12 +92838,12 @@
       "price": "Rs. 61,950.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP132 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP132 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8060,
-    "title": "PHILIP PLEIN VPP113M 531 53 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP113M 531 53 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP113M",
     "colorCode": "531",
@@ -92875,12 +92875,12 @@
       "price": "Rs. 47,120.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP113M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP113M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8061,
-    "title": "PHILIP PLEIN VPP081 PLEIN HEXAGON 0Z21 55 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP081 PLEIN HEXAGON 0Z21 55 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP081",
     "colorCode": "0Z21",
@@ -92914,12 +92914,12 @@
       "price": "Rs. 37,030.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP081 from the PLEIN HEXAGON collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP081 from the PLEIN HEXAGON collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8062,
-    "title": "PHILIP PLEIN VPP084V 09MB 56 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP084V 09MB 56 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP084V",
     "colorCode": "09MB",
@@ -92954,12 +92954,12 @@
       "price": "Rs. 33,530.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP084V from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP084V from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8063,
-    "title": "PHILIP PLEIN VPP020 02A8 53 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP020 02A8 53 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP020",
     "colorCode": "02A8",
@@ -92994,12 +92994,12 @@
       "price": "Rs. 27,650.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP020 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP020 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8064,
-    "title": "PHILIP PLEIN VPP081 PLEIN HEXAGON 722 55 FRAME",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN VPP081 PLEIN HEXAGON 722 55 FRAME",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "VPP081",
     "colorCode": "722",
@@ -93037,12 +93037,12 @@
       "price": "Rs. 37,030.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN optical frames piece VPP081 from the PLEIN HEXAGON collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN optical frames piece VPP081 from the PLEIN HEXAGON collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8065,
-    "title": "PHILIP PLEIN SPP227 06A9 61 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP227 06A9 61 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP227",
     "colorCode": "06A9",
@@ -93078,12 +93078,12 @@
       "price": "Rs. 59,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP227 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP227 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8066,
-    "title": "PHILIP PLEIN SPP230 PLEIN EAGLE 700J 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP230 PLEIN EAGLE 700J 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP230",
     "colorCode": "700J",
@@ -93120,12 +93120,12 @@
       "price": "Rs. 38,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP230 from the PLEIN EAGLE collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP230 from the PLEIN EAGLE collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8067,
-    "title": "PHILIP PLEIN SPP225M PLEIN ROYAL 0302 61 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP225M PLEIN ROYAL 0302 61 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP225M",
     "colorCode": "0302",
@@ -93161,12 +93161,12 @@
       "price": "Rs. 54,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP225M from the PLEIN ROYAL collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP225M from the PLEIN ROYAL collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8068,
-    "title": "PHILIP PLEIN SPP228 0700 59 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP228 0700 59 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP228",
     "colorCode": "0700",
@@ -93202,12 +93202,12 @@
       "price": "Rs. 59,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP228 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP228 from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8069,
-    "title": "PHILIP PLEIN SPP181M 1GP 54 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP181M 1GP 54 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP181M",
     "colorCode": "1GP",
@@ -93243,12 +93243,12 @@
       "price": "Rs. 36,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP181M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP181M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 8070,
-    "title": "PHILIP PLEIN SPP203M G34 58 SUNGLASSES",
-    "brand": "PHILIP PLEIN",
+    "title": "PHILIPP PLEIN SPP203M G34 58 SUNGLASSES",
+    "brand": "PHILIPP PLEIN",
     "brandSlug": "philipp-plein",
     "modelCode": "SPP203M",
     "colorCode": "G34",
@@ -93284,7 +93284,7 @@
       "price": "Rs. 36,900.00",
       "stock": "INQUIRE NOW"
     },
-    "description": "Official authentic PHILIP PLEIN sunglasses piece SPP203M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
+    "description": "Official authentic PHILIPP PLEIN sunglasses piece SPP203M from the Haute Luxury collection. Handcrafted architectural frame engineered in high-density Italian Mazzucchelli acetate and surgical-grade ruthenium-plated titanium. Features Philipp Plein signature hexagonal monogram emblem, diamond-cut temple architecture, precision 5-barrel hinges, and premium Carl Zeiss certified distortion-free optics. Delivered in official Philipp Plein hard-shell presentation vault, serialized certificate of authenticity, and monogram microfiber cloth."
   },
   {
     "id": 9001,
