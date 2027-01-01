@@ -34,10 +34,11 @@
   pointer-events: auto;
 }
 
-/* Modal styling for rotunda inspection */
+/* Lightbox styling for rotunda image inspection */
 #rotundaInspectModal {
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
+  background-color: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
 }
 
 /* Subtle glow pulse on rotunda active elements */

@@ -1245,6 +1245,12 @@
       if (e.button !== 0 && e.pointerType === 'mouse') return;
 
       this.updateCachedRect();
+      if (this.cachedRect && this.cachedRect.width > 0) {
+        const mx = e.clientX - this.cachedRect.left;
+        const my = e.clientY - this.cachedRect.top;
+        this.mouse.x = (mx / this.cachedRect.width) * 2 - 1;
+        this.mouse.y = -(my / this.cachedRect.height) * 2 + 1;
+      }
       this.isDragging = true;
       this.pointerStartX = e.clientX;
       this.pointerStartY = e.clientY;
@@ -1319,6 +1325,12 @@
       this.isTouchVerticalScroll = false;
 
       if (e.touches.length === 1) {
+        if (this.cachedRect && this.cachedRect.width > 0) {
+          const tx = e.touches[0].clientX - this.cachedRect.left;
+          const ty = e.touches[0].clientY - this.cachedRect.top;
+          this.mouse.x = (tx / this.cachedRect.width) * 2 - 1;
+          this.mouse.y = -(ty / this.cachedRect.height) * 2 + 1;
+        }
         this.isPinching = false;
         this.isDragging = true;
         this.pointerStartX = e.touches[0].clientX;
@@ -1447,10 +1459,14 @@
      * Handle Click on a Panel
      */
     handlePanelClick() {
+      const now = Date.now();
+      if (this._lastClickOpenAt && (now - this._lastClickOpenAt) < 250) return;
+
       this.raycaster.setFromCamera(this.mouse, this.camera);
       const intersects = this.raycaster.intersectObjects(this.panelMeshes, false);
 
       if (intersects.length > 0) {
+        this._lastClickOpenAt = now;
         const clickedMesh = intersects[0].object;
         const index = clickedMesh.userData.index;
         this.rotateToIndex(index);
@@ -1618,80 +1634,69 @@
     }
 
     /**
-     * Show Interactive Panel Inspection Modal
+     * Show Clean Image-Only Lightbox for Tapped/Clicked Showroom Panel
      */
-    showPanelInspectionModal(data, index) {
+    showPanelInspectionModal(data) {
       let modal = document.getElementById('rotundaInspectModal');
       if (!modal) {
         modal = document.createElement('div');
         modal.id = 'rotundaInspectModal';
-        modal.className = 'fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-2xl opacity-0 pointer-events-none transition-opacity duration-300';
+        modal.setAttribute('role', 'dialog');
+        modal.setAttribute('aria-modal', 'true');
+        modal.setAttribute('aria-label', 'Showroom Image View');
+        modal.className = 'fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-8 bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300';
         modal.innerHTML = `
-          <div class="relative w-full max-w-lg bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-7 shadow-2xl text-white transform scale-95 transition-transform duration-300 overflow-hidden" id="rotundaModalContent">
-            <button id="closeRotundaModal" class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-slate-950/70 hover:bg-white hover:text-slate-950 text-white flex items-center justify-center transition-all cursor-pointer backdrop-blur-md border border-white/10">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-            </button>
-
-            <!-- Showroom Photo Hero View -->
-            <div class="relative w-full h-60 sm:h-72 rounded-2xl overflow-hidden mb-5 bg-slate-950 border border-white/10 shadow-lg">
-              <img id="rotundaModalImg" src="" alt="Showroom Exhibit" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105" />
-              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80 pointer-events-none"></div>
-              <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[11px] font-mono font-bold text-amber-400">
-                <span id="rotundaModalTag">ARCHIVE 01</span>
-                <span class="text-white/80">360° CYLINDER VIEW</span>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-2 mb-2">
-              <span class="px-3 py-1 bg-amber-400/20 text-amber-300 text-[10px] font-black uppercase tracking-widest rounded-full" id="rotundaModalCategory">FLAGSHIP GALLERY</span>
-              <span class="text-[11px] font-mono text-slate-400">AHMEDABAD ATELIER</span>
-            </div>
-            <h3 class="text-xl sm:text-2xl font-black text-white tracking-tight uppercase mb-2" id="rotundaModalTitle">EYE CARE ATELIER</h3>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4" id="rotundaModalDesc"></p>
-            <div class="border-t border-b border-slate-800 py-3 mb-5 text-xs text-slate-400 space-y-1.5">
-              <div class="flex justify-between"><span class="font-semibold text-slate-400">Architecture:</span><span class="text-white font-mono">360° Cylindrical Rotunda</span></div>
-              <div class="flex justify-between"><span class="font-semibold text-slate-400">Atelier Specs:</span><span class="text-amber-400 font-semibold" id="rotundaModalSpecs"></span></div>
-            </div>
-            <div class="flex items-center gap-3">
-              <button id="rotundaModalCloseAction" class="w-full py-3.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs uppercase tracking-widest rounded-xl transition-all cursor-pointer shadow-lg">
-                CONTINUE EXPLORING 360° ROTUNDA →
-              </button>
-            </div>
-          </div>
+          <button id="closeRotundaModal" type="button" aria-label="Close Image" class="fixed top-4 right-4 sm:top-6 sm:right-6 z-20 w-10 h-10 rounded-full bg-black/50 hover:bg-white hover:text-slate-950 text-white flex items-center justify-center transition-all cursor-pointer border border-white/20 backdrop-blur-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+          <img id="rotundaModalImg" src="" alt="" class="max-w-[92vw] max-h-[86vh] w-auto h-auto object-contain rounded-lg shadow-2xl transform scale-95 transition-transform duration-300 select-none" />
         `;
         document.body.appendChild(modal);
 
         const closeBtn = modal.querySelector('#closeRotundaModal');
-        const closeBtn2 = modal.querySelector('#rotundaModalCloseAction');
+        const imgEl = modal.querySelector('#rotundaModalImg');
 
         const closeModal = () => {
+          if (modal.classList.contains('pointer-events-none')) return;
           modal.classList.add('opacity-0', 'pointer-events-none');
-          const content = modal.querySelector('#rotundaModalContent');
-          if (content) content.classList.add('scale-95');
+          if (imgEl) imgEl.classList.add('scale-95');
+          document.body.style.overflow = '';
         };
 
-        closeBtn.addEventListener('click', closeModal);
-        closeBtn2.addEventListener('click', closeModal);
-        modal.addEventListener('click', (e) => {
-          if (e.target === modal) closeModal();
+        modal._closeRotundaModal = closeModal;
+        closeBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          closeModal();
         });
+        modal.addEventListener('click', (e) => {
+          if (e.target !== imgEl) {
+            closeModal();
+          }
+        });
+        if (!window._rotundaEscBound) {
+          window._rotundaEscBound = true;
+          document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+              const m = document.getElementById('rotundaInspectModal');
+              if (m && typeof m._closeRotundaModal === 'function') m._closeRotundaModal();
+            }
+          });
+          window.addEventListener('pagehide', () => {
+            const m = document.getElementById('rotundaInspectModal');
+            if (m && typeof m._closeRotundaModal === 'function') m._closeRotundaModal();
+          });
+        }
       }
 
       const modalImg = modal.querySelector('#rotundaModalImg');
       if (modalImg) {
-        modalImg.src = data.imageUrl || 'hero-reveal.jpg';
-        modalImg.alt = data.title || 'Showroom Exhibit';
+        modalImg.src = (data && data.imageUrl) ? data.imageUrl : 'hero-reveal.jpg';
+        modalImg.alt = (data && data.title) ? data.title : 'Showroom Exhibit';
+        modalImg.classList.remove('scale-95');
       }
 
-      modal.querySelector('#rotundaModalTag').textContent = data.tag || `ARCHIVE ${index + 1}`;
-      modal.querySelector('#rotundaModalCategory').textContent = data.category || 'SHOWROOM EXHIBIT';
-      modal.querySelector('#rotundaModalTitle').textContent = data.title || `EXHIBIT ${index + 1}`;
-      modal.querySelector('#rotundaModalDesc').textContent = data.description || '';
-      modal.querySelector('#rotundaModalSpecs').textContent = data.specs || '1024×1536 Hi-Res Texture';
-
       modal.classList.remove('opacity-0', 'pointer-events-none');
-      const content = modal.querySelector('#rotundaModalContent');
-      if (content) content.classList.remove('scale-95');
+      document.body.style.overflow = 'hidden';
     }
 
     /**
@@ -1853,6 +1858,10 @@
 
       if (this.renderer) {
         this.renderer.dispose();
+      }
+      const inspectModal = document.getElementById('rotundaInspectModal');
+      if (inspectModal && typeof inspectModal._closeRotundaModal === 'function') {
+        inspectModal._closeRotundaModal();
       }
     }
   }
